@@ -1,0 +1,27 @@
+# One of the two grids of the cockpit menu (screenpart_CockpitGridBody): source= is the list that it shows. The tiles are the ones of
+# screenpart_MenuGridBody (238 x 190, the icon above its name). The list is transparent, the panel that the includer puts behind it is
+# its background. Only the list that has the cursor has a selection (the Python of the screen switches it), see CockpitMenu.setActive.
+- widget:
+    backgroundColorSelected: "md_inverse_surface"
+    foregroundColorSelected: "md_inverse_on_surface"
+    itemCornerRadius: "$radius_item"
+    listOrientation: "orGrid"
+    position: "0,0"
+    render: "COCGridListbox"
+    size: "$width,$height"
+    source: "$source"
+    transparent: "1"
+    children:
+      - convert:
+          type: "TemplatedMultiContent"
+          text: |
+                    {
+                        "template": [
+                            MultiContentEntryPixmapAlphaBlend(pos = (71, 14), size = (96, 96), png = 5, flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER),
+                            MultiContentEntryText(pos = (6, 118), size = (226, 68), font = 0, flags = RT_HALIGN_CENTER|RT_VALIGN_TOP|RT_WRAP, text = 0),
+                        ],
+                        "fonts": [parseFont("md_body_medium")],
+                        "itemHeight": 190,
+                        "itemWidth": 238,
+                        "orientation": "orGrid",
+                    }

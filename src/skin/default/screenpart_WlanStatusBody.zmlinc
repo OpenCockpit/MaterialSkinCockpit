@@ -1,0 +1,178 @@
+# the state of the wireless network: a line for each value - its name, the value; the status of the adapter, the interface at the bottom
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    height: "$height"
+    columns: [1088]
+    rows: [37, 68, 37, 23, 37, 23, 37, 23, 37, 23, 37, 338, 37, "*", 37]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    position: "143,0"
+                    render: "Label"
+                    size: "300,37"
+                    source: "LabelBSSID"
+                    valign: "left"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    position: "458,0"
+                    render: "Label"
+                    size: "495,37"
+                    source: "BSSID"
+                    valign: "center"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    position: "143,0"
+                    render: "Label"
+                    size: "300,37"
+                    source: "LabelESSID"
+                    valign: "center"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    position: "458,0"
+                    render: "Label"
+                    size: "495,37"
+                    source: "ESSID"
+                    valign: "center"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    position: "143,0"
+                    render: "Label"
+                    size: "300,37"
+                    source: "LabelQuality"
+                    valign: "center"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    position: "458,0"
+                    render: "Label"
+                    size: "495,37"
+                    source: "quality"
+                    valign: "center"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    position: "143,0"
+                    render: "Label"
+                    size: "300,37"
+                    source: "LabelSignal"
+                    valign: "center"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    position: "458,0"
+                    render: "Label"
+                    size: "495,37"
+                    source: "signal"
+                    valign: "center"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    position: "143,0"
+                    render: "Label"
+                    size: "300,37"
+                    source: "LabelBitrate"
+                    valign: "center"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    position: "458,0"
+                    render: "Label"
+                    size: "495,37"
+                    source: "bitrate"
+                    valign: "center"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    position: "143,0"
+                    render: "Label"
+                    size: "300,37"
+                    source: "LabelEnc"
+                    valign: "center"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    position: "458,0"
+                    render: "Label"
+                    size: "495,37"
+                    source: "enc"
+                    valign: "center"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    foregroundColor: "md_warning"
+                    halign: "right"
+                    position: "0,0"
+                    render: "Label"
+                    size: "300,37"
+                    source: "Statustext"
+                    transparent: "1"
+                    zPosition: "10"
+                - widget:
+                    alphatest: "blend"
+                    name: "statuspic"
+                    pixmaps: "icons/lock_on.png,icons/lock_off.png"
+                    position: "308,2"
+                    size: "32,32"
+                    transparent: "1"
+                    zPosition: "10"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    halign: "right"
+                    position: "458,0"
+                    render: "Label"
+                    size: "247,37"
+                    source: "IFtext"
+                    zPosition: "10"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    halign: "left"
+                    position: "713,0"
+                    render: "Label"
+                    size: "375,37"
+                    source: "IF"
+                    zPosition: "10"

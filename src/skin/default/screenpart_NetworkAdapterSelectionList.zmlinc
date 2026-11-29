@@ -1,0 +1,30 @@
+# the row of the list of the network adapters (NetworkAdapterSelection, its list_template in screenpart_ListPagerInfo): the icon of
+# the adapter, the pixmap of the default one under its end; the name of the adapter, its description under it
+# data: 1 the name, 2 the description, 3 the icon, 4 the pixmap of the default adapter
+- convert:
+    type: "TemplatedMultiContent"
+    cell:
+      itemHeight: 105
+      fonts:
+        - "md_headline_medium"
+        - "md_body_large"
+      fields:
+        - table:
+            position: "$list_indent,0"
+            columns: [93, 20, 660]
+            rows: [105]
+            body:
+              - row:
+                  # the icon of the adapter
+                  - cell:
+                      children:
+                        - icon: {position: "0,12", size: "$list_icon_large,$list_icon_large", value: 3}
+                  # the pixmap of the default adapter
+                  - cell:
+                      children:
+                        - icon: {position: "0,63", size: "22,24", value: 4}
+                  # the name of the adapter, its description
+                  - cell:
+                      children:
+                        - text: {position: "0,9", size: "e,48", font: "md_headline_medium", flags: RT_HALIGN_LEFT|RT_VALIGN_TOP, value: 1}
+                        - text: {position: "0,60", size: "e,36", font: "md_body_large", flags: RT_HALIGN_LEFT|RT_VALIGN_BOTTOM, value: 2}

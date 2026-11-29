@@ -1,0 +1,46 @@
+# the list of the timers (the TimerList component), the description of the selected timer at its right
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*", 20, 1, 19, 530]
+    rows: ["*"]
+    body:
+      - row:
+          # the timers, the pager under them
+          - cell:
+              children:
+                - widget:
+                    itemCornerRadius: "$radius_item"
+                    name: "timerlist"
+                    position: "0,5"
+                    satPosLeft: "250"
+                    size: "$width-570,eval(($height-30)/$list_item_height_double*$list_item_height_double)"
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,$height-25"
+                    size: "e,25"
+                    connection: "timerlist"
+          - cell: {}
+          # the vertical line
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_outline_variant"
+                    position: "0,0"
+                    size: "e,$height"
+                    zPosition: "-5"
+          - cell: {}
+          # the description of the selected timer
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_container_low"
+                    font: "md_body_large"
+                    halign: "block"
+                    name: "description"
+                    position: "0,20"
+                    size: "e,$height-20"
+                    transparent: "1"
+                    valign: "center"

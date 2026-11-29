@@ -1,0 +1,82 @@
+# The progress of a job (JobView, Screens/TaskView.py): its name, the current task, the progress bar with its percentage centred
+# on it, the status, the setting under it (what to do after the job).
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: [52, 57, 45, 58, 54, 58, 43, 62, "*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    position: "0,0"
+                    render: "Label"
+                    size: "$width,52"
+                    source: "job_name"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    position: "0,0"
+                    render: "Label"
+                    size: "$width,45"
+                    source: "job_task"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    cornerRadius: $radius_bar_thick*3
+                    backgroundColor: "md_surface_container"
+                    borderWidth: "2"
+                    foregroundColor: "md_primary"
+                    position: "0,0"
+                    render: "Progress"
+                    size: "$width,54"
+                    transparent: "0"
+                    source: "job_progress"
+                - widget:
+                    font: "md_headline_medium"
+                    foregroundColor: "md_primary_container"
+                    halign: "center"
+                    position: "0,0"
+                    render: "Label"
+                    size: "$width,54"
+                    source: "job_progress"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "2"
+                    children:
+                      - convert:
+                          type: "ProgressToText"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    position: "0,0"
+                    render: "Label"
+                    size: "$width,43"
+                    source: "job_status"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+                    position: "0,0"
+                    size: "$width,1*$list_item_height"

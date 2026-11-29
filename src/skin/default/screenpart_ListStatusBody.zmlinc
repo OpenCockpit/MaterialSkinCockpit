@@ -1,0 +1,89 @@
+# The body of a screen that is a list (settings: config, or a list: list) with a line of status under it: the list with its pager;
+# at the bottom the line - the one text the screen has of: introduction (a source: IpkgInstaller, VIXScriptRunner), lab1 (a
+# widget: VIXIPKInstaller, DeviceMountSetup), status (a source: OscamInfoConfigScreen, its error), statusbar (a widget:
+# setPiconCfg). What the screen does not have is not shown (conditional). Used with screenpart_ScreenLargeConfig.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    # list, pager, gap, status
+    rows: ["*", 25, 10, 43]
+    body:
+      - row:
+          # the list: as many rows as fit
+          - cell:
+              children:
+                - widget:
+                    conditional: "config"
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+                    position: "0,0"
+                    separatorLineColor: "md_outline_variant"
+                    size: "e,eval(($height-78)/$list_item_height*$list_item_height)"
+                - widget:
+                    conditional: "list"
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "list"
+                    position: "0,0"
+                    size: "e,eval(($height-78)/$list_item_height*$list_item_height)"
+      - row:
+          # its pager
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,0"
+                    size: "e,e"
+                    connection: "config"
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,0"
+                    size: "e,e"
+                    connection: "list"
+      - row:
+          - cell: {}
+      - row:
+          # the status: an introduction or a message (primary), an error (warning)
+          - cell:
+              children:
+                - widget:
+                    conditional: "introduction"
+                    font: "md_body_medium"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    render: "Label"
+                    source: "introduction"
+                    transparent: "1"
+                    valign: "center"
+                - widget:
+                    conditional: "lab1"
+                    font: "md_body_large"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    name: "lab1"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "10"
+                - widget:
+                    conditional: "status"
+                    font: "md_body_large"
+                    foregroundColor: "md_warning"
+                    halign: "center"
+                    render: "Label"
+                    source: "status"
+                    transparent: "1"
+                    valign: "center"
+                - widget:
+                    conditional: "statusbar"
+                    font: "md_body_large"
+                    foregroundColor: "md_warning"
+                    halign: "center"
+                    name: "statusbar"
+                    transparent: "1"
+                    valign: "center"

@@ -1,0 +1,170 @@
+# The information about an event or a recording (EventViewSimple, Screens/EventView.py): at the top the title (of the recording)
+# and the channel under it, the rating at the right; the full description with its pager; at the bottom the picon at the right
+# and under it the line of the times, the duration and the genre.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    # title and channel, gap, description, pager, gap, picon and times
+    rows: [100, 16, "*", 25, 3, 170]
+    body:
+      - row:
+          # the title and the channel left, the rating right
+          - cell:
+              children:
+                - table:
+                    columns: ["*", 24, 200]
+                    rows: [50, 50]
+                    body:
+                      - row:
+                          # the title
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    foregroundColor: "md_primary"
+                                    halign: "left"
+                                    noWrap: "1"
+                                    render: "Label"
+                                    source: "Service"
+                                    transparent: "1"
+                                    valign: "center"
+                                    children:
+                                      - convert:
+                                          type: "MovieInfo"
+                                          text: "Name"
+                          - cell: {rowspan: 2}
+                          # the rating
+                          - cell:
+                              rowspan: 2
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_title_large"
+                                    foregroundColor: "md_tertiary"
+                                    halign: "right"
+                                    render: "Label"
+                                    source: "Event"
+                                    transparent: "1"
+                                    valign: "top"
+                                    zPosition: "1"
+                                    children:
+                                      - convert:
+                                          type: "EventName"
+                                          text: "Rating"
+                      - row:
+                          # the channel
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_headline_small_emphasized"
+                                    foregroundColor: "md_on_surface"
+                                    halign: "left"
+                                    noWrap: "1"
+                                    render: "Label"
+                                    source: "Service"
+                                    transparent: "1"
+                                    valign: "center"
+                                    children:
+                                      - convert:
+                                          type: "MovieInfo"
+                                          text: "RecordServiceName"
+      - row:
+          - cell: {}
+      - row:
+          # the full description
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_large"
+                    halign: "block"
+                    name: "FullDescription"
+                    scrollbarMode: "showNever"
+      - row:
+          # its pager
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,0"
+                    size: "e,e"
+                    connection: "FullDescription"
+      - row:
+          - cell: {}
+      - row:
+          # the picon at the right; under it the times, the duration and the genre
+          - cell:
+              children:
+                - table:
+                    columns: [340, 340, "*"]
+                    rows: [130, 40]
+                    body:
+                      - row:
+                          - cell:
+                              colspan: 3
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    position: "e-227,0"
+                                    render: "Picon"
+                                    size: "227,130"
+                                    source: "Service"
+                                    transparent: "1"
+                                    zPosition: "1"
+                                    children:
+                                      - convert:
+                                          type: "MovieInfo"
+                                          text: "RecordServiceRef"
+                      - row:
+                          # the times
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_title_small_emphasized"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "Event"
+                                    transparent: "1"
+                                    valign: "center"
+                                    children:
+                                      - convert:
+                                          type: "EventTime"
+                                          text: "Times"
+                                      - convert:
+                                          type: "ClockToText"
+                                          text: "LongFullDate,Default"
+                          # the duration
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_title_small_emphasized"
+                                    foregroundColor: "md_secondary"
+                                    halign: "left"
+                                    name: "duration"
+                                    transparent: "1"
+                                    valign: "center"
+                          # the genre
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_title_medium_emphasized"
+                                    foregroundColor: "md_tertiary"
+                                    halign: "left"
+                                    noWrap: "1"
+                                    render: "Label"
+                                    source: "Event"
+                                    transparent: "1"
+                                    valign: "center"
+                                    zPosition: "1"
+                                    children:
+                                      - convert:
+                                          type: "EventName"
+                                          text: "Genre"

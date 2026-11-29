@@ -1,0 +1,5 @@
+- param: {name: "width"}
+- param: {name: "height"}
+- xmlinc:
+    file: "screenpart_NetworkInadynPanel.ymlinc"
+    position: "0,0"

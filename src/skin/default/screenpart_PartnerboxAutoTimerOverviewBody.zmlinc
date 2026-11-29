@@ -1,0 +1,29 @@
+# the AutoTimers of a partner box: their list, the pager under it
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*", 25]
+    body:
+      - row:
+          # the AutoTimers
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "entries"
+                    position: "0,0"
+                    size: "e,12*$list_item_height"
+      - row:
+          # the pager
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,0"
+                    size: "e,25"
+                    connection: "entries"

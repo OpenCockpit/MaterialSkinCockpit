@@ -1,0 +1,74 @@
+# The body of the video wizard (VideoWizard): the text of the step at the top; under it the picture of the port (portpic) and
+# beside it the choices (list) with their pager; the language (the red key, the active language) at the bottom; the remote
+# control at the right over the whole height.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    # the step | a gap | the remote control
+    columns: ["*", 20, 154]
+    # text, gap, choices, gap, pager, (free), language
+    rows: [360, 12, "5*$list_item_height", 2, 25, "*", 50]
+    body:
+      - row:
+          # the text of the step
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "text"
+                    valign: "center"
+          - cell: {rowspan: 7}
+          # the remote control (the keys of the step)
+          - cell:
+              rowspan: 7
+              children:
+                - xmlinc:
+                    file: "screenpart_RemoteControl.ymlinc"
+                    position: "0,0"
+      - row:
+          - cell: {}
+      - row:
+          # the picture of the port; the choices beside it
+          - cell:
+              children:
+                - widget:
+                    alphatest: "on"
+                    name: "portpic"
+                    position: "0,0"
+                    size: "150,150"
+                    transparent: "1"
+                    zPosition: "10"
+                - widget:
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    position: "150,0"
+                    render: "Listbox"
+                    size: "e-150,e"
+                    source: "list"
+                    children:
+                      - xmlinc:
+                          file: "screenpart_RowText.ymlinc"
+                          row_text: "0"
+      - row:
+          - cell: {}
+      - row:
+          # the pager of the choices
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "150,0"
+                    size: "e-150,e"
+                    connection: "list"
+      - row:
+          - cell: {}
+      - row:
+          # the language
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_WizardPictureLang.ymlinc"
+                    position: "0,0"
+                    size: "e,e"

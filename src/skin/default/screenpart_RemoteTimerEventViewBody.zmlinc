@@ -1,0 +1,51 @@
+# an event of the remote box: its channel, date and duration left, its description right
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [720, 30, "*"]
+    rows: ["*"]
+    body:
+      - row:
+          # the channel, the date and the duration
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: [440, 45]
+                    body:
+                      - row:
+                          - cell: {}
+                      - row:
+                          # the channel; the date and time, the duration at the end (over each other: the one that applies is shown)
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    foregroundColor: "md_secondary"
+                                    name: "channel"
+                                    transparent: "1"
+                                - widget:
+                                    font: "md_body_large"
+                                    foregroundColor: "md_secondary"
+                                    name: "datetime"
+                                    position: "375,0"
+                                    size: "345,e"
+                                    transparent: "1"
+                                - widget:
+                                    font: "md_body_large"
+                                    foregroundColor: "md_secondary"
+                                    halign: "right"
+                                    name: "duration"
+                                    position: "375,0"
+                                    size: "345,e"
+                                    transparent: "1"
+          - cell: {}
+          # the description
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "epg_description"
+                    transparent: "1"

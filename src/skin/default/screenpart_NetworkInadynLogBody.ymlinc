@@ -1,0 +1,7 @@
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    font: "md_body_small"
+    name: "infotext"
+    position: "0,0"
+    size: "$width,837"

@@ -1,0 +1,40 @@
+# YouTube, the search: the setting (the text to search for), the list of the searches under it; the help window over it
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["$list_item_height", "65-$list_item_height", "*"]
+    body:
+      - row:
+          # the setting, the help window (15 over it)
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    halign: "center"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+                    zPosition: "1"
+                - xmlinc:
+                    file: "screenpart_HelpWindow.ymlinc"
+                    position: "0,-15"
+      - row:
+          - cell: {}
+      - row:
+          # the searches
+          - cell:
+              children:
+                - widget:
+                    itemCornerRadius: "$radius_item"
+                    position: "0,0"
+                    render: "Listbox"
+                    size: "e,eval(($height-65)/$list_item_height*$list_item_height)"
+                    source: "list"
+                    transparent: "0"
+                    children:
+                      - xmlinc:
+                          file: "screenpart_RowText.ymlinc"
+                          row_text: "0"

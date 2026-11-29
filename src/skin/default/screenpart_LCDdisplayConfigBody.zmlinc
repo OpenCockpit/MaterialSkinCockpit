@@ -1,0 +1,128 @@
+# the display: its settings left (their introduction and the pager under them); a vertical line; the three displays right, with their names, the version, the library and the about at the bottom
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["$width//2", 10, 1, 9, "*"]
+    rows: ["*"]
+    body:
+      - row:
+          # the settings, their introduction, the pager
+          - cell:
+              children:
+                - widget:
+                    enableWrapAround: "1"
+                    font: "md_body_medium"
+                    foregroundColor: "md_on_surface_variant"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+                    position: "0,0"
+                    size: "e,eval(($height-104)/$list_item_height*$list_item_height)"
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    noWrap: "1"
+                    position: "0,$height-89"
+                    render: "Label"
+                    size: "e,35"
+                    source: "introduction"
+                    zPosition: "2"
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,$height-49"
+                    size: "e,25"
+                    connection: "config"
+                    pager_max_pages: "12"
+          - cell: {}
+          # the vertical line
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_outline_variant"
+                    position: "0,2"
+                    size: "e,$height-33"
+                    zPosition: "-5"
+          - cell: {}
+          # the displays, their names; the version, the library, the about
+          - cell:
+              children:
+                - widget:
+                    alphatest: "on"
+                    name: "LCD1"
+                    position: "0,2"
+                    size: "e,eval(($width/2-20)*540/922)"
+                    transparent: "1"
+                    zPosition: "3"
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_secondary"
+                    halign: "center"
+                    position: "($width/2-20-461)//2,eval(2+(($width/2-20)*540/922-35)/2)"
+                    render: "Label"
+                    size: "461,35"
+                    source: "LCD1text"
+                    zPosition: "2"
+                - widget:
+                    alphatest: "on"
+                    name: "LCD2"
+                    position: "0,eval(22+($width/2-20)*540/922)"
+                    scale: "1"
+                    size: "400,215"
+                    transparent: "1"
+                    zPosition: "3"
+                - widget:
+                    alphatest: "on"
+                    name: "LCD3"
+                    position: "e-400,eval(22+($width/2-20)*540/922)"
+                    scale: "1"
+                    size: "400,215"
+                    transparent: "1"
+                    zPosition: "3"
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_secondary"
+                    halign: "center"
+                    position: "0,eval(131+($width/2-20)*540/922)"
+                    render: "Label"
+                    size: "400,35"
+                    source: "LCD2text"
+                    zPosition: "2"
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_secondary"
+                    halign: "center"
+                    position: "e-400,eval(131+($width/2-20)*540/922)"
+                    render: "Label"
+                    size: "400,35"
+                    source: "LCD3text"
+                    zPosition: "2"
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_surface_container_highest"
+                    halign: "left"
+                    position: "0,$height-34"
+                    render: "Label"
+                    size: "eval($width/2-20-428),34"
+                    source: "Version"
+                    zPosition: "2"
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_error"
+                    halign: "center"
+                    position: "e-424,$height-34"
+                    render: "Label"
+                    size: "160,34"
+                    source: "LibUSB"
+                    zPosition: "2"
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_surface_container_highest"
+                    halign: "right"
+                    position: "e-260,$height-34"
+                    render: "Label"
+                    size: "260,34"
+                    source: "About"
+                    zPosition: "2"

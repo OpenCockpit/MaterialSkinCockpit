@@ -1,0 +1,112 @@
+# The test of HDMI-CEC (HdmiTest, Extensions/HdmiTest), in a window of the small size: the settings of the message to send (7
+# rows); under them the address and to whom it is sent, the MENU key (the options) at the right; a line; under it what was sent
+# (tx, left) and what was received (rx, right), each a label and its text.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    # settings (7 rows of $list_item_height), gap, address, gap, line, gap, tx and rx
+    rows: [315, 10, 45, 6, 3, 8, "*"]
+    body:
+      - row:
+          # the settings of the message
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_on_surface"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+                    zPosition: "1"
+      - row:
+          - cell: {}
+      - row:
+          # the address, to whom it is sent, the MENU key
+          - cell:
+              children:
+                - table:
+                    columns: [400, "*", 45]
+                    rows: ["*"]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    foregroundColor: "md_tertiary"
+                                    name: "address"
+                                    valign: "center"
+                                    zPosition: "1"
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    foregroundColor: "md_tertiary"
+                                    name: "sendto"
+                                    valign: "center"
+                                    zPosition: "1"
+                          - cell:
+                              children:
+                                - ePixmap:
+                                    alphatest: "blend"
+                                    pixmap: "buttons/key_menu.png"
+                                    transparent: "1"
+                                    zPosition: "10"
+      - row:
+          - cell: {}
+      - row:
+          # the line
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_container_high"
+      - row:
+          - cell: {}
+      - row:
+          # what was sent (left) and received (right): a label and its text each
+          - cell:
+              children:
+                - table:
+                    columns: [60, "*", 20, 60, "*"]
+                    rows: [34, "*"]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_small"
+                                    foregroundColor: "md_success"
+                                    halign: "left"
+                                    name: "ltx"
+                                    zPosition: "1"
+                          - cell:
+                              rowspan: 2
+                              children:
+                                - widget:
+                                    font: "md_body_small"
+                                    halign: "left"
+                                    name: "txtext"
+                                    zPosition: "1"
+                          - cell: {rowspan: 2}
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_small"
+                                    foregroundColor: "md_error"
+                                    halign: "left"
+                                    name: "lrx"
+                                    zPosition: "1"
+                          - cell:
+                              rowspan: 2
+                              children:
+                                - widget:
+                                    font: "md_body_small"
+                                    halign: "left"
+                                    name: "rxtext"
+                                    zPosition: "1"
+                      - row:
+                          - cell: {}
+                          - cell: {}

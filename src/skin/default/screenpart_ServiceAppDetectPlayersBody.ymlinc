@@ -1,0 +1,9 @@
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    font: "md_body_medium"
+    halign: "center"
+    name: "text"
+    position: "0,0"
+    size: "490,297"
+    valign: "center"

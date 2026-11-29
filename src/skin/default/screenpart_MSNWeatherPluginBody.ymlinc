@@ -1,0 +1,6 @@
+- param: {name: "width"}
+- param: {name: "height"}
+- xmlinc:
+    file: "screenpart_MSNWeatherPluginPanel.ymlinc"
+    position: "0,0"
+    size: "$width,$height"

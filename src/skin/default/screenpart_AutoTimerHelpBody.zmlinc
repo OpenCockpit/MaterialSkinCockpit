@@ -1,0 +1,29 @@
+# the help of the AutoTimer: its title, the text under it
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: [75, 25, "*"]
+    body:
+      - row:
+          # the title
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    halign: "left"
+                    render: "Label"
+                    source: "title"
+                    zPosition: "1"
+      - row:
+          - cell: {}
+      - row:
+          # the text
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    name: "detailtext"
+                    transparent: "1"

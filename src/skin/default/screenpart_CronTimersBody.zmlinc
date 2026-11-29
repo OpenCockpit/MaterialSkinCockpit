@@ -1,0 +1,105 @@
+# the cron timers: the key help at the top, the list of the timers, under it the state of the autostart and of the cron daemon
+# (a label, red/green over each other: the one that applies is shown), a footnote at the bottom
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [275, 4, 150, "*"]
+    rows: [38, 7, "*", 42, 8, 42, 46, 36]
+    body:
+      - row:
+          # the key help
+          - cell:
+              colspan: 4
+              children:
+                - widget:
+                    font: "md_body_large"
+                    halign: "center"
+                    name: "key"
+                    transparent: "1"
+                    valign: "center"
+      - row:
+          - cell: {colspan: 4}
+      - row:
+          # the timers
+          - cell:
+              colspan: 4
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    position: "0,0"
+                    render: "Listbox"
+                    selectionDisabled: "0"
+                    size: "e,eval(($height-259)/$list_item_height*$list_item_height)"
+                    source: "list"
+                    children:
+                      - convert:
+                          type: "StringList"
+      # the autostart: disabled or active
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    name: "lab1"
+                    valign: "center"
+          - cell: {}
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_key_red"
+                    font: "md_body_medium"
+                    halign: "center"
+                    name: "labdisabled"
+                    valign: "center"
+                - widget:
+                    backgroundColor: "md_key_green"
+                    font: "md_body_medium"
+                    halign: "center"
+                    name: "labactive"
+                    valign: "center"
+                    zPosition: "1"
+          - cell: {}
+      - row:
+          - cell: {colspan: 4}
+      # the cron daemon: stopped or running
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    name: "lab2"
+                    valign: "center"
+          - cell: {}
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_key_red"
+                    font: "md_body_medium"
+                    halign: "center"
+                    name: "labstop"
+                    valign: "center"
+                - widget:
+                    backgroundColor: "md_key_green"
+                    font: "md_body_medium"
+                    halign: "center"
+                    name: "labrun"
+                    valign: "center"
+                    zPosition: "1"
+          - cell: {}
+      - row:
+          - cell: {colspan: 4}
+      - row:
+          # the footnote
+          - cell:
+              colspan: 4
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_on_surface_variant"
+                    name: "footnote"
+                    valign: "center"

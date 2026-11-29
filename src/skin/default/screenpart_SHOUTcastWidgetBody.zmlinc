@@ -1,0 +1,87 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: [876, "*", 25]
+    body:
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_outline_variant"
+                    position: "1090,0"
+                    size: "1,876"
+                    zPosition: "-5"
+                - widget:
+                    alphatest: "on"
+                    halign: "left"
+                    name: "cover"
+                    position: "$width-750,0"
+                    size: "750,580"
+                    valign: "center"
+                    zPosition: "2"
+                - widget:
+                    font: "md_title_large"
+                    foregroundColor: "md_secondary"
+                    name: "headertext"
+                    position: "0,19"
+                    size: "1070,43"
+                    transparent: "1"
+                    zPosition: "1"
+                - widget:
+                    enableWrapAround: "1"
+                    foregroundColor: "md_on_surface_variant"
+                    itemCornerRadius: "$radius_item"
+                    name: "list"
+                    position: "0,100"
+                    size: "1070,726"
+                    zPosition: "2"
+                - widget:
+                    font: "md_body_large"
+                    halign: "center"
+                    name: "statustext"
+                    position: "0,400"
+                    size: "1070,135"
+                    transparent: "0"
+                    valign: "center"
+                    zPosition: "1"
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    name: "titel"
+                    position: "1110,615"
+                    size: "720,93"
+                    transparent: "1"
+                    zPosition: "1"
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_secondary"
+                    halign: "center"
+                    name: "station"
+                    position: "1110,715"
+                    size: "720,62"
+                    transparent: "1"
+                    zPosition: "1"
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_error"
+                    name: "console"
+                    position: "1110,783"
+                    size: "720,62"
+                    transparent: "1"
+                    zPosition: "1"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,0"
+                    size: "1070,25"
+                    connection: "list"
+                    pager_max_pages: "15"

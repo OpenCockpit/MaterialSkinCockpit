@@ -1,0 +1,77 @@
+# The body of the wizards (DefaultWizard, StartWizard, NetworkWizard): the text of the step at the top; under it the choices
+# (a list, or the settings of the step: config, over each other - the wizard has one of them) with their pager; the language
+# (the red key, the active language) at the bottom; the remote control at the right over the whole height.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    # the step | a gap | the remote control
+    columns: ["*", 20, 154]
+    # text, gap, choices, gap, pager, (free), language
+    rows: [360, 12, "5*$list_item_height", 2, 25, "*", 50]
+    body:
+      - row:
+          # the text of the step
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "text"
+                    valign: "center"
+          - cell: {rowspan: 7}
+          # the remote control (the keys of the step)
+          - cell:
+              rowspan: 7
+              children:
+                - xmlinc:
+                    file: "screenpart_RemoteControl.ymlinc"
+                    position: "0,0"
+      - row:
+          - cell: {}
+      - row:
+          # the choices: a list, or the settings of the step (over it)
+          - cell:
+              children:
+                - widget:
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    render: "Listbox"
+                    source: "list"
+                    children:
+                      - xmlinc:
+                          file: "screenpart_RowText.ymlinc"
+                          row_text: "0"
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+                    transparent: "1"
+                    zPosition: "1"
+      - row:
+          - cell: {}
+      - row:
+          # their pager
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,0"
+                    size: "e,e"
+                    connection: "list"
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,0"
+                    size: "e,e"
+                    connection: "config"
+      - row:
+          - cell: {}
+      - row:
+          # the language
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_WizardPictureLang.ymlinc"
+                    position: "0,0"
+                    size: "e,e"

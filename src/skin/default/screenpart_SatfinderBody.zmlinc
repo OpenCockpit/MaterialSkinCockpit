@@ -1,0 +1,363 @@
+# The satellite finder (Satfinder, SystemPlugins/Satfinder), in a window of the full size: at the top the SNR and the AGC as bars
+# over the whole width; under them at the left the SNR (dB), the AGC and the BER as numbers and LOCK while the tuner is locked;
+# at the right the settings, the description of the selected one and the ids of the transponder found (orbital position,
+# ONID, TSID: shown only when known). The introduction is not shown (size 0).
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    name: "introduction"
+    position: "0,0"
+    size: "0,0"
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    # SNR bar, gap, AGC bar, gap, numbers and settings
+    rows: [75, 20, 75, 30, "*"]
+    body:
+      - row:
+          # the SNR as a bar: its name at the left, its percentage at the right, on the bar
+          - cell:
+              children:
+                - widget:
+                    borderColor: "md_outline"
+                    borderWidth: "1"
+                    cornerRadius: "$radius_item"
+                    pixmap: "infobar/bar_big.png"
+                    position: "0,0"
+                    render: "Progress"
+                    size: "e,e"
+                    source: "Frontend"
+                    children:
+                      - convert:
+                          type: "FrontendInfo"
+                          text: "SNR"
+                - eLabel:
+                    font: "md_display_small"
+                    halign: "left"
+                    position: "20,0"
+                    size: "300,e"
+                    text: "SNR:"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+                - widget:
+                    font: "md_display_small"
+                    halign: "right"
+                    position: "e-350,0"
+                    render: "Label"
+                    size: "330,e"
+                    source: "Frontend"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+                    children:
+                      - convert:
+                          type: "FrontendInfo"
+                          text: "SNR"
+      - row:
+          - cell: {}
+      - row:
+          # the AGC as a bar: its name at the left, its percentage at the right, on the bar
+          - cell:
+              children:
+                - widget:
+                    borderColor: "md_outline"
+                    borderWidth: "1"
+                    cornerRadius: "$radius_item"
+                    pixmap: "infobar/bar_big.png"
+                    position: "0,0"
+                    render: "Progress"
+                    size: "e,e"
+                    source: "Frontend"
+                    children:
+                      - convert:
+                          type: "FrontendInfo"
+                          text: "AGC"
+                - eLabel:
+                    font: "md_display_small"
+                    halign: "left"
+                    position: "20,0"
+                    size: "300,e"
+                    text: "AGC:"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+                - widget:
+                    font: "md_display_small"
+                    halign: "right"
+                    position: "e-350,0"
+                    render: "Label"
+                    size: "330,e"
+                    source: "Frontend"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+                    children:
+                      - convert:
+                          type: "FrontendInfo"
+                          text: "AGC"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [450, 40, "*"]
+                    rows: ["*"]
+                    body:
+                      - row:
+                          # the numbers and the lock
+                          - cell:
+                              children:
+                                - table:
+                                    columns: ["*"]
+                                    # SNR, gap, AGC, gap, BER, gap, LOCK
+                                    rows: [165, 17, 165, 17, 165, 17, "*"]
+                                    body:
+                                      - row:
+                                          # the SNR: its name over its value
+                                          - cell:
+                                              children:
+                                                - eLabel:
+                                                    font: "md_body_small"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    position: "0,0"
+                                                    size: "e,34"
+                                                    text: "SNR:"
+                                                    transparent: "1"
+                                                - widget:
+                                                    font: "md_display_large"
+                                                    halign: "left"
+                                                    position: "0,34"
+                                                    render: "Label"
+                                                    size: "e,131"
+                                                    source: "Frontend"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    children:
+                                                      - convert:
+                                                          type: "FrontendInfo"
+                                                          text: "SNRdB"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          # the AGC: its name over its value
+                                          - cell:
+                                              children:
+                                                - eLabel:
+                                                    font: "md_body_small"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    position: "0,0"
+                                                    size: "e,34"
+                                                    text: "AGC:"
+                                                    transparent: "1"
+                                                - widget:
+                                                    font: "md_display_large"
+                                                    halign: "left"
+                                                    position: "0,34"
+                                                    render: "Label"
+                                                    size: "e,131"
+                                                    source: "Frontend"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    children:
+                                                      - convert:
+                                                          type: "FrontendInfo"
+                                                          text: "AGC"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          # the BER: its name over its value
+                                          - cell:
+                                              children:
+                                                - eLabel:
+                                                    font: "md_body_small"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    position: "0,0"
+                                                    size: "e,34"
+                                                    text: "BER:"
+                                                    transparent: "1"
+                                                - widget:
+                                                    font: "md_display_large"
+                                                    halign: "left"
+                                                    position: "0,34"
+                                                    render: "Label"
+                                                    size: "e,131"
+                                                    source: "Frontend"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    children:
+                                                      - convert:
+                                                          type: "FrontendInfo"
+                                                          text: "BER"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          # LOCK while the tuner is locked
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_display_large"
+                                                    foregroundColor: "md_success"
+                                                    halign: "left"
+                                                    render: "FixedLabel"
+                                                    source: "Frontend"
+                                                    text: "LOCK"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    children:
+                                                      - convert:
+                                                          type: "FrontendInfo"
+                                                          text: "LOCK"
+                                                      - convert:
+                                                          type: "ConditionalShowHide"
+                          - cell: {}
+                          # the settings, the description, the ids of the transponder
+                          - cell:
+                              children:
+                                - table:
+                                    columns: ["*"]
+                                    # settings, gap, description, gap, ids
+                                    rows: ["*", 20, 72, 10, 50]
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    enableWrapAround: "1"
+                                                    font: "md_headline_medium"
+                                                    itemCornerRadius: "$radius_item"
+                                                    itemHeight: "49"
+                                                    name: "config"
+                                                    position: "0,0"
+                                                    scrollbarMode: "showOnDemand"
+                                                    size: "e,eval(($height-200-152)/49*49)"
+                                                    transparent: "1"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          # the description of the selected setting: a widget or a source
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    foregroundColor: "md_primary"
+                                                    halign: "center"
+                                                    name: "description"
+                                                    objectTypes: "description,Button,Label"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    foregroundColor: "md_primary"
+                                                    halign: "center"
+                                                    objectTypes: "description,StaticText"
+                                                    render: "Label"
+                                                    source: "description"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          # the ids of the transponder: a label and its value each
+                                          - cell:
+                                              children:
+                                                - table:
+                                                    columns: ["*", 200, 10, 150, 60, 140, 10, 150, 60, 140, 10, 150]
+                                                    rows: ["*"]
+                                                    body:
+                                                      - row:
+                                                          - cell: {}
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    conditional: "pos"
+                                                                    font: "md_headline_medium"
+                                                                    halign: "right"
+                                                                    render: "FixedLabel"
+                                                                    source: "pos"
+                                                                    text: "Orb Pos:"
+                                                                    transparent: "1"
+                                                                    valign: "center"
+                                                                    children:
+                                                                      - convert:
+                                                                          type: "ConditionalShowHide"
+                                                          - cell: {}
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    backgroundColor: "md_surface_container_highest"
+                                                                    conditional: "pos"
+                                                                    cornerRadius: "$radius_item"
+                                                                    font: "md_headline_medium"
+                                                                    foregroundColor: "md_primary"
+                                                                    halign: "center"
+                                                                    render: "Label"
+                                                                    source: "pos"
+                                                                    valign: "center"
+                                                                    children:
+                                                                      - convert:
+                                                                          type: "ConditionalShowHide"
+                                                          - cell: {}
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    conditional: "onid"
+                                                                    font: "md_headline_medium"
+                                                                    halign: "right"
+                                                                    render: "FixedLabel"
+                                                                    source: "onid"
+                                                                    text: "ONID:"
+                                                                    transparent: "1"
+                                                                    valign: "center"
+                                                                    children:
+                                                                      - convert:
+                                                                          type: "ConditionalShowHide"
+                                                          - cell: {}
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    backgroundColor: "md_surface_container_highest"
+                                                                    conditional: "onid"
+                                                                    cornerRadius: "$radius_item"
+                                                                    font: "md_headline_medium"
+                                                                    foregroundColor: "md_primary"
+                                                                    halign: "center"
+                                                                    render: "Label"
+                                                                    source: "onid"
+                                                                    valign: "center"
+                                                                    children:
+                                                                      - convert:
+                                                                          type: "ConditionalShowHide"
+                                                          - cell: {}
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    conditional: "tsid"
+                                                                    font: "md_headline_medium"
+                                                                    halign: "right"
+                                                                    render: "FixedLabel"
+                                                                    source: "tsid"
+                                                                    text: "TSID:"
+                                                                    transparent: "1"
+                                                                    valign: "center"
+                                                                    children:
+                                                                      - convert:
+                                                                          type: "ConditionalShowHide"
+                                                          - cell: {}
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    backgroundColor: "md_surface_container_highest"
+                                                                    conditional: "tsid"
+                                                                    cornerRadius: "$radius_item"
+                                                                    font: "md_headline_medium"
+                                                                    foregroundColor: "md_primary"
+                                                                    halign: "center"
+                                                                    render: "Label"
+                                                                    source: "tsid"
+                                                                    valign: "center"
+                                                                    children:
+                                                                      - convert:
+                                                                          type: "ConditionalShowHide"

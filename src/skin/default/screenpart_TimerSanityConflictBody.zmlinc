@@ -1,0 +1,51 @@
+# a conflict of timers: the two timers, the list of what can be done about it, the pager under it
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    columns: ["*"]
+    rows: ["2*$list_item_height_double", 20, "2*$list_item_height_double", 20, "3*$list_item_height", 2, 25]
+    body:
+      - row:
+          # the first timer
+          - cell:
+              children:
+                - widget:
+                    itemCornerRadius: "$radius_item"
+                    name: "timer1"
+                    satPosLeft: "250"
+
+      - row:
+          - cell: {}
+      - row:
+          # the timer it conflicts with
+          - cell:
+              children:
+                - widget:
+                    itemCornerRadius: "$radius_item"
+                    name: "timer2"
+                    satPosLeft: "250"
+
+      - row:
+          - cell: {}
+      - row:
+          # what can be done
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "list"
+
+      - row:
+          - cell: {}
+      - row:
+          # the pager
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,0"
+                    size: "e,25"
+                    connection: "list"

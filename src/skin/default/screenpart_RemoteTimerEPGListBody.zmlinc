@@ -1,0 +1,28 @@
+# the EPG of a service of the remote box: its events, the information about the selected one under them
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    columns: ["*"]
+    rows: [540, 40, 132]
+    body:
+      - row:
+          # the events
+          - cell:
+              children:
+                - widget:
+                    itemCornerRadius: "$radius_item"
+                    name: "epglist"
+                    zPosition: "2"
+      - row:
+          - cell: {}
+      - row:
+          # the information
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_medium"
+                    halign: "center"
+                    name: "text"
+                    valign: "center"

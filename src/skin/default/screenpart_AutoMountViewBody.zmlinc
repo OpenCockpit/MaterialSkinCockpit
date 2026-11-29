@@ -1,0 +1,132 @@
+# The mounts of the network browser (AutoMountView, NetworkBrowser/MountView): the legends over the columns of the list (mounted,
+# the mount, active), the list of the mounts with its pager, the introduction under it. A row of the list (the "config" source,
+# its template data: 0 the mounted icon, 1 the share name, 2 the IP and 3 the directory, 4 the active icon, 5 the type icon) and
+# the legends share their columns: the mounted icon, the share name, the IP over the directory, the active icon, the type icon.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    # legends, list, pager, introduction
+    rows: [75, 10, "*", 25, 10, 38]
+    body:
+      - row:
+          # the legends, over the columns of a row of the list (inside its indent)
+          - cell:
+              children:
+                - table:
+                    position: "$list_indent,0"
+                    width: "$width-2*$list_indent"
+                    columns: [48, 20, 360, 20, "*", 20, 48, 12, 48]
+                    rows: ["*"]
+                    body:
+                      - row:
+                          # mounted / unmounted: over the mounted icon and the share name
+                          - cell:
+                              colspan: 3
+                              children:
+                                - widget:
+                                    font: "md_body_small"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "legend1"
+                                    transparent: "1"
+                                    valign: "center"
+                          - cell: {}
+                          # the mount: over the IP and the directory
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_small"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "legend2"
+                                    transparent: "1"
+                                    valign: "center"
+                          - cell: {}
+                          # active / inactive: over the active and the type icon
+                          - cell:
+                              colspan: 3
+                              children:
+                                - widget:
+                                    font: "md_body_small"
+                                    halign: "right"
+                                    render: "Label"
+                                    source: "legend3"
+                                    transparent: "1"
+                                    valign: "center"
+      - row:
+          - cell: {}
+      - row:
+          # the mounts
+          - cell:
+              children:
+                - list:
+                    itemCornerRadius: "$radius_item"
+                    position: "0,0"
+                    size: "e,eval(($height-158)/84*84)"
+                    source: "config"
+                    item:
+                      # as wide as the list (the body); its table list_indent inside at the sides, 6 px at the top and the bottom
+                      width: "$width"
+                      height: 84
+                      padding: "$list_indent,$list_indent,6,6"
+                      columns: [48, 20, 360, 20, "*", 20, 48, 12, 48]
+                      rows: ["*", "*"]
+                      body:
+                        - row:
+                            # mounted
+                            - cell:
+                                rowspan: 2
+                                children:
+                                  - icon: {position: "0,center", size: "e,e", flags: BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_ALIGN_CENTER, value: 0}
+                            - cell: {rowspan: 2}
+                            # the share name
+                            - cell:
+                                rowspan: 2
+                                children:
+                                  - text: {font: "md_title_large", flags: RT_HALIGN_LEFT|RT_VALIGN_CENTER, value: 1}
+                            - cell: {rowspan: 2}
+                            # the IP
+                            - cell:
+                                children:
+                                  - text: {font: "md_body_small", flags: RT_HALIGN_LEFT|RT_VALIGN_CENTER, value: 2}
+                            - cell: {rowspan: 2}
+                            # active
+                            - cell:
+                                rowspan: 2
+                                children:
+                                  - icon: {position: "0,center", size: "e,e", flags: BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_ALIGN_CENTER, value: 4}
+                            - cell: {rowspan: 2}
+                            # the mount type
+                            - cell:
+                                rowspan: 2
+                                children:
+                                  - icon: {position: "0,center", size: "e,e", flags: BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_ALIGN_CENTER, value: 5}
+                        - row:
+                            # the directory
+                            - cell:
+                                children:
+                                  - text: {font: "md_body_small", flags: RT_HALIGN_LEFT|RT_VALIGN_CENTER, value: 3}
+      - row:
+          # their pager
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,0"
+                    size: "e,e"
+                    connection: "config"
+      - row:
+          - cell: {}
+      - row:
+          # the introduction
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_InfoStrip.ymlinc"
+                    position: "0,0"
+                    size: "e,e"
+                    strip_font: "md_body_medium"
+                    strip_source: "introduction"

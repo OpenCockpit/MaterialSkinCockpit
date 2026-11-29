@@ -1,0 +1,32 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: [754, "*", 25]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    colposition: "0"
+                    dividechar: ":"
+                    font: "mono_font"
+                    halign: "block"
+                    name: "text"
+                    position: "0,0"
+                    scrollbarMode: "showNever"
+                    size: "$width,754"
+                    split: "1"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,0"
+                    size: "$width,25"
+                    connection: "text"

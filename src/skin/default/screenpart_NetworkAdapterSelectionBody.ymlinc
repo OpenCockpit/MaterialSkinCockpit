@@ -1,0 +1,11 @@
+- param: {name: "width"}
+- param: {name: "height"}
+- xmlinc:
+    file: "screenpart_ListPagerInfo.ymlinc"
+    info_source: "introduction"
+    list_gap: "0"
+    list_source: "list"
+    list_template: "screenpart_NetworkAdapterSelectionList"
+    row_height: "105"
+    strip_font: "md_body_large"
+    strip_height: "38"

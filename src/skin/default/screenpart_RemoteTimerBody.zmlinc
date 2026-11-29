@@ -1,0 +1,52 @@
+# RemoteTimer and RemoteTimerScreen: the timers of the remote box, under a line the information about the selected one, the pager at the bottom
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: [540, 20, 2, 8, 140, "*", 25]
+    body:
+      - row:
+          # the timers
+          - cell:
+              children:
+                - widget:
+                    itemCornerRadius: "$radius_item"
+                    name: "timerlist"
+                    satPosLeft: "250"
+
+      - row:
+          - cell: {}
+      - row:
+          # a line
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_container_high"
+                    zPosition: "-7"
+      - row:
+          - cell: {}
+      - row:
+          # the information
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    halign: "center"
+                    name: "text"
+                    position: "10,0"
+                    size: "1620,e"
+                    valign: "center"
+      - row:
+          - cell: {}
+      - row:
+          # the pager
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,0"
+                    size: "e,25"
+                    connection: "timerlist"

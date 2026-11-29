@@ -1,0 +1,13 @@
+# The name of the screen is the class in Screens/InstallWizard.py (InstallWizardIpkgUpdater). It is a plain Screen with one text, the
+# statusbar: it has no remote control (rc) and no arrows, so a part with them would be a SkinError.
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    font: "md_title_large"
+    halign: "center"
+    position: "0,0"
+    render: "Label"
+    size: "$width,$height"
+    source: "statusbar"
+    transparent: "1"
+    valign: "center"

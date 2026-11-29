@@ -1,0 +1,47 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: [79, 4, "*", 25]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "title"
+                    position: "0,0"
+                    size: "900,43"
+                - widget:
+                    font: "md_title_large"
+                    name: "subtitle"
+                    position: "0,36"
+                    size: "900,43"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "entries"
+                    position: "0,0"
+                    size: "$width,eval(10*$list_item_height)"
+                - widget:
+                    font: "md_title_large"
+                    name: "bottom"
+                    position: "1,502"
+                    size: "900,43"
+      - row:
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,0"
+                    size: "$width,25"
+                    connection: "entries"

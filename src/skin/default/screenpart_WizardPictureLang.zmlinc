@@ -1,0 +1,33 @@
+# The language of a wizard: the red key switches to the next language (WizardLanguage.red), and `languagetext` names the
+# active one - the key and the name side by side, centred in the height of the part (the includer gives it its line, e.g. the
+# last row of the table of screenpart_DefaultWizardBody). The wizards have no other elements for it (an earlier "back / next
+# language" design, with the widgets backtext and nexttext, is not in enigma2 any more: a widget the screen does not have is a
+# SkinError).
+screen:
+  name: "WizardPictureLang"
+  children:
+    - table:
+        width: "$width"
+        height: "$height"
+        columns: [40, 10, "*"]
+        rows: ["*"]
+        body:
+          - row:
+              # the red key
+              - cell:
+                  children:
+                    - ePixmap:
+                        alphatest: "blend"
+                        pixmap: "buttons/key_red.png"
+                        position: "0,center"
+                        size: "40,20"
+                        transparent: "1"
+                        zPosition: "0"
+              - cell: {}
+              # the active language
+              - cell:
+                  children:
+                    - widget:
+                        font: "md_title_large"
+                        name: "languagetext"
+                        valign: "center"

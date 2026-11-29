@@ -1,0 +1,11 @@
+- param: {name: "width"}
+- param: {name: "height"}
+- xmlinc:
+    file: "screenpart_ListPagerInfo.ymlinc"
+    info_source: "info"
+    list_gap: "0"
+    list_source: "list"
+    list_template: "screenpart_WlanScanList"
+    row_height: "75"
+    strip_font: "md_body_medium"
+    strip_height: "72"

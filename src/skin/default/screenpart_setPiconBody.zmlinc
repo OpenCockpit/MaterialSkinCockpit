@@ -1,0 +1,163 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    columns: ["*"]
+    rows: [142, 8, 37, 68, 37, 15, 128, 5, 34, 36, 33, 79, 33]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    alphatest: "on"
+                    name: "nowpicon"
+                    position: "660,0"
+                    size: "150,112"
+                    zPosition: "2"
+                - widget:
+                    font: "md_title_large"
+                    foregroundColor: "md_on_surface"
+                    halign: "left"
+                    name: "name"
+                    position: "0,0"
+                    size: "450,45"
+                    valign: "center"
+                    zPosition: "2"
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_on_surface"
+                    halign: "right"
+                    name: "current"
+                    position: "495,7"
+                    size: "150,33"
+                    valign: "top"
+                    zPosition: "2"
+                - widget:
+                    font: "md_body_large"
+                    foregroundColor: "md_on_surface"
+                    halign: "left"
+                    name: "reference"
+                    position: "0,60"
+                    size: "645,37"
+                    valign: "center"
+                    zPosition: "2"
+                - widget:
+                    font: "md_body_large"
+                    foregroundColor: "md_on_surface"
+                    halign: "left"
+                    name: "orbital"
+                    position: "0,105"
+                    size: "150,37"
+                    valign: "center"
+                    zPosition: "2"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    foregroundColor: "md_on_surface"
+                    halign: "left"
+                    name: "provider"
+                    position: "0,0"
+                    size: "645,37"
+                    valign: "center"
+                    zPosition: "2"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_on_surface"
+                    halign: "left"
+                    name: "text"
+                    position: "0,0"
+                    size: "810,37"
+                    valign: "center"
+                    zPosition: "2"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    pixmap: "~/img/borderhd.png"
+                    position: "322,0"
+                    size: "165,128"
+                    zPosition: "1"
+                - widget:
+                    alphatest: "on"
+                    name: "picon2l"
+                    position: "0,8"
+                    size: "150,112"
+                    zPosition: "2"
+                - widget:
+                    alphatest: "on"
+                    name: "picon1l"
+                    position: "165,8"
+                    size: "150,112"
+                    zPosition: "2"
+                - widget:
+                    alphatest: "on"
+                    name: "picon"
+                    position: "330,8"
+                    size: "150,112"
+                    zPosition: "2"
+                - widget:
+                    alphatest: "on"
+                    name: "picon1p"
+                    position: "495,8"
+                    size: "150,112"
+                    zPosition: "2"
+                - widget:
+                    alphatest: "on"
+                    name: "picon2p"
+                    position: "660,8"
+                    size: "150,112"
+                    zPosition: "2"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_on_surface"
+                    halign: "center"
+                    name: "message"
+                    position: "330,0"
+                    size: "150,34"
+                    valign: "center"
+                    zPosition: "2"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_on_surface"
+                    halign: "center"
+                    name: "path"
+                    position: "0,0"
+                    size: "810,33"
+                    valign: "center"
+                    zPosition: "2"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_on_surface"
+                    halign: "left"
+                    name: "search"
+                    position: "0,0"
+                    size: "300,33"
+                    valign: "center"
+                    zPosition: "2"

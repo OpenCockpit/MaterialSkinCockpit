@@ -1,0 +1,33 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- table:
+    columns: [1670]
+    rows: [790, 2, 25]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    itemCornerRadius: "$radius_item"
+                    name: "list_left"
+                    position: "0,0"
+                    size: "830,790"
+                - widget:
+                    itemCornerRadius: "$radius_item"
+                    name: "list_right"
+                    position: "840,0"
+                    size: "830,790"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,0"
+                    size: "830,25"
+                    connection: "list_left"
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "840,0"
+                    size: "830,25"
+                    connection: "list_right"

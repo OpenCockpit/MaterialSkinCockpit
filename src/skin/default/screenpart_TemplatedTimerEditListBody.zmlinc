@@ -1,0 +1,176 @@
+# The list of the timers with the description of the timer at its right. The rows are drawn by a template (the ZAML list
+# below) from the list source "timerlist" of TimerEditList (Screens/TimerEdit.py): a skin without this screen gets the
+# TimerList component instead.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*", 20, 1, 19, 530]
+    rows: ["*"]
+    body:
+      - row:
+          # the timers, the pager under them
+          - cell:
+              children:
+                # the timers (the list source "timerlist" of TimerEditList, Screens/TimerEdit.py), two lines a timer in the font of the timer
+                # lists; the style "picons" (config.usage.timerlist_showpicons) has the picon of the service in front of them
+                - list:
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height_double"
+                    position: "0,5"
+                    size: "$width-570,eval(($height-30)/$list_item_height_double*$list_item_height_double)"
+                    source: "timerlist"
+                    converter: "TemplatedMultiContent"
+                    fonts: ["$timer_list_font"]
+                    items:
+                      default:
+                        height: "$list_item_height_double"
+                        padding: "$list_indent,$list_indent"
+                        columns: ["*"]
+                        rows: ["$list_item_height", "$list_item_height"]
+                        body:
+                          - row:
+                              # the first line: the state icon, the name, the service at the end
+                              - cell:
+                                  children:
+                                    - table:
+                                        columns: [$list_icon_small, 12, "($width-570)*6//10-$list_indent-$list_icon_small-12", "*"]
+                                        rows: ["*"]
+                                        body:
+                                          - row:
+                                              # the state icon
+                                              - cell:
+                                                  children:
+                                                    - icon: {position: "0,center", size: "$list_icon_small,$list_icon_small", flags: BT_SCALE|BT_KEEP_ASPECT_RATIO, value: 1}
+                                              - cell: {}
+                                              # the name
+                                              - cell:
+                                                  children:
+                                                    - text: {font: "$timer_list_font", flags: RT_HALIGN_LEFT|RT_VALIGN_CENTER, value: 2}
+                                              # the service
+                                              - cell:
+                                                  children:
+                                                    - text: {font: "$timer_list_font", flags: RT_HALIGN_RIGHT|RT_VALIGN_CENTER, value: 3}
+                          - row:
+                              # the second line: the repeat icon, the state, the orbital position, the days and times at the end
+                              - cell:
+                                  children:
+                                    - table:
+                                        columns: [$list_icon_small, 12, 260, 10, 150, 10, "*"]
+                                        rows: ["*"]
+                                        body:
+                                          - row:
+                                              # the icon of a repeated timer
+                                              - cell:
+                                                  children:
+                                                    - icon: {position: "0,center", size: "$list_icon_small,$list_icon_small", flags: BT_SCALE|BT_KEEP_ASPECT_RATIO, value: 7}
+                                              - cell: {}
+                                              # the state
+                                              - cell:
+                                                  children:
+                                                    - text: {font: "$timer_list_font", flags: RT_HALIGN_LEFT|RT_VALIGN_CENTER, value: 4}
+                                              - cell: {}
+                                              # the orbital position
+                                              - cell:
+                                                  children:
+                                                    - text: {font: "$timer_list_font", flags: RT_HALIGN_LEFT|RT_VALIGN_CENTER, value: 5}
+                                              - cell: {}
+                                              # the days and the times
+                                              - cell:
+                                                  children:
+                                                    - text: {font: "$timer_list_font", flags: RT_HALIGN_RIGHT|RT_VALIGN_CENTER, value: 6}
+                      picons:
+                        height: "$list_item_height_double"
+                        padding: "$list_indent,$list_indent"
+                        # the picon column: a box of the proportions of a picon (5:3) as high as the row less 10 px above and
+                        # below, 117x70
+                        columns: [117, 12, "*"]
+                        rows: ["$list_item_height", "$list_item_height"]
+                        body:
+                          - row:
+                              # the picon of the service over both lines, 10 px from the top and the bottom of the row, in a box of
+                              # the proportions of a picon (5:3, like 400x240): a picon of other proportions (a square stream
+                              # picon) is fitted into it, not made higher than the others
+                              - cell:
+                                  rowspan: 2
+                                  children:
+                                    - icon: {position: "0,10", size: "e,e-20", flags: BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_ALIGN_CENTER, value: 8}
+                              - cell: {}
+                              # the first line
+                              - cell:
+                                  children:
+                                    - table:
+                                        columns: [$list_icon_small, 12, "($width-570)*6//10-$list_indent-$list_icon_small-12-145", "*"]
+                                        rows: ["*"]
+                                        body:
+                                          - row:
+                                              # the state icon
+                                              - cell:
+                                                  children:
+                                                    - icon: {position: "0,center", size: "$list_icon_small,$list_icon_small", flags: BT_SCALE|BT_KEEP_ASPECT_RATIO, value: 1}
+                                              - cell: {}
+                                              # the name
+                                              - cell:
+                                                  children:
+                                                    - text: {font: "$timer_list_font", flags: RT_HALIGN_LEFT|RT_VALIGN_CENTER, value: 2}
+                                              # the service
+                                              - cell:
+                                                  children:
+                                                    - text: {font: "$timer_list_font", flags: RT_HALIGN_RIGHT|RT_VALIGN_CENTER, value: 3}
+                          - row:
+                              - cell: {}
+                              # the second line
+                              - cell:
+                                  children:
+                                    - table:
+                                        columns: [$list_icon_small, 12, 260, 10, 150, 10, "*"]
+                                        rows: ["*"]
+                                        body:
+                                          - row:
+                                              # the icon of a repeated timer
+                                              - cell:
+                                                  children:
+                                                    - icon: {position: "0,center", size: "$list_icon_small,$list_icon_small", flags: BT_SCALE|BT_KEEP_ASPECT_RATIO, value: 7}
+                                              - cell: {}
+                                              # the state
+                                              - cell:
+                                                  children:
+                                                    - text: {font: "$timer_list_font", flags: RT_HALIGN_LEFT|RT_VALIGN_CENTER, value: 4}
+                                              - cell: {}
+                                              # the orbital position
+                                              - cell:
+                                                  children:
+                                                    - text: {font: "$timer_list_font", flags: RT_HALIGN_LEFT|RT_VALIGN_CENTER, value: 5}
+                                              - cell: {}
+                                              # the days and the times
+                                              - cell:
+                                                  children:
+                                                    - text: {font: "$timer_list_font", flags: RT_HALIGN_RIGHT|RT_VALIGN_CENTER, value: 6}
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,$height-25"
+                    size: "e,25"
+                    connection: "timerlist"
+          - cell: {}
+          # the vertical line
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_outline_variant"
+                    position: "0,0"
+                    size: "e,$height"
+                    zPosition: "-5"
+          - cell: {}
+          # the description of the selected timer
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_container_low"
+                    font: "md_body_large"
+                    halign: "block"
+                    name: "description"
+                    position: "0,20"
+                    size: "e,$height-20"
+                    transparent: "1"
+                    valign: "center"

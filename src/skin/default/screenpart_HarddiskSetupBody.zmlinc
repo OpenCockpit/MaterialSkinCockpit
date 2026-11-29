@@ -1,0 +1,39 @@
+# a hard disk: its model, its capacity, its bus
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    columns: ["*"]
+    rows: [43, 110, 43, 13, 43]
+    body:
+      - row:
+          # the model
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "model"
+                    position: "0,0"
+                    size: "e-16,e"
+      - row:
+          - cell: {}
+      - row:
+          # the capacity
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "capacity"
+                    position: "4,0"
+                    size: "e-4,e"
+      - row:
+          - cell: {}
+      - row:
+          # the bus
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "bus"
+                    position: "4,0"
+                    size: "e-4,e"

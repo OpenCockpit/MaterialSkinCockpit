@@ -1,0 +1,86 @@
+# the configuration of a network adapter: its menu, the status and the interface under it, the information strip at the bottom
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*", 37, 72]
+    body:
+      - row:
+          # the menu
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "menulist"
+                    position: "0,0"
+                    size: "e,eval(($height-109)/$list_item_height*$list_item_height)"
+                    zPosition: "10"
+      - row:
+          # the status, its picture; the interface
+          - cell:
+              children:
+                - table:
+                    columns: [300, 14, 52, 54, 200, 10, 500, "*"]
+                    rows: ["*"]
+                    body:
+                      - row:
+                          # the status
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    foregroundColor: "md_warning"
+                                    halign: "right"
+                                    render: "Label"
+                                    source: "Statustext"
+                                    transparent: "1"
+                                    valign: "center"
+                                    zPosition: "10"
+                          - cell: {}
+                          # its picture
+                          - cell:
+                              children:
+                                - widget:
+                                    alphatest: "blend"
+                                    name: "statuspic"
+                                    pixmaps: "icons/lock_on.png,icons/lock_off.png"
+                                    transparent: "1"
+                                    zPosition: "10"
+                          - cell: {}
+                          # the interface
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    halign: "right"
+                                    render: "Label"
+                                    source: "IFtext"
+                                    transparent: "1"
+                                    valign: "center"
+                                    zPosition: "10"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "IF"
+                                    transparent: "1"
+                                    valign: "center"
+                                    zPosition: "10"
+                          - cell: {}
+      - row:
+          # the information strip
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_InfoStrip.ymlinc"
+                    position: "0,0"
+                    size: "e,72"
+                    strip_font: "md_body_medium"
+                    strip_source: "description"

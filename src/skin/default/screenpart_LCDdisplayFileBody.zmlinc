@@ -1,0 +1,41 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*", 45, 25]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    enableWrapAround: "1"
+                    font: "md_body_medium"
+                    foregroundColor: "md_on_surface_variant"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "LCDfile"
+                    position: "0,0"
+                    size: "$width,12*$list_item_height"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_secondary"
+                    halign: "center"
+                    position: "0,0"
+                    render: "Label"
+                    size: "$width,45"
+                    source: "File"
+                    valign: "center"
+      - row:
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,0"
+                    size: "$width,25"
+                    connection: "LCDfile"

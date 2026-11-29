@@ -1,0 +1,63 @@
+# the setup of EPGImport: the settings, the status, the status bar, the pager (the description is not shown: size 0)
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*", 72, 38, 7, 25]
+    body:
+      - row:
+          # the settings
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+                    position: "0,0"
+                    size: "e,eval(($height-142)/$list_item_height*$list_item_height)"
+                - widget:
+                    font: "md_body_large"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "description"
+                    position: "0,443"
+                    size: "0,0*$list_item_height"
+                    valign: "top"
+      - row:
+          # the status
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    foregroundColor: "md_warning"
+                    halign: "center"
+                    name: "status"
+
+      - row:
+          # the status bar
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    foregroundColor: "md_warning"
+                    halign: "center"
+                    name: "statusbar"
+
+      - row:
+          - cell: {}
+      - row:
+          # the pager
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    connection: "config"
+                    pagerBackground: "md_surface"
+                    pagerForeground: "md_on_surface"
+                    position: "0,0"
+                    render: "Pager"
+                    size: "e,25"
+                    transparent: "1"

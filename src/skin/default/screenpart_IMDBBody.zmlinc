@@ -1,0 +1,104 @@
+# IMDb: the poster and the status left; right of them the title, the rating (stars), and the details, the menu, the
+# extra information or the cast (the one that is shown) with their pagers
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [350, 30, "*"]
+    rows: ["*"]
+    body:
+      - row:
+          # the poster, the status
+          - cell:
+              children:
+                - widget:
+                    alphatest: "blend"
+                    backgroundColor: "md_transparent"
+                    name: "poster"
+                    position: "0,0"
+                    size: "350,470"
+                    transparent: "1"
+                - widget:
+                    font: "md_body_small"
+                    halign: "center"
+                    name: "statusbar"
+                    position: "0,490"
+                    size: "350,300"
+                    valign: "top"
+          - cell: {}
+          # the title, the rating; the details, the extra information, the menu, the cast (the one that is shown) and their pagers
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    foregroundColor: "md_secondary"
+                    halign: "left"
+                    name: "titellabel"
+                    position: "0,0"
+                    size: "765,50"
+                - widget:
+                    alphatest: "blend"
+                    name: "starsbg"
+                    pixmap: "/usr/lib/enigma2/python/Plugins/Extensions/IMDb/starsbar_empty.png"
+                    position: "0,70"
+                    size: "315,31"
+                    zPosition: "2"
+                - widget:
+                    name: "stars"
+                    pixmap: "/usr/lib/enigma2/python/Plugins/Extensions/IMDb/starsbar_filled.png"
+                    position: "0,70"
+                    size: "315,31"
+                    transparent: "1"
+                    zPosition: "3"
+                - widget:
+                    font: "md_body_large"
+                    foregroundColor: "md_on_surface_variant"
+                    halign: "center"
+                    name: "ratinglabel"
+                    position: "35,60"
+                    size: "765,50"
+                - widget:
+                    font: "md_body_large"
+                    halign: "left"
+                    name: "detailslabel"
+                    position: "0,130"
+                    size: "945,245"
+                - widget:
+                    font: "md_title_large"
+                    foregroundColor: "md_on_surface_variant"
+                    name: "extralabel"
+                    position: "0,240"
+                    scrollbarMode: "showNever"
+                    size: "e,533"
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_on_surface_variant"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "menu"
+                    position: "0,180"
+                    size: "e,13*$list_item_height"
+                    zPosition: "3"
+                - widget:
+                    font: "md_title_large"
+                    foregroundColor: "md_on_surface_variant"
+                    name: "castlabel"
+                    position: "0,370"
+                    scrollbarMode: "showNever"
+                    size: "e,369"
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,$height-25"
+                    size: "e,25"
+                    connection: "extralabel"
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,$height-25"
+                    size: "e,25"
+                    connection: "menu"
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,$height-25"
+                    size: "e,25"
+                    connection: "castlabel"

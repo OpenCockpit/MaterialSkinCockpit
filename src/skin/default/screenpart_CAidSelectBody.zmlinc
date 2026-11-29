@@ -1,0 +1,38 @@
+# The selection of CAIds (CAidSelect, the CI assignment) and of the providers and services to add (myProviderSelection,
+# myChannelSelection): the list, the introduction under it, the pager at the bottom.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*", 40, 25]
+    body:
+      - row:
+          # the list: as many rows as fit over the introduction
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "list"
+                    position: "0,0"
+                    size: "e,eval(($height-65)/$list_item_height*$list_item_height)"
+      - row:
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_InfoStrip.ymlinc"
+                    position: "0,0"
+                    size: "$width,40"
+                    strip_font: "md_body_medium"
+                    strip_source: "introduction"
+      - row:
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,0"
+                    size: "$width,25"
+                    connection: "list"
