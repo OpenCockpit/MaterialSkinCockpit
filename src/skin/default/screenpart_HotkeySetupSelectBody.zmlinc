@@ -1,0 +1,47 @@
+# the functions of a hotkey: the list, the chosen ones under it, the pager, the description
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*", "6*$list_item_height", 23, 68]
+    body:
+      - row:
+          # the list
+          - cell:
+              children:
+                - widget:
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "list"
+                    position: "0,0"
+                    size: "e,eval(($height-68-23-13-6*$list_item_height)/$list_item_height*$list_item_height)"
+      - row:
+          # the chosen ones
+          - cell:
+              children:
+                - widget:
+                    itemCornerRadius: "$radius_item"
+                    name: "choosen"
+
+      - row:
+          # the pager
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,0"
+                    size: "e,23"
+                    connection: "choosen"
+      - row:
+          # the description
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    name: "description"
+                    valign: "center"
+                    zPosition: "1"

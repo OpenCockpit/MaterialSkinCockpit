@@ -1,0 +1,150 @@
+# the graphical EPG: the time line, the grid of the events, under a line the pager (vertically centered in the space
+# left), the rating and the genre of the event; all of it in a frame, the marker of the current time along the grid
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [20, "*"]
+    rows: [35, 795, "*"]
+    body:
+      - row:
+          - cell: {}
+          # the frame (over all of the body), the line at the left of the grid; the time line
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface"
+                    cornerRadius: "$radius_panel"
+                    position: "0,0"
+                    size: "e,$height"
+                    widgetBorderColor: "md_outline_variant"
+                    widgetBorderWidth: "1"
+                    zPosition: "-2"
+                - eLabel:
+                    backgroundColor: "md_outline_variant"
+                    position: "0,6"
+                    size: "1,873"
+                    zPosition: "3"
+                - widget:
+                    backgroundColor: "md_surface"
+                    cornerRadius: "$radius_panel;top"
+                    foregroundColor: "md_on_surface"
+                    itemCornerRadius: "$radius_panel;top"
+                    name: "timeline_text"
+                    position: "2,3"
+                    size: "e-2,29"
+                    zPosition: "2"
+      - row:
+          # the marker of the current time, along the grid
+          - cell:
+              children:
+                - widget:
+                    alphatest: "blend"
+                    name: "timeline_now"
+                    pixmap: "window/timeline-now.png"
+                    position: "0,1"
+                    scale: "1"
+                    size: "28,792"
+                    zPosition: "2"
+          # the grid of the events
+          - cell:
+              children:
+                - widget:
+                    EntryActiveBackgroundColor: "md_error_container"
+                    EntryActiveBackgroundColorSelected: "md_inverse_surface"
+                    EntryBackgroundColor: "md_surface"
+                    EntryBackgroundColorSelected: "md_inverse_surface"
+                    EntryBorderColor: "md_outline_variant"
+                    EntryFont: "md_body_medium"
+                    EntryForegroundColor: "md_on_surface"
+                    EntryForegroundColorNowSelected: "md_inverse_on_surface"
+                    EntryForegroundColorSelected: "md_inverse_on_surface"
+                    EventBorderWidth: "1"
+                    EventNamePadding: "6"
+                    EventTextSidesMargin: "10"
+                    IconXPadding: "6"
+                    IconYPadding: "4"
+                    itemCornerRadius: "$radius_item"
+                    RecIconSize: "32"
+                    ServiceBorderWidth: "1"
+                    ServiceFont: "md_body_medium"
+                    ServiceForegroundColorNow: "md_primary"
+                    ServiceNameBackgroundColor: "md_surface_container_high"
+                    ServiceNameBackgroundColorSelected: "md_primary_container"
+                    ServiceNameForegroundColor: "md_on_surface"
+                    ServiceNamePadding: "6"
+                    backgroundColor: "md_surface"
+                    enableWrapAround: "1"
+                    itemHeight: "72"
+                    name: "list"
+                    position: "0,0"
+                    size: "e,792"
+      - row:
+          - cell: {}
+          # a line; under it the rating, the pager and the genre of the event
+          - cell:
+              children:
+                # the line; under it the rating left, the pager in the middle, the genre right - each in its own column
+                - table:
+                    columns: [500, "*", 500]
+                    rows: [1, "*"]
+                    body:
+                      - row:
+                          - cell:
+                              colspan: 3
+                              children:
+                                - eLabel:
+                                    backgroundColor: "md_outline_variant"
+                                    zPosition: "10"
+                      - row:
+                          # the rating of the event
+                          - cell:
+                              children:
+                                - widget:
+                                    alphatest: "blend"
+                                    borderColor: "md_shadow"
+                                    borderWidth: "1"
+                                    cornerRadius: "$radius_rating"
+                                    font: "md_title_small_emphasized"
+                                    halign: "center"
+                                    position: "13,center"
+                                    render: "RatingIconLabel"
+                                    size: "32,32"
+                                    source: "Event"
+                                    valign: "center"
+                                    widgetBorderColor: "md_outline_variant"
+                                    widgetBorderWidth: "1"
+                                    zPosition: "1"
+                                    children:
+                                      - convert:
+                                          type: "EventName"
+                                          text: "RatingTextAndColor"
+                          # the pager of the grid
+                          - cell:
+                              children:
+                                - xmlinc:
+                                    file: "screenpart_Pager.ymlinc"
+                                    position: "0,center"
+                                    size: "e,25"
+                                    connection: "list"
+                                    pager_max_pages: "20"
+                          # the genre of the event
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_title_small_emphasized"
+                                    foregroundColor: "md_tertiary"
+                                    halign: "right"
+                                    noWrap: "1"
+                                    position: "0,center"
+                                    render: "Label"
+                                    size: "e,34"
+                                    source: "Event"
+                                    valign: "center"
+                                    zPosition: "1"
+                                    children:
+                                      - convert:
+                                          type: "EventName"
+                                          text: "Genre"

@@ -1,0 +1,49 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+screen:
+  name: "RdsInfoDisplay"
+  position: "22,90"
+  size: "1920,300"
+  zPosition: "-2"
+  children:
+    - table:
+        columns: [1875]
+        rows: [135, 15, 135]
+        body:
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        backgroundColor: "md_transparent"
+                        borderColor: "md_shadow"
+                        borderWidth: "4"
+                        font: "md_title_large"
+                        foregroundColor: "md_secondary"
+                        halign: "center"
+                        name: "RadioText"
+                        position: "0,0"
+                        size: "1875,135"
+                        transparent: "1"
+                        valign: "center"
+                        zPosition: "1"
+                    - widget:
+                        name: "RassLogo"
+                        position: "0,0"
+                        size: "0,0"
+          - row:
+              - cell: {}
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        backgroundColor: "md_transparent"
+                        borderColor: "md_shadow"
+                        borderWidth: "4"
+                        font: "md_title_large"
+                        foregroundColor: "md_secondary"
+                        halign: "center"
+                        name: "RtpText"
+                        position: "0,0"
+                        size: "1875,135"
+                        transparent: "1"
+                        valign: "center"
+                        zPosition: "1"

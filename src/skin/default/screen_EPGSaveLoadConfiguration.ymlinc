@@ -10,14 +10,15 @@ screen:
         position: "$window_large_body_x+20,$window_large_body_y+605"
         width: "$window_large_body_width-20"
         height: "$window_large_body_height-605"
+    # the help text: the screen needs the widget, the skin does not show it (size 0, like EPGSearchSetup's)
     - widget:
         backgroundColor: "md_surface_overlay_soft"
         font: "md_body_medium"
         foregroundColor: "md_primary"
         halign: "left"
-        position: "1824,701"
+        position: "0,0"
         render: "Label"
-        size: "1,1"
+        size: "0,0"
         source: "help"
         transparent: "1"
         zPosition: "1"

@@ -1,0 +1,60 @@
+# the cities of the weather: the headings (city, degree type), the list, the pager
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    columns: ["*"]
+    rows: [50, 540, 175, 25]
+    body:
+      - row:
+          # the headings
+          - cell:
+              children:
+                - table:
+                    columns: [20, 400, 355, 130, "*"]
+                    rows: ["*"]
+                    body:
+                      - row:
+                          - cell: {}
+                          # the city
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_headline_small_emphasized"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "city"
+                          - cell: {}
+                          # the degree type
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_headline_small_emphasized"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "degreetype"
+                          - cell: {}
+      - row:
+          # the cities
+          - cell:
+              children:
+                - widget:
+                    conditional: "entrylist"
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "entrylist"
+
+      - row:
+          - cell: {}
+      - row:
+          # the pager
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,0"
+                    size: "e,25"
+                    connection: "entrylist"

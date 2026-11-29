@@ -1,3 +1,6 @@
+# The picture over the whole screen (Pic_Full_View, Extensions/PicturePlayer). At the top left, on one line (y 20..58), side by
+# side: the dot while the next picture is decoded (point), the play key while the slide show runs (play_icon), the name of
+# the file (outlined, to be read on any picture).
 screen:
   backgroundColor: "md_surface"
   name: "Pic_Full_View"
@@ -9,25 +12,19 @@ screen:
         name: "pic"
         position: "fill"
         zPosition: "1"
-    - eLabel:
-        backgroundColor: "md_shadow"
-        position: "22,22"
-        size: "45,37"
-        transparent: "1"
-        zPosition: "2"
     - widget:
         alphatest: "blend"
         name: "point"
-        pixmap: "icons/record.png"
-        position: "25,25"
-        size: "31,31"
+        pixmap: "icons/dotfull.png"
+        position: "25,27"
+        size: "25,25"
         zPosition: "3"
     - widget:
         alphatest: "blend"
         name: "play_icon"
-        pixmap: "icons/ico_mp_play.png"
-        position: "25,25"
-        size: "24,24"
+        pixmap: "buttons/key_play.png"
+        position: "60,26"
+        size: "36,26"
         zPosition: "3"
     - widget:
         backgroundColor: "md_shadow"
@@ -36,9 +33,10 @@ screen:
         foregroundColor: "md_on_surface"
         halign: "left"
         noWrap: "1"
-        position: "90,20"
+        position: "110,20"
         render: "Label"
-        size: "900,38"
+        size: "1200,38"
         source: "file"
         transparent: "1"
+        valign: "center"
         zPosition: "3"

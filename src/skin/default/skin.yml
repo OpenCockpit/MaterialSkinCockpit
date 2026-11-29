@@ -49,6 +49,10 @@ skin:
               name: "AutoMountManager"
               title: "MountManager"
           - screen:
+              content: "screenpart_AutoMountViewBody"
+              name: "AutoMountView"
+              title: "MountView"
+          - screen:
               content: "screenpart_AutoTimerOverviewBody"
               name: "AutoTimerOverview"
               title: "AutoTimer Overview"
@@ -86,11 +90,6 @@ skin:
           - screen:
               content: "screenpart_EventViewSimpleBody"
               name: "EventViewSimple"
-          - screen:
-              content: "screenpart_FastScanStatusBody"
-              content_dy: "85"
-              name: "FastScanStatus"
-              title: "Fast Scan"
           - screen:
               content: "screenpart_FilebrowserScreenBody"
               content_dx: "6"
@@ -291,6 +290,18 @@ skin:
               name: "AudioSelection"
               title: "Audio"
           - screen:
+              content: "screenpart_CAidSelectBody"
+              name: "CAidSelect"
+              title: "Select CAId's"
+          - screen:
+              content: "screenpart_CAidSelectBody"
+              name: "myChannelSelection"
+              title: "Select service to add..."
+          - screen:
+              content: "screenpart_CAidSelectBody"
+              name: "myProviderSelection"
+              title: "Select provider to add..."
+          - screen:
               content: "screenpart_AutoTimerImporterBody"
               name: "AutoTimerImporter"
               title: "Import AutoTimer"
@@ -326,6 +337,19 @@ skin:
               content: "screenpart_SelectBouquetBody"
               name: "SelectBouquet"
               title: "Choose bouquet"
+          - screen:
+              content: "screenpart_HdmiTestInfoScreenBody"
+              name: "HdmiTestInfoScreen"
+    - screenfamily:
+        position: "fill"
+        body: "screenpart_ScreenSmallConfig.ymlinc"
+        children:
+          - screen:
+              content: "screenpart_HdmiTestBody"
+              name: "HdmiTest"
+          - screen:
+              content: "screenpart_ConfigScreenBody"
+              name: "HdmiTestOptions"
     - screenfamily:
         position: "fill"
         body: "screenpart_ScreenMedium.ymlinc"
@@ -476,6 +500,10 @@ skin:
               name: "ChannelSelectionRadio"
               title: "Radio Channel Selection"
           - screen:
+              content: "screenpart_FastScanStatusBody"
+              name: "FastScanStatus"
+              title: "Fast Scan"
+          - screen:
               content: "screenpart_CutListEditorBody"
               content_dx: "74"
               content_dy: "17"
@@ -493,6 +521,10 @@ skin:
               content: "screenpart_SatfinderBody"
               name: "Satfinder"
               title: "Satfinder"
+          - screen:
+              content: "screenpart_picshowBody"
+              name: "picshow"
+              title: "Picture player"
     - screenfamily:
         position: "fill"
         body: "screenpart_ScreenLarge.ymlinc"
@@ -509,7 +541,7 @@ skin:
               name: "Pic_Exif"
               title: "Info"
           - screen:
-              content: "screenpart_RemoteTimerScreenBody"
+              content: "screenpart_RemoteTimerBody"
               name: "RemoteTimerScreen"
               title: "Timer Overview"
     - screenfamily:
@@ -558,10 +590,18 @@ skin:
         file: "screen_ClockScreen.ymlinc"
     - xmlinc:
         file: "screen_InfoBar.ymlinc"
-    - xmlinc:
-        file: "screen_SecondInfoBarSimple.ymlinc"
-    - xmlinc:
-        file: "screen_SecondInfoBar.ymlinc"
+    - screenfamily:
+        position: "fill"
+        body: "screenpart_ScreenPlain.ymlinc"
+        children:
+          - screen:
+              content: "screenpart_SecondInfoBarSimpleBody"
+              name: "SecondInfoBarSimple"
+              title: "Second InfoBar"
+          - screen:
+              content: "screenpart_SecondInfoBarBody"
+              name: "SecondInfoBar"
+              title: "Second InfoBar"
     - xmlinc:
         file: "screen_MoviePlayer.ymlinc"
     - xmlinc:
@@ -696,8 +736,6 @@ skin:
               name: "SHOUTcastSetup"
               title: "SHOUTcast Setup"
           - screen:
-              name: "HdmiTestOptions"
-          - screen:
               name: "TranscodingSetup"
               title: "Transcoding Setup"
           - screen:
@@ -817,8 +855,6 @@ skin:
         file: "screen_SubservicesQuickzap.ymlinc"
     - xmlinc:
         file: "screen_Standby.ymlinc"
-    - xmlinc:
-        file: "screen_IpkgInstaller.ymlinc"
     - screenfamily:
         body: "screenpart_ScreenWizard.ymlinc"
         position: "fill"
@@ -846,11 +882,7 @@ skin:
     - xmlinc:
         file: "screen_NetworkAdapterTest.ymlinc"
     - xmlinc:
-        file: "screen_AutoMountView.ymlinc"
-    - xmlinc:
         file: "screen_MediaPlayer.ymlinc"
-    - xmlinc:
-        file: "screen_picshow.ymlinc"
     - xmlinc:
         file: "screen_Pic_Full_View.ymlinc"
     - xmlinc:
@@ -881,8 +913,6 @@ skin:
           - screen:
               name: "MisPlsLcnScan"
     - xmlinc:
-        file: "screen_setPiconCfg.ymlinc"
-    - xmlinc:
         file: "screen_AutoTimer.ymlinc"
     - xmlinc:
         file: "screen_AutoTimerSettings.ymlinc"
@@ -897,8 +927,6 @@ skin:
     - xmlinc:
         file: "screen_Blindscan.ymlinc"
     - xmlinc:
-        file: "screen_BlindscanState.ymlinc"
-    - xmlinc:
         file: "screen_RemoteTimerSetup.ymlinc"
     - xmlinc:
         file: "screen_AutoBouquetsMaker_HideSections.ymlinc"
@@ -910,18 +938,6 @@ skin:
         file: "screen_BluetoothDiscoveryScreen.ymlinc"
     - xmlinc:
         file: "screen_CIselectMainMenu.ymlinc"
-    - xmlinc:
-        file: "screen_CAidSelect.ymlinc"
-    - screenfamily:
-        body: "screen_CAidSelect.ymlinc"
-        position: "fill"
-        children:
-          - screen:
-              name: "myProviderSelection"
-              title: "Select provider to add..."
-          - screen:
-              name: "myChannelSelection"
-              title: "Select service to add..."
     - xmlinc:
         file: "screen_MSNWeatherPluginEntriesListConfigScreen.ymlinc"
     - xmlinc:
@@ -963,10 +979,6 @@ skin:
     - xmlinc:
         file: "screen_VlcServerConfigScreen.ymlinc"
     - xmlinc:
-        file: "screen_HdmiTest.ymlinc"
-    - xmlinc:
-        file: "screen_HdmiTestInfoScreen.ymlinc"
-    - xmlinc:
         file: "screen_YouTubeMain.ymlinc"
     - xmlinc:
         file: "screen_CatchupPlayer.ymlinc"
@@ -995,8 +1007,6 @@ skin:
     - xmlinc:
         file: "screen_LogManagerFb.ymlinc"
     - xmlinc:
-        file: "screen_OscamInfoConfigScreen.ymlinc"
-    - xmlinc:
         file: "screen_uShareSelection.ymlinc"
     - screenfamily:
         body: "screenpart_VixList.ymlinc"
@@ -1011,15 +1021,32 @@ skin:
           - screen:
               name: "ImageManagerDownload"
     - screenfamily:
-        body: "screen_IpkgInstaller.ymlinc"
         position: "fill"
+        body: "screenpart_ScreenLargeConfig.ymlinc"
         children:
           - screen:
+              content: "screenpart_BlindscanStateBody"
+              name: "BlindscanState"
+              title: "Blind scan"
+          - screen:
+              content: "screenpart_ListStatusBody"
+              name: "DeviceMountSetup"
+          - screen:
+              content: "screenpart_ListStatusBody"
+              name: "IpkgInstaller"
+          - screen:
+              content: "screenpart_ListStatusBody"
+              name: "OscamInfoConfigScreen"
+          - screen:
+              content: "screenpart_ListStatusBody"
+              name: "setPiconCfg"
+              title: "SetPicon Setup"
+          - screen:
+              content: "screenpart_ListStatusBody"
               name: "VIXIPKInstaller"
           - screen:
+              content: "screenpart_ListStatusBody"
               name: "VIXScriptRunner"
-    - xmlinc:
-        file: "screen_DeviceMountSetup.ymlinc"
     - screenfamily:
         body: "screenpart_SoftcamSpinner.ymlinc"
         position: "fill"

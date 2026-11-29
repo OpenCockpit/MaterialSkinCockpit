@@ -1,0 +1,58 @@
+# the times of what the stock players play: position, length, remaining - over the progress, in the line at the top of
+# the player panel of Common (screenpart_PlayerPanel)
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    height: "$height"
+    columns: [180, 180, 180]
+    rows: ["*"]
+    spacing: "10,0"
+    body:
+      - row:
+          # the position
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_small_emphasized"
+                    foregroundColor: "md_on_surface"
+                    halign: "left"
+                    render: "Label"
+                    source: "session.CurrentService"
+                    transparent: "1"
+                    valign: "center"
+                    children:
+                      - convert:
+                          type: "ServicePosition"
+                          text: "Position"
+          # the length
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_small_emphasized"
+                    halign: "center"
+                    render: "Label"
+                    source: "session.CurrentService"
+                    transparent: "1"
+                    valign: "center"
+                    children:
+                      - convert:
+                          type: "ServicePosition"
+                          text: "Length,ShowHours"
+          # the remaining
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_small_emphasized"
+                    foregroundColor: "md_on_surface"
+                    halign: "right"
+                    render: "Label"
+                    source: "session.CurrentService"
+                    transparent: "1"
+                    valign: "center"
+                    children:
+                      - convert:
+                          type: "ServicePosition"
+                          text: "Remaining,ShowHours,Negate"

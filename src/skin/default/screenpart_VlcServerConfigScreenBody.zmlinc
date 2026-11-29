@@ -1,0 +1,42 @@
+# a VLC server: its settings left; the title and the logo of VLC right
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    # the settings | a gap | the title and the logo (as wide as the logo)
+    columns: ["*", 20, 600]
+    rows: ["*"]
+    body:
+      - row:
+          # the settings
+          - cell:
+              children:
+                - widget:
+                    enableWrapAround: "1"
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+                    position: "0,1"
+                    size: "e,16*$list_item_height"
+                    transparent: "1"
+          - cell: {}
+          # the title, the logo
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface"
+                    font: "md_headline_medium"
+                    halign: "center"
+                    position: "0,0"
+                    size: "e,50"
+                    text: "Edit VLC Server"
+                    transparent: "1"
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "MaterialSkinCockpit/icons/db.png"
+                    position: "0,661"
+                    size: "e,99"
+                    transparent: "1"
+                    zPosition: "2"

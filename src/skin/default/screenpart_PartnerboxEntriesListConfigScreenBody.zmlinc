@@ -1,0 +1,74 @@
+# The partner boxes (PartnerboxEntriesListConfigScreen, Extensions/Partnerbox): the headings of the columns (name, ip, port,
+# type), the list of the boxes under them, the pager. The columns of a row are the parameters PartnerBoxEntryList* (the same x
+# and width as the headings), its font and height the aliases PartnerBoxEntryList0/1.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    # headings, gap, boxes, pager
+    rows: [38, 6, "*", 25]
+    body:
+      - row:
+          # the headings of the columns
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_small_emphasized"
+                    foregroundColor: "md_primary"
+                    halign: "left"
+                    name: "name"
+                    position: "$list_indent,0"
+                    size: "600,e"
+                    transparent: "1"
+                    valign: "center"
+                - widget:
+                    font: "md_title_small_emphasized"
+                    foregroundColor: "md_primary"
+                    halign: "left"
+                    name: "ip"
+                    position: "640,0"
+                    size: "330,e"
+                    transparent: "1"
+                    valign: "center"
+                - widget:
+                    font: "md_title_small_emphasized"
+                    foregroundColor: "md_primary"
+                    halign: "left"
+                    name: "port"
+                    position: "1000,0"
+                    size: "150,e"
+                    transparent: "1"
+                    valign: "center"
+                - widget:
+                    font: "md_title_small_emphasized"
+                    foregroundColor: "md_primary"
+                    halign: "left"
+                    name: "type"
+                    position: "1180,0"
+                    size: "300,e"
+                    transparent: "1"
+                    valign: "center"
+      - row:
+          - cell: {}
+      - row:
+          # the partner boxes
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "entrylist"
+                    position: "0,0"
+                    size: "e,eval(($height-69)/$list_item_height*$list_item_height)"
+      - row:
+          # the pager
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,0"
+                    size: "e,25"
+                    connection: "entrylist"

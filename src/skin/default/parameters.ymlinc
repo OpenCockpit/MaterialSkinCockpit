@@ -162,6 +162,20 @@ parameters:
     - parameter:
         name: "EPGImportSelectionListLock"
         value: "$list_indent,6,53,45"
+    # the columns of PartnerboxEntryList (Partnerbox): the same x and width as their headings (name, ip, port, type) in
+    # screenpart_PartnerboxEntriesListConfigScreenBody
+    - parameter:
+        name: "PartnerBoxEntryListName"
+        value: "$list_indent,0,600,45"
+    - parameter:
+        name: "PartnerBoxEntryListIP"
+        value: "640,0,330,45"
+    - parameter:
+        name: "PartnerBoxEntryListPort"
+        value: "1000,0,150,45"
+    - parameter:
+        name: "PartnerBoxEntryListType"
+        value: "1180,0,300,45"
     - parameter:
         name: "AllowUserDatesAndTimes"
         value: "1,1"

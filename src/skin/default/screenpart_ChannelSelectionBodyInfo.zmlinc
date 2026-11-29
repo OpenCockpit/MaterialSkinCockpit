@@ -1,0 +1,153 @@
+# the selected service of the channel selection: its picon and its picture (PiG); the event now on it - its time, its progress
+# and the time remaining, its name, its description; under a line (shown if there is an event) the events after it
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    columns: ["*"]
+    rows: [248, 37, 30, 14, 43, 13, 297, 43, 1, 19, 132]
+    body:
+      - row:
+          # the picon, the picture of the service
+          - cell:
+              children:
+                - widget:
+                    position: "0,45"
+                    render: "Picon"
+                    size: "200,120"
+                    source: "ServiceEvent"
+                    zPosition: "12"
+                    children:
+                      - convert:
+                          type: "ServiceName"
+                          text: "Reference"
+                - xmlinc:
+                    file: "screenpart_Pig.ymlinc"
+                    position: "e-435,0"
+                    size: "435,248"
+      - row:
+          - cell: {}
+      # the time of the event, its progress, the time remaining (the progress bar over the end of the time)
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_container_low"
+                    font: "md_title_medium_emphasized"
+                    position: "0,0"
+                    render: "Label"
+                    size: "160,e"
+                    source: "ServiceEvent"
+                    transparent: "1"
+                    valign: "center"
+                    children:
+                      - convert:
+                          nostrip: "1"
+                          type: "EventName"
+                          text: "  •  ,TIMERANGE"
+                - widget:
+                    backgroundColor: "md_surface"
+                    borderColor: "md_outline"
+                    borderWidth: "1"
+                    cornerRadius: "$radius_bar"
+                    foregroundColor: "md_on_surface_variant"
+                    position: "140,center"
+                    render: "Progress"
+                    size: "400,8"
+                    source: "ServiceEvent"
+                    zPosition: "6"
+                    children:
+                      - convert:
+                          type: "EventTime"
+                          text: "Progress"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_medium_emphasized"
+                    halign: "right"
+                    position: "e-85,0"
+                    render: "Label"
+                    size: "85,e"
+                    source: "ServiceEvent"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "2"
+                    children:
+                      - convert:
+                          type: "EventTime"
+                          text: "Remaining"
+                      - convert:
+                          type: "RemainingToText"
+                          text: "InMinutes"
+      - row:
+          - cell: {}
+      - row:
+          # the name of the event
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_container_low"
+                    font: "md_title_large"
+                    foregroundColor: "md_primary"
+                    halign: "left"
+                    noWrap: "1"
+                    render: "Label"
+                    source: "ServiceEvent"
+                    transparent: "1"
+                    children:
+                      - convert:
+                          type: "EventName"
+                          text: "Name"
+      - row:
+          - cell: {}
+      - row:
+          # its description
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_container_low"
+                    font: "md_body_medium"
+                    halign: "left"
+                    options: "movetype=swimming,direction=top,startdelay=4000,pause=3000,steptime=50,pagelength=0,wrap,repeat=1"
+                    render: "COCRunningText"
+                    source: "ServiceEvent"
+                    transparent: "1"
+                    valign: "top"
+                    children:
+                      - convert:
+                          type: "EventName"
+                          text: "FullDescription"
+      - row:
+          - cell: {}
+      - row:
+          # a line, if there is an event
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_outline_variant"
+                    render: "FixedLabel"
+                    source: "ServiceEvent"
+                    text: ""
+                    children:
+                      - convert:
+                          type: "EventName"
+                          text: "Name"
+                      - convert:
+                          type: "ConditionalShowHide"
+      - row:
+          - cell: {}
+      - row:
+          # the events after it
+          - cell:
+              children:
+                - widget:
+                    NumberOfItems: "4"
+                    backgroundColor: "md_surface"
+                    font: "md_body_medium"
+                    foregroundColor: "md_on_surface"
+                    noLabel: "1"
+                    noWrap: "1"
+                    render: "NextEpgInfo"
+                    source: "ServiceEvent"
+                    timeColor: "md_on_surface"
+                    transparent: "1"
+                    valign: "top"

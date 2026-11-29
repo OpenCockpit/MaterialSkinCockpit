@@ -1,0 +1,17 @@
+# the title of what the stock players play: in the main column of the player panel of Common (screenpart_PlayerPanel)
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    backgroundColor: "md_surface"
+    font: "md_headline_medium"
+    noWrap: "1"
+    position: "0,18"
+    render: "Label"
+    size: "$width-50,50"
+    source: "session.CurrentService"
+    transparent: "1"
+    valign: "center"
+    children:
+      - convert:
+          type: "ServiceName"
+          text: "Name"

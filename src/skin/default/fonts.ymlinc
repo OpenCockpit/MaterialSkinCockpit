@@ -97,6 +97,16 @@
           font: "Regular"
           name: "PluginBrowser1"
           size: "20"
+      # PartnerboxEntryList (Partnerbox): 1 = the font of the columns, the height of 0 = the row height
+      - alias:
+          font: "Regular"
+          height: "45"
+          name: "PartnerBoxEntryList0"
+          size: "28"
+      - alias:
+          font: "Regular"
+          name: "PartnerBoxEntryList1"
+          size: "28"
       - alias:
           font: "Fixed"
           name: "mono_font"

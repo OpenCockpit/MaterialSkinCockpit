@@ -1,0 +1,30 @@
+# the softcam settings, the information about the softcam under them
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["3*$list_item_height", 27, "*"]
+    body:
+      - row:
+          # the settings
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+
+      - row:
+          - cell: {}
+      - row:
+          # the information
+          - cell:
+              children:
+                - widget:
+                    font: "mono_font"
+                    name: "info"
+                    position: "4,0"
+                    size: "e-4,e"

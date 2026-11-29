@@ -1,0 +1,29 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    columns: ["*"]
+    rows: [51, 90]
+    body:
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                # the state of the stock players (MoviePlayer, DVDPlayer): play/pause/... and the speed, left of the table of the player panel of Common (screenpart_PlayerPanel)
+                - widget:
+                    alphatest: "blend"
+                    name: "statusicon"
+                    pixmaps: "icons/pvr/play.svg,icons/pvr/pause.svg,icons/pvr/stop.svg,icons/pvr/ff.svg,icons/pvr/rew.svg,icons/pvr/slow.svg"
+                    position: "122,0"
+                    size: "90,90"
+                    zPosition: "3"
+                - widget:
+                    font: "md_headline_large_emphasized"
+                    foregroundColor: "md_on_surface"
+                    halign: "left"
+                    name: "speed"
+                    position: "222,45"
+                    size: "90,45"
+                    transparent: "1"

@@ -1,0 +1,96 @@
+# The information about the network (SystemNetworkInfo, Screens/About.py), in a window of the large size: the text (IP, netmask,
+# MAC, bytes, speed, hostname: "label: value" in two columns), under it the interface and the status of the network (a text
+# and its lock picture), the pager at the bottom.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    # text, gap, interface, gap, status, gap, pager
+    rows: ["*", 16, 43, 8, 43, 8, 25]
+    body:
+      - row:
+          # the information
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    colposition: "0"
+                    dividechar: ":"
+                    font: "md_body_medium"
+                    name: "AboutScrollLabel"
+                    scrollbarMode: "showNever"
+                    split: "1"
+                    zPosition: "2"
+      - row:
+          - cell: {}
+      - row:
+          # the interface: its label and its name
+          - cell:
+              children:
+                - table:
+                    columns: [180, "*"]
+                    rows: ["*"]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_title_large"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "IFtext"
+                                    transparent: "1"
+                                    valign: "center"
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_title_large"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "IF"
+                                    transparent: "1"
+                                    valign: "center"
+      - row:
+          - cell: {}
+      - row:
+          # the status: its label and its lock picture (on, off)
+          - cell:
+              children:
+                - table:
+                    columns: [180, 32, "*"]
+                    rows: ["*"]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_title_large"
+                                    foregroundColor: "md_warning"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "Statustext"
+                                    transparent: "1"
+                                    valign: "center"
+                          - cell:
+                              children:
+                                - widget:
+                                    alphatest: "blend"
+                                    name: "statuspic"
+                                    pixmaps: "icons/lock_on.png,icons/lock_off.png"
+                                    position: "0,center"
+                                    size: "32,32"
+                                    transparent: "1"
+                          - cell: {}
+      - row:
+          - cell: {}
+      - row:
+          # the pager of the information
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,0"
+                    size: "e,e"
+                    connection: "AboutScrollLabel"

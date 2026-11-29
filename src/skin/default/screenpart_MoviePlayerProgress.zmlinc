@@ -1,0 +1,46 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    columns: ["*"]
+    rows: [88, 12]
+    body:
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    cornerRadius: "$radius_panel"
+                    position: "0,0"
+                    render: "PositionGauge"
+                    size: "$width,12"
+                    source: "session.CurrentService"
+                    transparent: "1"
+                    zPosition: "3"
+                    children:
+                      - convert:
+                          type: "ServicePosition"
+                          text: "Gauge"
+                - widget:
+                    backgroundColor: "md_surface"
+                    cornerRadius: "$radius_bar_thick"
+                    foregroundColor: "md_on_surface_variant"
+                    position: "0,0"
+                    render: "Progress"
+                    size: "$width,12"
+                    source: "session.CurrentService"
+                    transparent: "1"
+                    zPosition: "2"
+                    children:
+                      - convert:
+                          type: "ServicePosition"
+                          text: "Position"
+                # the progress of what the stock players play: under the title, in the main column of the player panel of Common (screenpart_PlayerPanel) (its track, the cut marks, the bar)
+                - eLabel:
+                    backgroundColor: "md_surface_container"
+                    position: "0,5"
+                    size: "$width,4"
+                    transparent: "0"
+                    zPosition: "1"

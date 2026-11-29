@@ -1,0 +1,56 @@
+# TMDb: the search, the list of what was found and its pager left; the cover right (the data is not shown: size 0)
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [830, "*"]
+    rows: ["*"]
+    body:
+      - row:
+          # the search, the list
+          - cell:
+              children:
+                - widget:
+                    conditional: "data"
+                    font: "md_label_medium"
+                    name: "data"
+                    position: "0,0"
+                    size: "0,0"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_large"
+                    foregroundColor: "md_primary"
+                    name: "searchinfo"
+                    position: "0,1"
+                    size: "830,42"
+                - widget:
+                    conditional: "list"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "list"
+                    position: "0,62"
+                    size: "830,15*$list_item_height"
+                    transparent: "1"
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,739"
+                    size: "830,25"
+                    connection: "list"
+          # the cover in its frame, at the end
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface"
+                    cornerRadius: "$radius_panel"
+                    position: "e-342,0"
+                    size: "324,484"
+                    widgetBorderColor: "md_outline_variant"
+                    widgetBorderWidth: "1"
+                - widget:
+                    alphatest: "blend"
+                    cornerRadius: "$radius_panel"
+                    name: "cover"
+                    position: "e-340,2"
+                    size: "320,480"
+                    zPosition: "100"

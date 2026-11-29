@@ -1,0 +1,50 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    columns: ["*"]
+    rows: [43, 25, 38, 12, 38, 36, 63]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    halign: "center"
+                    name: "service"
+                    position: "0,0"
+                    size: "$width,43"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    halign: "center"
+                    name: "text"
+                    position: "0,0"
+                    size: "$width,38"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    halign: "center"
+                    name: "tries"
+                    position: "1,0"
+                    size: "$width-1,38"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_display_small"
+                    halign: "center"
+                    name: "input"
+                    position: "1,0"
+                    size: "$width-1,63"

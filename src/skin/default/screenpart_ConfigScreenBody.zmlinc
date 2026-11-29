@@ -1,0 +1,94 @@
+# The body of the config screens (Setup and its family, and the screens that include screenpart_ConfigScreen): the settings (or
+# a list), the description of the selected one, a footnote, the pager. A screen has either "config" or "list", and gives its
+# description and footnote either as a widget (Button, Label) or as a source (StaticText): both are here, over each other, and
+# what the screen does not have is not shown. The introduction is not shown either (size 0).
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*", 72, 34, 25]
+    body:
+      - row:
+          # the settings (or the list); the introduction, not shown
+          - cell:
+              children:
+                - widget:
+                    conditional: "config"
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+                    position: "0,0"
+                    separatorLineColor: "md_outline_variant"
+                    size: "e,eval(($height-131)/$list_item_height*$list_item_height)"
+                - widget:
+                    conditional: "list"
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "list"
+                    position: "0,0"
+                    size: "e,eval(($height-131)/$list_item_height*$list_item_height)"
+                - widget:
+                    conditional: "introduction"
+                    name: "introduction"
+                    position: "0,0"
+                    size: "0,0"
+      - row:
+          # the description of the selected setting
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    name: "description"
+                    objectTypes: "description,Button,Label"
+                    valign: "center"
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    objectTypes: "description,StaticText"
+                    render: "Label"
+                    source: "description"
+                    valign: "center"
+      - row:
+          # the footnote
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    name: "footnote"
+                    objectTypes: "footnote,Button,Label"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "5"
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    objectTypes: "footnote,StaticText"
+                    render: "Label"
+                    source: "footnote"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1000"
+      - row:
+          # the pager of the settings, the one of the list
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,0"
+                    size: "e,25"
+                    connection: "config"
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,0"
+                    size: "e,25"
+                    connection: "list"

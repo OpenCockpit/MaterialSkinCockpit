@@ -1,0 +1,31 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    conditional: "list"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "list"
+                    position: "0,0"
+                    size: "830,15*$list_item_height"
+                    transparent: "1"
+                - widget:
+                    conditional: "data"
+                    font: "md_label_medium"
+                    name: "data"
+                    position: "0,0"
+                    size: "0,0"
+                - xmlinc:
+                    file: "screenpart_Pager.ymlinc"
+                    position: "0,677"
+                    size: "830,25"
+                    connection: "list"

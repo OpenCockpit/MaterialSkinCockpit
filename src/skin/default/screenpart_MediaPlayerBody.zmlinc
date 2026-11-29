@@ -1,0 +1,239 @@
+# The media player (MediaPlayer, Extensions/MediaPlayer), in a window of the full size: the file list left, the play list right,
+# each under its heading; the title of what plays and its tags under them (the cover at the left); at the bottom the progress:
+# the position, the slider, the remaining time, the repeat mode at the right.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    # headings, gap, lists, gap, title and tags, (free), year and genre, gap, progress
+    rows: [43, 1, 550, 20, 194, "*", 37, 15, 45]
+    body:
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_on_surface_variant"
+                    font: "md_title_large"
+                    foregroundColor: "md_shadow"
+                    halign: "center"
+                    position: "0,0"
+                    size: "922,43"
+                    text: "F i l e l i s t"
+                    zPosition: "5"
+                - eLabel:
+                    backgroundColor: "md_on_surface_variant"
+                    font: "md_title_large"
+                    foregroundColor: "md_shadow"
+                    halign: "center"
+                    position: "$width-922,0"
+                    size: "922,43"
+                    text: "P l a y l i s t"
+                    zPosition: "5"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    itemCornerRadius: "$radius_item"
+                    name: "filelist"
+                    position: "0,0"
+                    size: "922,550"
+                - widget:
+                    backgroundColor: "md_surface"
+                    name: "playlist"
+                    position: "$width-922,0"
+                    scrollbarMode: "showNever"
+                    selectionDisabled: "1"
+                    size: "922,550"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_headline_medium"
+                    halign: "center"
+                    name: "title"
+                    position: "170,0"
+                    size: "1520,60"
+                    transparent: "1"
+                    valign: "top"
+                - eLabel:
+                    backgroundColor: "md_surface_container_highest"
+                    position: "160,52"
+                    size: "1540,3"
+                - widget:
+                    alphatest: "blend"
+                    name: "coverArt"
+                    pixmap: "no_coverArt.png"
+                    position: "0,52"
+                    size: "116,116"
+                    transparent: "1"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    foregroundColor: "md_surface_container_highest"
+                    name: "titletext"
+                    position: "170,67"
+                    size: "150,37"
+                    transparent: "1"
+                    valign: "top"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    foregroundColor: "md_surface_container_highest"
+                    name: "currenttext"
+                    position: "320,67"
+                    size: "1200,37"
+                    transparent: "1"
+                    valign: "top"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    foregroundColor: "md_surface_container_highest"
+                    name: "artisttext"
+                    position: "170,112"
+                    size: "150,37"
+                    transparent: "1"
+                    valign: "top"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    name: "artist"
+                    position: "320,112"
+                    size: "1020,37"
+                    transparent: "1"
+                    valign: "top"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    foregroundColor: "md_surface_container_highest"
+                    name: "albumtext"
+                    position: "170,157"
+                    size: "150,37"
+                    transparent: "1"
+                    valign: "top"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    name: "album"
+                    position: "320,157"
+                    size: "1020,37"
+                    transparent: "1"
+                    valign: "top"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    foregroundColor: "md_surface_container_highest"
+                    name: "yeartext"
+                    position: "170,0"
+                    size: "150,37"
+                    transparent: "1"
+                    valign: "top"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    name: "year"
+                    position: "320,0"
+                    size: "375,37"
+                    transparent: "1"
+                    valign: "top"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    foregroundColor: "md_surface_container_highest"
+                    name: "genretext"
+                    position: "795,0"
+                    size: "150,37"
+                    transparent: "1"
+                    valign: "top"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    foregroundColor: "md_surface_container_highest"
+                    name: "genre"
+                    position: "945,0"
+                    size: "517,37"
+                    transparent: "1"
+                    valign: "top"
+      - row:
+          - cell: {}
+      - row:
+          # the progress: the position, the slider (the pointer on it), the remaining time; the repeat mode at the right
+          - cell:
+              children:
+                - table:
+                    columns: ["*", 150, 20, 900, 20, 150, "*", 105]
+                    rows: ["*"]
+                    body:
+                      - row:
+                          - cell: {}
+                          # the position
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    halign: "right"
+                                    render: "Label"
+                                    source: "session.CurrentService"
+                                    transparent: "1"
+                                    valign: "center"
+                                    zPosition: "2"
+                                    children:
+                                      - convert:
+                                          type: "ServicePosition"
+                                          text: "Position"
+                          - cell: {}
+                          # the slider and its pointer
+                          - cell:
+                              children:
+                                - ePixmap:
+                                    alphatest: "blend"
+                                    backgroundColor: "md_surface"
+                                    pixmap: "dvr/mpslider.png"
+                                    position: "0,center"
+                                    size: "900,24"
+                                    zPosition: "13"
+                                - widget:
+                                    name: "PositionGauge"
+                                    pointer: "dvr/pointer.png:20,5"
+                                    position: "32,center"
+                                    size: "836,21"
+                                    transparent: "0"
+                                    zPosition: "12"
+                          - cell: {}
+                          # the remaining time
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "session.CurrentService"
+                                    transparent: "1"
+                                    valign: "center"
+                                    zPosition: "2"
+                                    children:
+                                      - convert:
+                                          type: "ServicePosition"
+                                          text: "Remaining"
+                          - cell: {}
+                          # the repeat mode
+                          - cell:
+                              children:
+                                - widget:
+                                    alphatest: "blend"
+                                    name: "repeat"
+                                    zPosition: "10"

@@ -1,0 +1,33 @@
+# the subtitle settings, the frame rate of the video under them
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    columns: ["*"]
+    rows: ["9*$list_item_height", 10, 34]
+    body:
+      - row:
+          # the settings
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+                    transparent: "1"
+                    zPosition: "1"
+      - row:
+          - cell: {}
+      - row:
+          # the frame rate of the video
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_tertiary"
+                    halign: "left"
+                    name: "videofps"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"

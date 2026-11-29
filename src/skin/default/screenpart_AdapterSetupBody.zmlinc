@@ -1,0 +1,42 @@
+# the setup of a network adapter: its settings (the information about the adapter in the middle of the space), their description
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*", 72]
+    body:
+      - row:
+          # the settings, the information about the adapter
+          - cell:
+              children:
+                - xmlinc:
+                    file: "screenpart_AdapterSetupBodyList.ymlinc"
+                    position: "0,0"
+                    width: "$width"
+                    height: "eval(($height-72)/2)"
+                - xmlinc:
+                    file: "screenpart_AdapterSetupBodyInfo.ymlinc"
+                    position: "0,eval(($height-72)/2+5)"
+                    width: "$width"
+                    height: "eval(($height-72)/2-5)"
+      - row:
+          # the description
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    name: "description"
+                    objectTypes: "description,Button,Label"
+                    valign: "center"
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    objectTypes: "description,StaticText"
+                    render: "Label"
+                    source: "description"
+                    valign: "center"

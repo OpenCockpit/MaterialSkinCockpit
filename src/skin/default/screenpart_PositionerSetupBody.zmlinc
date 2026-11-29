@@ -1,0 +1,214 @@
+# the positioner: its settings; the tuning (frequency, polarisation, symbol rate, FEC); the signal (SNR, BER: a label, a bar, the value); the lock state and the status at the bottom
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [330, 300, 15, 120, "*"]
+    rows: [225, 70, 37, 10, 37, 9, 37, 10, 37, 33, 37, 3, 37, 8, 37, "*", 37]
+    body:
+      - row:
+          # the settings
+          - cell:
+              colspan: 5
+              children:
+                - widget:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "list"
+                    transparent: "1"
+      - row:
+          - cell: {colspan: 5}
+      # the frequency
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_large"
+                    text: "Frequency:"
+                    transparent: "1"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_large"
+                    name: "frequency_value"
+                    position: "0,0"
+                    size: "150,e"
+                    transparent: "1"
+          - cell: {colspan: 3}
+      - row:
+          - cell: {colspan: 5}
+      # the polarisation
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_large"
+                    text: "Polarisation:"
+                    transparent: "1"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_large"
+                    name: "polarisation"
+                    position: "0,0"
+                    size: "150,e"
+                    transparent: "1"
+          - cell: {colspan: 3}
+      - row:
+          - cell: {colspan: 5}
+      # the symbol rate
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_large"
+                    text: "Symbolrate:"
+                    transparent: "1"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_large"
+                    name: "symbolrate_value"
+                    position: "0,0"
+                    size: "150,e"
+                    transparent: "1"
+          - cell: {colspan: 3}
+      - row:
+          - cell: {colspan: 5}
+      # the FEC
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_large"
+                    text: "FEC:"
+                    transparent: "1"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_large"
+                    name: "fec_value"
+                    position: "0,0"
+                    size: "150,e"
+                    transparent: "1"
+          - cell: {colspan: 3}
+      - row:
+          - cell: {colspan: 5}
+      # the SNR in dB, over its bar
+      - row:
+          - cell: {}
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_large"
+                    foregroundColor: "md_on_surface"
+                    halign: "center"
+                    name: "snr_db"
+                    transparent: "1"
+          - cell: {colspan: 3}
+      - row:
+          - cell: {colspan: 5}
+      # the SNR
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_large"
+                    position: "0,0"
+                    size: "120,e"
+                    text: "SNR:"
+                    transparent: "1"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_overlay_soft"
+                    borderWidth: "1"
+                    cornerRadius: "$radius_bar"
+                    name: "snr_bar"
+                    position: "0,3"
+                    size: "e,26"
+                    transparent: "1"
+          - cell: {}
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_large"
+                    name: "snr_percentage"
+                    transparent: "1"
+          - cell: {}
+      - row:
+          - cell: {colspan: 5}
+      # the BER
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_large"
+                    position: "0,0"
+                    size: "120,e"
+                    text: "BER:"
+                    transparent: "1"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_overlay_soft"
+                    borderWidth: "1"
+                    cornerRadius: "$radius_bar"
+                    name: "ber_bar"
+                    position: "0,3"
+                    size: "e,26"
+                    transparent: "1"
+          - cell: {}
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_large"
+                    name: "ber_value"
+                    transparent: "1"
+          - cell: {}
+      - row:
+          - cell: {colspan: 5}
+      # the lock state; the status at the end
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_large"
+                    position: "0,0"
+                    size: "120,e"
+                    text: "Lock:"
+                    transparent: "1"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_large"
+                    name: "lock_state"
+                    transparent: "1"
+          - cell: {colspan: 2}
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    name: "status_bar"
+                    position: "e-425,0"
+                    size: "425,e"
