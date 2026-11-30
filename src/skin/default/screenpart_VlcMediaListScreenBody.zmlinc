@@ -7,8 +7,9 @@
     width: "$width"
     height: "$height"
     columns: [225, 20, 225, "*"]
-    # tabs, gap, list
-    rows: [50, 16, "*"]
+    # tabs, list
+    rows: [50, "*"]
+    spacing: "0,16"
     body:
       - row:
           # the tab of the files
@@ -51,8 +52,6 @@
                     valign: "center"
                     zPosition: "4"
           - cell: {}
-      - row:
-          - cell: {colspan: 4}
       - row:
           # the list of the selected tab
           - cell:

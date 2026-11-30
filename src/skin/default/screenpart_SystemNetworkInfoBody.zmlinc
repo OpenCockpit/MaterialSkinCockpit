@@ -7,8 +7,9 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    # text, gap, interface, gap, status, gap, pager
-    rows: ["*", 16, 43, 8, 43, 8, 25]
+    # text, interface, status, pager
+    rows: ["*", 43, 43, 25]
+    spacing: "0,8"
     body:
       - row:
           # the information
@@ -23,8 +24,6 @@
                     scrollbarMode: "showNever"
                     split: "1"
                     zPosition: "2"
-      - row:
-          - cell: {}
       - row:
           # the interface: its label and its name
           - cell:
@@ -52,8 +51,6 @@
                                     source: "IF"
                                     transparent: "1"
                                     valign: "center"
-      - row:
-          - cell: {}
       - row:
           # the status: its label and its lock picture (on, off)
           - cell:
@@ -83,8 +80,6 @@
                                     size: "32,32"
                                     transparent: "1"
                           - cell: {}
-      - row:
-          - cell: {}
       - row:
           # the pager of the information
           - cell:

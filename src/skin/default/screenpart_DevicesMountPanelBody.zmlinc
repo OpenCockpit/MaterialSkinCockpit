@@ -8,8 +8,9 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    # devices, gap, pager
-    rows: ["*", 2, 25]
+    # devices, pager
+    rows: ["*", 25]
+    spacing: "0,2"
     body:
       - row:
           # the devices; the message while they are scanned, over them
@@ -25,8 +26,9 @@
                       width: "$width"
                       height: 126
                       padding: "$list_indent,$list_indent,8,8"
-                      columns: [110, 20, "*"]
+                      columns: [110, "*"]
                       rows: [44, "*"]
+                      spacing: "20,0"
                       body:
                         - row:
                             # the icon of the device
@@ -34,7 +36,6 @@
                                 rowspan: 2
                                 children:
                                   - icon: {size: "e,e", flags: BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_ALIGN_CENTER, value: 2}
-                            - cell: {rowspan: 2}
                             # its name
                             - cell:
                                 children:
@@ -52,8 +53,6 @@
                     transparent: "1"
                     valign: "center"
                     zPosition: "1"
-      - row:
-          - cell: {}
       - row:
           # the pager of the devices
           - cell:

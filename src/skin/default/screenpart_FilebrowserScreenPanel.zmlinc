@@ -3,7 +3,8 @@
 - param: {name: "height"}
 - table:
     columns: [1670]
-    rows: [790, 2, 25]
+    rows: [790, 25]
+    spacing: "0,2"
     body:
       - row:
           - cell:
@@ -18,8 +19,6 @@
                     name: "list_right"
                     position: "840,0"
                     size: "830,790"
-      - row:
-          - cell: {}
       - row:
           - cell:
               children:

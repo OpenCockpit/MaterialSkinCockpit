@@ -4,9 +4,10 @@
 - table:
     width: "$width"
     height: "$height"
-    # the settings | a gap | the title and the logo (as wide as the logo)
-    columns: ["*", 20, 600]
+    # the settings | the title and the logo (as wide as the logo)
+    columns: ["*", 600]
     rows: ["*"]
+    spacing: "20,0"
     body:
       - row:
           # the settings
@@ -21,7 +22,6 @@
                     position: "0,1"
                     size: "e,16*$list_item_height"
                     transparent: "1"
-          - cell: {}
           # the title, the logo
           - cell:
               children:

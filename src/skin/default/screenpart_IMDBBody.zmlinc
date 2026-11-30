@@ -5,8 +5,9 @@
 - table:
     width: "$width"
     height: "$height"
-    columns: [350, 30, "*"]
+    columns: [350, "*"]
     rows: ["*"]
+    spacing: "30,0"
     body:
       - row:
           # the poster, the status
@@ -26,7 +27,6 @@
                     position: "0,490"
                     size: "350,300"
                     valign: "top"
-          - cell: {}
           # the title, the rating; the details, the extra information, the menu, the cast (the one that is shown) and their pagers
           - cell:
               children:

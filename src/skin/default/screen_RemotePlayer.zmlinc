@@ -7,7 +7,8 @@ screen:
   children:
     - table:
         columns: [991]
-        rows: [606, 88, 15, 45]
+        rows: [591, 88, 45]
+        spacing: "0,15"
         body:
           - row:
               - cell: {}
@@ -24,8 +25,6 @@ screen:
                         size: "915,88"
                         valign: "center"
                         zPosition: "1"
-          - row:
-              - cell: {}
           - row:
               - cell:
                   children:

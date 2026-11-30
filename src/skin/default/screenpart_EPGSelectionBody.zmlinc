@@ -4,8 +4,9 @@
 - table:
     width: "$width"
     height: "$height"
-    columns: [1095, 14, 1, 23, "*"]
+    columns: [1095, 1, "*"]
     rows: ["*"]
+    spacing: "14,0"
     body:
       - row:
           # the events
@@ -16,7 +17,6 @@
                     position: "0,0"
                     width: "e"
                     height: "e"
-          - cell: {}
           # the vertical line
           - cell:
               children:
@@ -25,7 +25,6 @@
                     position: "0,14"
                     size: "e,870"
                     zPosition: "-5"
-          - cell: {}
           # the selected event
           - cell:
               children:

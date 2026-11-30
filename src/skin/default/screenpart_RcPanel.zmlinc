@@ -7,7 +7,8 @@ screen:
     - table:
         position: "0,-100"
         columns: [154]
-        rows: [70, 30, 500]
+        rows: [70, 500]
+        spacing: "0,30"
         body:
           - row:
               - cell:
@@ -44,8 +45,6 @@ screen:
                         position: "-100,0"
                         size: "37,70"
                         zPosition: "11"
-          - row:
-              - cell: {}
           - row:
               - cell:
                   children:

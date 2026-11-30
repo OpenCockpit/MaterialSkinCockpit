@@ -6,7 +6,7 @@
     width: "$width"
     height: "$height"
     columns: [1320, 25, 2, "*"]
-    rows: ["*", 2, 8, 72]
+    rows: ["*", 2, 72]
     body:
       - row:
           # the movies, the overlay, the pager
@@ -80,8 +80,6 @@
                 - eLabel:
                     backgroundColor: "md_outline_variant"
                     zPosition: "-7"
-      - row:
-          - cell: {colspan: 4}
       - row:
           # the description
           - cell:

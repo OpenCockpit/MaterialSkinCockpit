@@ -4,7 +4,8 @@
 - table:
     width: "$width"
     columns: ["*"]
-    rows: [42, 63, 78]
+    rows: [42, 78]
+    spacing: "0,63"
     body:
       - row:
           - cell:
@@ -14,8 +15,6 @@
                     name: "text"
                     position: "0,0"
                     size: "$width,42"
-      - row:
-          - cell: {}
       - row:
           - cell:
               children:

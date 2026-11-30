@@ -11,8 +11,9 @@ screen:
     - table:
         width: "$width"
         height: "$height"
-        columns: [40, 10, "*"]
+        columns: [40, "*"]
         rows: ["*"]
+        spacing: "10,0"
         body:
           - row:
               # the red key
@@ -25,7 +26,6 @@ screen:
                         size: "40,20"
                         transparent: "1"
                         zPosition: "0"
-              - cell: {}
               # the active language
               - cell:
                   children:

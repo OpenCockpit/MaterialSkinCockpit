@@ -4,8 +4,9 @@
 - table:
     width: "$width"
     height: "$height"
-    columns: [720, 30, "*"]
+    columns: [720, "*"]
     rows: ["*"]
+    spacing: "30,0"
     body:
       - row:
           # the channel, the date and the duration
@@ -41,7 +42,6 @@
                                     position: "375,0"
                                     size: "345,e"
                                     transparent: "1"
-          - cell: {}
           # the description
           - cell:
               children:

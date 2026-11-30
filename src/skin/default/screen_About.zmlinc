@@ -2,6 +2,9 @@ screen:
   name: "About"
   position: "fill"
   children:
+    # its size, when a screenfamily includes it as its body (like every include)
+    - param: {name: "width", default: "$screen_width"}
+    - param: {name: "height", default: "$screen_height"}
     - xmlinc:
         file: "screenpart_Window.ymlinc"
         position: "center"

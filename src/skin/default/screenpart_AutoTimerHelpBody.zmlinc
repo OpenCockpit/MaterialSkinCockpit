@@ -5,7 +5,8 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    rows: [75, 25, "*"]
+    rows: [75, "*"]
+    spacing: "0,25"
     body:
       - row:
           # the title
@@ -17,8 +18,6 @@
                     render: "Label"
                     source: "title"
                     zPosition: "1"
-      - row:
-          - cell: {}
       - row:
           # the text
           - cell:

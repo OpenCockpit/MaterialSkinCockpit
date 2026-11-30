@@ -6,7 +6,8 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    rows: [52, 57, 45, 58, 54, 58, 43, 62, "*"]
+    rows: [52, 45, 54, 43, "*"]
+    spacing: "0,58"
     body:
       - row:
           - cell:
@@ -18,8 +19,6 @@
                     size: "$width,52"
                     source: "job_name"
       - row:
-          - cell: {}
-      - row:
           - cell:
               children:
                 - widget:
@@ -28,8 +27,6 @@
                     render: "Label"
                     size: "$width,45"
                     source: "job_task"
-      - row:
-          - cell: {}
       - row:
           - cell:
               children:
@@ -58,8 +55,6 @@
                       - convert:
                           type: "ProgressToText"
       - row:
-          - cell: {}
-      - row:
           - cell:
               children:
                 - widget:
@@ -68,8 +63,6 @@
                     render: "Label"
                     size: "$width,43"
                     source: "job_status"
-      - row:
-          - cell: {}
       - row:
           - cell:
               children:

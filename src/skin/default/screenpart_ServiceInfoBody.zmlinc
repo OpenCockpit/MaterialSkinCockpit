@@ -7,8 +7,9 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    # information, gap, HbbTV, gap, pager
-    rows: ["*", 8, 43, 8, 25]
+    # information, HbbTV, pager
+    rows: ["*", 43, 25]
+    spacing: "0,8"
     body:
       - row:
           # the information: as many rows as fit
@@ -22,8 +23,6 @@
                     scrollbarMode: "showNever"
                     selectionDisabled: "1"
                     size: "e,eval(($height-84)/$list_item_height*$list_item_height)"
-      - row:
-          - cell: {}
       - row:
           # whether the service has HbbTV
           - cell:
@@ -41,8 +40,6 @@
                       - convert:
                           type: "ServiceInfo"
                           text: "HasHBBTV"
-      - row:
-          - cell: {}
       - row:
           # the pager of the information
           - cell:

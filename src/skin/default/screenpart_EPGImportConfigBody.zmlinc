@@ -5,7 +5,7 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    rows: ["*", 72, 38, 7, 25]
+    rows: ["*", 72, 38, 25]
     body:
       - row:
           # the settings
@@ -46,8 +46,6 @@
                     halign: "center"
                     name: "statusbar"
 
-      - row:
-          - cell: {}
       - row:
           # the pager
           - cell:

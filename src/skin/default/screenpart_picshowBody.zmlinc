@@ -6,9 +6,10 @@
 - table:
     width: "$width"
     height: "$height"
-    columns: [560, 30, "*"]
+    columns: [560, "*"]
     # files, gap, pager
     rows: ["*", 8, 25]
+    spacing: "30,0"
     body:
       - row:
           # the thumbnail and its information
@@ -17,8 +18,9 @@
               children:
                 - table:
                     columns: ["*"]
-                    # thumbnail (4:3), gap, information
-                    rows: [420, 20, "*"]
+                    # thumbnail (4:3), information
+                    rows: [420, "*"]
+                    spacing: "0,20"
                     body:
                       - row:
                           - cell:
@@ -26,8 +28,6 @@
                                 - widget:
                                     alphatest: "blend"
                                     name: "thn"
-                      - row:
-                          - cell: {}
                       - row:
                           - cell:
                               children:
@@ -39,7 +39,6 @@
                                     source: "label"
                                     transparent: "1"
                                     valign: "top"
-          - cell: {rowspan: 3}
           # the files: as many rows as fit
           - cell:
               children:

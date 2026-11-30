@@ -7,7 +7,8 @@ screen:
   children:
     - table:
         columns: [1875]
-        rows: [135, 15, 135]
+        rows: [135, 135]
+        spacing: "0,15"
         body:
           - row:
               - cell:
@@ -29,8 +30,6 @@ screen:
                         name: "RassLogo"
                         position: "0,0"
                         size: "0,0"
-          - row:
-              - cell: {}
           - row:
               - cell:
                   children:

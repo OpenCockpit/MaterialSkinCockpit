@@ -7,8 +7,9 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    # settings (7 rows of $list_item_height), gap, address, gap, line, gap, tx and rx
-    rows: [315, 10, 45, 6, 3, 8, "*"]
+    # settings (7 rows of $list_item_height), address, line, tx and rx
+    rows: [315, 45, 3, "*"]
+    spacing: "0,8"
     body:
       - row:
           # the settings of the message
@@ -21,8 +22,6 @@
                     itemHeight: "$list_item_height"
                     name: "config"
                     zPosition: "1"
-      - row:
-          - cell: {}
       - row:
           # the address, to whom it is sent, the MENU key
           - cell:
@@ -56,15 +55,11 @@
                                     transparent: "1"
                                     zPosition: "10"
       - row:
-          - cell: {}
-      - row:
           # the line
           - cell:
               children:
                 - eLabel:
                     backgroundColor: "md_surface_container_high"
-      - row:
-          - cell: {}
       - row:
           # what was sent (left) and received (right): a label and its text each
           - cell:

@@ -5,7 +5,7 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    rows: [43, 1, "*", 25]
+    rows: [43, "*", 25]
     body:
       - row:
           - cell:
@@ -15,8 +15,6 @@
                     name: "text"
                     position: "0,0"
                     size: "$width,43"
-      - row:
-          - cell: {}
       - row:
           - cell:
               children:

@@ -5,7 +5,8 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    rows: [225, 46, "*"]
+    rows: [225, "*"]
+    spacing: "0,46"
     body:
       - row:
           - cell:
@@ -27,8 +28,6 @@
                     position: "277,0"
                     size: "360,225"
                     zPosition: "2"
-      - row:
-          - cell: {}
       - row:
           - cell:
               children:

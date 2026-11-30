@@ -1,43 +1,35 @@
 # laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
 - param: {name: "width"}
 - param: {name: "height"}
-- table:
-    width: "$width"
-    columns: ["*"]
-    rows: [130]
-    body:
-      - row:
-          - cell:
-              children:
-                - ePixmap:
-                    alphatest: "blend"
-                    pixmap: "icons/scan-s.png"
-                    position: "0,0"
-                    size: "96,96"
-                    zPosition: "2"
-                - widget:
-                    font: "md_title_large"
-                    foregroundColor: "md_warning"
-                    halign: "left"
-                    position: "110,0"
-                    render: "Label"
-                    shadowColor: "md_shadow"
-                    shadowOffset: "-1,-1"
-                    size: "1520,96"
-                    source: "statusbar"
-                    transparent: "1"
-                    valign: "center"
-                    zPosition: "10"
-                - widget:
-                    font: "md_title_large"
-                    foregroundColor: "md_warning"
-                    halign: "left"
-                    position: "110,85"
-                    render: "Label"
-                    shadowColor: "md_shadow"
-                    shadowOffset: "-1,-1"
-                    size: "1520,45"
-                    source: "tunerstatusbar"
-                    transparent: "1"
-                    valign: "center"
-                    zPosition: "10"
+- ePixmap:
+    alphatest: "blend"
+    pixmap: "icons/scan-s.png"
+    position: "0,0"
+    size: "96,96"
+    zPosition: "2"
+- widget:
+    font: "md_title_large"
+    foregroundColor: "md_warning"
+    halign: "left"
+    position: "110,0"
+    render: "Label"
+    shadowColor: "md_shadow"
+    shadowOffset: "-1,-1"
+    size: "1520,96"
+    source: "statusbar"
+    transparent: "1"
+    valign: "center"
+    zPosition: "10"
+- widget:
+    font: "md_title_large"
+    foregroundColor: "md_warning"
+    halign: "left"
+    position: "110,85"
+    render: "Label"
+    shadowColor: "md_shadow"
+    shadowOffset: "-1,-1"
+    size: "1520,45"
+    source: "tunerstatusbar"
+    transparent: "1"
+    valign: "center"
+    zPosition: "10"

@@ -4,7 +4,8 @@
 - table:
     width: "$width"
     columns: [225, 15, 375, "*"]
-    rows: [45, 120, 45]
+    rows: [45, 45]
+    spacing: "0,120"
     body:
       # autostart
       - row:
@@ -24,8 +25,6 @@
                     transparent: "0"
                     valign: "center"
           - cell: {}
-      - row:
-          - cell: {colspan: 4}
       # running
       - row:
           - cell:

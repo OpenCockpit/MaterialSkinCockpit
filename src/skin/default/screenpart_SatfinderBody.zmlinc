@@ -103,8 +103,9 @@
           - cell:
               children:
                 - table:
-                    columns: [450, 40, "*"]
+                    columns: [450, "*"]
                     rows: ["*"]
+                    spacing: "40,0"
                     body:
                       - row:
                           # the numbers and the lock
@@ -112,8 +113,9 @@
                               children:
                                 - table:
                                     columns: ["*"]
-                                    # SNR, gap, AGC, gap, BER, gap, LOCK
-                                    rows: [165, 17, 165, 17, 165, 17, "*"]
+                                    # SNR, AGC, BER, LOCK
+                                    rows: [165, 165, 165, "*"]
+                                    spacing: "0,17"
                                     body:
                                       - row:
                                           # the SNR: its name over its value
@@ -140,8 +142,6 @@
                                                           type: "FrontendInfo"
                                                           text: "SNRdB"
                                       - row:
-                                          - cell: {}
-                                      - row:
                                           # the AGC: its name over its value
                                           - cell:
                                               children:
@@ -165,8 +165,6 @@
                                                       - convert:
                                                           type: "FrontendInfo"
                                                           text: "AGC"
-                                      - row:
-                                          - cell: {}
                                       - row:
                                           # the BER: its name over its value
                                           - cell:
@@ -192,8 +190,6 @@
                                                           type: "FrontendInfo"
                                                           text: "BER"
                                       - row:
-                                          - cell: {}
-                                      - row:
                                           # LOCK while the tuner is locked
                                           - cell:
                                               children:
@@ -212,7 +208,6 @@
                                                           text: "LOCK"
                                                       - convert:
                                                           type: "ConditionalShowHide"
-                          - cell: {}
                           # the settings, the description, the ids of the transponder
                           - cell:
                               children:

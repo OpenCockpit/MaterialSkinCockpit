@@ -6,8 +6,9 @@
 - table:
     width: "$width"
     height: "$height"
-    columns: ["*", 20, 1, 19, 530]
+    columns: ["*", 1, 530]
     rows: ["*"]
+    spacing: "19,0"
     body:
       - row:
           # the timers, the pager under them
@@ -153,7 +154,6 @@
                     width: "e"
                     height: "25"
                     connection: "timerlist"
-          - cell: {}
           # the vertical line
           - cell:
               children:
@@ -162,7 +162,6 @@
                     position: "0,0"
                     size: "e,$height"
                     zPosition: "-5"
-          - cell: {}
           # the description of the selected timer
           - cell:
               children:

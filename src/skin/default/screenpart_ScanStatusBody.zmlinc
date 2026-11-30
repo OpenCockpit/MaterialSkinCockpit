@@ -4,7 +4,8 @@
 - table:
     width: "$width"
     columns: ["*"]
-    rows: [22, 15, 70]
+    rows: [22, 70]
+    spacing: "0,15"
     body:
       - row:
           - cell:
@@ -24,8 +25,6 @@
                     size: "810,22"
                     transparent: "1"
                     zPosition: "2"
-      - row:
-          - cell: {}
       - row:
           - cell:
               children:

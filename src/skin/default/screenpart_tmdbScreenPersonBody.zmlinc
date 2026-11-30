@@ -4,7 +4,8 @@
 - table:
     width: "$width"
     columns: ["*"]
-    rows: [656, 31, 25]
+    rows: [656, 25]
+    spacing: "0,31"
     body:
       - row:
           - cell:
@@ -16,8 +17,6 @@
                     scrollbarMode: "showNever"
                     size: "830,656"
                     transparent: "1"
-      - row:
-          - cell: {}
       - row:
           - cell:
               children:

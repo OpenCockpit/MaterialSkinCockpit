@@ -4,7 +4,8 @@
 - table:
     width: "$width"
     columns: ["*"]
-    rows: [540, 40, 132]
+    rows: [540, 132]
+    spacing: "0,40"
     body:
       - row:
           # the events
@@ -14,8 +15,6 @@
                     itemCornerRadius: "$radius_item"
                     name: "epglist"
                     zPosition: "2"
-      - row:
-          - cell: {}
       - row:
           # the information
           - cell:

@@ -15,8 +15,9 @@
           - cell:
               children:
                 - table:
-                    columns: ["*", 24, 200]
+                    columns: ["*", 200]
                     rows: [50, 50]
+                    spacing: "24,0"
                     body:
                       - row:
                           # the title
@@ -36,7 +37,6 @@
                                       - convert:
                                           type: "MovieInfo"
                                           text: "Name"
-                          - cell: {rowspan: 2}
                           # the rating
                           - cell:
                               rowspan: 2

@@ -1,38 +1,29 @@
 # laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
 - param: {name: "width"}
 - param: {name: "height"}
-- table:
+- widget:
+    enableWrapAround: "1"
+    font: "md_body_medium"
+    itemCornerRadius: "$radius_item"
+    itemHeight: "$list_item_height"
+    name: "devicelist"
+    position: "0,0"
+    size: "$width,11*$list_item_height"
+    transparent: "1"
+- xmlinc:
+    file: "screenpart_Pager.ymlinc"
+    position: "0,516"
     width: "$width"
-    height: "$height"
-    columns: ["*"]
-    rows: ["*"]
-    body:
-      - row:
-          - cell:
-              children:
-                - widget:
-                    enableWrapAround: "1"
-                    font: "md_body_medium"
-                    itemCornerRadius: "$radius_item"
-                    itemHeight: "$list_item_height"
-                    name: "devicelist"
-                    position: "0,0"
-                    size: "$width,11*$list_item_height"
-                    transparent: "1"
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
-                    position: "0,516"
-                    width: "$width"
-                    height: "25"
-                    connection: "devicelist"
-                - widget:
-                    alphatest: "blend"
-                    font: "md_label_medium"
-                    foregroundColor: "md_primary"
-                    halign: "center"
-                    name: "ConnStatus"
-                    position: "0,546"
-                    size: "$width,75"
-                    transparent: "1"
-                    valign: "center"
-                    zPosition: "1"
+    height: "25"
+    connection: "devicelist"
+- widget:
+    alphatest: "blend"
+    font: "md_label_medium"
+    foregroundColor: "md_primary"
+    halign: "center"
+    name: "ConnStatus"
+    position: "0,546"
+    size: "$width,75"
+    transparent: "1"
+    valign: "center"
+    zPosition: "1"

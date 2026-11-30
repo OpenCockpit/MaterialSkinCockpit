@@ -5,8 +5,9 @@
 - table:
     width: "$width"
     height: "$height"
-    columns: [1120, 26, 1, 24, "*"]
+    columns: [1120, 1, "*"]
     rows: ["*"]
+    spacing: "24,0"
     body:
       - row:
           # the events found, the pager under them
@@ -35,7 +36,6 @@
                     width: "e"
                     height: "25"
                     connection: "list"
-          - cell: {}
           # the vertical line
           - cell:
               children:
@@ -44,7 +44,6 @@
                     position: "0,9"
                     size: "e,870"
                     zPosition: "-5"
-          - cell: {}
           # the selected event
           - cell:
               children:

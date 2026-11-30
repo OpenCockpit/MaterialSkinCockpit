@@ -4,7 +4,8 @@
 - table:
     width: "$width"
     columns: ["*"]
-    rows: [43, 2, 43, 2, 43, 2, 43, 2, 43, 2, 43, 2, 43, 2, 43, 2, 43, 2, 43, 2, 43]
+    rows: [43, 43, 43, 43, 43, 43, 43, 43, 43, 43, 43]
+    spacing: "0,2"
     body:
       - row:
           - cell:
@@ -15,8 +16,6 @@
                     position: "0,0"
                     size: "900,43"
       - row:
-          - cell: {}
-      - row:
           - cell:
               children:
                 - widget:
@@ -24,8 +23,6 @@
                     name: "create"
                     position: "0,0"
                     size: "900,43"
-      - row:
-          - cell: {}
       - row:
           - cell:
               children:
@@ -35,8 +32,6 @@
                     position: "0,0"
                     size: "900,43"
       - row:
-          - cell: {}
-      - row:
           - cell:
               children:
                 - widget:
@@ -44,8 +39,6 @@
                     name: "headersdb_size"
                     position: "0,0"
                     size: "900,43"
-      - row:
-          - cell: {}
       - row:
           - cell:
               children:
@@ -55,8 +48,6 @@
                     position: "0,0"
                     size: "900,43"
       - row:
-          - cell: {}
-      - row:
           - cell:
               children:
                 - widget:
@@ -64,8 +55,6 @@
                     name: "indexesdb_size"
                     position: "0,0"
                     size: "900,43"
-      - row:
-          - cell: {}
       - row:
           - cell:
               children:
@@ -75,8 +64,6 @@
                     position: "0,0"
                     size: "900,43"
       - row:
-          - cell: {}
-      - row:
           - cell:
               children:
                 - widget:
@@ -84,8 +71,6 @@
                     name: "total_size"
                     position: "0,0"
                     size: "900,43"
-      - row:
-          - cell: {}
       - row:
           - cell:
               children:
@@ -95,8 +80,6 @@
                     position: "0,0"
                     size: "900,43"
       - row:
-          - cell: {}
-      - row:
           - cell:
               children:
                 - widget:
@@ -104,8 +87,6 @@
                     name: "events_count"
                     position: "0,0"
                     size: "900,43"
-      - row:
-          - cell: {}
       - row:
           - cell:
               children:

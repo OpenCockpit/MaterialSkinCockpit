@@ -5,7 +5,7 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    rows: [79, 4, "*", 25]
+    rows: [79, "*", 25]
     body:
       - row:
           - cell:
@@ -20,8 +20,6 @@
                     name: "subtitle"
                     position: "0,36"
                     size: "900,43"
-      - row:
-          - cell: {}
       - row:
           - cell:
               children:

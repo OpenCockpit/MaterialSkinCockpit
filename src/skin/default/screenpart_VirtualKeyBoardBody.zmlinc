@@ -4,7 +4,8 @@
 - table:
     width: "$width"
     columns: ["*"]
-    rows: [39, 30, 50, 40, 342, 39, 39]
+    rows: [39, 50, 342, 39]
+    spacing: "0,39"
     body:
       - row:
           - cell:
@@ -26,8 +27,6 @@
                     position: "0,0"
                     size: "0,0"
       - row:
-          - cell: {}
-      - row:
           - cell:
               children:
                 - widget:
@@ -41,8 +40,6 @@
                     valign: "center"
                     widgetBorderColor: "md_outline_variant"
                     widgetBorderWidth: "1"
-      - row:
-          - cell: {}
       - row:
           - cell:
               children:
@@ -59,8 +56,6 @@
                     selectionDisabled: "1"
                     size: "968,340"
                     transparent: "1"
-      - row:
-          - cell: {}
       - row:
           - cell:
               children:

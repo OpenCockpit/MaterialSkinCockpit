@@ -5,7 +5,8 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    rows: [120, 1, "*"]
+    rows: [120, "*"]
+    spacing: "0,1"
     body:
       - row:
           - cell:
@@ -19,8 +20,6 @@
                     size: "$width,120"
                     source: "TranslatorName"
                     transparent: "1"
-      - row:
-          - cell: {}
       - row:
           - cell:
               children:

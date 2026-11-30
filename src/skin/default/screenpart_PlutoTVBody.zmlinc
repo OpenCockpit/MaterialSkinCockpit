@@ -4,7 +4,8 @@
 - table:
     width: "$width"
     columns: ["*"]
-    rows: [750, 3, 25, 2, 50]
+    rows: [750, 25, 50]
+    spacing: "0,2"
     body:
       - row:
           - cell:
@@ -83,8 +84,6 @@
                     valign: "center"
                     zPosition: "10"
       - row:
-          - cell: {}
-      - row:
           - cell:
               children:
                 - xmlinc:
@@ -93,8 +92,6 @@
                     width: "615"
                     height: "25"
                     connection: "feedlist"
-      - row:
-          - cell: {}
       - row:
           - cell:
               children:
