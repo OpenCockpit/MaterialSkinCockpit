@@ -47,7 +47,7 @@
                                 - widget:
                                     alphatest: "blend"
                                     name: "statuspic"
-                                    pixmaps: "icons/lock_on.png,icons/lock_off.png"
+                                    pixmaps: "icons/status_on.png,icons/status_off.png"
                                     transparent: "1"
                                     zPosition: "10"
                           - cell: {}

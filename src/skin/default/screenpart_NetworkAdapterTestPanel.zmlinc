@@ -29,7 +29,7 @@
                 - widget:
                     alphatest: "blend"
                     name: "AdapterInfo_OK"
-                    pixmap: "icons/lock_on.png"
+                    pixmap: "icons/status_on.png"
                     position: "720,0"
                     size: "57,46"
                     zPosition: "2"
@@ -77,7 +77,7 @@
                 - widget:
                     alphatest: "blend"
                     name: "NetworkInfo_Check"
-                    pixmaps: "icons/lock_on.png,icons/lock_error.png"
+                    pixmaps: "icons/status_on.png,icons/lock_error.png"
                     position: "720,0"
                     size: "57,46"
                     zPosition: "2"
@@ -125,7 +125,7 @@
                 - widget:
                     alphatest: "blend"
                     name: "DhcpInfo_Check"
-                    pixmaps: "icons/lock_on.png,icons/lock_error.png"
+                    pixmaps: "icons/status_on.png,icons/lock_error.png"
                     position: "720,0"
                     size: "57,46"
                     zPosition: "2"
@@ -173,7 +173,7 @@
                 - widget:
                     alphatest: "blend"
                     name: "IPInfo_Check"
-                    pixmaps: "icons/lock_on.png,icons/lock_error.png"
+                    pixmaps: "icons/status_on.png,icons/lock_error.png"
                     position: "720,0"
                     size: "57,46"
                     zPosition: "2"
@@ -221,7 +221,7 @@
                 - widget:
                     alphatest: "blend"
                     name: "DNSInfo_Check"
-                    pixmaps: "icons/lock_on.png,icons/lock_error.png"
+                    pixmaps: "icons/status_on.png,icons/lock_error.png"
                     position: "720,0"
                     size: "57,46"
                     zPosition: "2"

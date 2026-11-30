@@ -144,14 +144,14 @@
                 - widget:
                     alphatest: "on"
                     name: "sinactive"
-                    pixmap: "icons/lock_off.png"
+                    pixmap: "icons/status_off.png"
                     position: "0,0"
                     size: "48,48"
                     zPosition: "1"
                 - widget:
                     alphatest: "on"
                     name: "sactive"
-                    pixmap: "icons/lock_on.png"
+                    pixmap: "icons/status_on.png"
                     position: "0,0"
                     size: "48,48"
                     zPosition: "2"

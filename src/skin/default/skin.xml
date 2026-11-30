@@ -109,12 +109,12 @@
 		<parameter name="ImsSelectionListDescr" value="56,4,1000,45"/>
 		<parameter name="ImsSelectionListLock" value="10,2,36,36"/>
 		<parameter name="FcFileListIcon" value="10,4,30,30"/>
-		<parameter name="FcFileListMultiIcon" value="45,4,30,30"/>
-		<parameter name="FcFileListMultiLock" value="10,0,30,30"/>
-		<parameter name="FcFileListMultiName" value="90,2,1000,32"/>
-		<parameter name="FileListMultiLock" value="10,7,30,30"/>
-		<parameter name="FileListMultiIcon" value="50,12,22,22"/>
-		<parameter name="FileListMultiName" value="80,4,1000,40"/>
+		<parameter name="FcFileListMultiIcon" value="37,4,30,30"/>
+		<parameter name="FcFileListMultiLock" value="10,4,22,22"/>
+		<parameter name="FcFileListMultiName" value="82,2,1000,32"/>
+		<parameter name="FileListMultiLock" value="10,11,22,22"/>
+		<parameter name="FileListMultiIcon" value="42,12,22,22"/>
+		<parameter name="FileListMultiName" value="72,4,1000,40"/>
 		<parameter name="FcFileListName" value="68,2,1000,34"/>
 		<parameter name="AutomaticVolumeAdjustmentEntryList0" value="10,2,980,35"/>
 		<parameter name="AutomaticVolumeAdjustmentEntryList1" value="1000,2,80,35"/>
@@ -129,9 +129,9 @@
 		<parameter name="ScreenParamSeparatorChar" value="*  •  "/>
 		<parameter name="ServiceInfoLeft" value="0,0,600,36"/>
 		<parameter name="ServiceInfoRight" value="600,0,1940,36"/>
-		<parameter name="SelectionListLock" value="10,6,32,32"/>
-		<parameter name="SelectionListLockOff" value="10,6,32,32"/>
-		<parameter name="SelectionListDescr" value="65,5,650,45"/>
+		<parameter name="SelectionListLock" value="10,11,22,22"/>
+		<parameter name="SelectionListLockOff" value="10,11,22,22"/>
+		<parameter name="SelectionListDescr" value="55,5,650,45"/>
 		<parameter name="EPGImportSelectionListDescr" value="65,5,1000,45"/>
 		<parameter name="EPGImportSelectionListLock" value="10,6,53,45"/>
 		<parameter name="PartnerBoxEntryListName" value="10,0,600,45"/>
@@ -295,7 +295,7 @@
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="menulist" position="122,146" scrollbarMode="showNever" size="1676,675" textOffset="10,0" valign="center" zPosition="10"/>
 		<widget font="md_body_large" foregroundColor="md_warning" halign="right" position="122,831" render="Label" size="300,37" source="Statustext" transparent="1" valign="center" zPosition="10"/>
-		<widget alphatest="blend" name="statuspic" pixmaps="icons/lock_on.png,icons/lock_off.png" position="436,831" size="52,37" transparent="1" zPosition="10"/>
+		<widget alphatest="blend" name="statuspic" pixmaps="icons/status_on.png,icons/status_off.png" position="436,831" size="52,37" transparent="1" zPosition="10"/>
 		<widget font="md_body_large" halign="right" position="542,831" render="Label" size="200,37" source="IFtext" transparent="1" valign="center" zPosition="10"/>
 		<widget font="md_body_large" halign="left" position="752,831" render="Label" size="500,37" source="IF" transparent="1" valign="center" zPosition="10"/>
 		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" position="122,868" render="Label" size="1676,72" source="description" valign="center"/>
@@ -1140,8 +1140,8 @@ for name in ("bouquets", "menu"):
 		<widget backgroundColor="md_surface" font="md_body_large" name="labpass" position="437,511" size="465,45" valign="center"/>
 		<widget font="md_body_large" name="alias" position="122,571" size="225,45" transparent="1" valign="center"/>
 		<widget backgroundColor="md_surface" font="md_body_large" name="labalias" position="437,571" size="465,45" valign="top"/>
-		<widget alphatest="on" name="sinactive" pixmap="icons/lock_off.png" position="122,668" size="48,48" zPosition="1"/>
-		<widget alphatest="on" name="sactive" pixmap="icons/lock_on.png" position="122,668" size="48,48" zPosition="2"/>
+		<widget alphatest="on" name="sinactive" pixmap="icons/status_off.png" position="122,668" size="48,48" zPosition="1"/>
+		<widget alphatest="on" name="sactive" pixmap="icons/status_on.png" position="122,668" size="48,48" zPosition="2"/>
 		<widget font="md_body_large" name="system" position="182,668" size="225,45" transparent="1" valign="center"/>
 		<widget backgroundColor="md_surface" font="md_body_large" name="labsys" position="437,668" size="465,45" valign="center"/>
 	</screen>
@@ -1171,14 +1171,14 @@ for name in ("bouquets", "menu"):
 		<widget font="md_body_large" name="sharedir" position="146,497" size="225,45" transparent="1" valign="center"/>
 		<widget backgroundColor="md_surface" font="md_body_large" name="labsharedir" position="461,497" size="720,123" valign="top"/>
 		<widget font="md_body_large" name="inotify" position="146,594" size="270,45" transparent="1" valign="center"/>
-		<widget alphatest="on" name="inotifyinactive" pixmap="icons/lock_off.png" position="476,594" size="48,48" zPosition="1"/>
-		<widget alphatest="on" name="inotifyactive" pixmap="icons/lock_on.png" position="476,594" size="48,48" zPosition="2"/>
+		<widget alphatest="on" name="inotifyinactive" pixmap="icons/status_off.png" position="476,594" size="48,48" zPosition="1"/>
+		<widget alphatest="on" name="inotifyactive" pixmap="icons/status_on.png" position="476,594" size="48,48" zPosition="2"/>
 		<widget font="md_body_large" name="tivo" position="146,654" size="270,45" transparent="1" valign="center"/>
-		<widget alphatest="on" name="tivoinactive" pixmap="icons/lock_off.png" position="476,654" size="48,48" zPosition="1"/>
-		<widget alphatest="on" name="tivoactive" pixmap="icons/lock_on.png" position="476,654" size="48,48" zPosition="2"/>
+		<widget alphatest="on" name="tivoinactive" pixmap="icons/status_off.png" position="476,654" size="48,48" zPosition="1"/>
+		<widget alphatest="on" name="tivoactive" pixmap="icons/status_on.png" position="476,654" size="48,48" zPosition="2"/>
 		<widget font="md_body_large" name="dlna" position="146,714" size="300,45" transparent="1" valign="center"/>
-		<widget alphatest="on" name="dlnainactive" pixmap="icons/lock_off.png" position="476,714" size="48,48" zPosition="1"/>
-		<widget alphatest="on" name="dlnaactive" pixmap="icons/lock_on.png" position="476,714" size="48,48" zPosition="2"/>
+		<widget alphatest="on" name="dlnainactive" pixmap="icons/status_off.png" position="476,714" size="48,48" zPosition="1"/>
+		<widget alphatest="on" name="dlnaactive" pixmap="icons/status_on.png" position="476,714" size="48,48" zPosition="2"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="NetworkMountsMenu" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -1233,17 +1233,17 @@ for name in ("bouquets", "menu"):
 		<widget font="md_body_large" name="sharedir" position="146,437" size="225,45" transparent="1" valign="center"/>
 		<widget backgroundColor="md_surface" font="md_body_large" name="labsharedir" position="461,437" size="465,45" valign="center"/>
 		<widget font="md_body_large" name="web" position="146,537" size="270,45" transparent="1" valign="center"/>
-		<widget alphatest="on" name="webinactive" pixmap="icons/lock_off.png" position="476,537" size="48,48" zPosition="1"/>
-		<widget alphatest="on" name="webactive" pixmap="icons/lock_on.png" position="476,537" size="48,48" zPosition="2"/>
+		<widget alphatest="on" name="webinactive" pixmap="icons/status_off.png" position="476,537" size="48,48" zPosition="1"/>
+		<widget alphatest="on" name="webactive" pixmap="icons/status_on.png" position="476,537" size="48,48" zPosition="2"/>
 		<widget font="md_body_large" name="telnet" position="146,587" size="270,45" transparent="1" valign="center"/>
-		<widget alphatest="on" name="telnetinactive" pixmap="icons/lock_off.png" position="476,587" size="48,48" zPosition="1"/>
-		<widget alphatest="on" name="telnetactive" pixmap="icons/lock_on.png" position="476,587" size="48,48" zPosition="2"/>
+		<widget alphatest="on" name="telnetinactive" pixmap="icons/status_off.png" position="476,587" size="48,48" zPosition="1"/>
+		<widget alphatest="on" name="telnetactive" pixmap="icons/status_on.png" position="476,587" size="48,48" zPosition="2"/>
 		<widget font="md_body_large" name="xbox" position="146,637" size="300,45" transparent="1" valign="center"/>
-		<widget alphatest="on" name="xboxinactive" pixmap="icons/lock_off.png" position="476,637" size="48,48" zPosition="1"/>
-		<widget alphatest="on" name="xboxactive" pixmap="icons/lock_on.png" position="476,637" size="48,48" zPosition="2"/>
+		<widget alphatest="on" name="xboxinactive" pixmap="icons/status_off.png" position="476,637" size="48,48" zPosition="1"/>
+		<widget alphatest="on" name="xboxactive" pixmap="icons/status_on.png" position="476,637" size="48,48" zPosition="2"/>
 		<widget font="md_body_large" name="dlna" position="146,687" size="300,45" transparent="1" valign="center"/>
-		<widget alphatest="on" name="dlnainactive" pixmap="icons/lock_off.png" position="476,687" size="48,48" zPosition="1"/>
-		<widget alphatest="on" name="dlnaactive" pixmap="icons/lock_on.png" position="476,687" size="48,48" zPosition="2"/>
+		<widget alphatest="on" name="dlnainactive" pixmap="icons/status_off.png" position="476,687" size="48,48" zPosition="1"/>
+		<widget alphatest="on" name="dlnaactive" pixmap="icons/status_on.png" position="476,687" size="48,48" zPosition="2"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="NimSelection" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -1708,8 +1708,8 @@ for name in ("bouquets", "menu"):
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget alphatest="blend" name="autostart_off" pixmap="icons/lock_off.png" position="122,146" size="48,48" zPosition="1"/>
-		<widget alphatest="blend" name="autostart_on" pixmap="icons/lock_on.png" position="122,146" size="48,48" zPosition="2"/>
+		<widget alphatest="blend" name="autostart_off" pixmap="icons/status_off.png" position="122,146" size="48,48" zPosition="1"/>
+		<widget alphatest="blend" name="autostart_on" pixmap="icons/status_on.png" position="122,146" size="48,48" zPosition="2"/>
 		<widget font="md_body_large" foregroundColor="md_primary" name="lab1" position="201,146" size="950,75"/>
 		<widget font="md_body_large" name="labplace" position="346,285" size="1452,45" valign="center"/>
 		<widget font="md_body_large" name="lab2" position="122,286" size="225,45" valign="center"/>
@@ -1768,7 +1768,7 @@ for name in ("bouquets", "menu"):
 		<widget backgroundColor="md_surface" font="md_body_large" position="265,491" render="Label" size="300,37" source="LabelEnc" valign="center"/>
 		<widget backgroundColor="md_surface" font="md_body_large" position="580,491" render="Label" size="495,37" source="enc" valign="center"/>
 		<widget font="md_body_large" foregroundColor="md_warning" halign="right" position="122,866" render="Label" size="300,37" source="Statustext" transparent="1" zPosition="10"/>
-		<widget alphatest="blend" name="statuspic" pixmaps="icons/lock_on.png,icons/lock_off.png" position="430,868" size="32,32" transparent="1" zPosition="10"/>
+		<widget alphatest="blend" name="statuspic" pixmaps="icons/status_on.png,icons/status_off.png" position="430,868" size="32,32" transparent="1" zPosition="10"/>
 		<widget backgroundColor="md_surface" font="md_body_large" halign="right" position="580,903" render="Label" size="247,37" source="IFtext" zPosition="10"/>
 		<widget backgroundColor="md_surface" font="md_body_large" halign="left" position="835,903" render="Label" size="375,37" source="IF" zPosition="10"/>
 	</screen>
@@ -6667,27 +6667,27 @@ self["tlayer"].setZPosition(-6)</applet>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="30,1027" size="1860,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget backgroundColor="md_surface" font="md_body_large" name="InfoText" position="79,90" size="1100,455" zPosition="25"/>
 		<widget backgroundColor="md_surface" name="InfoTextBorder" position="79,93" size="1110,525"/>
-		<widget alphatest="blend" name="AdapterInfo_OK" pixmap="icons/lock_on.png" position="799,671" size="57,46" zPosition="2"/>
+		<widget alphatest="blend" name="AdapterInfo_OK" pixmap="icons/status_on.png" position="799,671" size="57,46" zPosition="2"/>
 		<widget backgroundColor="md_surface" font="md_body_large" foregroundColors="md_outline,md_success" halign="left" name="Adaptertext" position="79,672" size="300,38" zPosition="1"/>
 		<widget backgroundColor="md_surface" font="md_body_large" foregroundColors="md_outline,md_error,md_success" halign="center" name="Adapter" position="479,672" size="300,38" zPosition="2"/>
 		<widget backgroundColor="md_secondary_container" cornerRadius="6" font="md_body_large" foregroundColors="md_outline,md_on_surface_variant,md_success" halign="center" name="AdapterInfo_Text" position="889,672" size="300,38" valign="center" zPosition="2"/>
 		<widget alphatest="blend" name="AdapterInfo" pixmaps="icons/info_button_off.svg,icons/info_button_on.svg" position="889,672" size="300,38" zPosition="3"/>
-		<widget alphatest="blend" name="NetworkInfo_Check" pixmaps="icons/lock_on.png,icons/lock_error.png" position="799,724" size="57,46" zPosition="2"/>
+		<widget alphatest="blend" name="NetworkInfo_Check" pixmaps="icons/status_on.png,icons/lock_error.png" position="799,724" size="57,46" zPosition="2"/>
 		<widget backgroundColor="md_surface" font="md_body_large" foregroundColors="md_outline,md_error,md_success" halign="center" name="Network" position="479,725" size="300,38" zPosition="2"/>
 		<widget backgroundColor="md_secondary_container" cornerRadius="6" font="md_body_large" foregroundColors="md_outline,md_on_surface_variant,md_success" halign="center" name="NetworkInfo_Text" position="889,725" size="300,38" valign="center" zPosition="2"/>
 		<widget alphatest="blend" name="NetworkInfo" pixmaps="icons/info_button_off.svg,icons/info_button_on.svg" position="889,725" size="300,38" zPosition="3"/>
 		<widget backgroundColor="md_surface" font="md_body_medium" foregroundColors="md_outline,md_success" halign="left" name="Networktext" position="79,727" size="375,34" zPosition="1"/>
-		<widget alphatest="blend" name="DhcpInfo_Check" pixmaps="icons/lock_on.png,icons/lock_error.png" position="799,777" size="57,46" zPosition="2"/>
+		<widget alphatest="blend" name="DhcpInfo_Check" pixmaps="icons/status_on.png,icons/lock_error.png" position="799,777" size="57,46" zPosition="2"/>
 		<widget backgroundColor="md_surface" font="md_body_large" foregroundColors="md_outline,md_success" halign="left" name="Dhcptext" position="79,778" size="375,38" zPosition="1"/>
 		<widget backgroundColor="md_surface" font="md_body_large" foregroundColors="md_outline,md_error,md_success" halign="center" name="Dhcp" position="479,778" size="300,38" zPosition="2"/>
 		<widget backgroundColor="md_secondary_container" cornerRadius="6" font="md_body_large" foregroundColors="md_outline,md_on_surface_variant,md_success" halign="center" name="DhcpInfo_Text" position="889,778" size="300,38" valign="center" zPosition="2"/>
 		<widget alphatest="blend" name="DhcpInfo" pixmaps="icons/info_button_off.svg,icons/info_button_on.svg" position="889,778" size="300,38" zPosition="3"/>
-		<widget alphatest="blend" name="IPInfo_Check" pixmaps="icons/lock_on.png,icons/lock_error.png" position="799,829" size="57,46" zPosition="2"/>
+		<widget alphatest="blend" name="IPInfo_Check" pixmaps="icons/status_on.png,icons/lock_error.png" position="799,829" size="57,46" zPosition="2"/>
 		<widget backgroundColor="md_surface" font="md_body_large" foregroundColors="md_outline,md_success" halign="left" name="IPtext" position="79,830" size="375,38" zPosition="1"/>
 		<widget backgroundColor="md_surface" font="md_body_large" foregroundColors="md_outline,md_error,md_success" halign="center" name="IP" position="479,830" size="300,38" zPosition="2"/>
 		<widget backgroundColor="md_secondary_container" cornerRadius="6" font="md_body_large" foregroundColors="md_outline,md_on_surface_variant,md_success" halign="center" name="IPInfo_Text" position="889,830" size="300,38" valign="center" zPosition="2"/>
 		<widget alphatest="blend" name="IPInfo" pixmaps="icons/info_button_off.svg,icons/info_button_on.svg" position="889,830" size="300,38" zPosition="3"/>
-		<widget alphatest="blend" name="DNSInfo_Check" pixmaps="icons/lock_on.png,icons/lock_error.png" position="799,882" size="57,46" zPosition="2"/>
+		<widget alphatest="blend" name="DNSInfo_Check" pixmaps="icons/status_on.png,icons/lock_error.png" position="799,882" size="57,46" zPosition="2"/>
 		<widget backgroundColor="md_surface" font="md_body_large" foregroundColors="md_outline,md_success" halign="left" name="DNStext" position="79,883" size="375,38" zPosition="1"/>
 		<widget backgroundColor="md_surface" font="md_body_large" foregroundColors="md_outline,md_error,md_success" halign="center" name="DNS" position="479,883" size="300,38" zPosition="2"/>
 		<widget backgroundColor="md_secondary_container" cornerRadius="6" font="md_body_large" foregroundColors="md_outline,md_on_surface_variant,md_success" halign="center" name="DNSInfo_Text" position="889,883" size="300,38" valign="center" zPosition="2"/>
@@ -6811,11 +6811,11 @@ self["tlayer"].setZPosition(-6)</applet>
 	<screen backgroundColor="md_surface_overlay" flags="wfNoBorder" name="downloader" position="0,0" resolution="1920,1080" size="1920,60">
 		<widget backgroundColor="md_surface_overlay" font="md_title_large" name="action" position="10,5" size="650,45"/>
 		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="center" name="status" position="700,5" size="650,45"/>
-		<widget alphatest="blend" conditional="Frontend" pixmap="icons/lock_on.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
+		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_on.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
 			<convert type="FrontendInfo">LOCK</convert>
 			<convert type="ConditionalShowHide"/>
 		</widget>
-		<widget alphatest="blend" conditional="Frontend" pixmap="icons/lock_off.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
+		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_off.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
 			<convert type="FrontendInfo">LOCK</convert>
 			<convert type="ConditionalShowHide">Invert</convert>
 		</widget>
@@ -6833,11 +6833,11 @@ self["tlayer"].setZPosition(-6)</applet>
 	<screen backgroundColor="md_surface_overlay" flags="wfNoBorder" name="AutoBouquetsMaker" position="0,0" resolution="1920,1080" size="1920,60">
 		<widget backgroundColor="md_surface_overlay" font="md_title_large" name="action" position="10,5" size="650,45"/>
 		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="center" name="status" position="700,5" size="650,45"/>
-		<widget alphatest="blend" conditional="Frontend" pixmap="icons/lock_on.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
+		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_on.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
 			<convert type="FrontendInfo">LOCK</convert>
 			<convert type="ConditionalShowHide"/>
 		</widget>
-		<widget alphatest="blend" conditional="Frontend" pixmap="icons/lock_off.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
+		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_off.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
 			<convert type="FrontendInfo">LOCK</convert>
 			<convert type="ConditionalShowHide">Invert</convert>
 		</widget>
@@ -6855,11 +6855,11 @@ self["tlayer"].setZPosition(-6)</applet>
 	<screen backgroundColor="md_surface_overlay" flags="wfNoBorder" name="TerrestrialScan" position="0,0" resolution="1920,1080" size="1920,60">
 		<widget backgroundColor="md_surface_overlay" font="md_title_large" name="action" position="10,5" size="650,45"/>
 		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="center" name="status" position="700,5" size="650,45"/>
-		<widget alphatest="blend" conditional="Frontend" pixmap="icons/lock_on.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
+		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_on.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
 			<convert type="FrontendInfo">LOCK</convert>
 			<convert type="ConditionalShowHide"/>
 		</widget>
-		<widget alphatest="blend" conditional="Frontend" pixmap="icons/lock_off.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
+		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_off.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
 			<convert type="FrontendInfo">LOCK</convert>
 			<convert type="ConditionalShowHide">Invert</convert>
 		</widget>
@@ -6877,11 +6877,11 @@ self["tlayer"].setZPosition(-6)</applet>
 	<screen backgroundColor="md_surface_overlay" flags="wfNoBorder" name="MisPlsLcnScan" position="0,0" resolution="1920,1080" size="1920,60">
 		<widget backgroundColor="md_surface_overlay" font="md_title_large" name="action" position="10,5" size="650,45"/>
 		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="center" name="status" position="700,5" size="650,45"/>
-		<widget alphatest="blend" conditional="Frontend" pixmap="icons/lock_on.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
+		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_on.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
 			<convert type="FrontendInfo">LOCK</convert>
 			<convert type="ConditionalShowHide"/>
 		</widget>
-		<widget alphatest="blend" conditional="Frontend" pixmap="icons/lock_off.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
+		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_off.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
 			<convert type="FrontendInfo">LOCK</convert>
 			<convert type="ConditionalShowHide">Invert</convert>
 		</widget>
@@ -7626,7 +7626,7 @@ self["tlayer"].setZPosition(-6)</applet>
 		<widget font="md_title_large" halign="left" position="122,813" render="Label" size="180,43" source="IFtext" transparent="1" valign="center"/>
 		<widget font="md_title_large" halign="left" position="302,813" render="Label" size="1496,43" source="IF" transparent="1" valign="center"/>
 		<widget font="md_title_large" foregroundColor="md_warning" halign="left" position="122,864" render="Label" size="180,43" source="Statustext" transparent="1" valign="center"/>
-		<widget alphatest="blend" name="statuspic" pixmaps="icons/lock_on.png,icons/lock_off.png" position="302,869" size="32,32" transparent="1"/>
+		<widget alphatest="blend" name="statuspic" pixmaps="icons/status_on.png,icons/status_off.png" position="302,869" size="32,32" transparent="1"/>
 		<widget addon="Pager" backgroundColor="md_surface" conditional="AboutScrollLabel" connection="AboutScrollLabel" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="ButtonSetup" position="fill" resolution="1920,1080" title="">

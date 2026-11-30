@@ -12,14 +12,14 @@
                 - widget:
                     alphatest: "blend"
                     name: "autostart_off"
-                    pixmap: "icons/lock_off.png"
+                    pixmap: "icons/status_off.png"
                     position: "0,0"
                     size: "48,48"
                     zPosition: "1"
                 - widget:
                     alphatest: "blend"
                     name: "autostart_on"
-                    pixmap: "icons/lock_on.png"
+                    pixmap: "icons/status_on.png"
                     position: "0,0"
                     size: "48,48"
                     zPosition: "2"

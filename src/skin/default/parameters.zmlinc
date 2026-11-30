@@ -86,24 +86,24 @@ parameters:
         value: "$list_indent,4,30,30"
     - parameter:
         name: "FcFileListMultiIcon"
-        value: "eval($list_indent+35),4,30,30"
+        value: "eval($list_indent+27),4,30,30"
     - parameter:
         name: "FcFileListMultiLock"
-        value: "$list_indent,0,30,30"
+        value: "$list_indent,4,22,22"
     - parameter:
         name: "FcFileListMultiName"
-        value: "eval($list_indent+80),2,1000,32"
+        value: "eval($list_indent+72),2,1000,32"
     # the selection list of files (MultiFileSelectList: debug logs, backups): the lock icon, then the name (a file has no icon
     # of its own: its name starts at the icon's x)
     - parameter:
         name: "FileListMultiLock"
-        value: "$list_indent,7,30,30"
+        value: "$list_indent,11,22,22"
     - parameter:
         name: "FileListMultiIcon"
-        value: "eval($list_indent+40),12,22,22"
+        value: "eval($list_indent+32),12,22,22"
     - parameter:
         name: "FileListMultiName"
-        value: "eval($list_indent+70),4,1000,40"
+        value: "eval($list_indent+62),4,1000,40"
     - parameter:
         name: "FcFileListName"
         value: "eval($list_indent+58),2,1000,34"
@@ -149,13 +149,13 @@ parameters:
         value: "600,0,1940,36"
     - parameter:
         name: "SelectionListLock"
-        value: "$list_indent,6,32,32"
+        value: "$list_indent,11,22,22"
     - parameter:
         name: "SelectionListLockOff"
-        value: "$list_indent,6,32,32"
+        value: "$list_indent,11,22,22"
     - parameter:
         name: "SelectionListDescr"
-        value: "eval($list_indent+55),5,650,45"
+        value: "eval($list_indent+45),5,650,45"
     - parameter:
         name: "EPGImportSelectionListDescr"
         value: "eval($list_indent+55),5,1000,45"

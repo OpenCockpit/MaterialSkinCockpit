@@ -19,7 +19,7 @@ screen:
         size: "650,45"
     - widget:
         conditional: "Frontend"
-        pixmap: "icons/lock_on.png"
+        pixmap: "icons/status_on.png"
         position: "1383,0"
         render: "Pixmap"
         size: "38,36"
@@ -32,7 +32,7 @@ screen:
               type: "ConditionalShowHide"
     - widget:
         conditional: "Frontend"
-        pixmap: "icons/lock_off.png"
+        pixmap: "icons/status_off.png"
         position: "1383,0"
         render: "Pixmap"
         size: "38,36"

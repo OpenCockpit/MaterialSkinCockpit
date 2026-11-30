@@ -75,7 +75,7 @@
                                 - widget:
                                     alphatest: "blend"
                                     name: "statuspic"
-                                    pixmaps: "icons/lock_on.png,icons/lock_off.png"
+                                    pixmaps: "icons/status_on.png,icons/status_off.png"
                                     position: "0,center"
                                     size: "32,32"
                                     transparent: "1"

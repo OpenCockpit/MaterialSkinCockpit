@@ -2,7 +2,7 @@
 
 - This skin was originally based on the E2-DarkOS skin by DimitarCC.
 - It was completely refactored by Claude Code AI to support [SkinForge](https://github.com/OpenCockpit/SkinForge)'s object oriented, hierarchical model using relative positioning of screenpart includes, and ZAML high level skin language is used to specify the skin.
-- The skin features a grid menu structure with a new home screen that allows to specify links to bouquets, channels, menu items, and plugins used in day-to-day usage patters.
+- The skin features a grid menu structure with a new home screen that allows to specify links to bouquets, channels, menu items, and plugins used in day-to-day usage patterns.
 - The skin follows Google's Material Design 3 style, the menu icons are [Material Symbols](https://fonts.google.com/icons) (Apache 2.0).
 
 ## New Home
