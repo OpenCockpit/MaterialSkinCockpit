@@ -126,7 +126,8 @@
                                 - xmlinc:
                                     file: "screenpart_Pager.ymlinc"
                                     position: "0,center"
-                                    size: "e,25"
+                                    width: "e"
+                                    height: "25"
                                     connection: "list"
                                     pager_max_pages: "20"
                           # the genre of the event

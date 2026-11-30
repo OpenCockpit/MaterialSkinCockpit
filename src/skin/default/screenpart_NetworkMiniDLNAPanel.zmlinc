@@ -1,5 +1,7 @@
 # MiniDLNA: autostart and state (disabled/active, stopped/running over each other), then a line for each setting - its name, its
 # value; the options with their icons (active/inactive over each other)
+- param: {name: "width"}
+- param: {name: "height"}
 - table:
     columns: [1035]
     rows: [49, 66, 45, 11, 45, 15, 45, 15, 45, 15, 145, 12, 48, 12, 48]

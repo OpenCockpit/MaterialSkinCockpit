@@ -1,0 +1,15 @@
+screen:
+  name: "tmdbScreenPerson"
+  position: "fill"
+  title: "TMDb - The Movie Database - Actor"
+  children:
+    - xmlinc:
+        file: "screenpart_tmdb1.ymlinc"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+    - xmlinc:
+        file: "screenpart_tmdbScreenPersonBody.ymlinc"
+        position: "54,169"
+        width: "1690"
+        height: "902"

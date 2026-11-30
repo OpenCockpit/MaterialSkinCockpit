@@ -198,5 +198,6 @@
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "0,21"
-                    size: "770,25"
+                    width: "770"
+                    height: "25"
                     connection: "fulldescription"

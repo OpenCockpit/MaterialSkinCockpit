@@ -66,7 +66,8 @@
                 - xmlinc:
                     file: "screenpart_Pig.ymlinc"
                     position: "e-435,5"
-                    size: "435,248"
+                    width: "435"
+                    height: "248"
       - row:
           # the marker of the current time, along the grid (from under the time line)
           - cell:
@@ -194,7 +195,8 @@
                                 - xmlinc:
                                     file: "screenpart_Pager.ymlinc"
                                     position: "0,center"
-                                    size: "e,25"
+                                    width: "e"
+                                    height: "25"
                                     connection: "list"
                                     pager_max_pages: "20"
                           # the genre of the event

@@ -32,7 +32,8 @@
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "0,0"
-                    size: "e,23"
+                    width: "e"
+                    height: "23"
                     connection: "choosen"
       - row:
           # the description

@@ -1,0 +1,10 @@
+screen:
+  name: "RemoteControl"
+  children:
+    - param: {name: "width"}
+    - param: {name: "height"}
+    - xmlinc:
+        file: "screenpart_RcPanel.ymlinc"
+        position: "0,0"
+        width: "154"
+        height: "500"

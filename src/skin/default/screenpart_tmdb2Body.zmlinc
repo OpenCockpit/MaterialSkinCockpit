@@ -27,5 +27,6 @@
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "0,677"
-                    size: "830,25"
+                    width: "830"
+                    height: "25"
                     connection: "list"

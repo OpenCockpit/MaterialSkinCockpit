@@ -53,7 +53,8 @@
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "0,$height-25"
-                    size: "e,25"
+                    width: "e"
+                    height: "25"
                     connection: "list"
                     pager_max_pages: "15"
           - cell: {}
@@ -90,7 +91,8 @@
                                 - xmlinc:
                                     file: "screenpart_Pig.ymlinc"
                                     position: "e-435,5"
-                                    size: "435,248"
+                                    width: "435"
+                                    height: "248"
                       - row:
                           # the service of the recording
                           - cell:

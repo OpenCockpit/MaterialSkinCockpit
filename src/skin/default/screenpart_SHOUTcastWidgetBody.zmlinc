@@ -82,6 +82,7 @@
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "0,0"
-                    size: "1070,25"
+                    width: "1070"
+                    height: "25"
                     connection: "list"
                     pager_max_pages: "15"

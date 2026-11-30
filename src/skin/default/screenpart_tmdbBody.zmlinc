@@ -35,7 +35,8 @@
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "0,739"
-                    size: "830,25"
+                    width: "830"
+                    height: "25"
                     connection: "list"
           # the cover in its frame, at the end
           - cell:

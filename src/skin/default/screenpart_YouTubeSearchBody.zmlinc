@@ -21,6 +21,8 @@
                 - xmlinc:
                     file: "screenpart_HelpWindow.ymlinc"
                     position: "0,-15"
+                    width: "e"
+                    height: "e"
       - row:
           - cell: {}
       - row:
@@ -37,4 +39,7 @@
                     children:
                       - xmlinc:
                           file: "screenpart_RowText.ymlinc"
+                          position: "0,0"
+                          width: "$width"
+                          height: "$height"
                           row_text: "0"

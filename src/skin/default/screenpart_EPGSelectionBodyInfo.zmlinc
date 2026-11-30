@@ -25,7 +25,8 @@
                 - xmlinc:
                     file: "screenpart_Pig.ymlinc"
                     position: "e-435,0"
-                    size: "435,248"
+                    width: "435"
+                    height: "248"
       - row:
           - cell: {}
       - row:

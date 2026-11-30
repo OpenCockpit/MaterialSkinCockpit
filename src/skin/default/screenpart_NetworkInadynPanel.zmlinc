@@ -1,5 +1,7 @@
 # Inadyn: autostart and state (disabled/active, stopped/running over each other), then a line for each setting - its name, its value;
 # the system with its icon (active/inactive over each other)
+- param: {name: "width"}
+- param: {name: "height"}
 - table:
     columns: [780]
     rows: [49, 66, 90, 26, 45, 15, 45, 15, 45, 52, 48]

@@ -33,7 +33,8 @@
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "0,$height-49"
-                    size: "e,25"
+                    width: "e"
+                    height: "25"
                     connection: "config"
                     pager_max_pages: "12"
           - cell: {}

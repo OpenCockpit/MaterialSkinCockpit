@@ -1,5 +1,7 @@
 # uShare: autostart and state (disabled/active, stopped/running over each other), then a line for each setting - its name, its
 # value; the options with their icons (active/inactive over each other)
+- param: {name: "width"}
+- param: {name: "height"}
 - table:
     columns: [810]
     rows: [41, 50, 45, 5, 45, 5, 45, 5, 45, 5, 45, 55, 48, 2, 48, 2, 48, 2, 48]

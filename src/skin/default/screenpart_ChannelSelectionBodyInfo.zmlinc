@@ -24,7 +24,8 @@
                 - xmlinc:
                     file: "screenpart_Pig.ymlinc"
                     position: "e-435,0"
-                    size: "435,248"
+                    width: "435"
+                    height: "248"
       - row:
           - cell: {}
       # the time of the event, its progress, the time remaining (the progress bar over the end of the time)

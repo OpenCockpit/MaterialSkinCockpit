@@ -90,15 +90,18 @@
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "0,$height-25"
-                    size: "e,25"
+                    width: "e"
+                    height: "25"
                     connection: "extralabel"
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "0,$height-25"
-                    size: "e,25"
+                    width: "e"
+                    height: "25"
                     connection: "menu"
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "0,$height-25"
-                    size: "e,25"
+                    width: "e"
+                    height: "25"
                     connection: "castlabel"

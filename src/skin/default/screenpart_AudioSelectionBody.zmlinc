@@ -13,7 +13,8 @@
 - xmlinc:
     file: "screenpart_Pager.ymlinc"
     position: "30,190"
-    size: "$width-30,25"
+    width: "$width-30"
+    height: "25"
     connection: "config"
 - eLabel:
     backgroundColor: "md_surface_container_highest"
@@ -62,7 +63,8 @@
 - xmlinc:
     file: "screenpart_Pager.ymlinc"
     position: "30,601"
-    size: "$width-30,25"
+    width: "$width-30"
+    height: "25"
     connection: "streams"
 - widget:
     alphatest: "on"

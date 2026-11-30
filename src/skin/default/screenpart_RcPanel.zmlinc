@@ -2,6 +2,8 @@
 screen:
   name: "RcPanel"
   children:
+    - param: {name: "width"}
+    - param: {name: "height"}
     - table:
         position: "0,-100"
         columns: [154]

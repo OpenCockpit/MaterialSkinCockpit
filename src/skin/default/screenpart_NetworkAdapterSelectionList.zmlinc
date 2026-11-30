@@ -1,6 +1,8 @@
 # the row of the list of the network adapters (NetworkAdapterSelection, its list_template in screenpart_ListPagerInfo): the icon of
 # the adapter, the pixmap of the default one under its end; the name of the adapter, its description under it
 # data: 1 the name, 2 the description, 3 the icon, 4 the pixmap of the default adapter
+- param: {name: "width"}
+- param: {name: "height"}
 - convert:
     type: "TemplatedMultiContent"
     cell:

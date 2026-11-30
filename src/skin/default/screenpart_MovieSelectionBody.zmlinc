@@ -46,7 +46,8 @@
                 - xmlinc:
                     file: "screenpart_Pig.ymlinc"
                     position: "e-435,4"
-                    size: "435,248"
+                    width: "435"
+                    height: "248"
                 - eLabel:
                     backgroundColor: "md_surface"
                     cornerRadius: "$radius_panel"
@@ -174,6 +175,7 @@
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "5,0"
-                    size: "1855,e"
+                    width: "1855"
+                    height: "e"
                     connection: "list"
                     pager_max_pages: "15"

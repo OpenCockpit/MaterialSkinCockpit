@@ -1,0 +1,19 @@
+screen:
+  name: "QuickSubtitlesConfigMenu"
+  position: "fill"
+  title: "Subtitle settings"
+  children:
+    # the size of the dialog: of the window and, less its trims, of the body
+    - local: {name: "dialog_width", value: "eval(910+$window_dialog_trim_x)"}
+    - local: {name: "dialog_height", value: "eval(9*$list_item_height+44+$window_dialog_trim_y)"}
+    - xmlinc:
+        file: "screenpart_Window.ymlinc"
+        position: "20,30"
+        width: "$dialog_width"
+        height: "$dialog_height"
+        window_inset_x: "$window_dialog_body_x"
+    - xmlinc:
+        file: "screenpart_QuickSubtitlesConfigMenuBody.ymlinc"
+        position: "$window_dialog_body_x,$window_dialog_body_y"
+        width: "$dialog_width-$window_dialog_trim_x"
+        height: "$dialog_height-$window_dialog_trim_y"

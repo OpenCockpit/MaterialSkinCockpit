@@ -1,6 +1,9 @@
 # The row of a list that is one line of text, as wide as the list: the standard template of the lists (the convert of the list).
 # Parameters of the include:
 #   row_text    the index of the text in the data of the row
+- param: {name: "width"}
+- param: {name: "height"}
+- param: {name: "row_text", default: "$row_text"}
 - convert:
     type: "TemplatedMultiContent"
     text: |

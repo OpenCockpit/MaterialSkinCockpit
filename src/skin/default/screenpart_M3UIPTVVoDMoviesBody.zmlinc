@@ -44,7 +44,8 @@
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "0,eval(($height-110)/$list_item_height*$list_item_height+3)"
-                    size: "1320,25"
+                    width: "1320"
+                    height: "25"
                     connection: "list"
           - cell: {}
           # the vertical line

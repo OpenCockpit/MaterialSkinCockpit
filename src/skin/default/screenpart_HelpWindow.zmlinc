@@ -1,5 +1,7 @@
 # The marker of the help of the virtual keyboard (HelpWindow of ConfigListScreen): a pixmap of one pixel that enigma2 moves to where
 # it wants the key icon. It is only parked here, and the widget is skipped by a screen that has no HelpWindow.
+- param: {name: "width"}
+- param: {name: "height"}
 - widget:
     alphatest: "blend"
     conditional: "HelpWindow"

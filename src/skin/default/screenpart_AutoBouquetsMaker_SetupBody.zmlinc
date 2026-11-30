@@ -44,5 +44,6 @@
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "0,0"
-                    size: "e,25"
+                    width: "e"
+                    height: "25"
                     connection: "config"

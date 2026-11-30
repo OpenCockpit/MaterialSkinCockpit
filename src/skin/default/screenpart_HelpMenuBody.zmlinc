@@ -101,12 +101,14 @@
                 - xmlinc:
                     file: "screenpart_RcPanel.ymlinc"
                     position: "1425,125"
-                    size: "154,500"
+                    width: "154"
+                    height: "500"
       - row:
           - cell:
               children:
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "0,0"
-                    size: "$width,25"
+                    width: "$width"
+                    height: "25"
                     connection: "list"

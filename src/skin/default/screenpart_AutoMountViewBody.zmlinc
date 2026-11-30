@@ -116,7 +116,8 @@
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "0,0"
-                    size: "e,e"
+                    width: "e"
+                    height: "e"
                     connection: "config"
       - row:
           - cell: {}
@@ -127,6 +128,7 @@
                 - xmlinc:
                     file: "screenpart_InfoStrip.ymlinc"
                     position: "0,0"
-                    size: "e,e"
+                    width: "e"
+                    height: "e"
                     strip_font: "md_body_medium"
                     strip_source: "introduction"

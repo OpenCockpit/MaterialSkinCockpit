@@ -23,6 +23,9 @@
                     children:
                       - xmlinc:
                           file: "screenpart_RowText.ymlinc"
+                          position: "0,0"
+                          width: "$width"
+                          height: "$height"
                           row_text: "0"
       - row:
           - cell:
@@ -30,5 +33,6 @@
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "0,0"
-                    size: "$width,25"
+                    width: "$width"
+                    height: "25"
                     connection: "menu"

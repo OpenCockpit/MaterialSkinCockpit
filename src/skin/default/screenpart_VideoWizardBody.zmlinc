@@ -27,6 +27,8 @@
                 - xmlinc:
                     file: "screenpart_RemoteControl.ymlinc"
                     position: "0,0"
+                    width: "e"
+                    height: "e"
       - row:
           - cell: {}
       - row:
@@ -50,6 +52,9 @@
                     children:
                       - xmlinc:
                           file: "screenpart_RowText.ymlinc"
+                          position: "0,0"
+                          width: "$width"
+                          height: "$height"
                           row_text: "0"
       - row:
           - cell: {}
@@ -60,7 +65,8 @@
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "150,0"
-                    size: "e-150,e"
+                    width: "e-150"
+                    height: "e"
                     connection: "list"
       - row:
           - cell: {}
@@ -71,4 +77,5 @@
                 - xmlinc:
                     file: "screenpart_WizardPictureLang.ymlinc"
                     position: "0,0"
-                    size: "e,e"
+                    width: "e"
+                    height: "e"

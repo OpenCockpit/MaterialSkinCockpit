@@ -7,6 +7,8 @@ screen:
     - xmlinc:
         file: "screenpart_Player.ymlinc"
         position: "38,860"
+        width: "$screen_width"
+        height: "$screen_height"
     # what the DVD player shows of the disc: the chapter; the audio and the subtitle track, each with its label; the angle,
     # its icon and its label, right of them
     - table:

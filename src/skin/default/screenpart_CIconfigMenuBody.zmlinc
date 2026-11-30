@@ -102,5 +102,6 @@
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "49,0"
-                    size: "e-175,25"
+                    width: "e-175"
+                    height: "25"
                     connection: "ServiceList"

@@ -5,6 +5,8 @@ screen:
   name: "InfoBar"
   children:
     # the frame: the panel, and in it the surface of the table, right of the picon
+    - param: {name: "width"}
+    - param: {name: "height"}
     - eLabel:
         backgroundColor: "md_surface_container_high"
         cornerRadius: "$radius_infobar"

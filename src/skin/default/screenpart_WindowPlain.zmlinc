@@ -6,6 +6,8 @@ screen:
   frame: "true"
   name: "WindowPlain"
   children:
+    - param: {name: "width"}
+    - param: {name: "height"}
     - eLabel:
         backgroundColor: "md_surface_container_high"
         cornerRadius: "$radius_window"

@@ -6,6 +6,8 @@
 screen:
   name: "WizardPictureLang"
   children:
+    - param: {name: "width"}
+    - param: {name: "height"}
     - table:
         width: "$width"
         height: "$height"

@@ -1,4 +1,6 @@
 # laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
 - table:
     columns: [1670]
     rows: [790, 2, 25]
@@ -24,10 +26,12 @@
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "0,0"
-                    size: "830,25"
+                    width: "830"
+                    height: "25"
                     connection: "list_left"
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "840,0"
-                    size: "830,25"
+                    width: "830"
+                    height: "25"
                     connection: "list_right"

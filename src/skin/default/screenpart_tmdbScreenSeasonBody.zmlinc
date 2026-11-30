@@ -29,7 +29,8 @@
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "0,392"
-                    size: "830,25"
+                    width: "830"
+                    height: "25"
                     connection: "list"
                 - widget:
                     conditional: "data"
@@ -41,7 +42,8 @@
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "0,749"
-                    size: "830,25"
+                    width: "830"
+                    height: "25"
                     connection: "data"
           # the cover in its frame, at the end
           - cell:

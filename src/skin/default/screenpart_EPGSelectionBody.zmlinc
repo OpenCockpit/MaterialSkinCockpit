@@ -13,6 +13,7 @@
               children:
                 - xmlinc:
                     file: "screenpart_EPGSelectionBodyList.ymlinc"
+                    position: "0,0"
                     width: "e"
                     height: "e"
           - cell: {}
@@ -30,5 +31,6 @@
               children:
                 - xmlinc:
                     file: "screenpart_EPGSelectionBodyInfo.ymlinc"
+                    position: "0,0"
                     width: "e"
                     height: "e"

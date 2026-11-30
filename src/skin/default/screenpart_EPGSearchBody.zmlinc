@@ -32,7 +32,8 @@
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "0,$height-25"
-                    size: "e,25"
+                    width: "e"
+                    height: "25"
                     connection: "list"
           - cell: {}
           # the vertical line
@@ -68,7 +69,8 @@
                                 - xmlinc:
                                     file: "screenpart_Pig.ymlinc"
                                     position: "e-354,4"
-                                    size: "354,200"
+                                    width: "354"
+                                    height: "200"
                       # the transponder, the orbital position at the end of the line
                       - row:
                           - cell:

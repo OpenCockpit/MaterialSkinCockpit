@@ -9,10 +9,13 @@ screen:
     - param: {name: "content"}
     - param: {name: "content_dx", default: "0"}
     - param: {name: "content_dy", default: "0"}
+    - param: {name: "width", default: "$screen_width"}
+    - param: {name: "height", default: "$screen_height"}
     - xmlinc:
         file: "screenpart_Window.ymlinc"
         position: "center"
-        size: "$window_small_width,$window_small_height"
+        width: "$window_small_width"
+        height: "$window_small_height"
         window_inset_x: "$window_small_body_x"
     - xmlinc:
         file: "$content"
@@ -21,3 +24,6 @@ screen:
         height: "$window_small_body_height-$content_dy"
     - xmlinc:
         file: "screenpart_HelpWindow.ymlinc"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

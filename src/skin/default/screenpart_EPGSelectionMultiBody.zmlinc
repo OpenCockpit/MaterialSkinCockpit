@@ -185,7 +185,8 @@
                                 - xmlinc:
                                     file: "screenpart_Pig.ymlinc"
                                     position: "e-354,7"
-                                    size: "354,200"
+                                    width: "354"
+                                    height: "200"
                       - row:
                           # the time of the event
                           - cell:

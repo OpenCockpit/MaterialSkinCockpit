@@ -2,6 +2,8 @@
 screen:
   name: "DownloadBar"
   children:
+    - param: {name: "width", default: "$screen_width"}
+    - param: {name: "height", default: "$screen_height"}
     - table:
         columns: [1880]
         rows: [45]

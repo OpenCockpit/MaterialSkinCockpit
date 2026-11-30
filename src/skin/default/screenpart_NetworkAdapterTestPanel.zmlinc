@@ -1,5 +1,7 @@
 # the test of a network adapter: its information (in a frame), then a line for each test - its name, the value, the result
 # (an icon, a text; OK and the check over each other)
+- param: {name: "width"}
+- param: {name: "height"}
 - table:
     columns: [1110]
     rows: [528, 53, 46, 7, 46, 7, 46, 6, 46, 7, 46]

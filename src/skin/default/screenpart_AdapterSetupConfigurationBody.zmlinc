@@ -81,6 +81,7 @@
                 - xmlinc:
                     file: "screenpart_InfoStrip.ymlinc"
                     position: "0,0"
-                    size: "e,72"
+                    width: "e"
+                    height: "72"
                     strip_font: "md_body_medium"
                     strip_source: "description"

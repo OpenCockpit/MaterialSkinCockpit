@@ -60,5 +60,6 @@
                 - xmlinc:
                     file: "screenpart_Pager.ymlinc"
                     position: "0,0"
-                    size: "e,e"
+                    width: "e"
+                    height: "e"
                     connection: "filelist"
