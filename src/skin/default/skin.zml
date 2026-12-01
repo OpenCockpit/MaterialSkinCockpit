@@ -639,6 +639,9 @@ skin:
           - screen:
               name: "RecordPathsSettings"
           - screen:
+              name: "VIXBackupManagerMenu"
+              title: "Backup Manager Setup"
+          - screen:
               name: "MovieBrowserConfiguration"
           - screen:
               name: "TimerEntry"

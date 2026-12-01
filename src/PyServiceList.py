@@ -427,8 +427,10 @@ class PyServiceList(GUIComponent):
         self.moveToIndex(self.cursor)
 
     def preWidgetRemove(self, instance):
-        instance.setContent(None)
+        # the callback first: setContent(None) resets the listbox, which reports a change of the selection - of a list that is going away
+        # (the genre bar would set the genre of a services list that is gone too: the skin is changed, all the screens are closed at once)
         instance.selectionChanged.get().remove(self.selectionChanged)
+        instance.setContent(None)
 
     def setFocus(self, focused):
         """Two lists on one screen (the bouquets and the services): the native keys (left, right ...) go to the focused one only."""
@@ -1073,7 +1075,7 @@ class PyGenreBar(PyServiceList):
 
     def genreChanged(self):
         """The user has moved to another genre: the services list shows the services of it ("All": all of them)."""
-        if not self.syncing:
+        if not self.syncing and self.services.instance is not None:   # no widget: the screen is closed, nothing to show
             self.services.setGenre(self.getCurrent())
 
     def step(self, direction):
