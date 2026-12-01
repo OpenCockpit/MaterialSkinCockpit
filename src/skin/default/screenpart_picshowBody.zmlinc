@@ -48,7 +48,7 @@
                     itemHeight: "$list_item_height"
                     name: "filelist"
                     position: "0,0"
-                    size: "e,eval(($height-33)/$list_item_height*$list_item_height)"
+                    size: "e,($height-33)/$list_item_height*$list_item_height"
                     zPosition: "3"
       - row:
           - cell: {}
@@ -56,8 +56,8 @@
           # their pager
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,0"
                     width: "e"
                     height: "e"

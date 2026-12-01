@@ -1,4 +1,4 @@
-# A window without header and footer (the frame "plain", see globals.ymlinc): its edge and its surface, which leaves
+# A window without header and footer (the frame "plain", see globals.zmlinc): its edge and its surface, which leaves
 # window_surface_x of the edge at the left and the right, window_plain_surface_y at the top and the bottom. Drawn by
 # screenpart_ScreenPlain; width x height is the size of the frame, its last 20 px are free (like the windows of Common).
 # A frame (like screenpart_Window): what the screen places after it is relative to the window.

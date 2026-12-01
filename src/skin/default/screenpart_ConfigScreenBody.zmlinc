@@ -22,7 +22,7 @@
                     name: "config"
                     position: "0,0"
                     separatorLineColor: "md_outline_variant"
-                    size: "e,eval(($height-131)/$list_item_height*$list_item_height)"
+                    size: "e,($height-131)/$list_item_height*$list_item_height"
                 - widget:
                     conditional: "list"
                     font: "md_body_medium"
@@ -30,7 +30,7 @@
                     itemHeight: "$list_item_height"
                     name: "list"
                     position: "0,0"
-                    size: "e,eval(($height-131)/$list_item_height*$list_item_height)"
+                    size: "e,($height-131)/$list_item_height*$list_item_height"
                 - widget:
                     conditional: "introduction"
                     name: "introduction"
@@ -82,14 +82,14 @@
           # the pager of the settings, the one of the list
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,0"
                     width: "e"
                     height: "25"
                     connection: "config"
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,0"
                     width: "e"
                     height: "25"

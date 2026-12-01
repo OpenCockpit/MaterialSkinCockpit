@@ -2,14 +2,14 @@ screen:
   name: "YouTubeMain"
   position: "fill"
   children:
-    - xmlinc:
-        file: "screenpart_Window.ymlinc"
+    - include:
+        file: "screenpart_Window"
         position: "center"
         width: "$window_medium_width"
         height: "$window_medium_height"
         window_inset_x: "$window_medium_body_x"
-    - xmlinc:
-        file: "screenpart_YouTubeMainBody.ymlinc"
+    - include:
+        file: "screenpart_YouTubeMainBody"
         position: "$window_medium_body_x,$window_medium_body_y+15"
         width: "$window_medium_body_width"
         height: "$window_medium_body_height-15"

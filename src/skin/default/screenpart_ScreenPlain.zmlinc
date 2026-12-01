@@ -1,4 +1,4 @@
-# The frame of a screen with a window without header and footer (the frame "plain", see globals.ymlinc) and its body: a
+# The frame of a screen with a window without header and footer (the frame "plain", see globals.zmlinc) and its body: a
 # screenfamily of screens hands the body in as content=, the name of the part (without extension) that is placed in the body
 # rectangle of the frame (content_dx / content_dy: how far the body starts inside it, 0 by default). Like the frames of
 # Common (screenpart_ScreenLarge, ...).
@@ -10,12 +10,12 @@ screen:
     - param: {name: "content_dy", default: "0"}
     - param: {name: "width", default: "$screen_width"}
     - param: {name: "height", default: "$screen_height"}
-    - xmlinc:
-        file: "screenpart_WindowPlain.ymlinc"
+    - include:
+        file: "screenpart_WindowPlain"
         position: "center"
         width: "$window_plain_width"
         height: "$window_plain_height"
-    - xmlinc:
+    - include:
         file: "$content"
         position: "$window_plain_body_x+$content_dx,$window_plain_body_y+$content_dy"
         width: "$window_plain_body_width-$content_dx"

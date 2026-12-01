@@ -18,8 +18,8 @@
                     itemHeight: "$list_item_height"
                     name: "config"
                     zPosition: "1"
-                - xmlinc:
-                    file: "screenpart_HelpWindow.ymlinc"
+                - include:
+                    file: "screenpart_HelpWindow"
                     position: "0,-15"
                     width: "e"
                     height: "e"
@@ -33,12 +33,12 @@
                     itemCornerRadius: "$radius_item"
                     position: "0,0"
                     render: "Listbox"
-                    size: "e,eval(($height-65)/$list_item_height*$list_item_height)"
+                    size: "e,($height-65)/$list_item_height*$list_item_height"
                     source: "list"
                     transparent: "0"
                     children:
-                      - xmlinc:
-                          file: "screenpart_RowText.ymlinc"
+                      - include:
+                          file: "screenpart_RowText"
                           position: "0,0"
                           width: "$width"
                           height: "$height"

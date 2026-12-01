@@ -3,13 +3,13 @@ screen:
   position: "fill"
   title: "UserManager"
   children:
-    - xmlinc:
-        file: "screenpart_DeviceMountPanelConfBody.ymlinc"
+    - include:
+        file: "screenpart_DeviceMountPanelConfBody"
         position: "$window_large_body_x,$window_large_body_y"
         width: "$window_large_body_width"
         height: "$window_large_body_height"
-    - xmlinc:
-        file: "screenpart_Window.ymlinc"
+    - include:
+        file: "screenpart_Window"
         position: "center"
         width: "$window_large_width"
         height: "$window_large_height"

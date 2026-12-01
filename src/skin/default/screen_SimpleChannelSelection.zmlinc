@@ -3,6 +3,6 @@ screen:
   position: "fill"
   title: "Channel Selection"
   children:
-    - xmlinc:
-        file: "screen_ChannelSelection.ymlinc"
+    - include:
+        file: "screen_ChannelSelection"
         position: "0,0"

@@ -138,8 +138,8 @@ screen:
               self["list"].instance.resize(eSize(*listsize))
           newwidth = wsize[0]
           self.instance.move(ePoint(orgpos.x() + (orgwidth - newwidth) // 2, orgpos.y() + (orgheight - wsizey) // 2))
-    - xmlinc:
-        file: "screenpart_PopupLayers.ymlinc"
+    - include:
+        file: "screenpart_PopupLayers"
         position: "0,0"
         width: "$screen_width"
         height: "$screen_height"

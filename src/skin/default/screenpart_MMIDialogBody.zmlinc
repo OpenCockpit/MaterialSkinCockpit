@@ -29,7 +29,7 @@
                     itemHeight: "$list_item_height"
                     name: "entries"
                     position: "0,0"
-                    size: "$width,eval(10*$list_item_height)"
+                    size: "$width,10*$list_item_height"
                 - widget:
                     font: "md_title_large"
                     name: "bottom"
@@ -38,8 +38,8 @@
       - row:
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,0"
                     width: "$width"
                     height: "25"

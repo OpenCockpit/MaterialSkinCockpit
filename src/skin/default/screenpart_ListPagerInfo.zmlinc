@@ -35,11 +35,11 @@
                     itemHeight: "$row_height"
                     position: "0,0"
                     render: "Listbox"
-                    size: "e,eval(($height-25-$strip_height-$list_gap)/$row_height*$row_height)"
+                    size: "e,($height-25-$strip_height-$list_gap)/$row_height*$row_height"
                     source: "$list_source"
                     transparent: "1"
                     children:
-                      - xmlinc:
+                      - include:
                           file: "$list_template"
                           position: "0,0"
                           width: "$width"
@@ -48,8 +48,8 @@
           # the info strip
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_InfoStrip.ymlinc"
+                - include:
+                    file: "screenpart_InfoStrip"
                     position: "0,0"
                     width: "e"
                     height: "$strip_height"
@@ -59,8 +59,8 @@
           # the pager
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,0"
                     width: "e"
                     height: "25"

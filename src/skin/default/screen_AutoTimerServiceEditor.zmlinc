@@ -3,14 +3,14 @@ screen:
   position: "fill"
   title: "Edit AutoTimer Services"
   children:
-    - xmlinc:
-        file: "screenpart_Window.ymlinc"
+    - include:
+        file: "screenpart_Window"
         position: "center"
         width: "$window_large_width"
         height: "$window_large_height"
         window_inset_x: "$window_large_body_x"
-    - xmlinc:
-        file: "screenpart_AutoTimerServiceEditorBody.ymlinc"
+    - include:
+        file: "screenpart_AutoTimerServiceEditorBody"
         position: "$window_large_body_x,$window_large_body_y"
         width: "$window_large_body_width"
         height: "$window_large_body_height"

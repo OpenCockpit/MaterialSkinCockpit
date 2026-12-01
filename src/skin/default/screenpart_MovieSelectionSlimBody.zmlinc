@@ -50,8 +50,8 @@
                     transparent: "1"
                     trashShift: "10"
                     treeDescription: "250"
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,$height-25"
                     width: "e"
                     height: "25"
@@ -88,8 +88,8 @@
                                       - convert:
                                           type: "ServiceName"
                                           text: "Reference"
-                                - xmlinc:
-                                    file: "screenpart_Pig.ymlinc"
+                                - include:
+                                    file: "screenpart_Pig"
                                     position: "e-435,5"
                                     width: "435"
                                     height: "248"

@@ -23,8 +23,8 @@
                           text: |
                                     {
                                         "template": [
-                                            MultiContentEntryText(pos = ($list_indent, 0), size = (eval($width-313+15-$list_indent), $list_item_height), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = 1),
-                                            MultiContentEntryText(pos = (eval($width-298), 0), size = (285, $list_item_height), font = 0, flags = RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text = 2)
+                                            MultiContentEntryText(pos = ($list_indent, 0), size = ($width-313+15-$list_indent, $list_item_height), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = 1),
+                                            MultiContentEntryText(pos = ($width-298, 0), size = (285, $list_item_height), font = 0, flags = RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text = 2)
                                         ],
                                         "fonts": [parseFont("md_body_medium")],
                                         "itemHeight": $list_item_height
@@ -43,5 +43,5 @@
                     alphatest: "blend"
                     backgroundColor: "md_transparent"
                     name: "preview"
-                    position: "eval(($width-768)/2),0"
+                    position: "($width-768)/2,0"
                     size: "768,432"

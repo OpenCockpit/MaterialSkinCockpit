@@ -3,8 +3,8 @@ screen:
   position: "fill"
   title: "Edit AutoTimer Filters"
   children:
-    - xmlinc:
-        file: "screen_AutoTimerServiceEditor.ymlinc"
+    - include:
+        file: "screen_AutoTimerServiceEditor"
         position: "0,0"
     - widget:
         name: "HelpWindow"

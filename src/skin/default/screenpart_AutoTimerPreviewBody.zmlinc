@@ -18,7 +18,7 @@
                     enableWrapAround: "1"
                     itemCornerRadius: "$radius_item"
                     position: "0,0"
-                    size: "$width,eval(($height-25)/112*112)"
+                    size: "$width,($height-25)/112*112"
                     source: "timerlist"
                     transparent: "1"
                     item:
@@ -53,8 +53,8 @@
           # the pager
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,0"
                     width: "e"
                     height: "25"

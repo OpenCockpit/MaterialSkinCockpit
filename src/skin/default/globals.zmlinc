@@ -4,7 +4,7 @@
     value: "buttons"
 
 # plain: the frame of a window without header and footer (the second infobar), defined like the frames of Common
-# (frames.ymlinc): its size, the edge around its surface (window_surface_x at the sides, window_plain_surface_y at the top and
+# (frames.zmlinc): its size, the edge around its surface (window_surface_x at the sides, window_plain_surface_y at the top and
 # the bottom), the padding between its surface and its body, and the body rectangle that follows from all of them.
 # screenpart_ScreenPlain draws it (screenpart_WindowPlain) and places the body of a screen of its screenfamily in it.
 - global:

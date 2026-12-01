@@ -3,6 +3,6 @@ screen:
   position: "fill"
   title: "Change pin code"
   children:
-    - xmlinc:
-        file: "screen_PinInput.ymlinc"
+    - include:
+        file: "screen_PinInput"
         position: "0,0"

@@ -12,8 +12,8 @@
           # the services
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_ChannelSelectionBodyList.ymlinc"
+                - include:
+                    file: "screenpart_ChannelSelectionBodyList"
                     position: "0,0"
                     width: "e"
                     height: "e"
@@ -30,8 +30,8 @@
           # the selected service
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_ChannelSelectionBodyInfo.ymlinc"
+                - include:
+                    file: "screenpart_ChannelSelectionBodyInfo"
                     position: "0,0"
                     width: "e"
                     height: "e"

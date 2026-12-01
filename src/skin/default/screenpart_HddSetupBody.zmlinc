@@ -18,7 +18,7 @@
                     itemCornerRadius: "$radius_item"
                     position: "0,0"
                     render: "Listbox"
-                    size: "e,eval(($height-25)/75*75)"
+                    size: "e,($height-25)/75*75"
                     source: "menu"
                     transparent: "1"
                     children:
@@ -28,8 +28,8 @@
                                     {
                                         "template": [
                                             MultiContentEntryPixmapAlphaTest(pos = ($list_indent, 0), size = ($list_icon_large, $list_icon_large), png = 0),
-                                            MultiContentEntryText(pos = (eval($list_indent+90), 8), size = (eval($width-478+8-$list_indent), 60), font=0, flags = RT_HALIGN_LEFT|RT_VALIGN_TOP, text = 1),
-                                            MultiContentEntryText(pos = (eval($width-380), 8), size = (360, 60), font=0, flags = RT_HALIGN_LEFT|RT_VALIGN_TOP, text = 2),
+                                            MultiContentEntryText(pos = ($list_indent+90, 8), size = ($width-478+8-$list_indent, 60), font=0, flags = RT_HALIGN_LEFT|RT_VALIGN_TOP, text = 1),
+                                            MultiContentEntryText(pos = ($width-380, 8), size = (360, 60), font=0, flags = RT_HALIGN_LEFT|RT_VALIGN_TOP, text = 2),
                                         ],
                                         "fonts": [parseFont("md_headline_medium")],
                                         "itemHeight": 75
@@ -48,8 +48,8 @@
           # the pager
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,0"
                     width: "e"
                     height: "25"

@@ -3,13 +3,13 @@ screen:
   position: "fill"
   title: "TMDb - The Movie Database - Details"
   children:
-    - xmlinc:
-        file: "screenpart_tmdb1.ymlinc"
+    - include:
+        file: "screenpart_tmdb1"
         position: "0,0"
         width: "$screen_width"
         height: "$screen_height"
-    - xmlinc:
-        file: "screenpart_tmdbScreenMovieBody.ymlinc"
+    - include:
+        file: "screenpart_tmdbScreenMovieBody"
         position: "54,109"
         width: "1690"
         height: "902"

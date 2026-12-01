@@ -22,7 +22,7 @@
                     position: "0,0"
                     scrollbarMode: "showNever"
                     selectionDisabled: "1"
-                    size: "e,eval(($height-84)/$list_item_height*$list_item_height)"
+                    size: "e,($height-84)/$list_item_height*$list_item_height"
       - row:
           # whether the service has HbbTV
           - cell:
@@ -44,8 +44,8 @@
           # the pager of the information
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,0"
                     width: "e"
                     height: "e"

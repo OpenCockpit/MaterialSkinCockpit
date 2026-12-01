@@ -3,6 +3,6 @@ screen:
   position: "fill"
   title: ""
   children:
-    - xmlinc:
-        file: "screen_HotkeySetupSelect.ymlinc"
+    - include:
+        file: "screen_HotkeySetupSelect"
         position: "0,0"

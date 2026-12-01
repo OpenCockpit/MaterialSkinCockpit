@@ -87,20 +87,20 @@
                     position: "0,370"
                     scrollbarMode: "showNever"
                     size: "e,369"
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,$height-25"
                     width: "e"
                     height: "25"
                     connection: "extralabel"
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,$height-25"
                     width: "e"
                     height: "25"
                     connection: "menu"
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,$height-25"
                     width: "e"
                     height: "25"

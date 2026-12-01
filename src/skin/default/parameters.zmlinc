@@ -17,7 +17,7 @@ parameters:
         value: "22,3"
     - parameter:
         name: "ChoicelistName"
-        value: "eval($list_indent+57),6,1920,40"
+        value: "$list_indent+57,6,1920,40"
     - parameter:
         name: "ChoicelistNameSingle"
         value: "$list_indent,6,1920,40"
@@ -44,7 +44,7 @@ parameters:
         value: "$list_indent,0,55,38"
     - parameter:
         name: "ExpandableListDescr"
-        value: "eval($list_indent+55),2,1000,45"
+        value: "$list_indent+55,2,1000,45"
     - parameter:
         name: "VirtualKeyBoard"
         value: "69,68"
@@ -77,7 +77,7 @@ parameters:
         value: "0x00F28B82"
     - parameter:
         name: "ImsSelectionListDescr"
-        value: "eval($list_indent+46),4,1000,45"
+        value: "$list_indent+46,4,1000,45"
     - parameter:
         name: "ImsSelectionListLock"
         value: "$list_indent,2,36,36"
@@ -86,13 +86,13 @@ parameters:
         value: "$list_indent,4,30,30"
     - parameter:
         name: "FcFileListMultiIcon"
-        value: "eval($list_indent+27),4,30,30"
+        value: "$list_indent+27,4,30,30"
     - parameter:
         name: "FcFileListMultiLock"
         value: "$list_indent,4,22,22"
     - parameter:
         name: "FcFileListMultiName"
-        value: "eval($list_indent+72),2,1000,32"
+        value: "$list_indent+72,2,1000,32"
     # the selection list of files (MultiFileSelectList: debug logs, backups): the lock icon, then the name (a file has no icon
     # of its own: its name starts at the icon's x)
     - parameter:
@@ -100,13 +100,13 @@ parameters:
         value: "$list_indent,11,22,22"
     - parameter:
         name: "FileListMultiIcon"
-        value: "eval($list_indent+32),12,22,22"
+        value: "$list_indent+32,12,22,22"
     - parameter:
         name: "FileListMultiName"
-        value: "eval($list_indent+62),4,1000,40"
+        value: "$list_indent+62,4,1000,40"
     - parameter:
         name: "FcFileListName"
-        value: "eval($list_indent+58),2,1000,34"
+        value: "$list_indent+58,2,1000,34"
     - parameter:
         name: "AutomaticVolumeAdjustmentEntryList0"
         value: "$list_indent,2,980,35"
@@ -125,19 +125,19 @@ parameters:
         value: "$list_indent,2,90,76"
     - parameter:
         name: "PluginBrowserName"
-        value: "eval($list_indent+106),6,36"
+        value: "$list_indent+106,6,36"
     - parameter:
         name: "PluginBrowserDescr"
-        value: "eval($list_indent+106),44,28"
+        value: "$list_indent+106,44,28"
     - parameter:
         name: "PluginBrowserDownloadIcon"
         value: "$list_indent,2,90,76"
     - parameter:
         name: "PluginBrowserDownloadName"
-        value: "eval($list_indent+106),6,36"
+        value: "$list_indent+106,6,36"
     - parameter:
         name: "PluginBrowserDownloadDescr"
-        value: "eval($list_indent+106),44,28"
+        value: "$list_indent+106,44,28"
     - parameter:
         name: "ScreenParamSeparatorChar"
         value: "*  •  "
@@ -155,10 +155,10 @@ parameters:
         value: "$list_indent,11,22,22"
     - parameter:
         name: "SelectionListDescr"
-        value: "eval($list_indent+45),5,650,45"
+        value: "$list_indent+45,5,650,45"
     - parameter:
         name: "EPGImportSelectionListDescr"
-        value: "eval($list_indent+55),5,1000,45"
+        value: "$list_indent+55,5,1000,45"
     - parameter:
         name: "EPGImportSelectionListLock"
         value: "$list_indent,6,53,45"

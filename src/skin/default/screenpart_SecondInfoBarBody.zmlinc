@@ -2,8 +2,8 @@
 # SecondInfoBarSimple (screenpart_SecondInfoBarSimpleBody) with the details of the service between the picon and the clock.
 - param: {name: "width"}
 - param: {name: "height"}
-- xmlinc:
-    file: "screenpart_SecondInfoBarSimpleBody.ymlinc"
+- include:
+    file: "screenpart_SecondInfoBarSimpleBody"
     position: "0,0"
     width: "$width"
     height: "$height"

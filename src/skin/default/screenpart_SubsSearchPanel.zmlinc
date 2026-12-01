@@ -15,7 +15,7 @@
                 {"templates":
                                                                     {"default": (33, [
                                                                         MultiContentEntryText(pos = ($list_indent, 0),   size = (620, 33),  font = 0, color = "md_primary", flags = RT_HALIGN_LEFT,  text = 0), # langname,
-                        MultiContentEntryText(pos = (eval($list_indent+307), 0),   size = (920, 33),  font = 0, flags = RT_HALIGN_LEFT,  text = 1)
+                        MultiContentEntryText(pos = ($list_indent+307, 0),   size = (920, 33),  font = 0, flags = RT_HALIGN_LEFT,  text = 1)
                     ], False, "showNever"),
                                                                     },
                     "fonts": [parseFont("md_body_small")],
@@ -90,17 +90,17 @@
                 {"templates":
                                                                     {"default": (40, [
                                                                         MultiContentEntryPixmapAlphaBlend(pos = ($list_indent, 4),   size = (36, 36), png=0), # key,
-                        MultiContentEntryText(pos = (eval($list_indent+45), 2),   size = (150, 37),  font = 0, flags = RT_HALIGN_LEFT,  text = 1), # language,
-                        MultiContentEntryText(pos = (eval($list_indent+210), 2),  size = (1022, 37),  font = 0, flags = RT_HALIGN_LEFT,  text = 2), # filename,
-                        MultiContentEntryText(pos = (eval($list_indent+1260), 2), size = (302, 37), font = 0, flags = RT_HALIGN_LEFT,  text = 3), # site,
-                        MultiContentEntryPixmapAlphaBlend(pos = (eval($list_indent+1597), 8),   size = (36, 36), png=4), # syncPng,
+                        MultiContentEntryText(pos = ($list_indent+45, 2),   size = (150, 37),  font = 0, flags = RT_HALIGN_LEFT,  text = 1), # language,
+                        MultiContentEntryText(pos = ($list_indent+210, 2),  size = (1022, 37),  font = 0, flags = RT_HALIGN_LEFT,  text = 2), # filename,
+                        MultiContentEntryText(pos = ($list_indent+1260, 2), size = (302, 37), font = 0, flags = RT_HALIGN_LEFT,  text = 3), # site,
+                        MultiContentEntryPixmapAlphaBlend(pos = ($list_indent+1597, 8),   size = (36, 36), png=4), # syncPng,
                     ], True, "showNever"),
                                                                     },
                     "fonts": [parseFont("md_body_small"), parseFont("md_label_medium")],
                     "itemHeight": 40
                 }
-- xmlinc:
-    file: "screenpart_Pager.ymlinc"
+- include:
+    file: "screenpart_Pager"
     position: "0,750"
     width: "1655"
     height: "25"

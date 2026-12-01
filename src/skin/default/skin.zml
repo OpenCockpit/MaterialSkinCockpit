@@ -1,42 +1,42 @@
 skin:
   children:
-    - xmlinc:
-        file: "output.ymlinc"
-    - xmlinc:
-        file: "fonts.ymlinc"
-    - xmlinc:
-        file: "radii.ymlinc"
-    - xmlinc:
-        file: "frames.ymlinc"
-    - xmlinc:
-        file: "lists.ymlinc"
-    - xmlinc:
-        file: "globals.ymlinc"
-    - xmlinc:
-        file: "colors.ymlinc"
-    - xmlinc:
-        file: "defaults.ymlinc"
-    - xmlinc:
-        file: "parameters.ymlinc"
-    - xmlinc:
-        file: "servicelisttemplates.ymlinc"
-    - xmlinc:
-        file: "switchpixmap.ymlinc"
-    - xmlinc:
-        file: "setups.ymlinc"
-    - xmlinc:
-        file: "screens.ymlinc"
-    - xmlinc:
-        file: "windowstyle_0.ymlinc"
-    - xmlinc:
-        file: "screen_Volume.ymlinc"
-    - xmlinc:
-        file: "screen_Mute.ymlinc"
-    - xmlinc:
-        file: "screen_BufferIndicator.ymlinc"
+    - include:
+        file: "output"
+    - include:
+        file: "fonts"
+    - include:
+        file: "radii"
+    - include:
+        file: "frames"
+    - include:
+        file: "lists"
+    - include:
+        file: "globals"
+    - include:
+        file: "colors"
+    - include:
+        file: "defaults"
+    - include:
+        file: "parameters"
+    - include:
+        file: "servicelisttemplates"
+    - include:
+        file: "switchpixmap"
+    - include:
+        file: "setups"
+    - include:
+        file: "screens"
+    - include:
+        file: "windowstyle_0"
+    - include:
+        file: "screen_Volume"
+    - include:
+        file: "screen_Mute"
+    - include:
+        file: "screen_BufferIndicator"
     - screenfamily:
         position: "fill"
-        body: "screenpart_ScreenLarge.ymlinc"
+        body: "screenpart_ScreenLarge"
         children:
           - screen:
               content: "screenpart_AdapterSetupConfigurationBody"
@@ -283,7 +283,7 @@ skin:
               title: "Preview AutoTimer"
     - screenfamily:
         position: "fill"
-        body: "screenpart_ScreenSmall.ymlinc"
+        body: "screenpart_ScreenSmall"
         children:
           - screen:
               content: "screenpart_AudioSelectionBody"
@@ -342,7 +342,7 @@ skin:
               name: "HdmiTestInfoScreen"
     - screenfamily:
         position: "fill"
-        body: "screenpart_ScreenSmallConfig.ymlinc"
+        body: "screenpart_ScreenSmallConfig"
         children:
           - screen:
               content: "screenpart_HdmiTestBody"
@@ -352,7 +352,7 @@ skin:
               name: "HdmiTestOptions"
     - screenfamily:
         position: "fill"
-        body: "screenpart_ScreenMedium.ymlinc"
+        body: "screenpart_ScreenMedium"
         children:
           - screen:
               content: "screenpart_AutoBouquetsMaker_AboutBody"
@@ -465,7 +465,7 @@ skin:
               title: "SetPicon"
     - screenfamily:
         position: "fill"
-        body: "screenpart_ScreenLarge.ymlinc"
+        body: "screenpart_ScreenLarge"
         children:
           - screen:
               content: "screenpart_CiSelectionBody"
@@ -477,7 +477,7 @@ skin:
               title: "Packet manager"
     - screenfamily:
         position: "fill"
-        body: "screenpart_ScreenMedium.ymlinc"
+        body: "screenpart_ScreenMedium"
         children:
           - screen:
               content: "screenpart_CrossEPG_OrderingBody"
@@ -493,7 +493,7 @@ skin:
               title: "DVD File Browser"
     - screenfamily:
         position: "fill"
-        body: "screenpart_ScreenFull.ymlinc"
+        body: "screenpart_ScreenFull"
         children:
           - screen:
               content: "screenpart_ChannelSelectionRadioBody"
@@ -527,7 +527,7 @@ skin:
               title: "Picture player"
     - screenfamily:
         position: "fill"
-        body: "screenpart_ScreenLarge.ymlinc"
+        body: "screenpart_ScreenLarge"
         children:
           - screen:
               content: "screenpart_EPGImportLogBody"
@@ -546,7 +546,7 @@ skin:
               title: "Timer Overview"
     - screenfamily:
         position: "fill"
-        body: "screenpart_ScreenFull.ymlinc"
+        body: "screenpart_ScreenFull"
         children:
           - screen:
               content: "screenpart_EPGSearchBody"
@@ -575,7 +575,7 @@ skin:
               title: "Service scan"
     - screenfamily:
         position: "fill"
-        body: "screenpart_ScreenMedium.ymlinc"
+        body: "screenpart_ScreenMedium"
         children:
           - screen:
               content: "screenpart_MMIDialogBody"
@@ -586,13 +586,13 @@ skin:
           - screen:
               content: "screenpart_SelectSatsEntryScreenBody"
               name: "SelectSatsEntryScreen"
-    - xmlinc:
-        file: "screen_ClockScreen.ymlinc"
-    - xmlinc:
-        file: "screen_InfoBar.ymlinc"
+    - include:
+        file: "screen_ClockScreen"
+    - include:
+        file: "screen_InfoBar"
     - screenfamily:
         position: "fill"
-        body: "screenpart_ScreenPlain.ymlinc"
+        body: "screenpart_ScreenPlain"
         children:
           - screen:
               content: "screenpart_SecondInfoBarSimpleBody"
@@ -602,28 +602,28 @@ skin:
               content: "screenpart_SecondInfoBarBody"
               name: "SecondInfoBar"
               title: "Second InfoBar"
-    - xmlinc:
-        file: "screen_MoviePlayer.ymlinc"
-    - xmlinc:
-        file: "screen_DVDPlayer.ymlinc"
-    - xmlinc:
-        file: "screen_ChapterZap.ymlinc"
-    - xmlinc:
-        file: "screen_ChannelSelection.ymlinc"
-    - xmlinc:
-        file: "screen_ChannelSelectionCarousel.ymlinc"
-    - xmlinc:
-        file: "screen_SimpleChannelSelection.ymlinc"
-    - xmlinc:
-        file: "screen_EPGSelection.ymlinc"
-    - xmlinc:
-        file: "screen_EPGSearchSetup.ymlinc"
-    - xmlinc:
-        file: "screen_GraphMultiEPG.ymlinc"
-    - xmlinc:
-        file: "screen_GraphMultiEPGList.ymlinc"
+    - include:
+        file: "screen_MoviePlayer"
+    - include:
+        file: "screen_DVDPlayer"
+    - include:
+        file: "screen_ChapterZap"
+    - include:
+        file: "screen_ChannelSelection"
+    - include:
+        file: "screen_ChannelSelectionCarousel"
+    - include:
+        file: "screen_SimpleChannelSelection"
+    - include:
+        file: "screen_EPGSelection"
+    - include:
+        file: "screen_EPGSearchSetup"
+    - include:
+        file: "screen_GraphMultiEPG"
+    - include:
+        file: "screen_GraphMultiEPGList"
     - screenfamily:
-        body: "screenpart_ConfigScreen.ymlinc"
+        body: "screenpart_ConfigScreen"
         position: "fill"
         children:
           - screen:
@@ -742,7 +742,7 @@ skin:
               name: "EPGImportProfile"
               title: "EPG Import Profile"
     - screenfamily:
-        body: "screenpart_Menu.ymlinc"
+        body: "screenpart_Menu"
         position: "fill"
         children:
           - screen:
@@ -757,30 +757,30 @@ skin:
               name: "menu_information"
           - screen:
               name: "menu_scan"
-    - xmlinc:
-        file: "screen_MenuSort.ymlinc"
-    - xmlinc:
-        file: "screen_ScanStatus.ymlinc"
-    - xmlinc:
-        file: "screen_SoftcamSetup.ymlinc"
-    - xmlinc:
-        file: "screen_ExtensionsList.ymlinc"
-    - xmlinc:
-        file: "screen_SortbyChoiceBox.ymlinc"
-    - xmlinc:
-        file: "screen_MovieoffChoiceBox.ymlinc"
-    - xmlinc:
-        file: "screen_HotkeySetup.ymlinc"
-    - xmlinc:
-        file: "screen_HotkeySetupSelect.ymlinc"
-    - xmlinc:
-        file: "screen_NumberZapExt.ymlinc"
-    - xmlinc:
-        file: "screen_NumberZap.ymlinc"
-    - xmlinc:
-        file: "screen_VideoMode.ymlinc"
+    - include:
+        file: "screen_MenuSort"
+    - include:
+        file: "screen_ScanStatus"
+    - include:
+        file: "screen_SoftcamSetup"
+    - include:
+        file: "screen_ExtensionsList"
+    - include:
+        file: "screen_SortbyChoiceBox"
+    - include:
+        file: "screen_MovieoffChoiceBox"
+    - include:
+        file: "screen_HotkeySetup"
+    - include:
+        file: "screen_HotkeySetupSelect"
+    - include:
+        file: "screen_NumberZapExt"
+    - include:
+        file: "screen_NumberZap"
+    - include:
+        file: "screen_VideoMode"
     - screenfamily:
-        body: "screenpart_ConfigScreen.ymlinc"
+        body: "screenpart_ConfigScreen"
         position: "fill"
         children:
           - screen:
@@ -793,70 +793,70 @@ skin:
           - screen:
               name: "RemoteControlCode"
               title: "Remote Control Code"
-    - xmlinc:
-        file: "screen_PVRState.ymlinc"
-    - xmlinc:
-        file: "screen_TimeshiftState.ymlinc"
-    - xmlinc:
-        file: "screen_TimeshiftLive.ymlinc"
-    - xmlinc:
-        file: "screen_RadioInfoBar.ymlinc"
-    - xmlinc:
-        file: "screen_NumericalTextInputHelpDialog.ymlinc"
-    - xmlinc:
-        file: "screen_MinuteInput.ymlinc"
-    - xmlinc:
-        file: "screen_ServiceInfoSimple.ymlinc"
-    - xmlinc:
-        file: "screen_ServiceInfo.ymlinc"
-    - xmlinc:
-        file: "screen_BackupSelection.ymlinc"
-    - xmlinc:
-        file: "screen_MessageBox.ymlinc"
-    - xmlinc:
-        file: "screen_MessageBoxSimple.ymlinc"
-    - xmlinc:
-        file: "screen_PositionerSetup.ymlinc"
-    - xmlinc:
-        file: "screen_SubtitleDisplay.ymlinc"
-    - xmlinc:
-        file: "screen_About.ymlinc"
-    - xmlinc:
-        file: "screen_MemoryInfo.ymlinc"
-    - xmlinc:
-        file: "screen_CommitInfo.ymlinc"
-    - xmlinc:
-        file: "screen_Troubleshoot.ymlinc"
-    - xmlinc:
-        file: "screen_VirtualKeyBoard.ymlinc"
-    - xmlinc:
-        file: "screen_AC3LipSyncSetup.ymlinc"
-    - xmlinc:
-        file: "screen_AC3LipSync.ymlinc"
-    - xmlinc:
-        file: "screen_PinInput.ymlinc"
-    - xmlinc:
-        file: "screen_PinInputPopup.ymlinc"
-    - xmlinc:
-        file: "screen_PictureInPictureZapping.ymlinc"
-    - xmlinc:
-        file: "screen_PiPSetup.ymlinc"
-    - xmlinc:
-        file: "screen_RdsInfoDisplay.ymlinc"
-    - xmlinc:
-        file: "screen_UnhandledKey.ymlinc"
-    - xmlinc:
-        file: "screen_QuitMainloopScreen.ymlinc"
-    - xmlinc:
-        file: "screen_QuickSubtitlesConfigMenu.ymlinc"
-    - xmlinc:
-        file: "screen_QuickSubtitlesClearRests.ymlinc"
-    - xmlinc:
-        file: "screen_SubservicesQuickzap.ymlinc"
-    - xmlinc:
-        file: "screen_Standby.ymlinc"
+    - include:
+        file: "screen_PVRState"
+    - include:
+        file: "screen_TimeshiftState"
+    - include:
+        file: "screen_TimeshiftLive"
+    - include:
+        file: "screen_RadioInfoBar"
+    - include:
+        file: "screen_NumericalTextInputHelpDialog"
+    - include:
+        file: "screen_MinuteInput"
+    - include:
+        file: "screen_ServiceInfoSimple"
+    - include:
+        file: "screen_ServiceInfo"
+    - include:
+        file: "screen_BackupSelection"
+    - include:
+        file: "screen_MessageBox"
+    - include:
+        file: "screen_MessageBoxSimple"
+    - include:
+        file: "screen_PositionerSetup"
+    - include:
+        file: "screen_SubtitleDisplay"
+    - include:
+        file: "screen_About"
+    - include:
+        file: "screen_MemoryInfo"
+    - include:
+        file: "screen_CommitInfo"
+    - include:
+        file: "screen_Troubleshoot"
+    - include:
+        file: "screen_VirtualKeyBoard"
+    - include:
+        file: "screen_AC3LipSyncSetup"
+    - include:
+        file: "screen_AC3LipSync"
+    - include:
+        file: "screen_PinInput"
+    - include:
+        file: "screen_PinInputPopup"
+    - include:
+        file: "screen_PictureInPictureZapping"
+    - include:
+        file: "screen_PiPSetup"
+    - include:
+        file: "screen_RdsInfoDisplay"
+    - include:
+        file: "screen_UnhandledKey"
+    - include:
+        file: "screen_QuitMainloopScreen"
+    - include:
+        file: "screen_QuickSubtitlesConfigMenu"
+    - include:
+        file: "screen_QuickSubtitlesClearRests"
+    - include:
+        file: "screen_SubservicesQuickzap"
+    - include:
+        file: "screen_Standby"
     - screenfamily:
-        body: "screenpart_ScreenWizard.ymlinc"
+        body: "screenpart_ScreenWizard"
         position: "fill"
         children:
           - screen:
@@ -877,29 +877,29 @@ skin:
           - screen:
               content: "screenpart_InstallWizardIpkgUpdaterBody"
               name: "InstallWizardIpkgUpdater"
-    - xmlinc:
-        file: "screen_AdapterSetup.ymlinc"
-    - xmlinc:
-        file: "screen_NetworkAdapterTest.ymlinc"
-    - xmlinc:
-        file: "screen_MediaPlayer.ymlinc"
-    - xmlinc:
-        file: "screen_Pic_Full_View.ymlinc"
-    - xmlinc:
-        file: "screen_PartnerboxEntriesListConfigScreen.ymlinc"
-    - xmlinc:
-        file: "screen_RemotePlayer.ymlinc"
-    - xmlinc:
-        file: "screen_RemoteTimerBouquetList.ymlinc"
-    - xmlinc:
-        file: "screen_RemoteTimerChannelList.ymlinc"
-    - xmlinc:
-        file: "screen_MovieTagEditor.ymlinc"
-    - xmlinc:
-        file: "screen_TagEditor.ymlinc"
+    - include:
+        file: "screen_AdapterSetup"
+    - include:
+        file: "screen_NetworkAdapterTest"
+    - include:
+        file: "screen_MediaPlayer"
+    - include:
+        file: "screen_Pic_Full_View"
+    - include:
+        file: "screen_PartnerboxEntriesListConfigScreen"
+    - include:
+        file: "screen_RemotePlayer"
+    - include:
+        file: "screen_RemoteTimerBouquetList"
+    - include:
+        file: "screen_RemoteTimerChannelList"
+    - include:
+        file: "screen_MovieTagEditor"
+    - include:
+        file: "screen_TagEditor"
     - screenfamily:
         backgroundColor: "md_surface_overlay"
-        body: "screenpart_DownloadBar.ymlinc"
+        body: "screenpart_DownloadBar"
         bodyPosition: "10,5"
         position: "0,0"
         size: "1920,60"
@@ -912,42 +912,42 @@ skin:
               name: "TerrestrialScan"
           - screen:
               name: "MisPlsLcnScan"
-    - xmlinc:
-        file: "screen_AutoTimer.ymlinc"
-    - xmlinc:
-        file: "screen_AutoTimerSettings.ymlinc"
-    - xmlinc:
-        file: "screen_AutoTimerEditor.ymlinc"
-    - xmlinc:
-        file: "screen_AutoTimerFilterEditor.ymlinc"
-    - xmlinc:
-        file: "screen_AutoTimerServiceEditor.ymlinc"
-    - xmlinc:
-        file: "screen_EPGSaveLoadConfiguration.ymlinc"
-    - xmlinc:
-        file: "screen_Blindscan.ymlinc"
-    - xmlinc:
-        file: "screen_RemoteTimerSetup.ymlinc"
-    - xmlinc:
-        file: "screen_AutoBouquetsMaker_HideSections.ymlinc"
-    - xmlinc:
-        file: "screen_AutoBouquetsMaker_KeepBouquets.ymlinc"
-    - xmlinc:
-        file: "screen_BluetoothSetupScreen.ymlinc"
-    - xmlinc:
-        file: "screen_BluetoothDiscoveryScreen.ymlinc"
-    - xmlinc:
-        file: "screen_CIselectMainMenu.ymlinc"
-    - xmlinc:
-        file: "screen_MSNWeatherPluginEntriesListConfigScreen.ymlinc"
-    - xmlinc:
-        file: "screen_MSNWeatherPluginSearch.ymlinc"
-    - xmlinc:
-        file: "screen_AutoDiseqc.ymlinc"
-    - xmlinc:
-        file: "screen_IMDbSetup.ymlinc"
+    - include:
+        file: "screen_AutoTimer"
+    - include:
+        file: "screen_AutoTimerSettings"
+    - include:
+        file: "screen_AutoTimerEditor"
+    - include:
+        file: "screen_AutoTimerFilterEditor"
+    - include:
+        file: "screen_AutoTimerServiceEditor"
+    - include:
+        file: "screen_EPGSaveLoadConfiguration"
+    - include:
+        file: "screen_Blindscan"
+    - include:
+        file: "screen_RemoteTimerSetup"
+    - include:
+        file: "screen_AutoBouquetsMaker_HideSections"
+    - include:
+        file: "screen_AutoBouquetsMaker_KeepBouquets"
+    - include:
+        file: "screen_BluetoothSetupScreen"
+    - include:
+        file: "screen_BluetoothDiscoveryScreen"
+    - include:
+        file: "screen_CIselectMainMenu"
+    - include:
+        file: "screen_MSNWeatherPluginEntriesListConfigScreen"
+    - include:
+        file: "screen_MSNWeatherPluginSearch"
+    - include:
+        file: "screen_AutoDiseqc"
+    - include:
+        file: "screen_IMDbSetup"
     - screenfamily:
-        body: "screenpart_tmdb2.ymlinc"
+        body: "screenpart_tmdb2"
         position: "fill"
         children:
           - screen:
@@ -956,60 +956,60 @@ skin:
           - screen:
               name: "tmdbScreenPeople"
               title: "TMDb - The Movie Database - Cast"
-    - xmlinc:
-        file: "screen_tmdbScreenPerson.ymlinc"
-    - xmlinc:
-        file: "screen_tmdbScreenMovie.ymlinc"
-    - xmlinc:
-        file: "screen_tmdb.ymlinc"
-    - xmlinc:
-        file: "screen_Dish.ymlinc"
-    - xmlinc:
-        file: "screen_Dishpip.ymlinc"
-    - xmlinc:
-        file: "screen_DevicesMountPanel.ymlinc"
-    - xmlinc:
-        file: "screen_DeviceMountPanelConf.ymlinc"
-    - xmlinc:
-        file: "screen_DreamExplorerII.ymlinc"
-    - xmlinc:
-        file: "screen_VlcMediaListScreen.ymlinc"
-    - xmlinc:
-        file: "screen_VlcServerListScreen.ymlinc"
-    - xmlinc:
-        file: "screen_VlcServerConfigScreen.ymlinc"
-    - xmlinc:
-        file: "screen_YouTubeMain.ymlinc"
-    - xmlinc:
-        file: "screen_CatchupPlayer.ymlinc"
-    - xmlinc:
-        file: "screen_PlutoTV.ymlinc"
+    - include:
+        file: "screen_tmdbScreenPerson"
+    - include:
+        file: "screen_tmdbScreenMovie"
+    - include:
+        file: "screen_tmdb"
+    - include:
+        file: "screen_Dish"
+    - include:
+        file: "screen_Dishpip"
+    - include:
+        file: "screen_DevicesMountPanel"
+    - include:
+        file: "screen_DeviceMountPanelConf"
+    - include:
+        file: "screen_DreamExplorerII"
+    - include:
+        file: "screen_VlcMediaListScreen"
+    - include:
+        file: "screen_VlcServerListScreen"
+    - include:
+        file: "screen_VlcServerConfigScreen"
+    - include:
+        file: "screen_YouTubeMain"
+    - include:
+        file: "screen_CatchupPlayer"
+    - include:
+        file: "screen_PlutoTV"
     - screenfamily:
-        body: "screen_About.ymlinc"
+        body: "screen_About"
         position: "fill"
         children:
           - screen:
               name: "AboutOE"
           - screen:
               name: "SystemMemoryInfo"
-    - xmlinc:
-        file: "screen_SystemNetworkInfo.ymlinc"
-    - xmlinc:
-        file: "screen_ButtonSetup.ymlinc"
-    - xmlinc:
-        file: "screen_ButtonSetupSelect.ymlinc"
-    - xmlinc:
-        file: "screen_GraphicalEPGPIG.ymlinc"
-    - xmlinc:
-        file: "screen_GraphicalEPG.ymlinc"
-    - xmlinc:
-        file: "screen_LogManagerViewLog.ymlinc"
-    - xmlinc:
-        file: "screen_LogManagerFb.ymlinc"
-    - xmlinc:
-        file: "screen_uShareSelection.ymlinc"
+    - include:
+        file: "screen_SystemNetworkInfo"
+    - include:
+        file: "screen_ButtonSetup"
+    - include:
+        file: "screen_ButtonSetupSelect"
+    - include:
+        file: "screen_GraphicalEPGPIG"
+    - include:
+        file: "screen_GraphicalEPG"
+    - include:
+        file: "screen_LogManagerViewLog"
+    - include:
+        file: "screen_LogManagerFb"
+    - include:
+        file: "screen_uShareSelection"
     - screenfamily:
-        body: "screenpart_VixList.ymlinc"
+        body: "screenpart_VixList"
         position: "fill"
         children:
           - screen:
@@ -1022,7 +1022,7 @@ skin:
               name: "ImageManagerDownload"
     - screenfamily:
         position: "fill"
-        body: "screenpart_ScreenLargeConfig.ymlinc"
+        body: "screenpart_ScreenLargeConfig"
         children:
           - screen:
               content: "screenpart_BlindscanStateBody"
@@ -1048,16 +1048,16 @@ skin:
               content: "screenpart_ListStatusBody"
               name: "VIXScriptRunner"
     - screenfamily:
-        body: "screenpart_SoftcamSpinner.ymlinc"
+        body: "screenpart_SoftcamSpinner"
         position: "fill"
         children:
           - screen:
               name: "VIXStartCam"
           - screen:
               name: "VIXStopCam"
-    - xmlinc:
-        file: "screen_RecordTimerQuestion.ymlinc"
-    - xmlinc:
-        file: "menuicons.ymlinc"
-    - xmlinc:
-        file: "menus.ymlinc"
+    - include:
+        file: "screen_RecordTimerQuestion"
+    - include:
+        file: "menuicons"
+    - include:
+        file: "menus"

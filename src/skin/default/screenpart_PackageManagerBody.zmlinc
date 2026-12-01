@@ -15,7 +15,7 @@
                     itemHeight: "54"
                     position: "0,0"
                     render: "Listbox"
-                    size: "$width,eval(($height-25)/54*54)"
+                    size: "$width,($height-25)/54*54"
                     source: "list"
                     children:
                       - convert:
@@ -23,9 +23,9 @@
                           text: |
                                     {
                                         "template": [
-                                            MultiContentEntryText(pos = ($list_indent, 2), size = (eval($width-61+5-$list_indent), 28), font=0, flags = RT_HALIGN_LEFT, text = 0), # index 0 is the name
-                                                                                                                    MultiContentEntryText(pos = ($list_indent, 28), size = (eval($width-61+5-$list_indent), 20), font=1, flags = RT_HALIGN_LEFT, text = 2), # index 2 is the description
-                                                                                                                    MultiContentEntryPixmapAlphaBlend(pos = (eval($width-50), 3), size = ($list_icon_medium, $list_icon_medium), png = 4, flags=BT_SCALE), # index 4 is the status pixmap
+                                            MultiContentEntryText(pos = ($list_indent, 2), size = ($width-61+5-$list_indent, 28), font=0, flags = RT_HALIGN_LEFT, text = 0), # index 0 is the name
+                                                                                                                    MultiContentEntryText(pos = ($list_indent, 28), size = ($width-61+5-$list_indent, 20), font=1, flags = RT_HALIGN_LEFT, text = 2), # index 2 is the description
+                                                                                                                    MultiContentEntryPixmapAlphaBlend(pos = ($width-50, 3), size = ($list_icon_medium, $list_icon_medium), png = 4, flags=BT_SCALE), # index 4 is the status pixmap
                                         ],
                                         "fonts": [parseFont("md_body_small"), parseFont("md_label_medium")],
                                         "itemHeight": 54
@@ -33,8 +33,8 @@
       - row:
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,0"
                     width: "$width"
                     height: "25"

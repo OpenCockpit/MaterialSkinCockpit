@@ -2,13 +2,13 @@ screen:
   name: "IMDbSetup"
   position: "fill"
   children:
-    - xmlinc:
-        file: "screenpart_ConfigScreen.ymlinc"
+    - include:
+        file: "screenpart_ConfigScreen"
         position: "0,0"
         width: "$screen_width"
         height: "$screen_height"
-    - xmlinc:
-        file: "screenpart_IMDbSetupBody.ymlinc"
+    - include:
+        file: "screenpart_IMDbSetupBody"
         position: "$window_large_body_x+20,$window_large_body_y+605"
         width: "$window_large_body_width-20"
         height: "$window_large_body_height-605"

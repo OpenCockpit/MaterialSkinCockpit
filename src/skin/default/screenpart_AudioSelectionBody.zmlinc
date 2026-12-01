@@ -10,8 +10,8 @@
     position: "30,0"
     size: "$width-30,4*$list_item_height"
     transparent: "1"
-- xmlinc:
-    file: "screenpart_Pager.ymlinc"
+- include:
+    file: "screenpart_Pager"
     position: "30,190"
     width: "$width-30"
     height: "25"
@@ -60,8 +60,8 @@
       notselected: {base: "default", selectionEnabled: false}
       subs: {base: "default"}
       subs_notselected: {base: "default", selectionEnabled: false}
-- xmlinc:
-    file: "screenpart_Pager.ymlinc"
+- include:
+    file: "screenpart_Pager"
     position: "30,601"
     width: "$width-30"
     height: "25"

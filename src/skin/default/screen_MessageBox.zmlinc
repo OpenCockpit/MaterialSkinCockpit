@@ -4,6 +4,6 @@ screen:
   size: "920,15"
   title: "Message"
   children:
-    - xmlinc:
-        file: "screen_MessageBoxSimple.ymlinc"
+    - include:
+        file: "screen_MessageBoxSimple"
         position: "0,0"

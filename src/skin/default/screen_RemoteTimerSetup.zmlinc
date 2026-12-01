@@ -3,8 +3,8 @@ screen:
   position: "fill"
   title: "Timer entry"
   children:
-    - xmlinc:
-        file: "screenpart_ConfigScreen.ymlinc"
+    - include:
+        file: "screenpart_ConfigScreen"
         position: "0,0"
         width: "$screen_width"
         height: "$screen_height"

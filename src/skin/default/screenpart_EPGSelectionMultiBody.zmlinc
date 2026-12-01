@@ -135,7 +135,7 @@
                                     setIconDistance: "10"
                                     setTimeWidth: "135"
                                     sidesMargin: "$list_indent"
-                                    size: "e,eval(($height-132)/$list_item_height*$list_item_height)"
+                                    size: "e,($height-132)/$list_item_height*$list_item_height"
                                     transparent: "1"
                                 - widget:
                                     backgroundColor: "md_surface"
@@ -148,7 +148,7 @@
                                     name: "bouquetlist"
                                     position: "0,0"
                                     sidesMargin: "$list_indent"
-                                    size: "e,eval(($height-132)/$list_item_height*$list_item_height)"
+                                    size: "e,($height-132)/$list_item_height*$list_item_height"
                                     transparent: "0"
                                     zPosition: "4"
           - cell: {}
@@ -182,8 +182,8 @@
                                       - convert:
                                           type: "ServiceName"
                                           text: "Reference"
-                                - xmlinc:
-                                    file: "screenpart_Pig.ymlinc"
+                                - include:
+                                    file: "screenpart_Pig"
                                     position: "e-354,7"
                                     width: "354"
                                     height: "200"

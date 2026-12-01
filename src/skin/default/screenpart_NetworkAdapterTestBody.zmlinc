@@ -1,7 +1,7 @@
 - param: {name: "width"}
 - param: {name: "height"}
-- xmlinc:
-    file: "screenpart_NetworkAdapterTestPanel.ymlinc"
+- include:
+    file: "screenpart_NetworkAdapterTestPanel"
     position: "0,0"
     width: "2625"
     height: "850"

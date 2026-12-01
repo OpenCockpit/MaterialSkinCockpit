@@ -12,8 +12,8 @@
           # the events
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_EPGSelectionBodyList.ymlinc"
+                - include:
+                    file: "screenpart_EPGSelectionBodyList"
                     position: "0,0"
                     width: "e"
                     height: "e"
@@ -28,8 +28,8 @@
           # the selected event
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_EPGSelectionBodyInfo.ymlinc"
+                - include:
+                    file: "screenpart_EPGSelectionBodyInfo"
                     position: "0,0"
                     width: "e"
                     height: "e"

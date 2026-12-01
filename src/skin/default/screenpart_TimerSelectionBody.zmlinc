@@ -16,13 +16,13 @@
                     name: "timerlist"
                     position: "0,0"
                     satPosLeft: "250"
-                    size: "e,eval(($height-25)/$list_item_height_double*$list_item_height_double)"
+                    size: "e,($height-25)/$list_item_height_double*$list_item_height_double"
       - row:
           # the pager
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,0"
                     width: "e"
                     height: "25"

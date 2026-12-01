@@ -21,8 +21,8 @@
                     size: "$width,13*$list_item_height"
                     source: "menu"
                     children:
-                      - xmlinc:
-                          file: "screenpart_RowText.ymlinc"
+                      - include:
+                          file: "screenpart_RowText"
                           position: "0,0"
                           width: "$width"
                           height: "$height"
@@ -30,8 +30,8 @@
       - row:
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,0"
                     width: "$width"
                     height: "25"

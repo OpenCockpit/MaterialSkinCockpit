@@ -20,7 +20,7 @@
                     itemCornerRadius: "$radius_item"
                     itemHeight: "$list_item_height_double"
                     position: "0,5"
-                    size: "$width-570,eval(($height-30)/$list_item_height_double*$list_item_height_double)"
+                    size: "$width-570,($height-30)/$list_item_height_double*$list_item_height_double"
                     source: "timerlist"
                     converter: "TemplatedMultiContent"
                     fonts: ["$timer_list_font"]
@@ -148,8 +148,8 @@
                                               - cell:
                                                   children:
                                                     - text: {font: "$timer_list_font", flags: RT_HALIGN_RIGHT|RT_VALIGN_CENTER, value: 6}
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,$height-25"
                     width: "e"
                     height: "25"

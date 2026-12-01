@@ -123,8 +123,8 @@
                           # the pager of the grid
                           - cell:
                               children:
-                                - xmlinc:
-                                    file: "screenpart_Pager.ymlinc"
+                                - include:
+                                    file: "screenpart_Pager"
                                     position: "0,center"
                                     width: "e"
                                     height: "25"

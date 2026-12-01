@@ -2,6 +2,6 @@ screen:
   name: "Troubleshoot"
   position: "fill"
   children:
-    - xmlinc:
-        file: "screen_CommitInfo.ymlinc"
+    - include:
+        file: "screen_CommitInfo"
         position: "0,0"

@@ -24,7 +24,7 @@
                                     {
                                         "template": [
                                             MultiContentEntryText(pos = ($list_indent, 10), size = (375, 45), flags = RT_HALIGN_LEFT, text = 0),
-                                            MultiContentEntryText(pos = (eval($list_indent+383), 10), size = (645, 45), flags = RT_HALIGN_LEFT, text = 1)
+                                            MultiContentEntryText(pos = ($list_indent+383, 10), size = (645, 45), flags = RT_HALIGN_LEFT, text = 1)
                                         ],
                                         "fonts": [parseFont("md_body_large")],
                                         "itemHeight": 52
@@ -34,8 +34,8 @@
       - row:
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,0"
                     width: "$width"
                     height: "25"

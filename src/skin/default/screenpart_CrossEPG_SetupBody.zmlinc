@@ -17,7 +17,7 @@
                     itemHeight: "$list_item_height"
                     name: "config"
                     position: "0,0"
-                    size: "e,eval(($height-97)/$list_item_height*$list_item_height)"
+                    size: "e,($height-97)/$list_item_height*$list_item_height"
       - row:
           # the description
           - cell:
@@ -31,8 +31,8 @@
           # the pager
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,0"
                     width: "e"
                     height: "25"

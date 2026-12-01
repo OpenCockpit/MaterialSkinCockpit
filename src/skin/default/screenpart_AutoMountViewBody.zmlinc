@@ -65,7 +65,7 @@
                 - list:
                     itemCornerRadius: "$radius_item"
                     position: "0,0"
-                    size: "e,eval(($height-158)/84*84)"
+                    size: "e,($height-158)/84*84"
                     source: "config"
                     item:
                       # as wide as the list (the body); its table list_indent inside at the sides, 6 px at the top and the bottom
@@ -110,8 +110,8 @@
           # their pager
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,0"
                     width: "e"
                     height: "e"
@@ -122,8 +122,8 @@
           # the introduction
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_InfoStrip.ymlinc"
+                - include:
+                    file: "screenpart_InfoStrip"
                     position: "0,0"
                     width: "e"
                     height: "e"

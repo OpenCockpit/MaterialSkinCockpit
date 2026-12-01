@@ -3,8 +3,8 @@ screen:
   children:
     - param: {name: "width"}
     - param: {name: "height"}
-    - xmlinc:
-        file: "screenpart_RcPanel.ymlinc"
+    - include:
+        file: "screenpart_RcPanel"
         position: "0,0"
         width: "154"
         height: "500"

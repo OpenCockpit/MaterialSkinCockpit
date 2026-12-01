@@ -17,7 +17,7 @@
                     itemHeight: "$list_item_height"
                     name: "menulist"
                     position: "0,0"
-                    size: "e,eval(($height-109)/$list_item_height*$list_item_height)"
+                    size: "e,($height-109)/$list_item_height*$list_item_height"
                     zPosition: "10"
       - row:
           # the status, its picture; the interface
@@ -78,8 +78,8 @@
           # the information strip
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_InfoStrip.ymlinc"
+                - include:
+                    file: "screenpart_InfoStrip"
                     position: "0,0"
                     width: "e"
                     height: "72"

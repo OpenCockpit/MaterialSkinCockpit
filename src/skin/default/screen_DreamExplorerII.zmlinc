@@ -3,13 +3,13 @@ screen:
   position: "fill"
   title: "Dream-Explorer"
   children:
-    - xmlinc:
-        file: "screenpart_DreamExplorerIIBody.ymlinc"
+    - include:
+        file: "screenpart_DreamExplorerIIBody"
         position: "$window_medium_body_x,$window_medium_body_y"
         width: "$window_medium_body_width"
         height: "$window_medium_body_height"
-    - xmlinc:
-        file: "screenpart_Window.ymlinc"
+    - include:
+        file: "screenpart_Window"
         position: "center"
         width: "$window_medium_width"
         height: "$window_medium_height"

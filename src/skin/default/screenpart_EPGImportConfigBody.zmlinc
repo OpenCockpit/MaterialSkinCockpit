@@ -17,7 +17,7 @@
                     itemHeight: "$list_item_height"
                     name: "config"
                     position: "0,0"
-                    size: "e,eval(($height-142)/$list_item_height*$list_item_height)"
+                    size: "e,($height-142)/$list_item_height*$list_item_height"
                 - widget:
                     font: "md_body_large"
                     itemCornerRadius: "$radius_item"

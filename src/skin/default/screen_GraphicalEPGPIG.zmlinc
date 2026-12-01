@@ -2,8 +2,8 @@ screen:
   name: "GraphicalEPGPIG"
   position: "fill"
   children:
-    - xmlinc:
-        file: "screen_GraphMultiEPG.ymlinc"
+    - include:
+        file: "screen_GraphMultiEPG"
         position: "0,0"
     - widget:
         font: "md_body_medium"

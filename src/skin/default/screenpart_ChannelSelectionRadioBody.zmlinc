@@ -56,38 +56,38 @@
                                   'default': (52, [
                                       MultiContentEntryRectangle(pos = (0, 0), size = (1152, 52), backgroundColor = COLOR_BG, backgroundColorSelected = COLOR_BG_SELECTED, cornerRadius = $radius_item),
                                       MultiContentEntryText(pos = ($list_indent, 0), size = (60, 52), font = 1, flags = RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text = ROW_NUMBER, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),
-                                      MultiContentEntryPixmapAlphaBlend(pos = (eval($list_indent+72), 2), size = (80, 48), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_PICON),
+                                      MultiContentEntryPixmapAlphaBlend(pos = ($list_indent+72, 2), size = (80, 48), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_PICON),
                                       MultiContentEntryPixmapAlphaBlend(pos = ($list_indent, 10), size = (32, 32), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_FOLDER_ICON),
-                                      MultiContentEntryText(pos = (eval($list_indent+157), 0), size = (300, 52), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_NAME, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),
-                                      MultiContentEntryText(pos = (eval($list_indent+44), 0), size = (eval(1152-2*$list_indent-52), 52), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_DIRECTORY_NAME, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),
-                                      MultiContentEntryText(pos = ($list_indent, 0), size = (eval(1152-2*$list_indent-8), 52), font = 0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = ROW_MARKER_NAME, color = 'md_primary', color_sel = 'md_inverse_primary'),
-                                      MultiContentEntryPixmapAlphaBlend(pos = (eval(1152-$list_indent-8-256), 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_RECORD_ICON),
-                                      MultiContentEntryPixmapAlphaBlend(pos = (eval(1152-$list_indent-8-224), 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_CRYPT_ICON),
-                                      MultiContentEntryPixmapAlphaBlend(pos = (eval(1152-$list_indent-8-192), 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_TYPE_ICON),
-                                      MultiContentEntryProgress(pos = (eval(1152-$list_indent-8-152), 21), size = (60, 10), percent = PERCENT_PROGRESS, borderWidth = 1, foreColor = 'md_on_surface_variant', foreColorSelected = 'md_inverse_primary'),
-                                      MultiContentEntryText(pos = (eval($list_indent+469), 0), size = (eval(407-2*$list_indent), 52), font = 2, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_EVENT, color = COLOR_EVENT_FG, color_sel = COLOR_EVENT_FG_SELECTED),
-                                      MultiContentEntryText(pos = (eval(1152-$list_indent-8-80), 0), size = (80, 52), font = 3, flags = RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text = ROW_REMAINING, color = COLOR_REMAINING_FG, color_sel = COLOR_REMAINING_FG_SELECTED),
+                                      MultiContentEntryText(pos = ($list_indent+157, 0), size = (300, 52), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_NAME, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),
+                                      MultiContentEntryText(pos = ($list_indent+44, 0), size = (1152-2*$list_indent-52, 52), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_DIRECTORY_NAME, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),
+                                      MultiContentEntryText(pos = ($list_indent, 0), size = (1152-2*$list_indent-8, 52), font = 0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = ROW_MARKER_NAME, color = 'md_primary', color_sel = 'md_inverse_primary'),
+                                      MultiContentEntryPixmapAlphaBlend(pos = (1152-$list_indent-8-256, 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_RECORD_ICON),
+                                      MultiContentEntryPixmapAlphaBlend(pos = (1152-$list_indent-8-224, 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_CRYPT_ICON),
+                                      MultiContentEntryPixmapAlphaBlend(pos = (1152-$list_indent-8-192, 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_TYPE_ICON),
+                                      MultiContentEntryProgress(pos = (1152-$list_indent-8-152, 21), size = (60, 10), percent = PERCENT_PROGRESS, borderWidth = 1, foreColor = 'md_on_surface_variant', foreColorSelected = 'md_inverse_primary'),
+                                      MultiContentEntryText(pos = ($list_indent+469, 0), size = (407-2*$list_indent, 52), font = 2, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_EVENT, color = COLOR_EVENT_FG, color_sel = COLOR_EVENT_FG_SELECTED),
+                                      MultiContentEntryText(pos = (1152-$list_indent-8-80, 0), size = (80, 52), font = 3, flags = RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text = ROW_REMAINING, color = COLOR_REMAINING_FG, color_sel = COLOR_REMAINING_FG_SELECTED),
                                   ]),
                                   'two_lines': (84, [
                                       MultiContentEntryRectangle(pos = (0, 0), size = (1152, 84), backgroundColor = COLOR_BG, backgroundColorSelected = COLOR_BG_SELECTED, cornerRadius = $radius_item),
                                       MultiContentEntryText(pos = ($list_indent, 0), size = (60, 84), font = 1, flags = RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text = ROW_NUMBER, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),
-                                      MultiContentEntryPixmapAlphaBlend(pos = (eval($list_indent+72), 4), size = (120, 76), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_PICON),
+                                      MultiContentEntryPixmapAlphaBlend(pos = ($list_indent+72, 4), size = (120, 76), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_PICON),
                                       MultiContentEntryPixmapAlphaBlend(pos = ($list_indent, 26), size = (32, 32), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_FOLDER_ICON),
-                                      MultiContentEntryText(pos = (eval($list_indent+204), 8), size = (eval(832-2*$list_indent), 34), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_NAME, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),
-                                      MultiContentEntryText(pos = (eval($list_indent+44), 0), size = (eval(1152-2*$list_indent-52), 84), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_DIRECTORY_NAME, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),
-                                      MultiContentEntryText(pos = ($list_indent, 0), size = (eval(1152-2*$list_indent-8), 84), font = 0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = ROW_MARKER_NAME, color = 'md_primary', color_sel = 'md_inverse_primary'),
-                                      MultiContentEntryPixmapAlphaBlend(pos = (eval(1152-$list_indent-8-92), 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_RECORD_ICON),
-                                      MultiContentEntryPixmapAlphaBlend(pos = (eval(1152-$list_indent-8-60), 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_CRYPT_ICON),
-                                      MultiContentEntryPixmapAlphaBlend(pos = (eval(1152-$list_indent-8-28), 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_TYPE_ICON),
-                                      MultiContentEntryText(pos = (eval($list_indent+204), 46), size = (eval(764-2*$list_indent), 30), font = 2, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_EVENT, color = COLOR_EVENT_FG, color_sel = COLOR_EVENT_FG_SELECTED),
-                                      MultiContentEntryProgress(pos = (eval(1152-$list_indent-8-152), 56), size = (60, 10), percent = PERCENT_PROGRESS, borderWidth = 1, foreColor = 'md_on_surface_variant', foreColorSelected = 'md_inverse_primary'),
-                                      MultiContentEntryText(pos = (eval(1152-$list_indent-8-80), 46), size = (80, 30), font = 3, flags = RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text = ROW_REMAINING, color = COLOR_REMAINING_FG, color_sel = COLOR_REMAINING_FG_SELECTED),
+                                      MultiContentEntryText(pos = ($list_indent+204, 8), size = (832-2*$list_indent, 34), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_NAME, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),
+                                      MultiContentEntryText(pos = ($list_indent+44, 0), size = (1152-2*$list_indent-52, 84), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_DIRECTORY_NAME, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),
+                                      MultiContentEntryText(pos = ($list_indent, 0), size = (1152-2*$list_indent-8, 84), font = 0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = ROW_MARKER_NAME, color = 'md_primary', color_sel = 'md_inverse_primary'),
+                                      MultiContentEntryPixmapAlphaBlend(pos = (1152-$list_indent-8-92, 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_RECORD_ICON),
+                                      MultiContentEntryPixmapAlphaBlend(pos = (1152-$list_indent-8-60, 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_CRYPT_ICON),
+                                      MultiContentEntryPixmapAlphaBlend(pos = (1152-$list_indent-8-28, 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_TYPE_ICON),
+                                      MultiContentEntryText(pos = ($list_indent+204, 46), size = (764-2*$list_indent, 30), font = 2, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_EVENT, color = COLOR_EVENT_FG, color_sel = COLOR_EVENT_FG_SELECTED),
+                                      MultiContentEntryProgress(pos = (1152-$list_indent-8-152, 56), size = (60, 10), percent = PERCENT_PROGRESS, borderWidth = 1, foreColor = 'md_on_surface_variant', foreColorSelected = 'md_inverse_primary'),
+                                      MultiContentEntryText(pos = (1152-$list_indent-8-80, 46), size = (80, 30), font = 3, flags = RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text = ROW_REMAINING, color = COLOR_REMAINING_FG, color_sel = COLOR_REMAINING_FG_SELECTED),
                                   ])
                               }
                           }
                     textSeparator: "  •  "
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,$height-25"
                     width: "e"
                     height: "25"

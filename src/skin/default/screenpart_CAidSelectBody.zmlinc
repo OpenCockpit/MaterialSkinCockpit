@@ -18,12 +18,12 @@
                     itemHeight: "$list_item_height"
                     name: "list"
                     position: "0,0"
-                    size: "e,eval(($height-65)/$list_item_height*$list_item_height)"
+                    size: "e,($height-65)/$list_item_height*$list_item_height"
       - row:
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_InfoStrip.ymlinc"
+                - include:
+                    file: "screenpart_InfoStrip"
                     position: "0,0"
                     width: "$width"
                     height: "40"
@@ -32,8 +32,8 @@
       - row:
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,0"
                     width: "$width"
                     height: "25"

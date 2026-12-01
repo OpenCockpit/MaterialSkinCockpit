@@ -110,8 +110,8 @@
     size: "1020,17*$list_item_height"
     textOffset: "$list_indent,0"
     valign: "center"
-- xmlinc:
-    file: "screenpart_Pager.ymlinc"
+- include:
+    file: "screenpart_Pager"
     position: "840,810"
     width: "1020"
     height: "25"

@@ -1,14 +1,14 @@
 screen:
   name: "ScanStatusTemplate"
   children:
-    - xmlinc:
-        file: "screenpart_Window.ymlinc"
+    - include:
+        file: "screenpart_Window"
         position: "center"
         width: "$window_full_width"
         height: "$window_full_height"
         window_inset_x: "$window_full_body_x"
-    - xmlinc:
-        file: "screenpart_ScanStatusBody.ymlinc"
+    - include:
+        file: "screenpart_ScanStatusBody"
         position: "$window_full_body_x,$window_full_body_y+189"
         width: "$window_full_body_width"
         height: "$window_full_body_height-189"

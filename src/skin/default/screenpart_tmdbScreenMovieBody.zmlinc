@@ -195,8 +195,8 @@
                     size: "450,42"
                     transparent: "1"
                     zPosition: "2"
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,21"
                     width: "770"
                     height: "25"

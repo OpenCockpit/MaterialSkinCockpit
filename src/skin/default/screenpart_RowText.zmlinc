@@ -9,7 +9,7 @@
     text: |
               {
                   "template": [
-                      MultiContentEntryText(pos = ($list_indent, 0), size = (eval($width-2*$list_indent), $list_item_height), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = $row_text),
+                      MultiContentEntryText(pos = ($list_indent, 0), size = ($width-2*$list_indent, $list_item_height), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = $row_text),
                   ],
                   "fonts": [parseFont("$md_body_medium")],
                   "itemHeight": $list_item_height

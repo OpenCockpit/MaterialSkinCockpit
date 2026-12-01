@@ -3,6 +3,6 @@ screen:
   position: "fill"
   title: "Auto Timer"
   children:
-    - xmlinc:
-        file: "screen_AutoTimerServiceEditor.ymlinc"
+    - include:
+        file: "screen_AutoTimerServiceEditor"
         position: "0,0"

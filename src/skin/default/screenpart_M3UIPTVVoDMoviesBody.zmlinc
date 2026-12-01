@@ -20,14 +20,14 @@
                     position: "0,0"
                     shadowColor: "md_shadow"
                     shadowOffset: "-1,-1"
-                    size: "1320,eval(($height-110)/$list_item_height*$list_item_height)"
+                    size: "1320,($height-110)/$list_item_height*$list_item_height"
                     valign: "center"
                     zPosition: "12"
                 - widget:
                     itemCornerRadius: "$radius_item"
                     position: "0,0"
                     render: "Listbox"
-                    size: "1320,eval(($height-110)/$list_item_height*$list_item_height)"
+                    size: "1320,($height-110)/$list_item_height*$list_item_height"
                     source: "list"
                     children:
                       - convert:
@@ -35,15 +35,15 @@
                           text: |
                                     {
                                         "template": [
-                                            MultiContentEntryText(pos = (eval($list_indent+40), 0), size = (1250, 45), flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = 1),
+                                            MultiContentEntryText(pos = ($list_indent+40, 0), size = (1250, 45), flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = 1),
                                             MultiContentEntryPixmapAlphaBlend(pos = ($list_indent, 8), size = (30, 30), png = 2, flags=BT_SCALE|BT_KEEP_ASPECT_RATIO),
                                         ],
                                         "fonts": [parseFont("md_body_large")],
                                         "itemHeight": $list_item_height
                                     }
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
-                    position: "0,eval(($height-110)/$list_item_height*$list_item_height+3)"
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,($height-110)/$list_item_height*$list_item_height+3"
                     width: "1320"
                     height: "25"
                     connection: "list"

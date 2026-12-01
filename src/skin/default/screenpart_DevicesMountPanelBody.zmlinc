@@ -19,7 +19,7 @@
                 - list:
                     itemCornerRadius: "$radius_item"
                     position: "0,0"
-                    size: "e,eval(($height-27)/126*126)"
+                    size: "e,($height-27)/126*126"
                     source: "list"
                     transparent: "1"
                     item:
@@ -57,8 +57,8 @@
           # the pager of the devices
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,0"
                     width: "e"
                     height: "e"

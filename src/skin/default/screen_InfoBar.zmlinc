@@ -4,8 +4,8 @@ screen:
   size: "1920,1080"
   title: "InfoBar"
   children:
-    - xmlinc:
-        file: "screenpart_InfoBar.ymlinc"
+    - include:
+        file: "screenpart_InfoBar"
         position: "38,862"
         width: "$screen_width"
         height: "$screen_height"

@@ -2,8 +2,8 @@ screen:
   name: "PlutoTV"
   position: "fill"
   children:
-    - xmlinc:
-        file: "screenpart_Window.ymlinc"
+    - include:
+        file: "screenpart_Window"
         position: "center"
         width: "$window_full_width"
         height: "$window_full_height"
@@ -13,8 +13,8 @@ screen:
         position: "5,$window_header_height+3"
         size: "$screen_width-20,$screen_height-$window_header_height-78"
         zPosition: "-1"
-    - xmlinc:
-        file: "screenpart_PlutoTVBody.ymlinc"
+    - include:
+        file: "screenpart_PlutoTVBody"
         position: "$window_full_body_x,$window_full_body_y"
         width: "$window_full_body_width"
         height: "$window_full_body_height"

@@ -327,8 +327,8 @@
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryText(pos=(10,7), size=(1646,42), font=0, flags=RT_HALIGN_LEFT, text=0), # index 2 is the Menu Titel
-			                                                                                            MultiContentEntryText(pos=(10,52), size=(1646,30), font=1, flags=RT_HALIGN_LEFT, text=2), # index 3 is the Description
+					MultiContentEntryText(pos=(10,7), size=(1676-40+20-10,42), font=0, flags=RT_HALIGN_LEFT, text=0), # index 2 is the Menu Titel
+			                                                                                            MultiContentEntryText(pos=(10,52), size=(1676-40+20-10,30), font=1, flags=RT_HALIGN_LEFT, text=2), # index 3 is the Description
 				],
 				"fonts": [parseFont("md_title_large"), parseFont("md_body_small")],
 				"itemHeight": 90
@@ -600,8 +600,8 @@
 			{
 				"template": [
 					MultiContentEntryPixmapAlphaTest(pos=(10,0), size=(72,72), png=0),
-					MultiContentEntryText(pos=(100,8), size=(1196,60), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_TOP, text=1),
-					MultiContentEntryText(pos=(1296,8), size=(360,60), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_TOP, text=2),
+					MultiContentEntryText(pos=(10+90,8), size=(1676-478+8-10,60), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_TOP, text=1),
+					MultiContentEntryText(pos=(1676-380,8), size=(360,60), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_TOP, text=2),
 				],
 				"fonts": [parseFont("md_headline_medium")],
 				"itemHeight": 75
@@ -640,7 +640,7 @@
 				                                                                                        57,  # itemHeight
 				                                                                                        [
 				                                                                                        MultiContentEntryText(pos=(10,6), size=(1100,57), font=0, text=1),
-					MultiContentEntryText(pos=(40,6), size=(1070,57), font=1, text=2),
+					MultiContentEntryText(pos=(10+30,6), size=(1070,57), font=1, text=2),
 				                                                                                        ]
 				                                                                                        ],
 				                                                                                        # Extended help with no headings
@@ -659,8 +659,8 @@
 				                                                                                        86,  # itemHeight
 				                                                                                        [
 				                                                                                        MultiContentEntryText(pos=(10,14), size=(1100,48), font=0, text=1),
-					MultiContentEntryText(pos=(40,0), size=(1070,45), font=2, text=2),
-					MultiContentEntryText(pos=(40,45), size=(1070,40), color="md_on_surface_variant", font=3, text=3),
+					MultiContentEntryText(pos=(10+30,0), size=(1070,45), font=2, text=2),
+					MultiContentEntryText(pos=(10+30,45), size=(1070,40), color="md_on_surface_variant", font=3, text=3),
 				                                                                                        ],
 				                                                                                        ],
 				                                                                                    },
@@ -724,12 +724,12 @@
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryText(pos=(130,0), size=(15,45), font=0, flags=RT_HALIGN_CENTER|RT_VALIGN_CENTER, text=1), #arrow
-				                                                                                            MultiContentEntryText(pos=(155,0), size=(350,30), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=2, color="md_on_surface", color_sel="md_inverse_on_surface"), #service name
-				                                                                                            MultiContentEntryText(pos=(435,0), size=(450,30), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=3, color="md_on_surface", color_sel="md_inverse_on_surface"), #event name
-				                                                                                            MultiContentEntryText(pos=(155,30), size=(350,30), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=7, color="md_on_surface", color_sel="md_inverse_on_surface"), #orbital position
-				                                                                                            MultiContentEntryText(pos=(435,30), size=(450,30), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=5, color="md_on_surface", color_sel="md_inverse_on_surface"), #duration
-				                                                                                            MultiContentEntryText(pos=(20,70), size=(1650,90), font=4, flags=RT_HALIGN_LEFT|RT_WRAP, text=4, color="md_on_surface", color_sel="md_inverse_on_surface"), #epg
+					MultiContentEntryText(pos=(10+120,0), size=(15,45), font=0, flags=RT_HALIGN_CENTER|RT_VALIGN_CENTER, text=1), #arrow
+				                                                                                            MultiContentEntryText(pos=(10+145,0), size=(350,30), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=2, color="md_on_surface", color_sel="md_inverse_on_surface"), #service name
+				                                                                                            MultiContentEntryText(pos=(10+425,0), size=(450,30), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=3, color="md_on_surface", color_sel="md_inverse_on_surface"), #event name
+				                                                                                            MultiContentEntryText(pos=(10+145,30), size=(350,30), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=7, color="md_on_surface", color_sel="md_inverse_on_surface"), #orbital position
+				                                                                                            MultiContentEntryText(pos=(10+425,30), size=(450,30), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=5, color="md_on_surface", color_sel="md_inverse_on_surface"), #duration
+				                                                                                            MultiContentEntryText(pos=(10+10,70), size=(1650,90), font=4, flags=RT_HALIGN_LEFT|RT_WRAP, text=4, color="md_on_surface", color_sel="md_inverse_on_surface"), #epg
 				                                                                                            MultiContentEntryPixmapAlphaBlend(pos=(10,5), size=(110,60), png=6, flags=BT_SCALE) #picon must be last otherwise won't work
 				],
 				"fonts": [parseFont("md_body_small"), parseFont("md_label_medium"), parseFont("md_label_medium"), parseFont("md_label_medium"), parseFont("md_body_small")],
@@ -775,7 +775,7 @@
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryText(pos=(10,0), size=(1656,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=1),
+					MultiContentEntryText(pos=(10,0), size=(1676-2*10,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=1),
 				],
 				"fonts": [parseFont("md_body_medium")],
 				"itemHeight": 45
@@ -798,7 +798,7 @@
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryText(pos=(110,0), size=(300,45), flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=1), # index 1 is the language name,
+					MultiContentEntryText(pos=(10+100,0), size=(300,45), flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=1), # index 1 is the language name,
 					MultiContentEntryPixmap(pos=(10,2), size=(60,40), png=2), # index 2 is the pixmap
 				],
 				"fonts": [parseFont("md_body_medium")],
@@ -850,9 +850,9 @@
 			{
 				"template": [
 					MultiContentEntryText(pos=(10,5), size=(950,35), flags=RT_HALIGN_LEFT, text=1), # index 0 is the MenuText,
-					MultiContentEntryText(pos=(970,10), size=(500,35), font=1, flags=RT_HALIGN_RIGHT, text=4),
-					MultiContentEntryPixmapAlphaBlend(pos=(1520,1), size=(42,42), flags=BT_SCALE|BT_KEEP_ASPECT_RATIO, png=3),
-					MultiContentEntryPixmapAlphaBlend(pos=(1572,12), size=(88,20), flags=BT_SCALE|BT_KEEP_ASPECT_RATIO, png=2),
+					MultiContentEntryText(pos=(10+960,10), size=(500,35), font=1, flags=RT_HALIGN_RIGHT, text=4),
+					MultiContentEntryPixmapAlphaBlend(pos=(10+1510,1), size=(42,42), flags=BT_SCALE|BT_KEEP_ASPECT_RATIO, png=3),
+					MultiContentEntryPixmapAlphaBlend(pos=(10+1562,12), size=(88,20), flags=BT_SCALE|BT_KEEP_ASPECT_RATIO, png=2),
 				],
 				"fonts": [parseFont("md_body_medium"), parseFont("md_label_medium")],
 				"itemHeight": 45
@@ -877,7 +877,7 @@
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryText(pos=(50,0), size=(1250,45), flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=1),
+					MultiContentEntryText(pos=(10+40,0), size=(1250,45), flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=1),
 					MultiContentEntryPixmapAlphaBlend(pos=(10,8), size=(30,30), png=2, flags=BT_SCALE|BT_KEEP_ASPECT_RATIO),
 				],
 				"fonts": [parseFont("md_body_large")],
@@ -1103,14 +1103,14 @@ for name in ("bouquets", "menu"):
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryText(pos=(10,0), size=(1646,90), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=2), # index 2 is the Hostname
-			                MultiContentEntryText(pos=(200,14), size=(1456,37), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=3), # index 3 is the sharename
-			                MultiContentEntryText(pos=(200,51), size=(1456,25), font=1, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=4), # index 4 is the sharedescription
-			                MultiContentEntryPixmapAlphaTest(pos=(57,9), size=(72,72), png=5), # index 5 is the nfs/cifs icon
-			                MultiContentEntryPixmapAlphaTest(pos=(125,9), size=(72,72), png=6), # index 6 is the isMounted icon
+					MultiContentEntryText(pos=(10,0), size=(1676-40+20-10,2*45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=2), # index 2 is the Hostname
+			                MultiContentEntryText(pos=(10+190,14), size=(1676-230+20-10,37), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=3), # index 3 is the sharename
+			                MultiContentEntryText(pos=(10+190,51), size=(1676-230+20-10,25), font=1, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=4), # index 4 is the sharedescription
+			                MultiContentEntryPixmapAlphaTest(pos=(10+47,9), size=(72,72), png=5), # index 5 is the nfs/cifs icon
+			                MultiContentEntryPixmapAlphaTest(pos=(10+115,9), size=(72,72), png=6), # index 6 is the isMounted icon
 				],
 				"fonts": [parseFont("md_body_medium"), parseFont("md_label_medium")],
-				"itemHeight": 90
+				"itemHeight": 2*45
 			}
 			</convert>
 		</widget>
@@ -1259,7 +1259,7 @@ for name in ("bouquets", "menu"):
 			{
 				"template": [
 					MultiContentEntryText(pos=(10,3), size=(1547,37), flags=RT_HALIGN_LEFT, text=1), # index 1 is the nim name,
-					MultiContentEntryText(pos=(70,41), size=(1487,84), font=1, flags=RT_HALIGN_LEFT, text=2), # index 2 is a description of the nim settings,
+					MultiContentEntryText(pos=(10+60,41), size=(1487,84), font=1, flags=RT_HALIGN_LEFT, text=2), # index 2 is a description of the nim settings,
 				],
 				"fonts": [parseFont("md_title_large"), parseFont("md_body_small")],
 				"itemHeight": 128
@@ -1407,8 +1407,8 @@ for name in ("bouquets", "menu"):
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryText(pos=(10,0), size=(1368,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=1),
-					MultiContentEntryText(pos=(1378,0), size=(285,45), font=0, flags=RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text=2)
+					MultiContentEntryText(pos=(10,0), size=(1676-313+15-10,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=1),
+					MultiContentEntryText(pos=(1676-298,0), size=(285,45), font=0, flags=RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text=2)
 				],
 				"fonts": [parseFont("md_body_medium")],
 				"itemHeight": 45
@@ -1446,7 +1446,7 @@ for name in ("bouquets", "menu"):
 			{"templates":
 				                                                        {"default": (33, [
 				                                                            MultiContentEntryText(pos=(10,0),   size=(620,33),  font=0, color="md_primary", flags=RT_HALIGN_LEFT,  text=0), # langname,
-					MultiContentEntryText(pos=(317,0),   size=(920,33),  font=0, flags=RT_HALIGN_LEFT,  text=1)
+					MultiContentEntryText(pos=(10+307,0),   size=(920,33),  font=0, flags=RT_HALIGN_LEFT,  text=1)
 				], False, "showNever"),
 				                                                        },
 				"fonts": [parseFont("md_body_small")],
@@ -1466,10 +1466,10 @@ for name in ("bouquets", "menu"):
 			{"templates":
 				                                                        {"default": (40, [
 				                                                            MultiContentEntryPixmapAlphaBlend(pos=(10,4),   size=(36,36), png=0), # key,
-					MultiContentEntryText(pos=(55,2),   size=(150,37),  font=0, flags=RT_HALIGN_LEFT,  text=1), # language,
-					MultiContentEntryText(pos=(220,2),  size=(1022,37),  font=0, flags=RT_HALIGN_LEFT,  text=2), # filename,
-					MultiContentEntryText(pos=(1270,2), size=(302,37), font=0, flags=RT_HALIGN_LEFT,  text=3), # site,
-					MultiContentEntryPixmapAlphaBlend(pos=(1607,8),   size=(36,36), png=4), # syncPng,
+					MultiContentEntryText(pos=(10+45,2),   size=(150,37),  font=0, flags=RT_HALIGN_LEFT,  text=1), # language,
+					MultiContentEntryText(pos=(10+210,2),  size=(1022,37),  font=0, flags=RT_HALIGN_LEFT,  text=2), # filename,
+					MultiContentEntryText(pos=(10+1260,2), size=(302,37), font=0, flags=RT_HALIGN_LEFT,  text=3), # site,
+					MultiContentEntryPixmapAlphaBlend(pos=(10+1597,8),   size=(36,36), png=4), # syncPng,
 				], True, "showNever"),
 				                                                        },
 				"fonts": [parseFont("md_body_small"), parseFont("md_label_medium")],
@@ -1492,7 +1492,7 @@ for name in ("bouquets", "menu"):
 			<convert type="TemplatedMultiContent">
 			{"templates":
 				                                                                                    {"default": (45, [
-				                                                                                        MultiContentEntryText(pos=(10,0), size=(1656,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER|RT_WRAP, text=0)
+				                                                                                        MultiContentEntryText(pos=(10,0), size=(1676-20+10-10,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER|RT_WRAP, text=0)
 				], True, "showNever"),
 				                                                                                    },
 				"fonts": [parseFont("md_body_medium")],
@@ -1649,7 +1649,7 @@ for name in ("bouquets", "menu"):
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryText(pos=(85,24), size=(1423,42), font=0, flags=RT_HALIGN_LEFT, text=0),
+					MultiContentEntryText(pos=(10+75,24), size=(1676-258+15-10,42), font=0, flags=RT_HALIGN_LEFT, text=0),
 					MultiContentEntryPixmapAlphaBlend(pos=(10,15), size=(72,72), png=3),
 				],
 				"fonts": [parseFont("md_title_large"), parseFont("md_body_small")],
@@ -1673,8 +1673,8 @@ for name in ("bouquets", "menu"):
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryText(pos=(123,7), size=(1535,39), font=0, flags=RT_HALIGN_LEFT, text=0), # index 0 is the name
-				                                                                                        MultiContentEntryText(pos=(123,49), size=(1535,57), font=1, flags=RT_HALIGN_LEFT, text=1), # index 1 is the state
+					MultiContentEntryText(pos=(10+113,7), size=(1676-153+22-10,39), font=0, flags=RT_HALIGN_LEFT, text=0), # index 0 is the name
+				                                                                                        MultiContentEntryText(pos=(10+113,49), size=(1676-153+22-10,57), font=1, flags=RT_HALIGN_LEFT, text=1), # index 1 is the state
 				                                                                                        MultiContentEntryPixmapAlphaBlend(pos=(10,7), size=(72,72), png=2), # index 2 is the status pixmap
 				],
 				"fonts": [parseFont("md_title_large"), parseFont("md_body_small")],
@@ -1734,9 +1734,9 @@ for name in ("bouquets", "menu"):
 				"template": [
 					MultiContentEntryText(pos=(10,3), size=(825,37), font=0, flags=RT_HALIGN_LEFT, text=0), # index 0 is the essid
 			                                                                                        MultiContentEntryText(pos=(10,39), size=(262,30), font=1, flags=RT_HALIGN_LEFT, text=5), # index 5 is the interface
-			                                                                                        MultiContentEntryText(pos=(295,39), size=(262,30), font=1, flags=RT_HALIGN_LEFT, text=4), # index 4 is the encryption
-			                                                                                        MultiContentEntryText(pos=(595,3), size=(352,30), font=1, flags=RT_HALIGN_LEFT, text=2), # index 2 is the signal
-			                                                                                        MultiContentEntryText(pos=(595,39), size=(352,30), font=1, flags=RT_HALIGN_LEFT, text=3), # index 3 is the maxrate
+			                                                                                        MultiContentEntryText(pos=(10+285,39), size=(262,30), font=1, flags=RT_HALIGN_LEFT, text=4), # index 4 is the encryption
+			                                                                                        MultiContentEntryText(pos=(10+585,3), size=(352,30), font=1, flags=RT_HALIGN_LEFT, text=2), # index 2 is the signal
+			                                                                                        MultiContentEntryText(pos=(10+585,39), size=(352,30), font=1, flags=RT_HALIGN_LEFT, text=3), # index 3 is the maxrate
 				],
 				"fonts": [parseFont("md_title_large"), parseFont("md_body_small")],
 				"itemHeight": 75
@@ -2032,7 +2032,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryText(pos=(10,0), size=(860,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0),
+					MultiContentEntryText(pos=(10,0), size=(880-2*10,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0),
 				],
 				"fonts": [parseFont("md_body_medium")],
 				"itemHeight": 45
@@ -2179,8 +2179,8 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryPixmapAlphaBlend(pos=(10,6), size=(48,48), png=0, flags=BT_SCALE|BT_KEEP_ASPECT_RATIO),
-					MultiContentEntryText(pos=(70,0), size=(1048,60), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=1),
+					MultiContentEntryPixmapAlphaBlend(pos=(10,(60-48)//2), size=(48,48), png=0, flags=BT_SCALE|BT_KEEP_ASPECT_RATIO),
+					MultiContentEntryText(pos=(10+48+12,0), size=(1128-2*10-48-12,60), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=1),
 				],
 				"fonts": [parseFont("md_body_medium")],
 				"itemHeight": 60
@@ -2202,7 +2202,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryText(pos=(10,0), size=(1108,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0),
+					MultiContentEntryText(pos=(10,0), size=(1128-2*10,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0),
 				],
 				"fonts": [parseFont("md_body_medium")],
 				"itemHeight": 45
@@ -2259,8 +2259,8 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryPixmapAlphaBlend(pos=(10,6), size=(48,48), png=0, flags=BT_SCALE|BT_KEEP_ASPECT_RATIO),
-					MultiContentEntryText(pos=(70,0), size=(1048,60), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=1),
+					MultiContentEntryPixmapAlphaBlend(pos=(10,(60-48)//2), size=(48,48), png=0, flags=BT_SCALE|BT_KEEP_ASPECT_RATIO),
+					MultiContentEntryText(pos=(10+48+12,0), size=(1128-2*10-48-12,60), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=1),
 				],
 				"fonts": [parseFont("md_body_medium")],
 				"itemHeight": 60
@@ -2527,7 +2527,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryText(pos=(10,0), size=(1108,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0),
+					MultiContentEntryText(pos=(10,0), size=(1128-2*10,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0),
 				],
 				"fonts": [parseFont("md_body_medium")],
 				"itemHeight": 45
@@ -2684,9 +2684,9 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryText(pos=(10,2), size=(1610,28), font=0, flags=RT_HALIGN_LEFT, text=0), # index 0 is the name
-				                                                                                        MultiContentEntryText(pos=(10,28), size=(1610,20), font=1, flags=RT_HALIGN_LEFT, text=2), # index 2 is the description
-				                                                                                        MultiContentEntryPixmapAlphaBlend(pos=(1626,3), size=(48,48), png=4, flags=BT_SCALE), # index 4 is the status pixmap
+					MultiContentEntryText(pos=(10,2), size=(1676-61+5-10,28), font=0, flags=RT_HALIGN_LEFT, text=0), # index 0 is the name
+				                                                                                        MultiContentEntryText(pos=(10,28), size=(1676-61+5-10,20), font=1, flags=RT_HALIGN_LEFT, text=2), # index 2 is the description
+				                                                                                        MultiContentEntryPixmapAlphaBlend(pos=(1676-50,3), size=(48,48), png=4, flags=BT_SCALE), # index 4 is the status pixmap
 				],
 				"fonts": [parseFont("md_body_small"), parseFont("md_label_medium")],
 				"itemHeight": 54
@@ -2721,7 +2721,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			{
 				"template": [
 					MultiContentEntryText(pos=(10,0), size=(660,60), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0),
-					MultiContentEntryPixmapAlphaTest(pos=(1052,10), size=(60,60), png=1),
+					MultiContentEntryPixmapAlphaTest(pos=(10+1042,10), size=(60,60), png=1),
 				],
 				"fonts": [parseFont("md_body_large")],
 				"itemHeight": 60
@@ -2751,7 +2751,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="30,1027" size="1860,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget backgroundColor="md_surface" backgroundColorMarked="md_surface_container_low" backgroundColorMarkedSelected="md_success" colorEventProgressbar="md_on_surface_variant" colorEventProgressbarBorder="md_outline" colorEventProgressbarBorderSelected="md_inverse_primary" colorEventProgressbarSelected="md_inverse_primary" colorServiceDescription="md_on_surface" colorServiceDescriptionSelected="md_inverse_on_surface" enableWrapAround="1" foregroundColorEventRemaining="md_secondary" foregroundColorEventRemainingSelected="md_inverse_primary" foregroundColorMarkedSelected="md_inverse_on_surface" foregroundColorServiceNotAvail="md_outline" itemCornerRadius="12" itemHeight="52" itemHeightTwoLine="84" markerLine="1" markerLineColor="md_outline_variant" markerTextAlignment="center" name="list" nonplayableMargins="0" piconMargin="2" position="38,90" progressBarWidth="60" progressPercentWidth="80" progressbarHeight="10" scrollbarMode="showNever" serviceEventSeparator=" • " serviceInfoFont="md_body_small" serviceNameFont="md_body_large" serviceNumberFont="md_body_large" serviceRemainingInfoFont="md_body_small" sidesMargin="10" size="1152,832" template="    {         'fonts': [parseFont('md_body_large'), parseFont('md_body_large'), parseFont('md_body_small'), parseFont('md_body_small')],         'templates': {             'default': (52, [                 MultiContentEntryRectangle(pos = (0, 0), size = (1152, 52), backgroundColor = COLOR_BG, backgroundColorSelected = COLOR_BG_SELECTED, cornerRadius = 12),                 MultiContentEntryText(pos = (10, 0), size = (60, 52), font = 1, flags = RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text = ROW_NUMBER, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),                 MultiContentEntryPixmapAlphaBlend(pos = (82, 2), size = (80, 48), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_PICON),                 MultiContentEntryPixmapAlphaBlend(pos = (10, 10), size = (32, 32), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_FOLDER_ICON),                 MultiContentEntryText(pos = (167, 0), size = (300, 52), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_NAME, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),                 MultiContentEntryText(pos = (54, 0), size = (1080, 52), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_DIRECTORY_NAME, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),                 MultiContentEntryText(pos = (10, 0), size = (1124, 52), font = 0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = ROW_MARKER_NAME, color = 'md_primary', color_sel = 'md_inverse_primary'),                 MultiContentEntryPixmapAlphaBlend(pos = (878, 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_RECORD_ICON),                 MultiContentEntryPixmapAlphaBlend(pos = (910, 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_CRYPT_ICON),                 MultiContentEntryPixmapAlphaBlend(pos = (942, 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_TYPE_ICON),                 MultiContentEntryProgress(pos = (982, 21), size = (60, 10), percent = PERCENT_PROGRESS, borderWidth = 1, foreColor = 'md_on_surface_variant', foreColorSelected = 'md_inverse_primary'),                 MultiContentEntryText(pos = (479, 0), size = (387, 52), font = 2, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_EVENT, color = COLOR_EVENT_FG, color_sel = COLOR_EVENT_FG_SELECTED),                 MultiContentEntryText(pos = (1054, 0), size = (80, 52), font = 3, flags = RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text = ROW_REMAINING, color = COLOR_REMAINING_FG, color_sel = COLOR_REMAINING_FG_SELECTED),             ]),             'two_lines': (84, [                 MultiContentEntryRectangle(pos = (0, 0), size = (1152, 84), backgroundColor = COLOR_BG, backgroundColorSelected = COLOR_BG_SELECTED, cornerRadius = 12),                 MultiContentEntryText(pos = (10, 0), size = (60, 84), font = 1, flags = RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text = ROW_NUMBER, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),                 MultiContentEntryPixmapAlphaBlend(pos = (82, 4), size = (120, 76), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_PICON),                 MultiContentEntryPixmapAlphaBlend(pos = (10, 26), size = (32, 32), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_FOLDER_ICON),                 MultiContentEntryText(pos = (214, 8), size = (812, 34), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_NAME, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),                 MultiContentEntryText(pos = (54, 0), size = (1080, 84), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_DIRECTORY_NAME, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),                 MultiContentEntryText(pos = (10, 0), size = (1124, 84), font = 0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = ROW_MARKER_NAME, color = 'md_primary', color_sel = 'md_inverse_primary'),                 MultiContentEntryPixmapAlphaBlend(pos = (1042, 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_RECORD_ICON),                 MultiContentEntryPixmapAlphaBlend(pos = (1074, 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_CRYPT_ICON),                 MultiContentEntryPixmapAlphaBlend(pos = (1106, 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_TYPE_ICON),                 MultiContentEntryText(pos = (214, 46), size = (744, 30), font = 2, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_EVENT, color = COLOR_EVENT_FG, color_sel = COLOR_EVENT_FG_SELECTED),                 MultiContentEntryProgress(pos = (982, 56), size = (60, 10), percent = PERCENT_PROGRESS, borderWidth = 1, foreColor = 'md_on_surface_variant', foreColorSelected = 'md_inverse_primary'),                 MultiContentEntryText(pos = (1054, 46), size = (80, 30), font = 3, flags = RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text = ROW_REMAINING, color = COLOR_REMAINING_FG, color_sel = COLOR_REMAINING_FG_SELECTED),             ])         }     }" textOffset="10,0" textSeparator="  •  " valign="center"/>
+		<widget backgroundColor="md_surface" backgroundColorMarked="md_surface_container_low" backgroundColorMarkedSelected="md_success" colorEventProgressbar="md_on_surface_variant" colorEventProgressbarBorder="md_outline" colorEventProgressbarBorderSelected="md_inverse_primary" colorEventProgressbarSelected="md_inverse_primary" colorServiceDescription="md_on_surface" colorServiceDescriptionSelected="md_inverse_on_surface" enableWrapAround="1" foregroundColorEventRemaining="md_secondary" foregroundColorEventRemainingSelected="md_inverse_primary" foregroundColorMarkedSelected="md_inverse_on_surface" foregroundColorServiceNotAvail="md_outline" itemCornerRadius="12" itemHeight="52" itemHeightTwoLine="84" markerLine="1" markerLineColor="md_outline_variant" markerTextAlignment="center" name="list" nonplayableMargins="0" piconMargin="2" position="38,90" progressBarWidth="60" progressPercentWidth="80" progressbarHeight="10" scrollbarMode="showNever" serviceEventSeparator=" • " serviceInfoFont="md_body_small" serviceNameFont="md_body_large" serviceNumberFont="md_body_large" serviceRemainingInfoFont="md_body_small" sidesMargin="10" size="1152,832" template="    {         'fonts': [parseFont('md_body_large'), parseFont('md_body_large'), parseFont('md_body_small'), parseFont('md_body_small')],         'templates': {             'default': (52, [                 MultiContentEntryRectangle(pos = (0, 0), size = (1152, 52), backgroundColor = COLOR_BG, backgroundColorSelected = COLOR_BG_SELECTED, cornerRadius = 12),                 MultiContentEntryText(pos = (10, 0), size = (60, 52), font = 1, flags = RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text = ROW_NUMBER, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),                 MultiContentEntryPixmapAlphaBlend(pos = (10+72, 2), size = (80, 48), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_PICON),                 MultiContentEntryPixmapAlphaBlend(pos = (10, 10), size = (32, 32), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_FOLDER_ICON),                 MultiContentEntryText(pos = (10+157, 0), size = (300, 52), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_NAME, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),                 MultiContentEntryText(pos = (10+44, 0), size = (1152-2*10-52, 52), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_DIRECTORY_NAME, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),                 MultiContentEntryText(pos = (10, 0), size = (1152-2*10-8, 52), font = 0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = ROW_MARKER_NAME, color = 'md_primary', color_sel = 'md_inverse_primary'),                 MultiContentEntryPixmapAlphaBlend(pos = (1152-10-8-256, 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_RECORD_ICON),                 MultiContentEntryPixmapAlphaBlend(pos = (1152-10-8-224, 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_CRYPT_ICON),                 MultiContentEntryPixmapAlphaBlend(pos = (1152-10-8-192, 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_TYPE_ICON),                 MultiContentEntryProgress(pos = (1152-10-8-152, 21), size = (60, 10), percent = PERCENT_PROGRESS, borderWidth = 1, foreColor = 'md_on_surface_variant', foreColorSelected = 'md_inverse_primary'),                 MultiContentEntryText(pos = (10+469, 0), size = (407-2*10, 52), font = 2, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_EVENT, color = COLOR_EVENT_FG, color_sel = COLOR_EVENT_FG_SELECTED),                 MultiContentEntryText(pos = (1152-10-8-80, 0), size = (80, 52), font = 3, flags = RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text = ROW_REMAINING, color = COLOR_REMAINING_FG, color_sel = COLOR_REMAINING_FG_SELECTED),             ]),             'two_lines': (84, [                 MultiContentEntryRectangle(pos = (0, 0), size = (1152, 84), backgroundColor = COLOR_BG, backgroundColorSelected = COLOR_BG_SELECTED, cornerRadius = 12),                 MultiContentEntryText(pos = (10, 0), size = (60, 84), font = 1, flags = RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text = ROW_NUMBER, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),                 MultiContentEntryPixmapAlphaBlend(pos = (10+72, 4), size = (120, 76), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_PICON),                 MultiContentEntryPixmapAlphaBlend(pos = (10, 26), size = (32, 32), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_FOLDER_ICON),                 MultiContentEntryText(pos = (10+204, 8), size = (832-2*10, 34), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_NAME, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),                 MultiContentEntryText(pos = (10+44, 0), size = (1152-2*10-52, 84), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_DIRECTORY_NAME, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),                 MultiContentEntryText(pos = (10, 0), size = (1152-2*10-8, 84), font = 0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = ROW_MARKER_NAME, color = 'md_primary', color_sel = 'md_inverse_primary'),                 MultiContentEntryPixmapAlphaBlend(pos = (1152-10-8-92, 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_RECORD_ICON),                 MultiContentEntryPixmapAlphaBlend(pos = (1152-10-8-60, 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_CRYPT_ICON),                 MultiContentEntryPixmapAlphaBlend(pos = (1152-10-8-28, 12), size = (28, 28), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_TYPE_ICON),                 MultiContentEntryText(pos = (10+204, 46), size = (764-2*10, 30), font = 2, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_EVENT, color = COLOR_EVENT_FG, color_sel = COLOR_EVENT_FG_SELECTED),                 MultiContentEntryProgress(pos = (1152-10-8-152, 56), size = (60, 10), percent = PERCENT_PROGRESS, borderWidth = 1, foreColor = 'md_on_surface_variant', foreColorSelected = 'md_inverse_primary'),                 MultiContentEntryText(pos = (1152-10-8-80, 46), size = (80, 30), font = 3, flags = RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text = ROW_REMAINING, color = COLOR_REMAINING_FG, color_sel = COLOR_REMAINING_FG_SELECTED),             ])         }     }" textOffset="10,0" textSeparator="  •  " valign="center"/>
 		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="15" position="30,974" size="1160,25" transparent="1"/>
 		<eLabel backgroundColor="md_outline_variant" position="1213,95" size="1,870" zPosition="-5"/>
 		<widget alphatest="blend" position="1245,135" render="Picon" size="200,120" source="ServiceEvent" zPosition="12">
@@ -2974,7 +2974,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			{
 				"template": [
 					MultiContentEntryText(pos=(10,10), size=(375,45), flags=RT_HALIGN_LEFT, text=0),
-					MultiContentEntryText(pos=(393,10), size=(645,45), flags=RT_HALIGN_LEFT, text=1)
+					MultiContentEntryText(pos=(10+383,10), size=(645,45), flags=RT_HALIGN_LEFT, text=1)
 				],
 				"fonts": [parseFont("md_body_large")],
 				"itemHeight": 52
@@ -6352,7 +6352,7 @@ self["tlayer"].setZPosition(-6)</applet>
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryText(pos=(10,0), size=(1464,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0),
+					MultiContentEntryText(pos=(10,0), size=(1484-2*10,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0),
 				],
 				"fonts": [parseFont("md_body_medium")],
 				"itemHeight": 45
@@ -6416,7 +6416,7 @@ self["tlayer"].setZPosition(-6)</applet>
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryText(pos=(10,0), size=(1464,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0),
+					MultiContentEntryText(pos=(10,0), size=(1484-2*10,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0),
 				],
 				"fonts": [parseFont("md_body_medium")],
 				"itemHeight": 45
@@ -6480,7 +6480,7 @@ self["tlayer"].setZPosition(-6)</applet>
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryText(pos=(10,0), size=(1464,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0),
+					MultiContentEntryText(pos=(10,0), size=(1484-2*10,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0),
 				],
 				"fonts": [parseFont("md_body_medium")],
 				"itemHeight": 45
@@ -6545,7 +6545,7 @@ self["tlayer"].setZPosition(-6)</applet>
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryText(pos=(10,0), size=(1464,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0),
+					MultiContentEntryText(pos=(10,0), size=(1484-2*10,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0),
 				],
 				"fonts": [parseFont("md_body_medium")],
 				"itemHeight": 45
@@ -6607,7 +6607,7 @@ self["tlayer"].setZPosition(-6)</applet>
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryText(pos=(80,10), size=(200,50), flags=RT_HALIGN_LEFT, text=1), # index 1 is the language name,
+					MultiContentEntryText(pos=(10+70,10), size=(200,50), flags=RT_HALIGN_LEFT, text=1), # index 1 is the language name,
 					MultiContentEntryPixmap(pos=(10,5), size=(60,40), png=2), # index 2 is the pixmap
 				],
 				"fonts": [parseFont("md_body_large")],
@@ -7037,8 +7037,8 @@ self["tlayer"].setZPosition(-6)</applet>
 			{
 				"template": [
 					MultiContentEntryPixmapAlphaBlend(pos=(10,2), size=(38,36), png=0),
-					MultiContentEntryText(pos=(57,0), size=(700,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=1),
-					MultiContentEntryText(pos=(770,0), size=(330,45), font=0, flags=RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text=2),
+					MultiContentEntryText(pos=(10+47,0), size=(700,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=1),
+					MultiContentEntryText(pos=(10+760,0), size=(330,45), font=0, flags=RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text=2),
 				],
 				"fonts": [parseFont("md_body_medium")],
 				"itemHeight": 45
@@ -7061,8 +7061,8 @@ self["tlayer"].setZPosition(-6)</applet>
 			{
 				"template": [
 					MultiContentEntryPixmapAlphaBlend(pos=(10,2), size=(38,36), png=0),
-					MultiContentEntryText(pos=(57,0), size=(700,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=1),
-					MultiContentEntryText(pos=(770,0), size=(330,45), font=0, flags=RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text=2),
+					MultiContentEntryText(pos=(10+47,0), size=(700,45), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=1),
+					MultiContentEntryText(pos=(10+760,0), size=(330,45), font=0, flags=RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text=2),
 				],
 				"fonts": [parseFont("md_body_medium")],
 				"itemHeight": 45
@@ -7094,9 +7094,9 @@ self["tlayer"].setZPosition(-6)</applet>
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryText(pos=(80,0), size=(1000,40), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0), # index 0 is Name
-				                                                                                    MultiContentEntryText(pos=(80,40), size=(250,20), font=1, flags=RT_HALIGN_LEFT|RT_VALIGN_TOP, text=1), # index 1 is type
-				                                                                                    MultiContentEntryText(pos=(350,40), size=(400,20), font=1, flags=RT_HALIGN_LEFT|RT_VALIGN_TOP, text=2), # index 2 is status
+					MultiContentEntryText(pos=(10+70,0), size=(1000,40), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0), # index 0 is Name
+				                                                                                    MultiContentEntryText(pos=(10+70,40), size=(250,20), font=1, flags=RT_HALIGN_LEFT|RT_VALIGN_TOP, text=1), # index 1 is type
+				                                                                                    MultiContentEntryText(pos=(10+340,40), size=(400,20), font=1, flags=RT_HALIGN_LEFT|RT_VALIGN_TOP, text=2), # index 2 is status
 				                                                                                    MultiContentEntryPixmapAlphaTest(pos=(10,10), size=(48,48), png=3), # index 3 is bt_icon
 				],
 				"fonts": [parseFont("md_body_medium") , parseFont("md_body_small")],
@@ -7129,8 +7129,8 @@ self["tlayer"].setZPosition(-6)</applet>
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryPixmapAlphaBlend(pos=(10,6), size=(48,48), png=1, flags=BT_SCALE|BT_KEEP_ASPECT_RATIO),
-					MultiContentEntryText(pos=(70,0), size=(1596,60), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0),
+					MultiContentEntryPixmapAlphaBlend(pos=(10,(60-48)//2), size=(48,48), png=1, flags=BT_SCALE|BT_KEEP_ASPECT_RATIO),
+					MultiContentEntryText(pos=(10+48+12,0), size=(1676-2*10-48-12,60), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0),
 				],
 				"fonts": [parseFont("md_body_medium")],
 				"itemHeight": 60
@@ -7493,9 +7493,9 @@ self["tlayer"].setZPosition(-6)</applet>
 			{
 				"template": [
 					MultiContentEntryPixmapAlphaTest(pos=(10,0), flags=BT_SCALE, size=(150,108), png=2), # Thumbnail
-				                                                                                        MultiContentEntryText(pos=(175,1), size=(862,78), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER|RT_WRAP, text=3), # Title
-				                                                                                        MultiContentEntryText(pos=(190,75), size=(300,33), font=1, flags=RT_HALIGN_LEFT, text=4), # Views
-				                                                                                        MultiContentEntryText(pos=(550,75), size=(300,33), font=1, flags=RT_HALIGN_LEFT, text=5), # Duration
+				                                                                                        MultiContentEntryText(pos=(10+165,1), size=(862,78), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER|RT_WRAP, text=3), # Title
+				                                                                                        MultiContentEntryText(pos=(10+180,75), size=(300,33), font=1, flags=RT_HALIGN_LEFT, text=4), # Views
+				                                                                                        MultiContentEntryText(pos=(10+540,75), size=(300,33), font=1, flags=RT_HALIGN_LEFT, text=5), # Duration
 				],
 				"fonts": [parseFont("md_body_large"), parseFont("md_body_small")],
 				"itemHeight": 108

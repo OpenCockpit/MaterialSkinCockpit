@@ -29,8 +29,8 @@
     serviceRemainingInfoFont: "md_body_small"
     sidesMargin: "$list_indent"
     size: "$width,$height-77"
-- xmlinc:
-    file: "screenpart_Pager.ymlinc"
+- include:
+    file: "screenpart_Pager"
     position: "0,$height-(77+25)/2"
     width: "$width"
     height: "25"

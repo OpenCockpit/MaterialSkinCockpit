@@ -7,4 +7,4 @@
     itemHeight: "$list_item_height"
     name: "config"
     position: "0,0"
-    size: "$width,eval($height/$list_item_height*$list_item_height)"
+    size: "$width,$height/$list_item_height*$list_item_height"

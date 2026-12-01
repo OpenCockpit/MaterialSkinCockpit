@@ -32,8 +32,8 @@
                     position: "0,62"
                     size: "830,15*$list_item_height"
                     transparent: "1"
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,739"
                     width: "830"
                     height: "25"

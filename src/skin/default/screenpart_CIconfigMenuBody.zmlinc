@@ -83,7 +83,7 @@
                     itemHeight: "$list_item_height"
                     name: "ServiceList"
                     position: "49,0"
-                    size: "e-175,eval(($height-264)/$list_item_height*$list_item_height)"
+                    size: "e-175,($height-264)/$list_item_height*$list_item_height"
                     transparent: "1"
                     zPosition: "1"
                 - widget:
@@ -99,8 +99,8 @@
           # the pager
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "49,0"
                     width: "e-175"
                     height: "25"

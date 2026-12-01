@@ -15,7 +15,7 @@
                     itemCornerRadius: "$radius_item"
                     position: "0,0"
                     render: "Listbox"
-                    size: "e,eval(($height-111)/$list_item_height*$list_item_height)"
+                    size: "e,($height-111)/$list_item_height*$list_item_height"
                     source: "list"
                     children:
                       - convert:
@@ -24,9 +24,9 @@
                                     {
                                         "template": [
                                             MultiContentEntryText(pos = ($list_indent, 5), size = (950, 35), flags = RT_HALIGN_LEFT, text = 1), # index 0 is the MenuText,
-                                            MultiContentEntryText(pos = (eval($list_indent+960), 10), size = (500, 35), font=1, flags = RT_HALIGN_RIGHT, text = 4),
-                                            MultiContentEntryPixmapAlphaBlend(pos = (eval($list_indent+1510), 1), size = (42, 42), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO, png = 3),
-                                            MultiContentEntryPixmapAlphaBlend(pos = (eval($list_indent+1562), 12), size = (88, 20), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO, png = 2),
+                                            MultiContentEntryText(pos = ($list_indent+960, 10), size = (500, 35), font=1, flags = RT_HALIGN_RIGHT, text = 4),
+                                            MultiContentEntryPixmapAlphaBlend(pos = ($list_indent+1510, 1), size = (42, 42), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO, png = 3),
+                                            MultiContentEntryPixmapAlphaBlend(pos = ($list_indent+1562, 12), size = (88, 20), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO, png = 2),
                                         ],
                                         "fonts": [parseFont("md_body_medium"), parseFont("md_label_medium")],
                                         "itemHeight": $list_item_height
@@ -60,8 +60,8 @@
           # the pager
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,0"
                     width: "e"
                     height: "25"

@@ -3,13 +3,13 @@ screen:
   position: "fill"
   title: "Auto DiseqC"
   children:
-    - xmlinc:
-        file: "screenpart_ConfigScreen.ymlinc"
+    - include:
+        file: "screenpart_ConfigScreen"
         position: "0,0"
         width: "$screen_width"
         height: "$screen_height"
-    - xmlinc:
-        file: "screenpart_AutoDiseqcBody.ymlinc"
+    - include:
+        file: "screenpart_AutoDiseqcBody"
         position: "$window_large_body_x+20,$window_large_body_y+595"
         width: "$window_large_body_width-20"
         height: "$window_large_body_height-595"

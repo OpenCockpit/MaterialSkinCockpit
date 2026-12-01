@@ -24,8 +24,8 @@
           - cell:
               rowspan: 7
               children:
-                - xmlinc:
-                    file: "screenpart_RemoteControl.ymlinc"
+                - include:
+                    file: "screenpart_RemoteControl"
                     position: "0,0"
                     width: "e"
                     height: "e"
@@ -41,8 +41,8 @@
                     render: "Listbox"
                     source: "list"
                     children:
-                      - xmlinc:
-                          file: "screenpart_RowText.ymlinc"
+                      - include:
+                          file: "screenpart_RowText"
                           position: "0,0"
                           width: "$width"
                           height: "$height"
@@ -60,14 +60,14 @@
           # their pager
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,0"
                     width: "e"
                     height: "e"
                     connection: "list"
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,0"
                     width: "e"
                     height: "e"
@@ -78,8 +78,8 @@
           # the language
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_WizardPictureLang.ymlinc"
+                - include:
+                    file: "screenpart_WizardPictureLang"
                     position: "0,0"
                     width: "e"
                     height: "e"

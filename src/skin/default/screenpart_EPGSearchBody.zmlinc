@@ -30,8 +30,8 @@
                     sidesMargin: "$list_indent"
                     size: "e,19*$list_item_height"
                     transparent: "1"
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,$height-25"
                     width: "e"
                     height: "25"
@@ -65,8 +65,8 @@
                                       - convert:
                                           type: "ServiceName"
                                           text: "Reference"
-                                - xmlinc:
-                                    file: "screenpart_Pig.ymlinc"
+                                - include:
+                                    file: "screenpart_Pig"
                                     position: "e-354,4"
                                     width: "354"
                                     height: "200"

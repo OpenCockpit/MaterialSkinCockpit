@@ -1,5 +1,5 @@
 # The surfaces of a popup whose size follows its content (MessageBoxSimple): the screen sizes itself in its own
-# applet, this one - included after it - draws the two surfaces of the window into that size, like screenpart_Window.ymlinc does
+# applet, this one - included after it - draws the two surfaces of the window into that size, like screenpart_Window does
 # for a window of a fixed size. popup_bottom: how much lower than the screen the bottom of the window is.
 - param: {name: "width"}
 - param: {name: "height"}

@@ -4,14 +4,14 @@ screen:
   size: "1931,1080"
   title: ""
   children:
-    - xmlinc:
-        file: "screenpart_Window.ymlinc"
+    - include:
+        file: "screenpart_Window"
         position: "center"
         width: "$window_small_width"
         height: "$window_small_height"
         window_inset_x: "$window_small_body_x"
-    - xmlinc:
-        file: "screenpart_ExtensionsListBody.ymlinc"
+    - include:
+        file: "screenpart_ExtensionsListBody"
         position: "$window_small_body_x,$window_small_body_y"
         width: "$window_small_body_width"
         height: "$window_small_body_height"

@@ -227,7 +227,7 @@
                                                     name: "config"
                                                     position: "0,0"
                                                     scrollbarMode: "showOnDemand"
-                                                    size: "e,eval(($height-200-152)/49*49)"
+                                                    size: "e,($height-200-152)/49*49"
                                                     transparent: "1"
                                       - row:
                                           - cell: {}

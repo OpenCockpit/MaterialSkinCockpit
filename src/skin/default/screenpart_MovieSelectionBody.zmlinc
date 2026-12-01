@@ -43,8 +43,8 @@
                       - convert:
                           type: "EventName"
                           text: "FullDescription"
-                - xmlinc:
-                    file: "screenpart_Pig.ymlinc"
+                - include:
+                    file: "screenpart_Pig"
                     position: "e-435,4"
                     width: "435"
                     height: "248"
@@ -172,8 +172,8 @@
           # the pager
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "5,0"
                     width: "1855"
                     height: "e"

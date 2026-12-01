@@ -23,26 +23,26 @@
     position: "-8,398"
     size: "$width+16,412"
     zPosition: "-9"
-- xmlinc:
-    file: "screenpart_CockpitGridList.ymlinc"
+- include:
+    file: "screenpart_CockpitGridList"
     position: "0,-16"
     width: "$width"
     height: "380"
     source: "bouquets"
-- xmlinc:
-    file: "screenpart_Pager.ymlinc"
+- include:
+    file: "screenpart_Pager"
     position: "0,364"
     width: "$width"
     height: "25"
     connection: "bouquets"
-- xmlinc:
-    file: "screenpart_CockpitGridList.ymlinc"
+- include:
+    file: "screenpart_CockpitGridList"
     position: "0,402"
     width: "$width"
     height: "380"
     source: "menu"
-- xmlinc:
-    file: "screenpart_Pager.ymlinc"
+- include:
+    file: "screenpart_Pager"
     position: "0,782"
     width: "$width"
     height: "25"

@@ -23,7 +23,7 @@
                                     {
                                         "template": [
                                             MultiContentEntryText(pos = ($list_indent, 3), size = (1547, 37), flags = RT_HALIGN_LEFT, text = 1), # index 1 is the nim name,
-                                            MultiContentEntryText(pos = (eval($list_indent+60), 41), size = (1487, 84), font = 1, flags = RT_HALIGN_LEFT, text = 2), # index 2 is a description of the nim settings,
+                                            MultiContentEntryText(pos = ($list_indent+60, 41), size = (1487, 84), font = 1, flags = RT_HALIGN_LEFT, text = 2), # index 2 is a description of the nim settings,
                                         ],
                                         "fonts": [parseFont("md_title_large"), parseFont("md_body_small")],
                                         "itemHeight": 128
@@ -31,8 +31,8 @@
       - row:
           - cell:
               children:
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,0"
                     width: "$width"
                     height: "25"

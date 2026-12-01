@@ -26,8 +26,8 @@
                     position: "0,62"
                     size: "830,7*$list_item_height"
                     transparent: "1"
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,392"
                     width: "830"
                     height: "25"
@@ -39,8 +39,8 @@
                     position: "0,479"
                     scrollbarMode: "showNever"
                     size: "830,246"
-                - xmlinc:
-                    file: "screenpart_Pager.ymlinc"
+                - include:
+                    file: "screenpart_Pager"
                     position: "0,749"
                     width: "830"
                     height: "25"

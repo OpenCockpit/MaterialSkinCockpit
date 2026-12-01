@@ -21,8 +21,8 @@
                       - convert:
                           type: "ServiceName"
                           text: "Reference"
-                - xmlinc:
-                    file: "screenpart_Pig.ymlinc"
+                - include:
+                    file: "screenpart_Pig"
                     position: "e-435,0"
                     width: "435"
                     height: "248"

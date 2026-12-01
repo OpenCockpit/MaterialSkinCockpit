@@ -1,7 +1,7 @@
 - param: {name: "width"}
 - param: {name: "height"}
-- xmlinc:
-    file: "screenpart_FilebrowserScreenPanel.ymlinc"
+- include:
+    file: "screenpart_FilebrowserScreenPanel"
     position: "$width-1664-6,$height-786-4"
     width: "1690"
     height: "902"

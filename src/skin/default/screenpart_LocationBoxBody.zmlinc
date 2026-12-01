@@ -32,9 +32,9 @@
     size: "1656,6*$list_item_height"
     zPosition: "2"
 
-- xmlinc:
-    file: "screenpart_Pager.ymlinc"
-    position: "7,eval(459+6*$list_item_height)"
+- include:
+    file: "screenpart_Pager"
+    position: "7,459+6*$list_item_height"
     width: "1656"
     height: "25"
     connection: "booklist"
