@@ -17,7 +17,6 @@
                     itemHeight: "$list_item_height"
                     name: "list"
                     position: "0,0"
-                    size: "$width,($height-137)/$list_item_height*$list_item_height"
       - row:
           - cell:
               children:

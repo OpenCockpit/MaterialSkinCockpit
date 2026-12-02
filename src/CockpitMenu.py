@@ -34,6 +34,8 @@ MEDIA_PREFIXES = (BOUQUET_PREFIX, SERVICE_PREFIX)  # the cockpit items of the up
 UPPER = "bouquets"  # the two lists of the cockpit menu in the skin: the bouquets and channels above, ...
 LOWER = "menu"  # ... everything else below (the list of every menu)
 SPLIT_SKIN = "MenuHorizontal_cockpit"  # the screen of the skin with the two lists
+MAIN_MENU_PATH = "cockpit:menu"  # the cockpit item that opens the menu
+MAIN_MENU_ICON = "mainmenu"
 PLUGIN_ICON = "plugin"  # the menuicon of a plugin that has none of its own
 BUTTONS = ("red", "green", "yellow", "blue")
 INITIAL_COUNT = 7  # how many bouquets and how many plugins the cockpit starts with
@@ -43,6 +45,7 @@ settings = getattr(config.plugins, PLUGIN.lower())
 settings.cockpit_menu = ConfigYesNo(default=True)
 settings.cockpit = ConfigText(default="", fixed_size=False)  # empty: nothing defined yet, see loadCockpit
 settings.cockpit_buttons = ConfigText(default="{}", fixed_size=False)
+settings.cockpit_menu_added = ConfigYesNo(default=False)  # the item that opens the menu has been put into a cockpit that was defined without it
 settings.cockpit_last = ConfigText(default="", fixed_size=False)  # the path of the cockpit that the cursor was on, see CockpitMenu
 
 
@@ -62,11 +65,23 @@ def loadCockpit():
         except ValueError:
             paths = None
         if isinstance(paths, list):
-            return [path for path in paths if isinstance(path, str) and path]
+            paths = [path for path in paths if isinstance(path, str) and path]
+            if not settings.cockpit_menu_added.value:
+                # a cockpit of before the item of the menu: the MENU key opens the editors now, the menu must stay reachable; the item goes in
+                # front of the first one of the lower list, once (whoever takes it out again does not get it back)
+                settings.cockpit_menu_added.value = True
+                settings.cockpit_menu_added.save()
+                if MAIN_MENU_PATH not in paths:
+                    index = next((index for index, path in enumerate(paths) if not path.startswith(MEDIA_PREFIXES)), len(paths))
+                    paths.insert(index, MAIN_MENU_PATH)
+                    saveCockpit(paths)
+            return paths
     if initial["nothing"]:
         return []
     paths = initialCockpit()
     if paths:
+        settings.cockpit_menu_added.value = True
+        settings.cockpit_menu_added.save()
         saveCockpit(paths)
     else:
         initial["nothing"] = True
@@ -217,13 +232,22 @@ def userInstalledPlugins():
 
 def initialCockpit():
     """The cockpit of a box where nothing is defined: up to INITIAL_COUNT bouquets of the TV (the upper list of the cockpit menu), in the order
-    of the channel selection, then up to INITIAL_COUNT plugins that the user has installed (the lower list)."""
+    of the channel selection, then the menu and up to INITIAL_COUNT plugins that the user has installed (the lower list)."""
     try:
         bouquets = [BOUQUET_PREFIX + ref for __name, ref in tvBouquets()[:INITIAL_COUNT]]
     except Exception as err:  # pylint: disable=broad-except
         logger.error("bouquets of the TV: %r", err)
         bouquets = []
-    return bouquets + [PLUGIN_PREFIX + pluginid for pluginid, __plugin in userInstalledPlugins()[:INITIAL_COUNT]]
+    return bouquets + [MAIN_MENU_PATH] + [PLUGIN_PREFIX + pluginid for pluginid, __plugin in userInstalledPlugins()[:INITIAL_COUNT]]
+
+
+def openMainMenu(menu):
+    menu.session.openWithCallback(menu.menuClosed, MainMenu, mdom.getroot())
+
+
+def mainMenuEntry(menu):
+    """The entry that opens the menu."""
+    return (_("Menu"), boundFunction(openMainMenu, menu), MAIN_MENU_ICON, 50, _("Open the menu"), MenuEntryPixmap(MAIN_MENU_ICON, menu.png_cache))
 
 
 def bouquetEntry(menu, name, ref):
@@ -309,6 +333,8 @@ def xmlEntry(menu, node):
 
 def resolve(menu, path):
     """The entry (text, action, key, weight, description, icon) of a cockpit item, None if there is none (it is gone, or the plugin is not installed)."""
+    if path == MAIN_MENU_PATH:
+        return mainMenuEntry(menu)
     for prefix, _where, _title in PLUGIN_KINDS:
         if path.startswith(prefix):
             return next((pluginEntry(menu, prefix, pluginid, plugin) for pluginid, plugin in listedPlugins(prefix) if pluginid == path[len(prefix):]), None)
@@ -363,8 +389,7 @@ class CockpitMenu(Menu):
             self.onExecBegin.remove(onlyEntry)
         self["key_previous"] = StaticText(_("Move up"))
         self["key_next"] = StaticText(_("Move down"))
-        self["key_menu"] = StaticText(_("MENU"))  # the footer shows a key only if its source has a text
-        self["key_text"] = StaticText(_("TEXT"))
+        self["key_text"] = StaticText(_("TEXT"))  # the footer shows a key only if its source has a text
         for color in BUTTONS[:-1]:  # the blue one is the one of Menu
             self["key_" + color] = StaticText("")
         self.updateButtons()
@@ -372,14 +397,13 @@ class CockpitMenu(Menu):
             "shiftUp": (boundFunction(self.moveCockpit, -1), _("Move the current cockpit item up")),
             "shiftDown": (boundFunction(self.moveCockpit, 1), _("Move the current cockpit item down")),
         }, prio=-1, description=_("Cockpit Actions"))
-        self["cockpitActions"] = HelpableActionMap(self, ["ColorActions", "MenuActions"], {
+        self["cockpitActions"] = HelpableActionMap(self, ["ColorActions"], {
             "red": (boundFunction(self.keyButton, "red"), _("Open the cockpit item of the red button")),
             "green": (boundFunction(self.keyButton, "green"), _("Open the cockpit item of the green button")),
             "yellow": (boundFunction(self.keyButton, "yellow"), _("Open the cockpit item of the yellow button")),
             "blue": (boundFunction(self.keyButton, "blue"), _("Open the cockpit item of the blue button")),
-            "menu": (self.openMainMenu, _("Open the menu")),
         }, prio=-1, description=_("Cockpit Actions"))
-        # the key TEXT, as the movie selection takes it (the action showText of the keymap context InfobarActions)
+        # the key TEXT, as the movie selection takes it (the action showText of the keymap context InfobarActions); MENU closes the menu like in every menu
         self["textActions"] = HelpableActionMap(self, "InfobarActions", {
             "showText": (self.keyText, _("Open the cockpit editor, the bouquet editor or the button editor")),
         }, prio=-1, description=_("Cockpit Actions"))
@@ -573,9 +597,6 @@ class CockpitMenu(Menu):
         self.createMenuList()
         self.activeSource().setIndex(target)
 
-    def openMainMenu(self):
-        self.session.openWithCallback(self.menuClosed, MainMenu, mdom.getroot())
-
     def keyBlue(self):
         return 0  # the blue key is a colour key like the others (keyButton)
 
@@ -652,7 +673,7 @@ def rootLevel():
     tree = treeLevel(mdom.getroot(), [], _("Edit cockpit items"))
 
     def rows(menu):
-        result = tree.rows(menu)
+        result = [(mainMenuEntry(menu), MAIN_MENU_PATH, None)] + tree.rows(menu)
         for prefix, _where, title in PLUGIN_KINDS:
             level = pluginsLevel(prefix, _(title))
             result.append(((level.title, None, "plugin_selection", 900, "", MenuEntryPixmap("plugin_selection", menu.png_cache)), "", level))

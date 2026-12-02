@@ -135,7 +135,6 @@
                                     setIconDistance: "10"
                                     setTimeWidth: "135"
                                     sidesMargin: "$list_indent"
-                                    size: "e,($height-132)/$list_item_height*$list_item_height"
                                     transparent: "1"
                                 - widget:
                                     backgroundColor: "md_surface"
@@ -148,7 +147,6 @@
                                     name: "bouquetlist"
                                     position: "0,0"
                                     sidesMargin: "$list_indent"
-                                    size: "e,($height-132)/$list_item_height*$list_item_height"
                                     transparent: "0"
                                     zPosition: "4"
           - cell: {}

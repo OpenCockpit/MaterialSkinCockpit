@@ -65,7 +65,6 @@
                 - list:
                     itemCornerRadius: "$radius_item"
                     position: "0,0"
-                    size: "e,($height-158)/84*84"
                     source: "config"
                     item:
                       # as wide as the list (the body); its table list_indent inside at the sides, 6 px at the top and the bottom

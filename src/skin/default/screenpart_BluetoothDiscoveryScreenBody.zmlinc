@@ -15,7 +15,6 @@
                     itemHeight: "$list_item_height_icon"
                     position: "0,0"
                     render: "Listbox"
-                    size: "$width,($height-25)/$list_item_height_icon*$list_item_height_icon"
                     source: "deviceList"
                     children:
                       - include:

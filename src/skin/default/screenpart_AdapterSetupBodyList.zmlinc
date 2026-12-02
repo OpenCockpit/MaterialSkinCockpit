@@ -1,10 +1,17 @@
 # The settings of the adapter: as many rows as fit in the height of the part.
 - param: {name: "width"}
 - param: {name: "height"}
-- widget:
-    font: "md_body_medium"
-    itemCornerRadius: "$radius_item"
-    itemHeight: "$list_item_height"
-    name: "config"
-    position: "0,0"
-    size: "$width,$height/$list_item_height*$list_item_height"
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"

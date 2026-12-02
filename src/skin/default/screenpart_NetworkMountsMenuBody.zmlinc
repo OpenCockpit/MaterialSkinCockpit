@@ -17,7 +17,6 @@
                     itemHeight: "$list_item_height"
                     name: "menulist"
                     position: "0,0"
-                    size: "e,($height-72)/$list_item_height*$list_item_height"
                     zPosition: "10"
       - row:
           # the information strip

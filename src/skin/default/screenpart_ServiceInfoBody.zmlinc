@@ -22,7 +22,6 @@
                     position: "0,0"
                     scrollbarMode: "showNever"
                     selectionDisabled: "1"
-                    size: "e,($height-84)/$list_item_height*$list_item_height"
       - row:
           # whether the service has HbbTV
           - cell:

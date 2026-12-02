@@ -622,6 +622,8 @@ skin:
         file: "screen_GraphMultiEPG"
     - include:
         file: "screen_GraphMultiEPGList"
+    - include:
+        file: "screen_GraphicalInfoBarEPG"
     - screenfamily:
         body: "screenpart_ConfigScreen"
         position: "fill"

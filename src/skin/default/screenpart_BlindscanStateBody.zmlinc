@@ -44,7 +44,6 @@
                     name: "config"
                     position: "0,0"
                     separatorLineColor: "md_outline_variant"
-                    size: "e,($height-121)/$list_item_height*$list_item_height"
           - cell: {}
           # the line between the transponders and what to do next (over their pager too)
           - cell:

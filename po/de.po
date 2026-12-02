@@ -118,6 +118,9 @@ msgstr "Cockpit-Eintrag der Taste"
 msgid "TEXT"
 msgstr "TEXT"
 
+msgid "Menu"
+msgstr "Menü"
+
 msgid "Open the menu"
 msgstr "Das Menü öffnen"
 

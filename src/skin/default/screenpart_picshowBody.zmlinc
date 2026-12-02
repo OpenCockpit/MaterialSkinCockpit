@@ -48,7 +48,6 @@
                     itemHeight: "$list_item_height"
                     name: "filelist"
                     position: "0,0"
-                    size: "e,($height-33)/$list_item_height*$list_item_height"
                     zPosition: "3"
       - row:
           - cell: {}

@@ -1,0 +1,21 @@
+# The graphical EPG of the infobar (EPGSelectionInfobarGrid, the skin name GraphicalInfoBarEPG): a full width window at the bottom
+# of the screen (the picture of the service stays visible above it) with the time line and three rows of the grid in it; the
+# bouquet list opens over the grid. The window is as high as its body (the time line and three rows of the grid, 251) and the
+# rest the full window has around its body: the header, the footer, the padding and the edge (window_full_trim_y). Its bottom edge is
+# the one of the full window (4 px from the screen edge, like the windows of the other EPG screens).
+screen:
+  name: "GraphicalInfoBarEPG"
+  position: "fill"
+  title: "Electronic Program Guide"
+  children:
+    - include:
+        file: "screenpart_Window"
+        position: "center,4+$window_full_height-(251+$window_full_trim_y)"
+        width: "$window_full_width"
+        height: "251+$window_full_trim_y"
+        window_inset_x: "$window_full_body_x"
+    - include:
+        file: "screenpart_GraphicalInfoBarEPGBody"
+        position: "$window_full_body_x,$window_full_body_y"
+        width: "$window_full_body_width"
+        height: "251"

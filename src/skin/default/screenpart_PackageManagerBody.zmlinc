@@ -15,7 +15,6 @@
                     itemHeight: "54"
                     position: "0,0"
                     render: "Listbox"
-                    size: "$width,($height-25)/54*54"
                     source: "list"
                     children:
                       - convert:

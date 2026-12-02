@@ -9,253 +9,303 @@
       - row:
           - cell:
               children:
-                - widget:
-                    backgroundColor: "md_key_red"
-                    font: "md_body_large"
-                    halign: "center"
-                    name: "labdisabled"
-                    position: "160,0"
-                    size: "150,38"
-                    valign: "center"
-                    zPosition: "1"
-                - widget:
-                    backgroundColor: "md_key_green"
-                    font: "md_body_large"
-                    halign: "center"
-                    name: "labactive"
-                    position: "160,0"
-                    size: "150,38"
-                    valign: "center"
-                    zPosition: "2"
-                - widget:
-                    backgroundColor: "md_key_red"
-                    font: "md_body_large"
-                    halign: "center"
-                    name: "labstop"
-                    position: "660,0"
-                    size: "150,38"
-                    valign: "center"
-                    zPosition: "1"
-                - widget:
-                    backgroundColor: "md_key_green"
-                    font: "md_body_large"
-                    halign: "center"
-                    name: "labrun"
-                    position: "660,0"
-                    size: "150,38"
-                    valign: "center"
-                    zPosition: "2"
-                - widget:
-                    font: "md_body_large"
-                    name: "autostart"
-                    position: "0,3"
-                    size: "150,38"
-                    transparent: "0"
-                    valign: "center"
-                - widget:
-                    font: "md_body_large"
-                    foregroundColor: "md_warning"
-                    name: "status"
-                    position: "420,3"
-                    size: "225,38"
-                    transparent: "0"
-                    valign: "center"
+                - table:
+                    columns: [150, 10, 150, 110, 225, 15, 150]
+                    rows: [41]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    name: "autostart"
+                                    transparent: "0"
+                                    valign: "center"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_key_red"
+                                    font: "md_body_large"
+                                    halign: "center"
+                                    name: "labdisabled"
+                                    valign: "center"
+                                    zPosition: "1"
+                                - widget:
+                                    backgroundColor: "md_key_green"
+                                    font: "md_body_large"
+                                    halign: "center"
+                                    name: "labactive"
+                                    valign: "center"
+                                    zPosition: "2"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    foregroundColor: "md_warning"
+                                    name: "status"
+                                    transparent: "0"
+                                    valign: "center"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_key_red"
+                                    font: "md_body_large"
+                                    halign: "center"
+                                    name: "labstop"
+                                    valign: "center"
+                                    zPosition: "1"
+                                - widget:
+                                    backgroundColor: "md_key_green"
+                                    font: "md_body_large"
+                                    halign: "center"
+                                    name: "labrun"
+                                    valign: "center"
+                                    zPosition: "2"
       - row:
           - cell: {}
       - row:
           - cell:
+              rowspan: 9
               children:
-                - widget:
-                    font: "md_body_large"
-                    name: "username"
-                    position: "0,0"
-                    size: "225,45"
-                    transparent: "1"
-                    valign: "center"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    name: "labuser"
-                    position: "315,0"
-                    size: "465,45"
-                    valign: "center"
+                - table:
+                    columns: [225, 90, 465, 30]
+                    rows: [45, 5, 45, 5, 45, 5, 45, 5, 45]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    name: "username"
+                                    transparent: "1"
+                                    valign: "center"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    name: "labuser"
+                                    valign: "center"
+                          - cell: {}
+                      - row:
+                          - cell: {}
+                          - cell: {}
+                          - cell: {}
+                          - cell: {}
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    name: "iface"
+                                    transparent: "1"
+                                    valign: "center"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    name: "labiface"
+                                    valign: "center"
+                          - cell: {}
+                      - row:
+                          - cell: {}
+                          - cell: {}
+                          - cell: {}
+                          - cell: {}
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    name: "port"
+                                    transparent: "1"
+                                    valign: "center"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    name: "labport"
+                                    valign: "center"
+                          - cell: {}
+                      - row:
+                          - cell: {}
+                          - cell: {}
+                          - cell: {}
+                          - cell: {}
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    name: "telnetport"
+                                    transparent: "1"
+                                    valign: "center"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    name: "labtelnetport"
+                                    valign: "center"
+                          - cell: {}
+                      - row:
+                          - cell: {}
+                          - cell: {}
+                          - cell: {}
+                          - cell: {}
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    name: "sharedir"
+                                    transparent: "1"
+                                    valign: "center"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    name: "labsharedir"
+                                    valign: "center"
+                          - cell: {}
+      - row:
+      - row:
+      - row:
+      - row:
+      - row:
+      - row:
+      - row:
+      - row:
       - row:
           - cell: {}
       - row:
           - cell:
+              rowspan: 3
               children:
-                - widget:
-                    font: "md_body_large"
-                    name: "iface"
-                    position: "0,0"
-                    size: "225,45"
-                    transparent: "1"
-                    valign: "center"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    name: "labiface"
-                    position: "315,0"
-                    size: "465,45"
-                    valign: "center"
+                - table:
+                    columns: [270, 60, 48, 432]
+                    rows: [48, 2, 48]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    name: "web"
+                                    transparent: "1"
+                                    valign: "center"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    alphatest: "on"
+                                    name: "webinactive"
+                                    pixmap: "icons/status_off.png"
+                                    zPosition: "1"
+                                - widget:
+                                    alphatest: "on"
+                                    name: "webactive"
+                                    pixmap: "icons/status_on.png"
+                                    zPosition: "2"
+                          - cell: {}
+                      - row:
+                          - cell: {}
+                          - cell: {}
+                          - cell: {}
+                          - cell: {}
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    name: "telnet"
+                                    transparent: "1"
+                                    valign: "center"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    alphatest: "on"
+                                    name: "telnetinactive"
+                                    pixmap: "icons/status_off.png"
+                                    zPosition: "1"
+                                - widget:
+                                    alphatest: "on"
+                                    name: "telnetactive"
+                                    pixmap: "icons/status_on.png"
+                                    zPosition: "2"
+                          - cell: {}
+      - row:
+      - row:
       - row:
           - cell: {}
       - row:
           - cell:
+              rowspan: 3
               children:
-                - widget:
-                    font: "md_body_large"
-                    name: "port"
-                    position: "0,0"
-                    size: "225,45"
-                    transparent: "1"
-                    valign: "center"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    name: "labport"
-                    position: "315,0"
-                    size: "465,45"
-                    valign: "center"
+                - table:
+                    columns: [300, 30, 48, 432]
+                    rows: [48, 2, 48]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    name: "xbox"
+                                    transparent: "1"
+                                    valign: "center"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    alphatest: "on"
+                                    name: "xboxinactive"
+                                    pixmap: "icons/status_off.png"
+                                    zPosition: "1"
+                                - widget:
+                                    alphatest: "on"
+                                    name: "xboxactive"
+                                    pixmap: "icons/status_on.png"
+                                    zPosition: "2"
+                          - cell: {}
+                      - row:
+                          - cell: {}
+                          - cell: {}
+                          - cell: {}
+                          - cell: {}
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    name: "dlna"
+                                    transparent: "1"
+                                    valign: "center"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    alphatest: "on"
+                                    name: "dlnainactive"
+                                    pixmap: "icons/status_off.png"
+                                    zPosition: "1"
+                                - widget:
+                                    alphatest: "on"
+                                    name: "dlnaactive"
+                                    pixmap: "icons/status_on.png"
+                                    zPosition: "2"
+                          - cell: {}
       - row:
-          - cell: {}
       - row:
-          - cell:
-              children:
-                - widget:
-                    font: "md_body_large"
-                    name: "telnetport"
-                    position: "0,0"
-                    size: "225,45"
-                    transparent: "1"
-                    valign: "center"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    name: "labtelnetport"
-                    position: "315,0"
-                    size: "465,45"
-                    valign: "center"
-      - row:
-          - cell: {}
-      - row:
-          - cell:
-              children:
-                - widget:
-                    font: "md_body_large"
-                    name: "sharedir"
-                    position: "0,0"
-                    size: "225,45"
-                    transparent: "1"
-                    valign: "center"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    name: "labsharedir"
-                    position: "315,0"
-                    size: "465,45"
-                    valign: "center"
-      - row:
-          - cell: {}
-      - row:
-          - cell:
-              children:
-                - widget:
-                    font: "md_body_large"
-                    name: "web"
-                    position: "0,0"
-                    size: "270,45"
-                    transparent: "1"
-                    valign: "center"
-                - widget:
-                    alphatest: "on"
-                    name: "webinactive"
-                    pixmap: "icons/status_off.png"
-                    position: "330,0"
-                    size: "48,48"
-                    zPosition: "1"
-                - widget:
-                    alphatest: "on"
-                    name: "webactive"
-                    pixmap: "icons/status_on.png"
-                    position: "330,0"
-                    size: "48,48"
-                    zPosition: "2"
-      - row:
-          - cell: {}
-      - row:
-          - cell:
-              children:
-                - widget:
-                    font: "md_body_large"
-                    name: "telnet"
-                    position: "0,0"
-                    size: "270,45"
-                    transparent: "1"
-                    valign: "center"
-                - widget:
-                    alphatest: "on"
-                    name: "telnetinactive"
-                    pixmap: "icons/status_off.png"
-                    position: "330,0"
-                    size: "48,48"
-                    zPosition: "1"
-                - widget:
-                    alphatest: "on"
-                    name: "telnetactive"
-                    pixmap: "icons/status_on.png"
-                    position: "330,0"
-                    size: "48,48"
-                    zPosition: "2"
-      - row:
-          - cell: {}
-      - row:
-          - cell:
-              children:
-                - widget:
-                    font: "md_body_large"
-                    name: "xbox"
-                    position: "0,0"
-                    size: "300,45"
-                    transparent: "1"
-                    valign: "center"
-                - widget:
-                    alphatest: "on"
-                    name: "xboxinactive"
-                    pixmap: "icons/status_off.png"
-                    position: "330,0"
-                    size: "48,48"
-                    zPosition: "1"
-                - widget:
-                    alphatest: "on"
-                    name: "xboxactive"
-                    pixmap: "icons/status_on.png"
-                    position: "330,0"
-                    size: "48,48"
-                    zPosition: "2"
-      - row:
-          - cell: {}
-      - row:
-          - cell:
-              children:
-                - widget:
-                    font: "md_body_large"
-                    name: "dlna"
-                    position: "0,0"
-                    size: "300,45"
-                    transparent: "1"
-                    valign: "center"
-                - widget:
-                    alphatest: "on"
-                    name: "dlnainactive"
-                    pixmap: "icons/status_off.png"
-                    position: "330,0"
-                    size: "48,48"
-                    zPosition: "1"
-                - widget:
-                    alphatest: "on"
-                    name: "dlnaactive"
-                    pixmap: "icons/status_on.png"
-                    position: "330,0"
-                    size: "48,48"
-                    zPosition: "2"

@@ -119,6 +119,9 @@ msgstr ""
 msgid "TEXT"
 msgstr ""
 
+msgid "Menu"
+msgstr ""
+
 msgid "Open the menu"
 msgstr ""
 

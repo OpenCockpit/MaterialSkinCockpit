@@ -23,7 +23,6 @@
                     name: "config"
                     position: "0,0"
                     separatorLineColor: "md_outline_variant"
-                    size: "e,($height-78)/$list_item_height*$list_item_height"
                 - widget:
                     conditional: "list"
                     font: "md_body_medium"
@@ -31,7 +30,6 @@
                     itemHeight: "$list_item_height"
                     name: "list"
                     position: "0,0"
-                    size: "e,($height-78)/$list_item_height*$list_item_height"
       - row:
           # its pager
           - cell:

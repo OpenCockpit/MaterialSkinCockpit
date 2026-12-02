@@ -20,7 +20,6 @@
                     itemCornerRadius: "$radius_item"
                     itemHeight: "$list_item_height_double"
                     position: "0,5"
-                    size: "$width-570,($height-30)/$list_item_height_double*$list_item_height_double"
                     source: "timerlist"
                     converter: "TemplatedMultiContent"
                     fonts: ["$timer_list_font"]

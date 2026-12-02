@@ -23,7 +23,6 @@
                     rowHeight: "42"
                     rowSplit1: "50"
                     rowSplit2: "45"
-                    size: "e,($height-25)/$list_item_height_double*$list_item_height_double"
       - row:
           # the pager
           - cell:

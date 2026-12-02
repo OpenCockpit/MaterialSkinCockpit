@@ -2,14 +2,21 @@
 # list of the messages (rxtext), as many rows as fit in the body.
 - param: {name: "width"}
 - param: {name: "height"}
-- widget:
-    backgroundColor: "md_surface"
-    enableWrapAround: "1"
-    font: "md_title_large"
-    foregroundColor: "md_on_surface"
-    itemHeight: "$list_item_height"
-    name: "rxtext"
-    position: "0,0"
-    scrollbarMode: "showNever"
-    size: "$width,$height/$list_item_height*$list_item_height"
-    transparent: "1"
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    enableWrapAround: "1"
+                    font: "md_title_large"
+                    foregroundColor: "md_on_surface"
+                    itemHeight: "$list_item_height"
+                    name: "rxtext"
+                    scrollbarMode: "showNever"
+                    transparent: "1"

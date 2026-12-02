@@ -35,7 +35,6 @@
                     itemHeight: "$row_height"
                     position: "0,0"
                     render: "Listbox"
-                    size: "e,($height-25-$strip_height-$list_gap)/$row_height*$row_height"
                     source: "$list_source"
                     transparent: "1"
                     children:

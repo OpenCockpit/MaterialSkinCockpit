@@ -1,4 +1,4 @@
-# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+# The keys of the numerical text input, a grid of 3 columns and 4 rows over the panel: the keys 1-9, then the help, 0, the help
 screen:
   backgroundColor: "md_surface"
   name: "NumericalTextInputHelpDialog"
@@ -11,87 +11,96 @@ screen:
         position: "0,0"
         size: "846,246"
         zPosition: "-1"
-    - widget:
-        font: "md_body_large"
-        halign: "center"
-        name: "key1"
+    - table:
         position: "3,3"
-        size: "280,60"
-        valign: "center"
-    - widget:
-        font: "md_body_large"
-        halign: "center"
-        name: "key2"
-        position: "283,3"
-        size: "280,60"
-        valign: "center"
-    - widget:
-        font: "md_body_large"
-        halign: "center"
-        name: "key3"
-        position: "563,3"
-        size: "280,60"
-        valign: "center"
-    - widget:
-        font: "md_body_large"
-        halign: "center"
-        name: "key4"
-        position: "3,63"
-        size: "280,60"
-        valign: "center"
-    - widget:
-        font: "md_body_large"
-        halign: "center"
-        name: "key5"
-        position: "283,63"
-        size: "280,60"
-        valign: "center"
-    - widget:
-        font: "md_body_large"
-        halign: "center"
-        name: "key6"
-        position: "563,63"
-        size: "280,60"
-        valign: "center"
-    - widget:
-        font: "md_body_large"
-        halign: "center"
-        name: "key7"
-        position: "3,123"
-        size: "280,60"
-        valign: "center"
-    - widget:
-        font: "md_body_large"
-        halign: "center"
-        name: "key8"
-        position: "283,123"
-        size: "280,60"
-        valign: "center"
-    - widget:
-        font: "md_body_large"
-        halign: "center"
-        name: "key9"
-        position: "563,123"
-        size: "280,60"
-        valign: "center"
-    - widget:
-        font: "md_body_large"
-        halign: "center"
-        name: "help1"
-        position: "3,183"
-        size: "280,60"
-        valign: "center"
-    - widget:
-        font: "md_body_large"
-        halign: "center"
-        name: "key0"
-        position: "283,183"
-        size: "280,60"
-        valign: "center"
-    - widget:
-        font: "md_body_large"
-        halign: "center"
-        name: "help2"
-        position: "563,183"
-        size: "280,60"
-        valign: "center"
+        columns: [280, 280, 280]
+        rows: [60, 60, 60, 60]
+        body:
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        font: "md_body_large"
+                        halign: "center"
+                        name: "key1"
+                        valign: "center"
+              - cell:
+                  children:
+                    - widget:
+                        font: "md_body_large"
+                        halign: "center"
+                        name: "key2"
+                        valign: "center"
+              - cell:
+                  children:
+                    - widget:
+                        font: "md_body_large"
+                        halign: "center"
+                        name: "key3"
+                        valign: "center"
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        font: "md_body_large"
+                        halign: "center"
+                        name: "key4"
+                        valign: "center"
+              - cell:
+                  children:
+                    - widget:
+                        font: "md_body_large"
+                        halign: "center"
+                        name: "key5"
+                        valign: "center"
+              - cell:
+                  children:
+                    - widget:
+                        font: "md_body_large"
+                        halign: "center"
+                        name: "key6"
+                        valign: "center"
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        font: "md_body_large"
+                        halign: "center"
+                        name: "key7"
+                        valign: "center"
+              - cell:
+                  children:
+                    - widget:
+                        font: "md_body_large"
+                        halign: "center"
+                        name: "key8"
+                        valign: "center"
+              - cell:
+                  children:
+                    - widget:
+                        font: "md_body_large"
+                        halign: "center"
+                        name: "key9"
+                        valign: "center"
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        font: "md_body_large"
+                        halign: "center"
+                        name: "help1"
+                        valign: "center"
+              - cell:
+                  children:
+                    - widget:
+                        font: "md_body_large"
+                        halign: "center"
+                        name: "key0"
+                        valign: "center"
+              - cell:
+                  children:
+                    - widget:
+                        font: "md_body_large"
+                        halign: "center"
+                        name: "help2"
+                        valign: "center"

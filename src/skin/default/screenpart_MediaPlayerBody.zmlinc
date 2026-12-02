@@ -6,7 +6,7 @@
 - table:
     width: "$width"
     height: "$height"
-    columns: ["*"]
+    columns: [922, "*", 922]
     # headings, gap, lists, gap, title and tags, (free), year and genre, gap, progress
     rows: [43, 1, 550, 20, 194, "*", 37, 15, 45]
     body:
@@ -18,21 +18,20 @@
                     font: "md_title_large"
                     foregroundColor: "md_shadow"
                     halign: "center"
-                    position: "0,0"
-                    size: "922,43"
                     text: "F i l e l i s t"
                     zPosition: "5"
+          - cell: {}
+          - cell:
+              children:
                 - eLabel:
                     backgroundColor: "md_on_surface_variant"
                     font: "md_title_large"
                     foregroundColor: "md_shadow"
                     halign: "center"
-                    position: "$width-922,0"
-                    size: "922,43"
                     text: "P l a y l i s t"
                     zPosition: "5"
       - row:
-          - cell: {}
+          - cell: {colspan: 3}
       - row:
           - cell:
               children:
@@ -40,137 +39,209 @@
                     backgroundColor: "md_surface"
                     itemCornerRadius: "$radius_item"
                     name: "filelist"
-                    position: "0,0"
-                    size: "922,550"
+          - cell: {}
+          - cell:
+              children:
                 - widget:
                     backgroundColor: "md_surface"
                     name: "playlist"
-                    position: "$width-922,0"
                     scrollbarMode: "showNever"
                     selectionDisabled: "1"
-                    size: "922,550"
       - row:
-          - cell: {}
-      - row:
-          - cell:
-              children:
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_headline_medium"
-                    halign: "center"
-                    name: "title"
-                    position: "170,0"
-                    size: "1520,60"
-                    transparent: "1"
-                    valign: "top"
-                - eLabel:
-                    backgroundColor: "md_surface_container_highest"
-                    position: "160,52"
-                    size: "1540,3"
-                - widget:
-                    alphatest: "blend"
-                    name: "coverArt"
-                    pixmap: "no_coverArt.png"
-                    position: "0,52"
-                    size: "116,116"
-                    transparent: "1"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    foregroundColor: "md_surface_container_highest"
-                    name: "titletext"
-                    position: "170,67"
-                    size: "150,37"
-                    transparent: "1"
-                    valign: "top"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    foregroundColor: "md_surface_container_highest"
-                    name: "currenttext"
-                    position: "320,67"
-                    size: "1200,37"
-                    transparent: "1"
-                    valign: "top"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    foregroundColor: "md_surface_container_highest"
-                    name: "artisttext"
-                    position: "170,112"
-                    size: "150,37"
-                    transparent: "1"
-                    valign: "top"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    name: "artist"
-                    position: "320,112"
-                    size: "1020,37"
-                    transparent: "1"
-                    valign: "top"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    foregroundColor: "md_surface_container_highest"
-                    name: "albumtext"
-                    position: "170,157"
-                    size: "150,37"
-                    transparent: "1"
-                    valign: "top"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    name: "album"
-                    position: "320,157"
-                    size: "1020,37"
-                    transparent: "1"
-                    valign: "top"
-      - row:
-          - cell: {}
+          - cell: {colspan: 3}
       - row:
           - cell:
+              colspan: 3
               children:
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    foregroundColor: "md_surface_container_highest"
-                    name: "yeartext"
-                    position: "170,0"
-                    size: "150,37"
-                    transparent: "1"
-                    valign: "top"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    name: "year"
-                    position: "320,0"
-                    size: "375,37"
-                    transparent: "1"
-                    valign: "top"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    foregroundColor: "md_surface_container_highest"
-                    name: "genretext"
-                    position: "795,0"
-                    size: "150,37"
-                    transparent: "1"
-                    valign: "top"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    foregroundColor: "md_surface_container_highest"
-                    name: "genre"
-                    position: "945,0"
-                    size: "517,37"
-                    transparent: "1"
-                    valign: "top"
+                - table:
+                    columns: [116, 44, 1540, "*"]
+                    rows: [194]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - table:
+                                    columns: [116]
+                                    rows: [52, 116, 26]
+                                    body:
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    alphatest: "blend"
+                                                    name: "coverArt"
+                                                    pixmap: "no_coverArt.png"
+                                                    transparent: "1"
+                                      - row:
+                                          - cell: {}
+                          - cell: {}
+                          - cell:
+                              children:
+                                - table:
+                                    columns: [1540]
+                                    rows: [60, 7, 37, 8, 37, 8, 37]
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    font: "md_headline_medium"
+                                                    halign: "center"
+                                                    name: "title"
+                                                    position: "10,0"
+                                                    size: "1520,60"
+                                                    transparent: "1"
+                                                    valign: "top"
+                                                - eLabel:
+                                                    backgroundColor: "md_surface_container_highest"
+                                                    position: "0,52"
+                                                    size: "1540,3"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - table:
+                                                    columns: [10, 150, 1200, 180]
+                                                    rows: [37]
+                                                    body:
+                                                      - row:
+                                                          - cell: {}
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    backgroundColor: "md_surface"
+                                                                    font: "md_body_large"
+                                                                    foregroundColor: "md_surface_container_highest"
+                                                                    name: "titletext"
+                                                                    transparent: "1"
+                                                                    valign: "top"
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    backgroundColor: "md_surface"
+                                                                    font: "md_body_large"
+                                                                    foregroundColor: "md_surface_container_highest"
+                                                                    name: "currenttext"
+                                                                    transparent: "1"
+                                                                    valign: "top"
+                                                          - cell: {}
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              rowspan: 3
+                                              children:
+                                                - table:
+                                                    columns: [10, 150, 1020, 360]
+                                                    rows: [37, 8, 37]
+                                                    body:
+                                                      - row:
+                                                          - cell: {}
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    backgroundColor: "md_surface"
+                                                                    font: "md_body_large"
+                                                                    foregroundColor: "md_surface_container_highest"
+                                                                    name: "artisttext"
+                                                                    transparent: "1"
+                                                                    valign: "top"
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    backgroundColor: "md_surface"
+                                                                    font: "md_body_large"
+                                                                    name: "artist"
+                                                                    transparent: "1"
+                                                                    valign: "top"
+                                                          - cell: {}
+                                                      - row:
+                                                          - cell: {}
+                                                          - cell: {}
+                                                          - cell: {}
+                                                          - cell: {}
+                                                      - row:
+                                                          - cell: {}
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    backgroundColor: "md_surface"
+                                                                    font: "md_body_large"
+                                                                    foregroundColor: "md_surface_container_highest"
+                                                                    name: "albumtext"
+                                                                    transparent: "1"
+                                                                    valign: "top"
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    backgroundColor: "md_surface"
+                                                                    font: "md_body_large"
+                                                                    name: "album"
+                                                                    transparent: "1"
+                                                                    valign: "top"
+                                                          - cell: {}
+                                      - row:
+                                      - row:
+                          - cell: {}
       - row:
-          - cell: {}
+          - cell: {colspan: 3}
+      - row:
+          - cell:
+              colspan: 3
+              children:
+                - table:
+                    columns: [170, 150, 375, 100, 150, 517, "*"]
+                    rows: [37]
+                    body:
+                      - row:
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    foregroundColor: "md_surface_container_highest"
+                                    name: "yeartext"
+                                    transparent: "1"
+                                    valign: "top"
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    name: "year"
+                                    transparent: "1"
+                                    valign: "top"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    foregroundColor: "md_surface_container_highest"
+                                    name: "genretext"
+                                    transparent: "1"
+                                    valign: "top"
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    foregroundColor: "md_surface_container_highest"
+                                    name: "genre"
+                                    transparent: "1"
+                                    valign: "top"
+                          - cell: {}
+      - row:
+          - cell: {colspan: 3}
       - row:
           # the progress: the position, the slider (the pointer on it), the remaining time; the repeat mode at the right
           - cell:
+              colspan: 3
               children:
                 - table:
                     columns: ["*", 150, 20, 900, 20, 150, "*", 105]

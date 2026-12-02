@@ -19,7 +19,6 @@
                 - list:
                     itemCornerRadius: "$radius_item"
                     position: "0,0"
-                    size: "e,($height-27)/126*126"
                     source: "list"
                     transparent: "1"
                     item:

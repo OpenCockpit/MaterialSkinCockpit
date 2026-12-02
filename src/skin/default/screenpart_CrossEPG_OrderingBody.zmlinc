@@ -16,7 +16,6 @@
                     itemHeight: "$list_item_height"
                     name: "list"
                     position: "0,0"
-                    size: "$width,($height-25)/$list_item_height*$list_item_height"
                     transparent: "1"
       - row:
           - cell:

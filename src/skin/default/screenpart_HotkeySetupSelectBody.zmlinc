@@ -16,7 +16,6 @@
                     itemHeight: "$list_item_height"
                     name: "list"
                     position: "0,0"
-                    size: "e,($height-68-23-13-6*$list_item_height)/$list_item_height*$list_item_height"
       - row:
           # the chosen ones
           - cell:

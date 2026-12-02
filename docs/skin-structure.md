@@ -89,9 +89,10 @@ skin.yml                      lists the screens (and families of screens)
   `CockpitMenu` fills both, gives the cursor to one list at a time (selection and focus of its renderer, CHANNEL UP / DOWN) and puts
   *Cockpit - Media* or *Cockpit - Menu/Plugins* into the title; with the list style of the menus it is one list as before.
   Where nothing is defined (the setting `cockpit` is empty, not `[]`) the cockpit is filled once with up to 7 bouquets of the TV
-  (the upper list) and up to 7 plugins that the user has installed (the lower list), see `initialCockpit`; after that it is the user's.
+  (the upper list), the item that opens the menu, and up to 7 plugins that the user has installed (the lower list), see `initialCockpit`; after that it is the user's.
+  A cockpit that was defined before the item of the menu got it once, in front of its first plugin (`cockpit_menu_added`); whoever takes it out again does not get it back.
   The cockpit items are in `config.plugins.materialskincockpit.cockpit` (a JSON list of key paths, `plugin:<id>` for the plugin
-  list, `extension:<id>` for the extensions, `bouquet:<service reference>` for a bouquet of the TV, which opens the channel selection on it;
+  list, `extension:<id>` for the extensions, `cockpit:menu` for the menu (the menu icon `mainmenu`), `bouquet:<service reference>` for a bouquet of the TV, which opens the channel selection on it;
   the menu icon `bouquet` is in the skin; `service:<bouquet reference> >> <service reference>` for a channel, which zaps to it, with the menu
   icon `channel`), PREVIOUS / NEXT move the selected one, the four colour keys open the cockpit item that is
   assigned to them (`cockpit_buttons`, a JSON dict colour -> path; the footer shows its name) and TEXT (TXT, the action `showText` of the context

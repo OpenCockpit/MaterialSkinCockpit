@@ -9,170 +9,243 @@
       - row:
           - cell:
               children:
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    position: "143,0"
-                    render: "Label"
-                    size: "300,37"
-                    source: "LabelBSSID"
-                    valign: "left"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    position: "458,0"
-                    render: "Label"
-                    size: "495,37"
-                    source: "BSSID"
-                    valign: "center"
+                - table:
+                    columns: [143, 300, 15, 495, 135]
+                    rows: [37]
+                    body:
+                      - row:
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    render: "Label"
+                                    source: "LabelBSSID"
+                                    valign: "left"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    render: "Label"
+                                    source: "BSSID"
+                                    valign: "center"
+                          - cell: {}
       - row:
           - cell: {}
       - row:
           - cell:
               children:
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    position: "143,0"
-                    render: "Label"
-                    size: "300,37"
-                    source: "LabelESSID"
-                    valign: "center"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    position: "458,0"
-                    render: "Label"
-                    size: "495,37"
-                    source: "ESSID"
-                    valign: "center"
+                - table:
+                    columns: [143, 300, 15, 495, 135]
+                    rows: [37]
+                    body:
+                      - row:
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    render: "Label"
+                                    source: "LabelESSID"
+                                    valign: "center"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    render: "Label"
+                                    source: "ESSID"
+                                    valign: "center"
+                          - cell: {}
       - row:
           - cell: {}
       - row:
           - cell:
               children:
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    position: "143,0"
-                    render: "Label"
-                    size: "300,37"
-                    source: "LabelQuality"
-                    valign: "center"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    position: "458,0"
-                    render: "Label"
-                    size: "495,37"
-                    source: "quality"
-                    valign: "center"
+                - table:
+                    columns: [143, 300, 15, 495, 135]
+                    rows: [37]
+                    body:
+                      - row:
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    render: "Label"
+                                    source: "LabelQuality"
+                                    valign: "center"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    render: "Label"
+                                    source: "quality"
+                                    valign: "center"
+                          - cell: {}
       - row:
           - cell: {}
       - row:
           - cell:
               children:
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    position: "143,0"
-                    render: "Label"
-                    size: "300,37"
-                    source: "LabelSignal"
-                    valign: "center"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    position: "458,0"
-                    render: "Label"
-                    size: "495,37"
-                    source: "signal"
-                    valign: "center"
+                - table:
+                    columns: [143, 300, 15, 495, 135]
+                    rows: [37]
+                    body:
+                      - row:
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    render: "Label"
+                                    source: "LabelSignal"
+                                    valign: "center"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    render: "Label"
+                                    source: "signal"
+                                    valign: "center"
+                          - cell: {}
       - row:
           - cell: {}
       - row:
           - cell:
               children:
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    position: "143,0"
-                    render: "Label"
-                    size: "300,37"
-                    source: "LabelBitrate"
-                    valign: "center"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    position: "458,0"
-                    render: "Label"
-                    size: "495,37"
-                    source: "bitrate"
-                    valign: "center"
+                - table:
+                    columns: [143, 300, 15, 495, 135]
+                    rows: [37]
+                    body:
+                      - row:
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    render: "Label"
+                                    source: "LabelBitrate"
+                                    valign: "center"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    render: "Label"
+                                    source: "bitrate"
+                                    valign: "center"
+                          - cell: {}
       - row:
           - cell: {}
       - row:
           - cell:
               children:
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    position: "143,0"
-                    render: "Label"
-                    size: "300,37"
-                    source: "LabelEnc"
-                    valign: "center"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    position: "458,0"
-                    render: "Label"
-                    size: "495,37"
-                    source: "enc"
-                    valign: "center"
+                - table:
+                    columns: [143, 300, 15, 495, 135]
+                    rows: [37]
+                    body:
+                      - row:
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    render: "Label"
+                                    source: "LabelEnc"
+                                    valign: "center"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    render: "Label"
+                                    source: "enc"
+                                    valign: "center"
+                          - cell: {}
       - row:
           - cell: {}
       - row:
           - cell:
               children:
-                - widget:
-                    font: "md_body_large"
-                    foregroundColor: "md_warning"
-                    halign: "right"
-                    position: "0,0"
-                    render: "Label"
-                    size: "300,37"
-                    source: "Statustext"
-                    transparent: "1"
-                    zPosition: "10"
-                - widget:
-                    alphatest: "blend"
-                    name: "statuspic"
-                    pixmaps: "icons/status_on.png,icons/status_off.png"
-                    position: "308,2"
-                    size: "32,32"
-                    transparent: "1"
-                    zPosition: "10"
+                - table:
+                    columns: [300, 8, 32, 748]
+                    rows: [37]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    foregroundColor: "md_warning"
+                                    halign: "right"
+                                    render: "Label"
+                                    source: "Statustext"
+                                    transparent: "1"
+                                    zPosition: "10"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - table:
+                                    columns: [32]
+                                    rows: [2, 32, 3]
+                                    body:
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    alphatest: "blend"
+                                                    name: "statuspic"
+                                                    pixmaps: "icons/status_on.png,icons/status_off.png"
+                                                    transparent: "1"
+                                                    zPosition: "10"
+                                      - row:
+                                          - cell: {}
+                          - cell: {}
       - row:
           - cell: {}
       - row:
           - cell:
               children:
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    halign: "right"
-                    position: "458,0"
-                    render: "Label"
-                    size: "247,37"
-                    source: "IFtext"
-                    zPosition: "10"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    halign: "left"
-                    position: "713,0"
-                    render: "Label"
-                    size: "375,37"
-                    source: "IF"
-                    zPosition: "10"
+                - table:
+                    columns: [458, 247, 8, 375]
+                    rows: [37]
+                    body:
+                      - row:
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    halign: "right"
+                                    render: "Label"
+                                    source: "IFtext"
+                                    zPosition: "10"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "IF"
+                                    zPosition: "10"

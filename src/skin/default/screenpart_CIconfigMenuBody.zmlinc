@@ -83,7 +83,7 @@
                     itemHeight: "$list_item_height"
                     name: "ServiceList"
                     position: "49,0"
-                    size: "e-175,($height-264)/$list_item_height*$list_item_height"
+                    size: "e-175,fit"
                     transparent: "1"
                     zPosition: "1"
                 - widget:

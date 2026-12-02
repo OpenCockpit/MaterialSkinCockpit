@@ -34,7 +34,6 @@
                     position: "0,0"
                     render: "Listbox"
                     selectionDisabled: "0"
-                    size: "e,($height-259)/$list_item_height*$list_item_height"
                     source: "list"
                     children:
                       - convert:
