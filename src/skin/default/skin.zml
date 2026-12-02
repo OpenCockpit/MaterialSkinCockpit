@@ -817,6 +817,8 @@ skin:
     - include:
         file: "screen_BackupSelection"
     - include:
+        file: "screen_Processing"
+    - include:
         file: "screen_MessageBox"
     - include:
         file: "screen_MessageBoxSimple"

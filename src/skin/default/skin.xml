@@ -5918,6 +5918,45 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="checkList" position="122,146" scrollbarMode="showNever" size="1676,765" textOffset="10,0" valign="center"/>
 		<widget addon="Pager" backgroundColor="md_surface" conditional="checkList" connection="checkList" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
 	</screen>
+	<screen backgroundColor="md_transparent" cornerRadius="16" flags="wfNoBorder" name="Processing" position="center,center" resolution="1920,1080" size="800,239" title="Processing" zPosition="99">
+		<widget backgroundColor="md_surface_container_high" font="md_title_small_emphasized" foregroundColor="md_primary" halign="left" position="24,3" render="Label" size="752,40" source="Title" valign="center" zPosition="2"/>
+		<widget backgroundColor="md_surface_container" cornerRadius="6" foregroundColor="md_primary" name="progress" position="24,191" size="752,24" transparent="0"/>
+		<widget backgroundColor="md_surface" font="md_body_medium" halign="center" name="description" position="24,71" size="752,100" valign="top"/>
+		<applet type="onLayoutFinish">from enigma import ePoint, eSize
+from Components.Label import Label
+from skin import parseRadius, parseColor
+radiusBLayer, edgeValueBLayer = parseRadius("16")
+radiusTLayer, edgeValueTLayer = parseRadius("14")
+self["blayer"] = Label()
+self["blayer"].GUIcreate(self.instance)
+self["blayer"].instance.setCornerRadius(radiusBLayer, edgeValueBLayer)
+self["blayer"].instance.setBackgroundColor(parseColor("md_surface_container_high"))
+self["blayer"].instance.move(ePoint(0, 0))
+self["blayer"].setZPosition(-7)
+self["tlayer"] = Label()
+self["tlayer"].GUIcreate(self.instance)
+self["tlayer"].instance.setCornerRadius(radiusTLayer, edgeValueTLayer)
+self["tlayer"].instance.setBackgroundColor(parseColor("md_surface"))
+self["tlayer"].instance.move(ePoint(2, 47))
+self["tlayer"].setZPosition(-6)
+
+# (an applet is run with a locals dictionary of its own: a function sees what it needs only through its arguments)
+def fitLayers(screen=self, size=eSize, point=ePoint):
+    wsizex = screen.instance.size().width()
+    wsizey = screen.instance.size().height()
+    screen["blayer"].instance.resize(size(wsizex, wsizey))
+    screen["tlayer"].instance.resize(size(wsizex - 4, wsizey - 47 - 2))
+    # the bar is under the description, 24 px above the end of the window
+    screen["progress"].instance.move(point(24, wsizey - 24 - 24))
+
+fitLayers()
+
+def describe(description, setDescription=self.setDescription, fit=fitLayers):
+    setDescription(description)
+    fit()
+
+self.setDescription = describe</applet>
+	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="MessageBox" position="500,532" resolution="1920,1080" size="920,15" title="Message">
 		<widget backgroundColor="md_surface_container_high" font="md_title_small_emphasized" foregroundColor="md_primary" halign="left" position="15,3" render="Label" size="250,40" source="Title" valign="center" zPosition="2"/>
 		<widget backgroundColor="md_surface" font="md_title_large" name="text" position="100,12" size="780,0"/>
