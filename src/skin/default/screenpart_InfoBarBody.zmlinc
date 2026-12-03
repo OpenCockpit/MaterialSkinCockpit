@@ -160,14 +160,14 @@
                     backgroundColor: "md_surface_container_low"
                     font: "md_display_medium_emphasized"
                     foregroundColor: "md_on_surface"
-                    halign: "right"
+                    halign: "center"
                     render: "Label"
                     source: "session.CurrentService"
                     transparent: "1"
                     valign: "center"
                     zPosition: "20"
                     position: "20,0"
-                    size: "228,e"
+                    size: "243,e"
                     children:
                       - convert:
                           type: "COCServicePosition"
