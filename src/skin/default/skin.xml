@@ -6938,10 +6938,94 @@ if getattr(label, "pageHeight", 0):
 		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="list" position="122,146" scrollbarMode="showNever" size="1676,765" textOffset="10,0" valign="center"/>
 		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="122,913" size="1676,25" transparent="1"/>
 	</screen>
-	<screen backgroundColor="md_surface_overlay" flags="wfNoBorder" name="downloader" position="0,0" resolution="1920,1080" size="1920,60"/>
-	<screen backgroundColor="md_surface_overlay" flags="wfNoBorder" name="AutoBouquetsMaker" position="0,0" resolution="1920,1080" size="1920,60"/>
-	<screen backgroundColor="md_surface_overlay" flags="wfNoBorder" name="TerrestrialScan" position="0,0" resolution="1920,1080" size="1920,60"/>
-	<screen backgroundColor="md_surface_overlay" flags="wfNoBorder" name="MisPlsLcnScan" position="0,0" resolution="1920,1080" size="1920,60"/>
+	<screen backgroundColor="md_surface_overlay" flags="wfNoBorder" name="downloader" position="0,0" resolution="1920,1080" size="1920,60">
+		<widget backgroundColor="md_surface_overlay" font="md_title_large" name="action" position="10,5" size="650,45"/>
+		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="center" name="status" position="700,5" size="650,45"/>
+		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_on.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
+			<convert type="FrontendInfo">LOCK</convert>
+			<convert type="ConditionalShowHide"/>
+		</widget>
+		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_off.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
+			<convert type="FrontendInfo">LOCK</convert>
+			<convert type="ConditionalShowHide">Invert</convert>
+		</widget>
+		<widget backgroundColor="md_surface_overlay" conditional="tuner_text" font="md_title_large" halign="center" name="tuner_text" position="1433,5" size="35,45"/>
+		<widget backgroundColor="md_surface_overlay" conditional="Frontend" font="md_title_large" halign="left" position="1470,5" render="Label" size="130,45" source="Frontend">
+			<convert type="FrontendInfo">SNRdB</convert>
+		</widget>
+		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="right" position="1620,5" render="Label" size="130,45" source="progress_text">
+			<convert type="ProgressToText">InText</convert>
+		</widget>
+		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="left" position="1780,5" render="Label" size="110,45" source="progress_text">
+			<convert type="ProgressToText">InPercent</convert>
+		</widget>
+	</screen>
+	<screen backgroundColor="md_surface_overlay" flags="wfNoBorder" name="AutoBouquetsMaker" position="0,0" resolution="1920,1080" size="1920,60">
+		<widget backgroundColor="md_surface_overlay" font="md_title_large" name="action" position="10,5" size="650,45"/>
+		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="center" name="status" position="700,5" size="650,45"/>
+		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_on.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
+			<convert type="FrontendInfo">LOCK</convert>
+			<convert type="ConditionalShowHide"/>
+		</widget>
+		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_off.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
+			<convert type="FrontendInfo">LOCK</convert>
+			<convert type="ConditionalShowHide">Invert</convert>
+		</widget>
+		<widget backgroundColor="md_surface_overlay" conditional="tuner_text" font="md_title_large" halign="center" name="tuner_text" position="1433,5" size="35,45"/>
+		<widget backgroundColor="md_surface_overlay" conditional="Frontend" font="md_title_large" halign="left" position="1470,5" render="Label" size="130,45" source="Frontend">
+			<convert type="FrontendInfo">SNRdB</convert>
+		</widget>
+		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="right" position="1620,5" render="Label" size="130,45" source="progress_text">
+			<convert type="ProgressToText">InText</convert>
+		</widget>
+		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="left" position="1780,5" render="Label" size="110,45" source="progress_text">
+			<convert type="ProgressToText">InPercent</convert>
+		</widget>
+	</screen>
+	<screen backgroundColor="md_surface_overlay" flags="wfNoBorder" name="TerrestrialScan" position="0,0" resolution="1920,1080" size="1920,60">
+		<widget backgroundColor="md_surface_overlay" font="md_title_large" name="action" position="10,5" size="650,45"/>
+		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="center" name="status" position="700,5" size="650,45"/>
+		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_on.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
+			<convert type="FrontendInfo">LOCK</convert>
+			<convert type="ConditionalShowHide"/>
+		</widget>
+		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_off.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
+			<convert type="FrontendInfo">LOCK</convert>
+			<convert type="ConditionalShowHide">Invert</convert>
+		</widget>
+		<widget backgroundColor="md_surface_overlay" conditional="tuner_text" font="md_title_large" halign="center" name="tuner_text" position="1433,5" size="35,45"/>
+		<widget backgroundColor="md_surface_overlay" conditional="Frontend" font="md_title_large" halign="left" position="1470,5" render="Label" size="130,45" source="Frontend">
+			<convert type="FrontendInfo">SNRdB</convert>
+		</widget>
+		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="right" position="1620,5" render="Label" size="130,45" source="progress_text">
+			<convert type="ProgressToText">InText</convert>
+		</widget>
+		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="left" position="1780,5" render="Label" size="110,45" source="progress_text">
+			<convert type="ProgressToText">InPercent</convert>
+		</widget>
+	</screen>
+	<screen backgroundColor="md_surface_overlay" flags="wfNoBorder" name="MisPlsLcnScan" position="0,0" resolution="1920,1080" size="1920,60">
+		<widget backgroundColor="md_surface_overlay" font="md_title_large" name="action" position="10,5" size="650,45"/>
+		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="center" name="status" position="700,5" size="650,45"/>
+		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_on.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
+			<convert type="FrontendInfo">LOCK</convert>
+			<convert type="ConditionalShowHide"/>
+		</widget>
+		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_off.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
+			<convert type="FrontendInfo">LOCK</convert>
+			<convert type="ConditionalShowHide">Invert</convert>
+		</widget>
+		<widget backgroundColor="md_surface_overlay" conditional="tuner_text" font="md_title_large" halign="center" name="tuner_text" position="1433,5" size="35,45"/>
+		<widget backgroundColor="md_surface_overlay" conditional="Frontend" font="md_title_large" halign="left" position="1470,5" render="Label" size="130,45" source="Frontend">
+			<convert type="FrontendInfo">SNRdB</convert>
+		</widget>
+		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="right" position="1620,5" render="Label" size="130,45" source="progress_text">
+			<convert type="ProgressToText">InText</convert>
+		</widget>
+		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="left" position="1780,5" render="Label" size="110,45" source="progress_text">
+			<convert type="ProgressToText">InPercent</convert>
+		</widget>
+	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="AutoTimer" position="fill" resolution="1920,1080" title="Auto Timer">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
 		<eLabel backgroundColor="md_surface" cornerRadius="14" position="98,116" size="1724,848" zPosition="-10"/>
