@@ -5,46 +5,8 @@ screen:
   size: "1080,864"
   title: "Partnerbox - RemotePlayer"
   children:
-    - table:
-        columns: [991]
-        rows: [591, 88, 45]
-        spacing: "0,15"
-        body:
-          - row:
-              - cell: {}
-          - row:
-              - cell:
-                  children:
-                    - widget:
-                        backgroundColor: "md_surface_overlay"
-                        font: "md_body_large"
-                        foregroundColor: "md_on_surface"
-                        halign: "center"
-                        name: "ServiceName"
-                        position: "75,0"
-                        size: "915,88"
-                        valign: "center"
-                        zPosition: "1"
-          - row:
-              - cell:
-                  children:
-                    - widget:
-                        backgroundColor: "md_surface_overlay"
-                        font: "md_body_small"
-                        foregroundColor: "md_on_surface"
-                        halign: "left"
-                        name: "DateTime"
-                        position: "78,0"
-                        size: "750,45"
-                        transparent: "1"
-                        zPosition: "1"
-                    - widget:
-                        backgroundColor: "md_surface_overlay"
-                        font: "md_body_small"
-                        foregroundColor: "md_on_surface"
-                        halign: "right"
-                        name: "IP"
-                        position: "541,0"
-                        size: "450,45"
-                        transparent: "1"
-                        zPosition: "2"
+    - include:
+        file: "screenpart_RemotePlayerBody"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"

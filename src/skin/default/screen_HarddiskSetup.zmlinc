@@ -1,0 +1,12 @@
+screen:
+  name: "HarddiskSetup"
+  position: "fill"
+  children:
+    - include:
+        file: "screenpart_ScreenLarge"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_HarddiskSetupBody"
+        content_dx: "16"
+        content_dy: "121"

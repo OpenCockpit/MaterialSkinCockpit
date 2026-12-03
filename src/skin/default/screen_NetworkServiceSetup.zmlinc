@@ -1,0 +1,11 @@
+screen:
+  name: "NetworkServiceSetup"
+  position: "fill"
+  children:
+    - include:
+        file: "screenpart_ScreenLarge"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_NetworkServiceSetupBody"
+        content_dy: "15"

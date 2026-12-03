@@ -1,4 +1,4 @@
-# the end time of what the stock players play: in the right column of the player panel of Common (screenpart_PlayerPanel), over the date
+# the end time of what the stock players play: in the right column of the player panel of Common (screenpart_PlayerPanelBody), over the date
 - param: {name: "width"}
 - param: {name: "height"}
 - widget:

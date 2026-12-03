@@ -1,0 +1,10 @@
+screen:
+  name: "EPGRefreshServiceEditor"
+  position: "fill"
+  title: "Edit Services to refresh"
+  children:
+    - include:
+        file: "screenpart_ConfigScreen"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"

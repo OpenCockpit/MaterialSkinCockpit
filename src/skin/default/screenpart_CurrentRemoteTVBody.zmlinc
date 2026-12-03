@@ -1,10 +1,19 @@
 - param: {name: "width"}
 - param: {name: "height"}
-- widget:
-    font: "md_body_large"
-    halign: "center"
-    name: "text"
-    position: "0,0"
-    size: "$width,630"
-    valign: "center"
-    zPosition: "1"
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    halign: "center"
+                    name: "text"
+                    position: "0,0"
+                    size: "$width,630"
+                    valign: "center"
+                    zPosition: "1"

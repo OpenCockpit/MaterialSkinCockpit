@@ -1,0 +1,13 @@
+screen:
+  name: "SHOUTcastStreamripperRecordingPath"
+  position: "fill"
+  title: "Select record path for streamripper"
+  children:
+    - include:
+        file: "screenpart_ScreenMedium"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_SHOUTcastStreamripperRecordingPathBody"
+        content_dx: "14"
+        content_dy: "15"

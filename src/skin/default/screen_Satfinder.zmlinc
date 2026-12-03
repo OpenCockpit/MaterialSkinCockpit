@@ -1,0 +1,11 @@
+screen:
+  name: "Satfinder"
+  position: "fill"
+  title: "Satfinder"
+  children:
+    - include:
+        file: "screenpart_ScreenFull"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_SatfinderBody"

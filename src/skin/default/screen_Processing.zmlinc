@@ -12,33 +12,11 @@ screen:
   title: "Processing"
   zPosition: "99"
   children:
-    - widget:
-        backgroundColor: "md_surface_container_high"
-        font: "md_title_small_emphasized"
-        foregroundColor: "md_primary"
-        halign: "left"
-        position: "24,3"
-        render: "Label"
-        size: "752,40"
-        source: "Title"
-        valign: "center"
-        zPosition: "2"
-    - widget:
-        backgroundColor: "md_surface_container"
-        cornerRadius: "$radius_bar_thick"
-        foregroundColor: "md_primary"
-        name: "progress"
-        position: "24,$window_popup_header_height+24+100+20"
-        size: "752,24"
-        transparent: "0"
-    - widget:
-        backgroundColor: "md_surface"
-        font: "md_body_medium"
-        halign: "center"
-        name: "description"
-        position: "24,$window_popup_header_height+24"
-        size: "752,100"
-        valign: "top"
+    - include:
+        file: "screenpart_ProcessingBody"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
     - applet:
         type: "onLayoutFinish"
         text: |

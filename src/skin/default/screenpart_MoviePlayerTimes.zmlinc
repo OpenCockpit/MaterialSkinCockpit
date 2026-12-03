@@ -1,5 +1,5 @@
 # the times of what the stock players play: position, length, remaining - over the progress, in the line at the top of
-# the player panel of Common (screenpart_PlayerPanel)
+# the player panel of Common (screenpart_PlayerPanelBody)
 - param: {name: "width"}
 - param: {name: "height"}
 - table:

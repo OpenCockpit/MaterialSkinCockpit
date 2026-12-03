@@ -1,0 +1,68 @@
+# the content of the screen Standby
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    columns: [1870]
+    rows: [50, 100, 100, 780]
+    body:
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    font: "md_display_small"
+                    position: "50,0"
+                    size: "400,100"
+                    text: "Tuners in Use:"
+                - widget:
+                    font: "md_display_small"
+                    halign: "left"
+                    position: "450,0"
+                    render: "Label"
+                    size: "1000,100"
+                    source: "session.FrontendInfo"
+                    children:
+                      - convert:
+                          type: "FrontendInfo"
+                          text: "STRING,24,0"
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    font: "md_display_small"
+                    position: "50,0"
+                    size: "400,100"
+                    text: "Current Time:"
+                - widget:
+                    font: "md_display_small"
+                    halign: "left"
+                    position: "450,0"
+                    render: "Label"
+                    size: "512,100"
+                    source: "global.CurrentTime"
+                    children:
+                      - convert:
+                          type: "ClockToText"
+                          text: "Format:%F %H:%M"
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    font: "md_display_small"
+                    position: "50,0"
+                    size: "400,100"
+                    text: "Streaming Info:"
+                - widget:
+                    font: "md_display_small"
+                    halign: "left"
+                    noWrap: "1"
+                    position: "450,0"
+                    render: "Label"
+                    size: "1420,780"
+                    source: "session.CurrentService"
+                    valign: "top"
+                    children:
+                      - convert:
+                          type: "ClientsStreaming"
+                          text: "INFO_RESOLVE_SHORT"

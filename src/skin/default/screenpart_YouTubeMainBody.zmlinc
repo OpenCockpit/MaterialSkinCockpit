@@ -1,23 +1,32 @@
 - param: {name: "width"}
 - param: {name: "height"}
-- widget:
-    itemCornerRadius: "$radius_item"
-    position: "0,0"
-    render: "Listbox"
-    size: "$width,($height)/108*108"
-    source: "list"
-    transparent: "0"
-    children:
-      - convert:
-          type: "TemplatedMultiContent"
-          text: |
-                    {
-                        "template": [
-                            MultiContentEntryPixmapAlphaTest(pos=($list_indent,0), flags=BT_SCALE, size=(150,108), png=2), # Thumbnail
-                                                                                                    MultiContentEntryText(pos=($list_indent+165,1), size=(862,78), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER|RT_WRAP, text=3), # Title
-                                                                                                    MultiContentEntryText(pos=($list_indent+180,75), size=(300,33), font=1, flags=RT_HALIGN_LEFT, text=4), # Views
-                                                                                                    MultiContentEntryText(pos=($list_indent+540,75), size=(300,33), font=1, flags=RT_HALIGN_LEFT, text=5), # Duration
-                        ],
-                        "fonts": [parseFont("md_body_large"), parseFont("md_body_small")],
-                        "itemHeight": 108
-                    }
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    itemCornerRadius: "$radius_item"
+                    position: "0,0"
+                    render: "Listbox"
+                    size: "$width,($height)/108*108"
+                    source: "list"
+                    transparent: "0"
+                    children:
+                      - convert:
+                          type: "TemplatedMultiContent"
+                          text: |
+                                    {
+                                        "template": [
+                                            MultiContentEntryPixmapAlphaTest(pos=($list_indent,0), flags=BT_SCALE, size=(150,108), png=2), # Thumbnail
+                                                                                                                    MultiContentEntryText(pos=($list_indent+165,1), size=(862,78), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER|RT_WRAP, text=3), # Title
+                                                                                                                    MultiContentEntryText(pos=($list_indent+180,75), size=(300,33), font=1, flags=RT_HALIGN_LEFT, text=4), # Views
+                                                                                                                    MultiContentEntryText(pos=($list_indent+540,75), size=(300,33), font=1, flags=RT_HALIGN_LEFT, text=5), # Duration
+                                        ],
+                                        "fonts": [parseFont("md_body_large"), parseFont("md_body_small")],
+                                        "itemHeight": 108
+                                    }

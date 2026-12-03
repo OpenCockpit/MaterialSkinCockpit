@@ -1,0 +1,12 @@
+screen:
+  name: "MSNWeatherPlugin"
+  position: "fill"
+  title: "Weather Plugin"
+  children:
+    - include:
+        file: "screenpart_ScreenMedium"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_MSNWeatherPluginBody"
+        content_dx: "14"

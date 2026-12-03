@@ -1,0 +1,13 @@
+screen:
+  name: "CutListEditor"
+  position: "fill"
+  title: "Cutlist editor"
+  children:
+    - include:
+        file: "screenpart_ScreenFull"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_CutListEditorBody"
+        content_dx: "74"
+        content_dy: "17"

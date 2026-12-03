@@ -4,14 +4,8 @@ screen:
   size: "1200,300"
   zPosition: "2"
   children:
-    - widget:
-        backgroundColor: "md_transparent"
-        borderColor: "md_shadow"
-        borderWidth: "3"
-        font: "md_title_large"
-        halign: "center"
-        name: "text"
+    - include:
+        file: "screenpart_PiPSetupBody"
         position: "0,0"
-        size: "1200,287"
-        transparent: "1"
-        valign: "center"
+        width: "$screen_width"
+        height: "$screen_height"

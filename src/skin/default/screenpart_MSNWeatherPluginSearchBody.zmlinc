@@ -1,17 +1,26 @@
 # laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
 - param: {name: "width"}
 - param: {name: "height"}
-- widget:
-    conditional: "entrylist"
-    font: "md_body_medium"
-    itemCornerRadius: "$radius_item"
-    itemHeight: "$list_item_height"
-    name: "entrylist"
-    position: "0,0"
-    size: "$width,13*$list_item_height"
-- include:
-    file: "screenpart_Pager"
-    position: "0,765"
+- table:
     width: "$width"
-    height: "25"
-    connection: "entrylist"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    conditional: "entrylist"
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "entrylist"
+                    position: "0,0"
+                    size: "$width,13*$list_item_height"
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,765"
+                    width: "$width"
+                    height: "25"
+                    connection: "entrylist"

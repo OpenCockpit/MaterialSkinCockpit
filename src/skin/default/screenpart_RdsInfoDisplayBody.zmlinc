@@ -1,0 +1,44 @@
+# the content of the screen RdsInfoDisplay
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    columns: [1875]
+    rows: [135, 135]
+    spacing: "0,15"
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_transparent"
+                    borderColor: "md_shadow"
+                    borderWidth: "4"
+                    font: "md_title_large"
+                    foregroundColor: "md_secondary"
+                    halign: "center"
+                    name: "RadioText"
+                    position: "0,0"
+                    size: "1875,135"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+                - widget:
+                    name: "RassLogo"
+                    position: "0,0"
+                    size: "0,0"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_transparent"
+                    borderColor: "md_shadow"
+                    borderWidth: "4"
+                    font: "md_title_large"
+                    foregroundColor: "md_secondary"
+                    halign: "center"
+                    name: "RtpText"
+                    position: "0,0"
+                    size: "1875,135"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"

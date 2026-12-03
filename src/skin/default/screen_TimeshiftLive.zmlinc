@@ -4,11 +4,8 @@ screen:
   size: "450,45"
   zPosition: "2"
   children:
-    - eLabel:
-        backgroundColor: "md_transparent"
-        borderColor: "md_shadow"
-        borderWidth: "2"
-        font: "md_title_large"
+    - include:
+        file: "screenpart_TimeshiftLiveBody"
         position: "0,0"
-        size: "450,45"
-        text: "Timeshift Live"
+        width: "$screen_width"
+        height: "$screen_height"

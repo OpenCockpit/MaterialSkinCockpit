@@ -1,7 +1,16 @@
 - param: {name: "width"}
 - param: {name: "height"}
-- widget:
-    font: "console_font"
-    name: "list"
-    position: "0,0"
-    size: "$width,$height"
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "console_font"
+                    name: "list"
+                    position: "0,0"
+                    size: "$width,$height"

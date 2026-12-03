@@ -1,0 +1,11 @@
+screen:
+  name: "CrossEPG_Info"
+  position: "fill"
+  title: "CrossEPG Info"
+  children:
+    - include:
+        file: "screenpart_ScreenMedium"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_CrossEPG_InfoBody"

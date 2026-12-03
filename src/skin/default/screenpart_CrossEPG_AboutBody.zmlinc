@@ -1,8 +1,17 @@
 - param: {name: "width"}
 - param: {name: "height"}
-- widget:
-    backgroundColor: "md_surface"
-    font: "md_body_medium"
-    name: "about"
-    position: "0,0"
-    size: "$width,$height"
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_medium"
+                    name: "about"
+                    position: "0,0"
+                    size: "$width,$height"

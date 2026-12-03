@@ -3,18 +3,13 @@ screen:
   position: "fill"
   children:
     - include:
-        file: "screenpart_Window"
-        position: "center"
-        width: "$window_full_width"
-        height: "$window_full_height"
-        window_inset_x: "$window_full_body_x"
-    - ePixmap:
-        pixmap: "extensions/plutotv-backdrop.jpg"
-        position: "5,$window_header_height+3"
-        size: "$screen_width-20,$screen_height-$window_header_height-78"
-        zPosition: "-1"
+        file: "screenpart_ScreenFull"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_PlutoTVBody"
     - include:
-        file: "screenpart_PlutoTVBody"
-        position: "$window_full_body_x,$window_full_body_y"
-        width: "$window_full_body_width"
-        height: "$window_full_body_height"
+        file: "screenpart_PlutoTVOverlayBody"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"

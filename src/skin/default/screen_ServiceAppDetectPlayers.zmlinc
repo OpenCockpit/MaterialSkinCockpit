@@ -1,0 +1,12 @@
+screen:
+  name: "ServiceAppDetectPlayers"
+  position: "fill"
+  children:
+    - include:
+        file: "screenpart_ScreenMedium"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_ServiceAppDetectPlayersBody"
+        content_dx: "319"
+        content_dy: "178"

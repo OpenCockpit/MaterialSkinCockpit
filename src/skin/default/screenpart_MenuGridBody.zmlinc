@@ -9,45 +9,54 @@
 # to the outlined icon, like the list): the applet below swaps it in for the selected tile.
 - param: {name: "width"}
 - param: {name: "height"}
-- widget:
-    backgroundColorSelected: "md_inverse_surface"
-    foregroundColorSelected: "md_inverse_on_surface"
-    itemCornerRadius: "$radius_item"
-    listOrientation: "orGrid"
-    position: "0,0"
-    render: "COCGridListbox"
-    size: "$width,3*190"
-    source: "menu"
-    children:
-      - convert:
-          type: "TemplatedMultiContent"
-          text: |
-                    {
-                        "template": [
-                            MultiContentEntryPixmapAlphaBlend(pos = (71, 14), size = (96, 96), png = 5, flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER),
-                            MultiContentEntryText(pos = (6, 118), size = (226, 68), font = 0, flags = RT_HALIGN_CENTER|RT_VALIGN_TOP|RT_WRAP, text = 0),
-                        ],
-                        "fonts": [parseFont("md_body_medium")],
-                        "itemHeight": 190,
-                        "itemWidth": 238,
-                        "orientation": "orGrid",
-                    }
-- widget:
-    font: "md_body_medium"
-    foregroundColor: "md_primary"
-    halign: "center"
-    objectTypes: "description,StaticText"
-    position: "0,3*190+8"
-    render: "Label"
-    size: "$width,68"
-    source: "description"
-    valign: "center"
-- include:
-    file: "screenpart_Pager"
-    position: "0,$height-25"
+- table:
     width: "$width"
-    height: "25"
-    connection: "menu"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColorSelected: "md_inverse_surface"
+                    foregroundColorSelected: "md_inverse_on_surface"
+                    itemCornerRadius: "$radius_item"
+                    listOrientation: "orGrid"
+                    position: "0,0"
+                    render: "COCGridListbox"
+                    size: "$width,3*190"
+                    source: "menu"
+                    children:
+                      - convert:
+                          type: "TemplatedMultiContent"
+                          text: |
+                                    {
+                                        "template": [
+                                            MultiContentEntryPixmapAlphaBlend(pos = (71, 14), size = (96, 96), png = 5, flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER),
+                                            MultiContentEntryText(pos = (6, 118), size = (226, 68), font = 0, flags = RT_HALIGN_CENTER|RT_VALIGN_TOP|RT_WRAP, text = 0),
+                                        ],
+                                        "fonts": [parseFont("md_body_medium")],
+                                        "itemHeight": 190,
+                                        "itemWidth": 238,
+                                        "orientation": "orGrid",
+                                    }
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    objectTypes: "description,StaticText"
+                    position: "0,3*190+8"
+                    render: "Label"
+                    size: "$width,68"
+                    source: "description"
+                    valign: "center"
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,$height-25"
+                    width: "$width"
+                    height: "25"
+                    connection: "menu"
 # The menu hands in its icons at MenuIconSize (48): too small for a tile, and a bigger MenuIconSize would change the list.
 # The tiles get their own, from the same menuicons, at the size of the tile (the entries are the same but for the icon;
 # the Pager and the list see no difference). Entries without an icon (the numbers of "show numbers" make them 3 fields) get one too.

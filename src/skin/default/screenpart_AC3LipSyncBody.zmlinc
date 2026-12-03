@@ -1,0 +1,215 @@
+# the content of the screen AC3LipSync
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                # the L: the band at the top, the column at the left
+                - eLabel:
+                    backgroundColor: "md_surface_container"
+                    cornerRadius: "$radius_dialog"
+                    position: "0,0"
+                    size: "600,120"
+                - eLabel:
+                    backgroundColor: "md_surface_container"
+                    cornerRadius: "$radius_dialog"
+                    position: "0,0"
+                    size: "90,460"
+                - table:
+                    columns: [90, 510]
+                    rows: [120, 340]
+                    body:
+                      - row:
+                          # the band at the top: three lines, 16 px inside it at the sides
+                          - cell:
+                              colspan: 2
+                              children:
+                                - table:
+                                    position: "16,6"
+                                    width: 568
+                                    columns: ["*"]
+                                    rows: [36, 36, 36]
+                                    body:
+                                      - row:
+                                          # the audio of the service
+                                          - cell:
+                                              children:
+                                                - table:
+                                                    columns: [160, "*"]
+                                                    rows: ["*"]
+                                                    body:
+                                                      - row:
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    font: "md_label_medium"
+                                                                    foregroundColor: "md_on_surface_variant"
+                                                                    name: "ServiceInfoLabel"
+                                                                    transparent: "1"
+                                                                    valign: "center"
+                                                                    zPosition: "2"
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    font: "md_body_small"
+                                                                    foregroundColor: "md_on_surface"
+                                                                    name: "ServiceInfo"
+                                                                    noWrap: "1"
+                                                                    transparent: "1"
+                                                                    valign: "center"
+                                                                    zPosition: "2"
+                                      - row:
+                                          # the delay of the service or the global one: a switch and its label each, the one in use on
+                                          # and in the primary colour
+                                          - cell:
+                                              children:
+                                                - table:
+                                                    columns: [52, 8, 140, 24, 52, 8, "*"]
+                                                    rows: ["*"]
+                                                    body:
+                                                      - row:
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    alphatest: "blend"
+                                                                    name: "ChannelImg"
+                                                                    pixmaps: "icons/menu_off.png,icons/menu_on.png"
+                                                                    position: "0,center"
+                                                                    size: "52,32"
+                                                                    zPosition: "2"
+                                                          - cell: {}
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    font: "md_label_medium"
+                                                                    foregroundColors: "md_on_surface_variant,md_primary"
+                                                                    halign: "left"
+                                                                    name: "ChannelLabel"
+                                                                    noWrap: "1"
+                                                                    transparent: "1"
+                                                                    valign: "center"
+                                                                    zPosition: "2"
+                                                          - cell: {}
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    alphatest: "blend"
+                                                                    name: "GlobalImg"
+                                                                    pixmaps: "icons/menu_off.png,icons/menu_on.png"
+                                                                    position: "0,center"
+                                                                    size: "52,32"
+                                                                    zPosition: "2"
+                                                          - cell: {}
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    font: "md_label_medium"
+                                                                    foregroundColors: "md_on_surface_variant,md_primary"
+                                                                    halign: "left"
+                                                                    name: "GlobalLabel"
+                                                                    noWrap: "1"
+                                                                    transparent: "1"
+                                                                    valign: "center"
+                                                                    zPosition: "2"
+                                      - row:
+                                          # the keys: red (cancel), green (OK), blue (save to key) - each its icon and its label
+                                          - cell:
+                                              children:
+                                                - table:
+                                                    columns: [150, 100, "*"]
+                                                    rows: ["*"]
+                                                    body:
+                                                      - row:
+                                                          - cell:
+                                                              children:
+                                                                - ePixmap:
+                                                                    alphatest: "blend"
+                                                                    pixmap: "buttons/key_red.png"
+                                                                    position: "0,center"
+                                                                    scale: "1"
+                                                                    size: "32,16"
+                                                                    zPosition: "2"
+                                                                - widget:
+                                                                    font: "md_label_medium"
+                                                                    foregroundColor: "md_on_surface"
+                                                                    name: "key_red"
+                                                                    noWrap: "1"
+                                                                    position: "40,0"
+                                                                    size: "e-40,e"
+                                                                    transparent: "1"
+                                                                    valign: "center"
+                                                                    zPosition: "2"
+                                                          - cell:
+                                                              children:
+                                                                - ePixmap:
+                                                                    alphatest: "blend"
+                                                                    pixmap: "buttons/key_green.png"
+                                                                    position: "0,center"
+                                                                    scale: "1"
+                                                                    size: "32,16"
+                                                                    zPosition: "2"
+                                                                - widget:
+                                                                    font: "md_label_medium"
+                                                                    foregroundColor: "md_on_surface"
+                                                                    name: "key_green"
+                                                                    noWrap: "1"
+                                                                    position: "40,0"
+                                                                    size: "e-40,e"
+                                                                    transparent: "1"
+                                                                    valign: "center"
+                                                                    zPosition: "2"
+                                                          - cell:
+                                                              children:
+                                                                - ePixmap:
+                                                                    alphatest: "blend"
+                                                                    pixmap: "buttons/key_blue.png"
+                                                                    position: "0,center"
+                                                                    scale: "1"
+                                                                    size: "32,16"
+                                                                    zPosition: "2"
+                                                                - widget:
+                                                                    font: "md_label_medium"
+                                                                    foregroundColor: "md_on_surface"
+                                                                    name: "key_blue"
+                                                                    noWrap: "1"
+                                                                    position: "40,0"
+                                                                    size: "e-40,e"
+                                                                    transparent: "1"
+                                                                    valign: "center"
+                                                                    zPosition: "2"
+                      - row:
+                          # the column at the left: the delay as a bar on its track (from the bottom up), its value under it
+                          - cell:
+                              children:
+                                - eLabel:
+                                    backgroundColor: "md_surface_container_highest"
+                                    position: "center,16"
+                                    size: "4,e-66"
+                                    zPosition: "2"
+                                - widget:
+                                    cornerRadius: "$radius_bar_thick"
+                                    foregroundColor: "md_primary"
+                                    name: "AudioSliderBar"
+                                    orientation: "orBottomToTop"
+                                    position: "center,16"
+                                    size: "12,e-66"
+                                    transparent: "1"
+                                    zPosition: "3"
+                                - widget:
+                                    font: "md_label_medium"
+                                    foregroundColor: "md_on_surface"
+                                    halign: "center"
+                                    name: "AudioSlider"
+                                    position: "0,e-42"
+                                    size: "e,32"
+                                    transparent: "1"
+                                    valign: "center"
+                                    zPosition: "4"
+                          # the picture: free
+                          - cell: {}

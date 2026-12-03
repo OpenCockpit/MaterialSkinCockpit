@@ -1,6 +1,6 @@
 # The frame of a screen of the large size for a list of settings (a ConfigListScreen) and its body: the window and the body of
 # screenpart_ScreenLarge (Common), and the marker of the help of the virtual keyboard (screenpart_HelpWindow), whose position a
-# ConfigListScreen reads for a text setting. A screenfamily of screens hands the body in as content= (content_dx / content_dy:
+# ConfigListScreen reads for a text setting. A screen_* file hands the body in as content= (content_dx / content_dy:
 # how far the body starts inside the body rectangle, 0 by default), like the frames of Common. Unlike screenpart_ConfigScreen
 # it brings no list, description, footnote or pager of its own: the body has what the screen has.
 screen:

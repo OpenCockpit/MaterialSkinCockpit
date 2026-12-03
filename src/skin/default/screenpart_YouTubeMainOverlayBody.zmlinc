@@ -1,0 +1,24 @@
+# the content of the screen YouTubeMain besides its body
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    halign: "center"
+                    name: "text"
+                    position: "$window_medium_body_x,$window_medium_body_y+15"
+                    size: "$window_medium_body_width,$window_medium_body_height-15"
+                    valign: "center"
+                    zPosition: "1"
+                - widget:
+                    name: "thumbnail"
+                    position: "$window_medium_body_x+$list_indent,$window_medium_body_y+15"
+                    size: "150,108"

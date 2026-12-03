@@ -1,7 +1,16 @@
 - param: {name: "width"}
 - param: {name: "height"}
-- include:
-    file: "screenpart_FilebrowserScreenPanel"
-    position: "$width-1664-6,$height-786-4"
-    width: "1690"
-    height: "902"
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_FilebrowserScreenPanel"
+                    position: "$width-1664-6,$height-786-4"
+                    width: "1690"
+                    height: "902"

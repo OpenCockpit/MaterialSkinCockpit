@@ -1,14 +1,23 @@
 - param: {name: "width"}
 - param: {name: "height"}
-- include:
-    file: "screenpart_ListPagerInfo"
-    position: "0,0"
+- table:
     width: "$width"
     height: "$height"
-    info_source: "introduction"
-    list_gap: "10"
-    list_source: "config"
-    list_template: "screenpart_UserManagerList"
-    row_height: "$list_item_height_double"
-    strip_font: "md_body_large"
-    strip_height: "38"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_ListPagerInfo"
+                    position: "0,0"
+                    width: "$width"
+                    height: "$height"
+                    info_source: "introduction"
+                    list_gap: "10"
+                    list_source: "config"
+                    list_template: "screenpart_UserManagerList"
+                    row_height: "$list_item_height_double"
+                    strip_font: "md_body_large"
+                    strip_height: "38"

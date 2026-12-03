@@ -37,7 +37,7 @@
                       - convert:
                           type: "ServicePosition"
                           text: "Position"
-                # the progress of what the stock players play: under the title, in the main column of the player panel of Common (screenpart_PlayerPanel) (its track, the cut marks, the bar)
+                # the progress of what the stock players play: under the title, in the main column of the player panel of Common (screenpart_PlayerPanelBody) (its track, the cut marks, the bar)
                 - eLabel:
                     backgroundColor: "md_surface_container"
                     position: "0,5"

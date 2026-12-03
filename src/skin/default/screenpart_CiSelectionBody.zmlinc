@@ -1,19 +1,28 @@
 # the title, the entries over the rest of the body, the pager at the bottom
 - param: {name: "width"}
 - param: {name: "height"}
-- vbox:
+- table:
     width: "$width"
     height: "$height"
+    columns: ["*"]
+    rows: ["*"]
     body:
-      - widget:
-          font: "md_title_large"
-          name: "text"
-          height: 43
-      - widget:
-          font: "md_body_medium"
-          itemCornerRadius: "$radius_item"
-          itemHeight: "$list_item_height"
-          name: "entries"
-          position: "1,0"
-          height: "*"
-      - include: {file: "screenpart_Pager", height: 25, connection: "entries"}
+      - row:
+          - cell:
+              children:
+                - vbox:
+                    width: "$width"
+                    height: "$height"
+                    body:
+                      - widget:
+                          font: "md_title_large"
+                          name: "text"
+                          height: 43
+                      - widget:
+                          font: "md_body_medium"
+                          itemCornerRadius: "$radius_item"
+                          itemHeight: "$list_item_height"
+                          name: "entries"
+                          position: "1,0"
+                          height: "*"
+                      - include: {file: "screenpart_Pager", height: 25, connection: "entries"}

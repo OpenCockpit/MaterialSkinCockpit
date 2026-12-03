@@ -1,6 +1,15 @@
 - param: {name: "width"}
 - param: {name: "height"}
-- widget:
-    name: "nimlist"
-    position: "0,0"
-    size: "$width,570"
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    name: "nimlist"
+                    position: "0,0"
+                    size: "$width,570"

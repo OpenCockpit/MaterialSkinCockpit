@@ -3,13 +3,8 @@ screen:
   position: "fill"
   children:
     - include:
-        file: "screenpart_Window"
-        position: "center"
-        width: "$window_medium_width"
-        height: "$window_medium_height"
-        window_inset_x: "$window_medium_body_x"
-    - include:
-        file: "screenpart_AutoBouquetsMaker_HideSectionsBody"
-        position: "$window_medium_body_x,$window_medium_body_y"
-        width: "$window_medium_body_width"
-        height: "$window_medium_body_height"
+        file: "screenpart_ScreenMedium"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_AutoBouquetsMaker_HideSectionsBody"

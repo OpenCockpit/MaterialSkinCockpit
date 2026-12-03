@@ -1,0 +1,11 @@
+screen:
+  name: "EPGImportSources"
+  position: "fill"
+  title: "EPG Import Sources"
+  children:
+    - include:
+        file: "screenpart_ScreenMedium"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_EPGImportSourcesBody"

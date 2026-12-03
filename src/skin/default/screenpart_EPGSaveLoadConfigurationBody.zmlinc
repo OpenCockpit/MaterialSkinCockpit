@@ -1,12 +1,21 @@
 - param: {name: "width"}
 - param: {name: "height"}
-- widget:
-    backgroundColor: "md_surface_overlay_soft"
-    font: "md_body_medium"
-    halign: "left"
-    position: "0,0"
-    render: "Label"
-    size: "1630,100"
-    source: "epgcachelocation"
-    transparent: "1"
-    zPosition: "1"
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_medium"
+                    halign: "left"
+                    position: "0,0"
+                    render: "Label"
+                    size: "1630,100"
+                    source: "epgcachelocation"
+                    transparent: "1"
+                    zPosition: "1"

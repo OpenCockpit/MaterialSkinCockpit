@@ -1,0 +1,11 @@
+screen:
+  name: "FastScanStatus"
+  position: "fill"
+  title: "Fast Scan"
+  children:
+    - include:
+        file: "screenpart_ScreenFull"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_FastScanStatusBody"

@@ -1,7 +1,16 @@
 - param: {name: "width"}
 - param: {name: "height"}
-- widget:
-    font: "md_body_small"
-    name: "infotext"
-    position: "0,0"
-    size: "$width,837"
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_small"
+                    name: "infotext"
+                    position: "0,0"
+                    size: "$width,837"

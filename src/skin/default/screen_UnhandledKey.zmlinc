@@ -6,10 +6,8 @@ screen:
   title: "UnhandledKey"
   zPosition: "100"
   children:
-    - widget:
-        alphatest: "blend"
-        name: "UnhandledKeyPixmap"
-        pixmap: "icons/unhandled-key.png"
+    - include:
+        file: "screenpart_UnhandledKeyBody"
         position: "0,0"
-        size: "56,68"
-        zPosition: "12"
+        width: "$screen_width"
+        height: "$screen_height"

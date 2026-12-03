@@ -1,0 +1,20 @@
+# the content of the screen RemoteTimerBouquetList besides its body
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    halign: "center"
+                    name: "text"
+                    position: "$window_small_body_x,$window_small_body_y"
+                    size: "$window_small_body_width,$window_small_body_height"
+                    valign: "center"
+                    zPosition: "1"

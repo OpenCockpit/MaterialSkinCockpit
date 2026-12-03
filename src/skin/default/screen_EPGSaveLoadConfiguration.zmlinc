@@ -13,15 +13,8 @@ screen:
         position: "$window_large_body_x+20,$window_large_body_y+$window_large_body_height-110"
         width: "$window_large_body_width-20"
         height: "110"
-    # the help text: the screen needs the widget, the skin does not show it (size 0, like EPGSearchSetup's)
-    - widget:
-        backgroundColor: "md_surface_overlay_soft"
-        font: "md_body_medium"
-        foregroundColor: "md_primary"
-        halign: "left"
+    - include:
+        file: "screenpart_EPGSaveLoadConfigurationOverlayBody"
         position: "0,0"
-        render: "Label"
-        size: "0,0"
-        source: "help"
-        transparent: "1"
-        zPosition: "1"
+        width: "$screen_width"
+        height: "$screen_height"

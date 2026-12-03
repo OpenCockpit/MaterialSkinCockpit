@@ -1,0 +1,9 @@
+screen:
+  name: "VIXBackupManager"
+  position: "fill"
+  children:
+    - include:
+        file: "screenpart_VixList"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"

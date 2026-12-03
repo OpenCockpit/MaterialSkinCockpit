@@ -6,7 +6,8 @@ screen:
     - include:
         file: "screen_AutoTimerEditor"
         position: "0,0"
-    - widget:
-        name: "HelpWindow"
-        position: "1824,596"
-        size: "80,0"
+    - include:
+        file: "screenpart_AutoTimerSettingsBody"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"

@@ -3,32 +3,41 @@
 # selected entry below it (if an entry has one). The list gets whole rows; if there are more entries than rows, it scrolls.
 - param: {name: "width"}
 - param: {name: "height"}
-- widget:
-    backgroundColor: "md_surface"
-    font: "md_title_medium_emphasized"
-    foregroundColor: "md_secondary"
-    name: "text"
-    position: "10,10"
-    size: "$width-20,0"
-    valign: "center"
-- widget:
-    backgroundColor: "md_surface"
-    font: "md_body_medium"
-    foregroundColor: "md_primary"
-    name: "description"
-    position: "10,$height"
-    size: "$width-20,0"
-    transparent: "1"
-- widget:
-    backgroundColor: "md_surface"
-    enableWrapAround: "1"
-    itemCornerRadius: "$radius_item"
-    itemHeight: "$list_item_height"
-    name: "list"
-    position: "0,0"
-    size: "$width,$height"
-    transparent: "1"
-    zPosition: "2"
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_medium_emphasized"
+                    foregroundColor: "md_secondary"
+                    name: "text"
+                    position: "10,10"
+                    size: "$width-20,0"
+                    valign: "center"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_medium"
+                    foregroundColor: "md_primary"
+                    name: "description"
+                    position: "10,$height"
+                    size: "$width-20,0"
+                    transparent: "1"
+                - widget:
+                    backgroundColor: "md_surface"
+                    enableWrapAround: "1"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "list"
+                    position: "0,0"
+                    size: "$width,$height"
+                    transparent: "1"
+                    zPosition: "2"
 - applet:
     type: "onLayoutFinish"
     text: |

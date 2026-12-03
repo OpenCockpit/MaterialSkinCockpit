@@ -11,42 +11,51 @@
 # (There is no description line.) The indicator of a list shows the pages of its 14 tiles.
 - param: {name: "width"}
 - param: {name: "height"}
-- eLabel:
-    backgroundColor: "md_surface_container"
-    cornerRadius: "$radius_window_inner"
-    position: "-8,-20"
-    size: "$width+16,412"
-    zPosition: "-9"
-- eLabel:
-    backgroundColor: "md_surface_container"
-    cornerRadius: "$radius_window_inner"
-    position: "-8,398"
-    size: "$width+16,412"
-    zPosition: "-9"
-- include:
-    file: "screenpart_CockpitGridList"
-    position: "0,-16"
+- table:
     width: "$width"
-    height: "380"
-    source: "bouquets"
-- include:
-    file: "screenpart_Pager"
-    position: "0,364"
-    width: "$width"
-    height: "25"
-    connection: "bouquets"
-- include:
-    file: "screenpart_CockpitGridList"
-    position: "0,402"
-    width: "$width"
-    height: "380"
-    source: "menu"
-- include:
-    file: "screenpart_Pager"
-    position: "0,782"
-    width: "$width"
-    height: "25"
-    connection: "menu"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_container"
+                    cornerRadius: "$radius_window_inner"
+                    position: "-8,-20"
+                    size: "$width+16,412"
+                    zPosition: "-9"
+                - eLabel:
+                    backgroundColor: "md_surface_container"
+                    cornerRadius: "$radius_window_inner"
+                    position: "-8,398"
+                    size: "$width+16,412"
+                    zPosition: "-9"
+                - include:
+                    file: "screenpart_CockpitGridList"
+                    position: "0,-16"
+                    width: "$width"
+                    height: "380"
+                    source: "bouquets"
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,364"
+                    width: "$width"
+                    height: "25"
+                    connection: "bouquets"
+                - include:
+                    file: "screenpart_CockpitGridList"
+                    position: "0,402"
+                    width: "$width"
+                    height: "380"
+                    source: "menu"
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,782"
+                    width: "$width"
+                    height: "25"
+                    connection: "menu"
 # The tiles get their icons like those of screenpart_MenuGridBody (96 px, the filled one for the tile with the cursor), for both lists:
 # see there for why. Each list has its own cursor (the tile that is selected is the one that the list of the tiles builds with the filled
 # icon), and only the list that has the cursor has one: a list without a selection (selection_enabled of its renderer, which CockpitMenu

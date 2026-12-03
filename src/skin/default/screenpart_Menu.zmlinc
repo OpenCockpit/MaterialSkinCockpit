@@ -6,7 +6,7 @@ screen:
     - applet:
         type: "onContentChanged"
         text: |
-          from enigma import ePoint, eSize, getDesktop, gRGB, BT_ALPHABLEND
+          from enigma import ePoint, eSize, getDesktop, gRGB, BT_ALPHABLEND, BT_SCALE, BT_KEEP_ASPECT_RATIO, BT_HALIGN_CENTER, BT_VALIGN_CENTER, eListboxPythonMultiContent
           from Components.Label import Label
           from Components.Pixmap import Pixmap
           from Components.Addons.Pager import Pager
@@ -56,7 +56,10 @@ screen:
                               icon = LoadPixmap(path, cached=True, width=parameters.get("MenuIconSize", (50, 50))[0], height=0)
                       cache[key] = icon
                   return cache[key]
-              def buildSelectedRow(*item, menuList=menuList, buildRow=menuList.buildEntry, selectedIcon=selectedIcon):
+              # (the icon is scaled into its place: a plugin's own icon (see CockpitMenu) is a picture of any size)
+              def buildSelectedRow(*item, menuList=menuList, buildRow=menuList.buildEntry, selectedIcon=selectedIcon,
+                                   pixmapEntry=eListboxPythonMultiContent.TYPE_PIXMAP_ALPHABLEND,
+                                   scaled=BT_SCALE | BT_KEEP_ASPECT_RATIO | BT_HALIGN_CENTER | BT_VALIGN_CENTER):
                   if len(item) >= 6 and item[5]:
                       rows = menuList.source.list
                       # the selection is source.index, which the list sets when it changes (MainMenu.selectionChanged); not
@@ -67,7 +70,10 @@ screen:
                           icon = selectedIcon(item[2])
                           if icon:
                               item = item[:5] + (icon,) + item[6:]
-                  return buildRow(*item)
+                  row = buildRow(*item)
+                  if len(row) > 1 and row[1] and row[1][0] == pixmapEntry:   # (type, x, y, width, height, png, colours, flags, ...)
+                      row[1] = row[1][:8] + (scaled,) + row[1][9:]
+                  return row
               menuList.l.setBuildFunc(buildSelectedRow)
               self["menu_list"].instance.setItemCornerRadius(radiusItem, edgeValueItem)
               self["menu_list"].instance.setWrapAround(True)

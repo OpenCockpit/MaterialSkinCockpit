@@ -11,7 +11,7 @@
       - row:
           - cell:
               children:
-                # the state of the stock players (MoviePlayer, DVDPlayer): play/pause/... and the speed, left of the table of the player panel of Common (screenpart_PlayerPanel)
+                # the state of the stock players (MoviePlayer, DVDPlayer): play/pause/... and the speed, left of the table of the player panel of Common (screenpart_PlayerPanelBody)
                 - widget:
                     alphatest: "blend"
                     name: "statusicon"

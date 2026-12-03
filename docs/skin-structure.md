@@ -29,13 +29,17 @@ skin.yml                      lists the screens (and families of screens)
   warns about an attribute the body does not declare. What a body lays out starts at 0,0 of that box; a margin or a band that the
   body leaves free (`screenpart_DeviceMountSetupBody`: the status line at the bottom) is in the includer (`position` plus the
   margin, `width`/`height` minus it), not a constant in the body.
-  A body that a frame places for a `screenfamily` member gets the margin from the member: `content_dx` / `content_dy` in `skin.yml`
-  (the compiler hands every `content_*` of a member on to the frame, `screenpart_Screen*` apply them to the body's `position`,
-  `width` and `height`; 0 when not given).
+  A body that a frame places gets the margin from the screen file: `content_dx` / `content_dy` on the include of the frame
+  (`screenpart_Screen*` apply them to the body's `position`, `width` and `height`; 0 when not given).
   A part has no "template" kind: a part used by several screens (a window skeleton such as `screenpart_ConfigScreen`,
   the key bar `screenpart_ButtonsBar`) is named for what it is, and the content of one screen's frame is a *Body* (with `width`/`height`, see below).
-* **Screens that differ only in name (and title)** are a `screenfamily` in `skin.yml`, not
-  one file each.
+* **Every screen has the same structure**: the screen file (`screen_<name>.zmlinc`) only includes - the frame and the content
+  - and the content is in a `screenpart_*Body*` part with a table, also if that has one row and one column. Elements a screen
+  shows besides the body of its frame are in `screenpart_<name>OverlayBody`. Exceptions: the menus built by an applet
+  (`screenpart_Menu`) and the screens without content (`PVRState`, `RadioInfoBar`, `SubtitleDisplay`) have no body.
+* **Every screen has a file of its own** (`screen_<name>.zmlinc`), also the ones that differ only in name, title and body: it
+  includes the shared frame and hands the body in as `content`. So `zml2svg` can draw each of them (a member of a `screenfamily`
+  in `skin.zml` has no file to draw).
 * Positions that follow the screen size use `$screen_width`, `$screen_height` and
   `$screen_center`, not `e`, `c` or `center`.
 
@@ -83,11 +87,11 @@ skin.yml                      lists the screens (and families of screens)
   main menu: the entries of the menu tree that the user has picked (the whole tree is one key away: MENU in the cockpit menu opens it, `openMainMenu`). The skin
   draws it like any other menu (the grid with *Menu style* *Horizontal*, `menu_cockpit` / `Menu` otherwise): the tiles need the
   `menuicons` keys of their entries, `mainmenu` and `cockpit` are in the skin, a plugin can have one with its id (`moviecockpit`);
-  without one it gets the puzzle piece, the menuicon `plugin`. The cockpit menu has a screen of its own, `MenuHorizontal_cockpit`
+  without one the plugin's own icon is shown (the file of `icon=` of its descriptor, entered into `menuicons` as `pluginicon:<id>`, see `iconKey` in `CockpitMenu.py`), and only a plugin without one gets the puzzle piece, the menuicon `plugin`. The cockpit menu has a screen of its own, `MenuHorizontal_cockpit`
   (`screenpart_CockpitGridBody`, found first because the menu id is `cockpit`): two grids of `screenpart_CockpitGridList` on two lighter
   panels (`md_surface_container`), the sources `bouquets` and `menu` (2 rows of 7 tiles each, with a page indicator under each), 238 x 190 tiles like the plugin list.
   `CockpitMenu` fills both, gives the cursor to one list at a time (selection and focus of its renderer, CHANNEL UP / DOWN) and puts
-  *Cockpit - Media* or *Cockpit - Menu/Plugins* into the title; with the list style of the menus it is one list as before.
+  *Cockpit - Favorites - Channels* or *Cockpit - Favorites - Menu* into the title; with the list style of the menus it is one list as before.
   Where nothing is defined (the setting `cockpit` is empty, not `[]`) the cockpit is filled once with up to 7 bouquets of the TV
   (the upper list), the item that opens the menu, and up to 7 plugins that the user has installed (the lower list), see `initialCockpit`; after that it is the user's.
   A cockpit that was defined before the item of the menu got it once, in front of its first plugin (`cockpit_menu_added`); whoever takes it out again does not get it back.

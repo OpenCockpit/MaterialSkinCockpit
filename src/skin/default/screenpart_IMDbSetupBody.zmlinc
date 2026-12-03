@@ -1,9 +1,18 @@
 - param: {name: "width"}
 - param: {name: "height"}
-- widget:
-    font: "md_body_medium"
-    foregroundColor: "md_primary"
-    position: "0,0"
-    render: "Label"
-    size: "1630,100"
-    source: "help"
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_primary"
+                    position: "0,0"
+                    render: "Label"
+                    size: "1630,100"
+                    source: "help"

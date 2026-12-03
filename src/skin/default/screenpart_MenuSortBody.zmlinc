@@ -1,0 +1,22 @@
+# the content of the screen MenuSort
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "buttons/key_prev.png"
+                    position: "30,1031"
+                    size: "52,38"
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "buttons/key_next.png"
+                    position: "82,1031"
+                    size: "52,38"

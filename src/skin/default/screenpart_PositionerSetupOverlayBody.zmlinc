@@ -1,0 +1,19 @@
+# the content of the screen PositionerSetup besides its body
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    name: "status_bar"
+                    position: "($window_large_width-330)/2,22"
+                    size: "330,37"

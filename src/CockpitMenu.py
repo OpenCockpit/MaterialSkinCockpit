@@ -2,7 +2,7 @@
 # License: GNU General Public License v3.0
 
 import json
-from os.path import dirname
+from os.path import dirname, isfile, join
 from xml.etree.ElementTree import Element
 
 from enigma import eServiceCenter, eServiceReference
@@ -37,6 +37,7 @@ SPLIT_SKIN = "MenuHorizontal_cockpit"  # the screen of the skin with the two lis
 MAIN_MENU_PATH = "cockpit:menu"  # the cockpit item that opens the menu
 MAIN_MENU_ICON = "mainmenu"
 PLUGIN_ICON = "plugin"  # the menuicon of a plugin that has none of its own
+OWN_ICON_PREFIX = "pluginicon:"  # the menuicon keys of the icons that plugins bring with them, see iconKey
 BUTTONS = ("red", "green", "yellow", "blue")
 INITIAL_COUNT = 7  # how many bouquets and how many plugins the cockpit starts with
 PACKAGE_PREFIX = "enigma2-plugin-"  # the packages of the plugins: enigma2-plugin-<category>-<name>, like enigma2-plugin-extensions-moviecockpit
@@ -120,9 +121,27 @@ def pluginId(name):
     return name.lower().replace(" ", "_")
 
 
-def iconKey(pluginid):
-    """The key of the entry of a plugin, which is what the menu takes its icon by: the id if the skin has an icon for it."""
-    return pluginid if pluginid in menuicons else PLUGIN_ICON
+def pluginIconFile(plugin):
+    """The file of the icon that a plugin brings with it (PluginDescriptor icon=, in the folder of the plugin), None if it has none."""
+    folder, name = getattr(plugin, "path", None), getattr(plugin, "iconstr", None)
+    if not (folder and name and name.endswith((".png", ".jpg", ".svg"))):
+        return None
+    path = join(folder, name)
+    return path if isfile(path) else None
+
+
+def iconKey(pluginid, plugin=None):
+    """The key of the entry of a plugin, which is what the menu takes its icon by: the id if the skin has an icon for it, else a key of the
+    plugin's own icon, else the one of the generic plugin icon. The lists look the icon up by the key in menuicons (screenpart_Menu,
+    the grids), so the plugin's own icon is entered there under its key (again on every call: loading a skin empties it)."""
+    if pluginid in menuicons:
+        return pluginid
+    path = pluginIconFile(plugin) if plugin is not None else None
+    if path is None:
+        return PLUGIN_ICON
+    key = OWN_ICON_PREFIX + pluginid
+    menuicons[key] = path
+    return key
 
 
 # the lists of plugins: the prefix of the path of a cockpit item, where the plugins are shown, the title of the list in the editor
@@ -148,7 +167,7 @@ def runPlugin(session, plugin, extension):
 
 
 def pluginEntry(menu, prefix, pluginid, plugin):
-    key = iconKey(pluginid)
+    key = iconKey(pluginid, plugin)
     return (plugin.name, boundFunction(runPlugin, menu.session, plugin, prefix == EXTENSION_PREFIX), key, 50, plugin.description, MenuEntryPixmap(key, menu.png_cache))
 
 
@@ -459,7 +478,7 @@ class CockpitMenu(Menu):
                 if other == name:
                     self.setFocus(renderer)
             self[other].updateList(self[other].list)  # the tiles of the list that lost / got the cursor are made again
-        title = _("Cockpit - Channels") if name == UPPER else _("Cockpit - Menu")
+        title = _("Cockpit - Favorites - Channels") if name == UPPER else _("Cockpit - Favorites - Menu")
         self.setTitle(title)
         self["title"].text = title
         self.updateDescription()

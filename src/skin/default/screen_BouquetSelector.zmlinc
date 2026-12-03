@@ -1,0 +1,11 @@
+screen:
+  name: "BouquetSelector"
+  position: "fill"
+  title: "Choose bouquet"
+  children:
+    - include:
+        file: "screenpart_ScreenSmall"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_BouquetSelectorBody"

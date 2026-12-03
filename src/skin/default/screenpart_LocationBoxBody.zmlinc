@@ -1,40 +1,49 @@
 - param: {name: "width"}
 - param: {name: "height"}
-- widget:
-    font: "md_title_large"
-    name: "text"
-    position: "0,0"
-    size: "$width,43"
-- widget:
-    font: "md_title_large"
-    name: "target"
-    position: "0,42"
-    size: "$width,43"
-    valign: "center"
-- widget:
-    name: "filelist"
-    position: "0,40"
-    scrollbarMode: "showOnDemand"
-    selectionDisabled: "1"
-    size: "$width,310"
-    zPosition: "1"
-- widget:
-    font: "md_title_large"
-    name: "textbook"
-    position: "0,411"
-    size: "$width,43"
-- widget:
-    font: "md_body_medium"
-    itemCornerRadius: "$radius_item"
-    itemHeight: "$list_item_height"
-    name: "booklist"
-    position: "7,457"
-    size: "1656,6*$list_item_height"
-    zPosition: "2"
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "text"
+                    position: "0,0"
+                    size: "$width,43"
+                - widget:
+                    font: "md_title_large"
+                    name: "target"
+                    position: "0,42"
+                    size: "$width,43"
+                    valign: "center"
+                - widget:
+                    name: "filelist"
+                    position: "0,40"
+                    scrollbarMode: "showOnDemand"
+                    selectionDisabled: "1"
+                    size: "$width,310"
+                    zPosition: "1"
+                - widget:
+                    font: "md_title_large"
+                    name: "textbook"
+                    position: "0,411"
+                    size: "$width,43"
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "booklist"
+                    position: "7,457"
+                    size: "1656,6*$list_item_height"
+                    zPosition: "2"
 
-- include:
-    file: "screenpart_Pager"
-    position: "7,459+6*$list_item_height"
-    width: "1656"
-    height: "25"
-    connection: "booklist"
+                - include:
+                    file: "screenpart_Pager"
+                    position: "7,459+6*$list_item_height"
+                    width: "1656"
+                    height: "25"
+                    connection: "booklist"

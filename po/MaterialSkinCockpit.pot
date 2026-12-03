@@ -34,10 +34,10 @@ msgstr ""
 msgid "Cockpit Actions"
 msgstr ""
 
-msgid "Cockpit - Channels"
+msgid "Cockpit - Favorites - Channels"
 msgstr ""
 
-msgid "Cockpit - Menu"
+msgid "Cockpit - Favorites - Menu"
 msgstr ""
 
 msgid "Jump to the media list (the bouquets)"

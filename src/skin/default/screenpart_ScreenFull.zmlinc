@@ -1,4 +1,4 @@
-# The frame of a screen of the full size and its body: a screenfamily of screen_* files hands the body in as content=, the name
+# The frame of a screen of the full size and its body: a screen_* file hands the body in as content=, the name
 # of the part (without extension) that is placed in the body rectangle of the frame (content_dx / content_dy: how far the body starts inside it, 0 by default). A screen of its own, like
 # screenpart_ConfigScreen: what the body places is relative to the frame it follows.
 screen:

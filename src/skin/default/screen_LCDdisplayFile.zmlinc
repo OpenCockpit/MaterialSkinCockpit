@@ -1,0 +1,13 @@
+screen:
+  name: "LCDdisplayFile"
+  position: "fill"
+  title: "Select File/Dir..."
+  children:
+    - include:
+        file: "screenpart_ScreenMedium"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_LCDdisplayFileBody"
+        content_dx: "14"
+        content_dy: "20"

@@ -1,0 +1,11 @@
+screen:
+  name: "SecondInfoBar"
+  position: "fill"
+  title: "Second InfoBar"
+  children:
+    - include:
+        file: "screenpart_ScreenPlain"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_SecondInfoBarBody"

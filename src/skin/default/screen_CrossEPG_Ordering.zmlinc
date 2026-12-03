@@ -1,0 +1,11 @@
+screen:
+  name: "CrossEPG_Ordering"
+  position: "fill"
+  title: "Cross EPG - Providers start order"
+  children:
+    - include:
+        file: "screenpart_ScreenMedium"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_CrossEPG_OrderingBody"

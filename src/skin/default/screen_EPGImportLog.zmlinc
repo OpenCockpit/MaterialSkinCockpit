@@ -1,0 +1,11 @@
+screen:
+  name: "EPGImportLog"
+  position: "fill"
+  title: "EPG Import Log"
+  children:
+    - include:
+        file: "screenpart_ScreenLarge"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_EPGImportLogBody"

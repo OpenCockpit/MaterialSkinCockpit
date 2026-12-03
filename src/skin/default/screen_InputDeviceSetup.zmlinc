@@ -1,0 +1,10 @@
+screen:
+  name: "InputDeviceSetup"
+  position: "fill"
+  title: "Input device setup"
+  children:
+    - include:
+        file: "screenpart_ConfigScreen"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"

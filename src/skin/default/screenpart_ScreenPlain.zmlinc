@@ -1,5 +1,5 @@
 # The frame of a screen with a window without header and footer (the frame "plain", see globals.zmlinc) and its body: a
-# screenfamily of screens hands the body in as content=, the name of the part (without extension) that is placed in the body
+# screen_* file hands the body in as content=, the name of the part (without extension) that is placed in the body
 # rectangle of the frame (content_dx / content_dy: how far the body starts inside it, 0 by default). Like the frames of
 # Common (screenpart_ScreenLarge, ...).
 screen:

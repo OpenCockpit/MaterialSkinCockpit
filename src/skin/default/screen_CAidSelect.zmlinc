@@ -1,0 +1,11 @@
+screen:
+  name: "CAidSelect"
+  position: "fill"
+  title: "Select CAId's"
+  children:
+    - include:
+        file: "screenpart_ScreenSmall"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_CAidSelectBody"

@@ -1,0 +1,16 @@
+# the content of the screen AutoTimerSettings
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    name: "HelpWindow"
+                    position: "1824,596"
+                    size: "80,0"

@@ -1,0 +1,68 @@
+# the content of the screen SortbyChoiceBox
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/default.png"
+                    position: "$window_small_body_x+$window_small_body_width-64,$window_small_body_y+7"
+                    size: "52,30"
+                    transparent: "1"
+                    zPosition: "2"
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/newtop.png"
+                    position: "$window_small_body_x+$window_small_body_width-64,$window_small_body_y+52"
+                    size: "52,30"
+                    transparent: "1"
+                    zPosition: "2"
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/az.png"
+                    position: "$window_small_body_x+$window_small_body_width-64,$window_small_body_y+97"
+                    size: "52,30"
+                    transparent: "1"
+                    zPosition: "2"
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/faz.png"
+                    position: "$window_small_body_x+$window_small_body_width-64,$window_small_body_y+142"
+                    size: "52,30"
+                    transparent: "1"
+                    zPosition: "2"
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/shuffle.png"
+                    position: "$window_small_body_x+$window_small_body_width-64,$window_small_body_y+187"
+                    size: "52,30"
+                    transparent: "1"
+                    zPosition: "2"
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/oldtop.png"
+                    position: "$window_small_body_x+$window_small_body_width-64,$window_small_body_y+232"
+                    size: "52,30"
+                    transparent: "1"
+                    zPosition: "2"
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/za.png"
+                    position: "$window_small_body_x+$window_small_body_width-64,$window_small_body_y+277"
+                    size: "52,30"
+                    transparent: "1"
+                    zPosition: "2"
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/fza.png"
+                    position: "$window_small_body_x+$window_small_body_width-64,$window_small_body_y+322"
+                    size: "52,30"
+                    transparent: "1"
+                    zPosition: "2"

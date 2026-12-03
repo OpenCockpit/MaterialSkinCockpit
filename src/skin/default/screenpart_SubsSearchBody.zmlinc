@@ -1,7 +1,16 @@
 - param: {name: "width"}
 - param: {name: "height"}
-- include:
-    file: "screenpart_SubsSearchPanel"
-    position: "$width-1664-6,$height-756-19"
+- table:
     width: "$width"
     height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_SubsSearchPanel"
+                    position: "$width-1664-6,$height-756-19"
+                    width: "$width"
+                    height: "$height"

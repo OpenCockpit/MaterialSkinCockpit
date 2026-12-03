@@ -1,0 +1,10 @@
+screen:
+  name: "tmdbScreenPeople"
+  position: "fill"
+  title: "TMDb - The Movie Database - Cast"
+  children:
+    - include:
+        file: "screenpart_tmdb2"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"

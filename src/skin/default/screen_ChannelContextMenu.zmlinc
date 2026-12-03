@@ -1,0 +1,10 @@
+screen:
+  name: "ChannelContextMenu"
+  position: "fill"
+  children:
+    - include:
+        file: "screenpart_ScreenSmall"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_ChannelContextMenuBody"

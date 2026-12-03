@@ -34,572 +34,284 @@ skin:
         file: "screen_Mute"
     - include:
         file: "screen_BufferIndicator"
-    - screenfamily:
-        position: "fill"
-        body: "screenpart_ScreenLarge"
-        children:
-          - screen:
-              content: "screenpart_AdapterSetupConfigurationBody"
-              name: "AdapterSetupConfiguration"
-          - screen:
-              content: "screenpart_AutoBouquetsMaker_SetupBody"
-              name: "AutoBouquetsMaker_Setup"
-          - screen:
-              content: "screenpart_AutoMountManagerBody"
-              name: "AutoMountManager"
-              title: "MountManager"
-          - screen:
-              content: "screenpart_AutoMountViewBody"
-              name: "AutoMountView"
-              title: "MountView"
-          - screen:
-              content: "screenpart_AutoTimerOverviewBody"
-              name: "AutoTimerOverview"
-              title: "AutoTimer Overview"
-          - screen:
-              content: "screenpart_CIconfigMenuBody"
-              content_dx: "77"
-              name: "CIconfigMenu"
-              title: "CI Assignment"
-          - screen:
-              content: "screenpart_CableScanStatusBody"
-              name: "CableScanStatus"
-              title: "Cable Scan"
-          - screen:
-              content: "screenpart_CronTimersBody"
-              name: "CronTimers"
-          - screen:
-              content: "screenpart_CrossEPG_SetupBody"
-              name: "CrossEPG_Setup"
-          - screen:
-              content: "screenpart_CurrentRemoteTVBody"
-              name: "CurrentRemoteTV"
-          - screen:
-              content: "screenpart_DevicesBody"
-              name: "Devices"
-          - screen:
-              content: "screenpart_EPGImportConfigBody"
-              name: "EPGImportConfig"
-              title: "EPG Import Configuration"
-          - screen:
-              content: "screenpart_EventViewBody"
-              name: "EventView"
-              title: "Eventview"
-          - screen:
-              content: "screenpart_EventViewSimpleBody"
-              name: "EventViewSimple"
-          - screen:
-              content: "screenpart_FilebrowserScreenBody"
-              content_dx: "6"
-              content_dy: "4"
-              name: "FilebrowserScreen"
-              title: "File browser"
-          - screen:
-              content: "screenpart_HarddiskSelectionBody"
-              name: "HarddiskSelection"
-          - screen:
-              content: "screenpart_HarddiskSetupBody"
-              content_dx: "16"
-              content_dy: "121"
-              name: "HarddiskSetup"
-          - screen:
-              content: "screenpart_HddSetupBody"
-              name: "HddSetup"
-              title: "Hard Drive Setup"
-          - screen:
-              content: "screenpart_HelpMenuBody"
-              name: "HelpMenu"
-          - screen:
-              content: "screenpart_HistoryZapSelectorBody"
-              name: "HistoryZapSelector"
-          - screen:
-              content: "screenpart_IMDBBody"
-              name: "IMDB"
-              title: "Internet Movie Database Details Plugin"
-          - screen:
-              content: "screenpart_InputDeviceSelectionBody"
-              name: "InputDeviceSelection"
-              title: "Select input device"
-          - screen:
-              content: "screenpart_LanguageSelectionBody"
-              name: "LanguageSelection"
-              title: "Language selection"
-          - screen:
-              content: "screenpart_LocationBoxBody"
-              name: "LocationBox"
-          - screen:
-              content: "screenpart_LogManagerBody"
-              name: "LogManager"
-          - screen:
-              content: "screenpart_M3UIPTVManagerConfigBody"
-              name: "M3UIPTVManagerConfig"
-          - screen:
-              content: "screenpart_M3UIPTVVoDMoviesBody"
-              name: "M3UIPTVVoDMovies"
-          - screen:
-              content: "screenpart_MenuGridBody"
-              name: "MenuHorizontal"
-          - screen:
-              content: "screenpart_CockpitGridBody"
-              name: "MenuHorizontal_cockpit"
-          - screen:
-              content: "screenpart_NetworkBrowserBody"
-              name: "NetworkBrowser"
-              title: "Network Neighbourhood"
-          - screen:
-              content: "screenpart_NetworkInadynBody"
-              content_dy: "74"
-              name: "NetworkInadyn"
-          - screen:
-              content: "screenpart_NetworkMiniDLNABody"
-              content_dx: "24"
-              name: "NetworkMiniDLNA"
-          - screen:
-              content: "screenpart_NetworkMountsMenuBody"
-              name: "NetworkMountsMenu"
-          - screen:
-              content: "screenpart_NetworkServiceSetupBody"
-              content_dy: "15"
-              name: "NetworkServiceSetup"
-          - screen:
-              content: "screenpart_NetworkuShareBody"
-              content_dx: "24"
-              name: "NetworkuShare"
-          - screen:
-              content: "screenpart_NimSelectionBody"
-              name: "NimSelection"
-          - screen:
-              content: "screenpart_OscamInfoMenuBody"
-              name: "OscamInfoMenu"
-          - screen:
-              content: "screenpart_ParentalControlEditorBody"
-              name: "ParentalControlEditor"
-              title: "Parental control services Editor"
-          - screen:
-              content: "screenpart_PluginBrowserBody"
-              name: "PluginBrowser"
-          - screen:
-              content: "screenpart_PluginDownloadBrowserBody"
-              name: "PluginDownloadBrowser"
-              title: "Downloadable plugins"
-          - screen:
-              content: "screenpart_RemoteTimerBody"
-              name: "RemoteTimer"
-          - screen:
-              content: "screenpart_RemoteTimerEPGListBody"
-              name: "RemoteTimerEPGList"
-          - screen:
-              content: "screenpart_RemoteTimerEventViewBody"
-              content_dx: "1"
-              content_dy: "4"
-              name: "RemoteTimerEventView"
-              title: "Eventview"
-          - screen:
-              content: "screenpart_RestoreMenuBody"
-              name: "RestoreMenu"
-              title: "Restore Backups"
-          - screen:
-              content: "screenpart_SelectImageBody"
-              name: "SelectImage"
-              title: ""
-          - screen:
-              content: "screenpart_SkinSelectorBody"
-              name: "SkinSelector"
-          - screen:
-              content: "screenpart_SoftwareUpdateChoicesBody"
-              name: "SoftwareUpdateChoices"
-          - screen:
-              content: "screenpart_SubsSearchBody"
-              content_dx: "6"
-              content_dy: "19"
-              name: "SubsSearch"
-          - screen:
-              content: "screenpart_SubsSupportSettingsBody"
-              name: "SubsSupportSettings"
-          - screen:
-              content: "screenpart_TextBoxBody"
-              name: "TextBox"
-              title: "Message"
-          - screen:
-              content: "screenpart_TextBoxPigLessBody"
-              name: "TextBoxPigLess"
-              title: "Message"
-          - screen:
-              content: "screenpart_TextBoxSplitBody"
-              name: "TextBoxSplit"
-              title: "Message"
-          - screen:
-              content: "screenpart_TimerEditListBody"
-              name: "TimerEditList"
-              title: "Timer Overview"
-          - screen:
-              content: "screenpart_TemplatedTimerEditListBody"
-              name: "TemplatedTimerEditList"
-              title: "Timer Overview"
-          - screen:
-              content: "screenpart_PowerTimerEditListBody"
-              content_dy: "5"
-              name: "PowerTimerEditList"
-              title: "Power Timer List"
-          - screen:
-              content: "screenpart_UpdatePluginBody"
-              name: "UpdatePlugin"
-              title: "Software Update"
-          - screen:
-              content: "screenpart_UserManagerBody"
-              name: "UserManager"
-              title: "UserManager"
-          - screen:
-              content: "screenpart_VIXDevicesPanelBody"
-              name: "VIXDevicesPanel"
-          - screen:
-              content: "screenpart_VIXSoftcamManagerBody"
-              name: "VIXSoftcamManager"
-          - screen:
-              content: "screenpart_VIXSwapBody"
-              name: "VIXSwap"
-          - screen:
-              content: "screenpart_WlanScanBody"
-              name: "WlanScan"
-              title: "Choose a Wireless Network"
-          - screen:
-              content: "screenpart_WlanStatusBody"
-              name: "WlanStatus"
-              title: "Wireless Network State"
-          - screen:
-              content: "screenpart_tmdbScreenSeasonBody"
-              content_dx: "25"
-              name: "tmdbScreenSeason"
-              title: "TMDb - The Movie Database"
-          - screen:
-              content: "screenpart_AutoTimerHelpBody"
-              name: "AutoTimerHelp"
-              title: "AutoTimerHelp"
-          - screen:
-              content: "screenpart_AutoTimerPreviewBody"
-              name: "AutoTimerPreview"
-              title: "Preview AutoTimer"
-    - screenfamily:
-        position: "fill"
-        body: "screenpart_ScreenSmall"
-        children:
-          - screen:
-              content: "screenpart_AudioSelectionBody"
-              name: "AudioSelection"
-              title: "Audio"
-          - screen:
-              content: "screenpart_CAidSelectBody"
-              name: "CAidSelect"
-              title: "Select CAId's"
-          - screen:
-              content: "screenpart_CAidSelectBody"
-              name: "myChannelSelection"
-              title: "Select service to add..."
-          - screen:
-              content: "screenpart_CAidSelectBody"
-              name: "myProviderSelection"
-              title: "Select provider to add..."
-          - screen:
-              content: "screenpart_AutoTimerImporterBody"
-              name: "AutoTimerImporter"
-              title: "Import AutoTimer"
-          - screen:
-              content: "screenpart_BluetoothDevicesManagerBody"
-              content_dx: "29"
-              name: "BluetoothDevicesManager"
-          - screen:
-              content: "screenpart_BouquetSelectorBody"
-              name: "BouquetSelector"
-              title: "Choose bouquet"
-          - screen:
-              content: "screenpart_ChannelContextMenuBody"
-              name: "ChannelContextMenu"
-          - screen:
-              content: "screenpart_ChoiceBoxBody"
-              name: "ChoiceBox"
-              title: "Choice Box"
-          - screen:
-              content: "screenpart_CutListContextMenuBody"
-              name: "CutListContextMenu"
-          - screen:
-              content: "screenpart_EventViewContextMenuBody"
-              name: "EventViewContextMenu"
-          - screen:
-              content: "screenpart_LCDdisplayMenuBody"
-              name: "LCDdisplayMenu"
-              title: "LCD4linux - Config"
-          - screen:
-              content: "screenpart_MovieContextMenuBody"
-              name: "MovieContextMenu"
-          - screen:
-              content: "screenpart_SelectBouquetBody"
-              name: "SelectBouquet"
-              title: "Choose bouquet"
-          - screen:
-              content: "screenpart_HdmiTestInfoScreenBody"
-              name: "HdmiTestInfoScreen"
-    - screenfamily:
-        position: "fill"
-        body: "screenpart_ScreenSmallConfig"
-        children:
-          - screen:
-              content: "screenpart_HdmiTestBody"
-              name: "HdmiTest"
-          - screen:
-              content: "screenpart_ConfigScreenBody"
-              name: "HdmiTestOptions"
-    - screenfamily:
-        position: "fill"
-        body: "screenpart_ScreenMedium"
-        children:
-          - screen:
-              content: "screenpart_AutoBouquetsMaker_AboutBody"
-              name: "AutoBouquetsMaker_About"
-          - screen:
-              content: "screenpart_AutoBouquetsMaker_LogBody"
-              name: "AutoBouquetsMaker_Log"
-          - screen:
-              content: "screenpart_AutoBouquetsMaker_MenuBody"
-              name: "AutoBouquetsMaker_Menu"
-          - screen:
-              content: "screenpart_AutoBouquetsMaker_OrderingBody"
-              name: "AutoBouquetsMaker_Ordering"
-          - screen:
-              content: "screenpart_ConsoleBody"
-              name: "Console"
-              title: "Command execution"
-          - screen:
-              content: "screenpart_CrossEPG_AboutBody"
-              name: "CrossEPG_About"
-          - screen:
-              content: "screenpart_CrossEPG_ExtraBody"
-              name: "CrossEPG_Extra"
-          - screen:
-              content: "screenpart_CrossEPG_MenuBody"
-              name: "CrossEPG_Menu"
-          - screen:
-              content: "screenpart_EPGImportSourcesBody"
-              name: "EPGImportSources"
-              title: "EPG Import Sources"
-          - screen:
-              content: "screenpart_EPGSearchHistoryBody"
-              name: "EPGSearchHistory"
-              title: "EPGSearch - History"
-          - screen:
-              content: "screenpart_InputBoxBody"
-              name: "InputBox"
-              title: "Input"
-          - screen:
-              content: "screenpart_JobViewBody"
-              content_dy: "36"
-              name: "JobView"
-              title: "Job View"
-          - screen:
-              content: "screenpart_LCDdisplayFileBody"
-              content_dx: "14"
-              content_dy: "20"
-              name: "LCDdisplayFile"
-              title: "Select File/Dir..."
-          - screen:
-              content: "screenpart_MSNWeatherPluginBody"
-              content_dx: "14"
-              name: "MSNWeatherPlugin"
-              title: "Weather Plugin"
-          - screen:
-              content: "screenpart_NetworkAdapterSelectionBody"
-              name: "NetworkAdapterSelection"
-          - screen:
-              content: "screenpart_PartnerboxAutoTimerOverviewBody"
-              content_dy: "35"
-              name: "PartnerboxAutoTimerOverview"
-              title: "AutoTimer Overview"
-          - screen:
-              content: "screenpart_SHOUTcastStreamripperRecordingPathBody"
-              content_dx: "14"
-              content_dy: "15"
-              name: "SHOUTcastStreamripperRecordingPath"
-              title: "Select record path for streamripper"
-          - screen:
-              content: "screenpart_SatNimSelectionBody"
-              name: "SatNimSelection"
-          - screen:
-              content: "screenpart_ServiceAppDetectPlayersBody"
-              content_dx: "319"
-              content_dy: "178"
-              name: "ServiceAppDetectPlayers"
-          - screen:
-              content: "screenpart_StreamingClientsInfoBody"
-              name: "StreamingClientsInfo"
-          - screen:
-              content: "screenpart_TimerLogBody"
-              name: "TimerLog"
-              title: "Timer log"
-          - screen:
-              content: "screenpart_TimerSanityConflictBody"
-              name: "TimerSanityConflict"
-              title: "Timer sanity error"
-          - screen:
-              content: "screenpart_TimerSelectionBody"
-              name: "TimerSelection"
-              title: "Timer selection"
-          - screen:
-              content: "screenpart_TranslationInfoBody"
-              name: "TranslationInfo"
-          - screen:
-              content: "screenpart_YouTubeSearchBody"
-              content_dy: "15"
-              name: "YouTubeSearch"
-          - screen:
-              content: "screenpart_CrossEPG_InfoBody"
-              name: "CrossEPG_Info"
-              title: "CrossEPG Info"
-          - screen:
-              content: "screenpart_TempFanControlBody"
-              name: "TempFanControl"
-              title: "Fan Control"
-          - screen:
-              content: "screenpart_setPiconBody"
-              name: "setPicon"
-              title: "SetPicon"
-    - screenfamily:
-        position: "fill"
-        body: "screenpart_ScreenLarge"
-        children:
-          - screen:
-              content: "screenpart_CiSelectionBody"
-              name: "CiSelection"
-              title: "Common Interface"
-          - screen:
-              content: "screenpart_PackageManagerBody"
-              name: "PackageManager"
-              title: "Packet manager"
-    - screenfamily:
-        position: "fill"
-        body: "screenpart_ScreenMedium"
-        children:
-          - screen:
-              content: "screenpart_CrossEPG_OrderingBody"
-              name: "CrossEPG_Ordering"
-              title: "Cross EPG - Providers start order"
-          - screen:
-              content: "screenpart_CrossEPG_ProvidersBody"
-              name: "CrossEPG_Providers"
-              title: "CrossEPG Providers"
-          - screen:
-              content: "screenpart_FileBrowserBody"
-              name: "FileBrowser"
-              title: "DVD File Browser"
-    - screenfamily:
-        position: "fill"
-        body: "screenpart_ScreenFull"
-        children:
-          - screen:
-              content: "screenpart_ChannelSelectionRadioBody"
-              name: "ChannelSelectionRadio"
-              title: "Radio Channel Selection"
-          - screen:
-              content: "screenpart_FastScanStatusBody"
-              name: "FastScanStatus"
-              title: "Fast Scan"
-          - screen:
-              content: "screenpart_CutListEditorBody"
-              content_dx: "74"
-              content_dy: "17"
-              name: "CutListEditor"
-              title: "Cutlist editor"
-          - screen:
-              content: "screenpart_NetworkInadynLogBody"
-              content_dy: "22"
-              name: "NetworkInadynLog"
-          - screen:
-              content: "screenpart_NetworkVpnLogBody"
-              content_dy: "22"
-              name: "NetworkVpnLog"
-          - screen:
-              content: "screenpart_SatfinderBody"
-              name: "Satfinder"
-              title: "Satfinder"
-          - screen:
-              content: "screenpart_picshowBody"
-              name: "picshow"
-              title: "Picture player"
-    - screenfamily:
-        position: "fill"
-        body: "screenpart_ScreenLarge"
-        children:
-          - screen:
-              content: "screenpart_EPGImportLogBody"
-              name: "EPGImportLog"
-              title: "EPG Import Log"
-          - screen:
-              content: "screenpart_LCDdisplayConfigBody"
-              name: "LCDdisplayConfig"
-          - screen:
-              content: "screenpart_Pic_ExifBody"
-              name: "Pic_Exif"
-              title: "Info"
-          - screen:
-              content: "screenpart_RemoteTimerBody"
-              name: "RemoteTimerScreen"
-              title: "Timer Overview"
-    - screenfamily:
-        position: "fill"
-        body: "screenpart_ScreenFull"
-        children:
-          - screen:
-              content: "screenpart_EPGSearchBody"
-              name: "EPGSearch"
-              title: "EPG Search"
-          - screen:
-              content: "screenpart_EPGSelectionMultiBody"
-              name: "EPGSelectionMulti"
-              title: "EPG Selection"
-          - screen:
-              content: "screenpart_MovieSelectionBody"
-              name: "MovieSelection"
-              title: "Movie Selection"
-          - screen:
-              content: "screenpart_MovieSelectionSlimBody"
-              name: "MovieSelectionSlim"
-              title: "Movie Selection"
-          - screen:
-              content: "screenpart_SHOUTcastWidgetBody"
-              name: "SHOUTcastWidget"
-              title: "SHOUTcast"
-          - screen:
-              content: "screenpart_ServiceScanBody"
-              content_dy: "19"
-              name: "ServiceScan"
-              title: "Service scan"
-    - screenfamily:
-        position: "fill"
-        body: "screenpart_ScreenMedium"
-        children:
-          - screen:
-              content: "screenpart_MMIDialogBody"
-              name: "MMIDialog"
-          - screen:
-              content: "screenpart_RotorNimSelectionBody"
-              name: "RotorNimSelection"
-          - screen:
-              content: "screenpart_SelectSatsEntryScreenBody"
-              name: "SelectSatsEntryScreen"
+    - include:
+        file: "screen_AdapterSetupConfiguration"
+    - include:
+        file: "screen_AutoBouquetsMaker_Setup"
+    - include:
+        file: "screen_AutoMountManager"
+    - include:
+        file: "screen_AutoMountView"
+    - include:
+        file: "screen_AutoTimerOverview"
+    - include:
+        file: "screen_CIconfigMenu"
+    - include:
+        file: "screen_CableScanStatus"
+    - include:
+        file: "screen_CronTimers"
+    - include:
+        file: "screen_CrossEPG_Setup"
+    - include:
+        file: "screen_CurrentRemoteTV"
+    - include:
+        file: "screen_Devices"
+    - include:
+        file: "screen_EPGImportConfig"
+    - include:
+        file: "screen_EventView"
+    - include:
+        file: "screen_EventViewSimple"
+    - include:
+        file: "screen_FilebrowserScreen"
+    - include:
+        file: "screen_HarddiskSelection"
+    - include:
+        file: "screen_HarddiskSetup"
+    - include:
+        file: "screen_HddSetup"
+    - include:
+        file: "screen_HelpMenu"
+    - include:
+        file: "screen_HistoryZapSelector"
+    - include:
+        file: "screen_IMDB"
+    - include:
+        file: "screen_InputDeviceSelection"
+    - include:
+        file: "screen_LanguageSelection"
+    - include:
+        file: "screen_LocationBox"
+    - include:
+        file: "screen_LogManager"
+    - include:
+        file: "screen_M3UIPTVManagerConfig"
+    - include:
+        file: "screen_M3UIPTVVoDMovies"
+    - include:
+        file: "screen_MenuHorizontal"
+    - include:
+        file: "screen_MenuHorizontal_cockpit"
+    - include:
+        file: "screen_NetworkBrowser"
+    - include:
+        file: "screen_NetworkInadyn"
+    - include:
+        file: "screen_NetworkMiniDLNA"
+    - include:
+        file: "screen_NetworkMountsMenu"
+    - include:
+        file: "screen_NetworkServiceSetup"
+    - include:
+        file: "screen_NetworkuShare"
+    - include:
+        file: "screen_NimSelection"
+    - include:
+        file: "screen_OscamInfoMenu"
+    - include:
+        file: "screen_ParentalControlEditor"
+    - include:
+        file: "screen_PluginBrowser"
+    - include:
+        file: "screen_PluginDownloadBrowser"
+    - include:
+        file: "screen_RemoteTimer"
+    - include:
+        file: "screen_RemoteTimerEPGList"
+    - include:
+        file: "screen_RemoteTimerEventView"
+    - include:
+        file: "screen_RestoreMenu"
+    - include:
+        file: "screen_SelectImage"
+    - include:
+        file: "screen_SkinSelector"
+    - include:
+        file: "screen_SoftwareUpdateChoices"
+    - include:
+        file: "screen_SubsSearch"
+    - include:
+        file: "screen_SubsSupportSettings"
+    - include:
+        file: "screen_TextBox"
+    - include:
+        file: "screen_TextBoxPigLess"
+    - include:
+        file: "screen_TextBoxSplit"
+    - include:
+        file: "screen_TimerEditList"
+    - include:
+        file: "screen_TemplatedTimerEditList"
+    - include:
+        file: "screen_PowerTimerEditList"
+    - include:
+        file: "screen_UpdatePlugin"
+    - include:
+        file: "screen_UserManager"
+    - include:
+        file: "screen_VIXDevicesPanel"
+    - include:
+        file: "screen_VIXSoftcamManager"
+    - include:
+        file: "screen_VIXSwap"
+    - include:
+        file: "screen_WlanScan"
+    - include:
+        file: "screen_WlanStatus"
+    - include:
+        file: "screen_tmdbScreenSeason"
+    - include:
+        file: "screen_AutoTimerHelp"
+    - include:
+        file: "screen_AutoTimerPreview"
+    - include:
+        file: "screen_AudioSelection"
+    - include:
+        file: "screen_CAidSelect"
+    - include:
+        file: "screen_myChannelSelection"
+    - include:
+        file: "screen_myProviderSelection"
+    - include:
+        file: "screen_AutoTimerImporter"
+    - include:
+        file: "screen_BluetoothDevicesManager"
+    - include:
+        file: "screen_BouquetSelector"
+    - include:
+        file: "screen_ChannelContextMenu"
+    - include:
+        file: "screen_ChoiceBox"
+    - include:
+        file: "screen_CutListContextMenu"
+    - include:
+        file: "screen_EventViewContextMenu"
+    - include:
+        file: "screen_LCDdisplayMenu"
+    - include:
+        file: "screen_MovieContextMenu"
+    - include:
+        file: "screen_SelectBouquet"
+    - include:
+        file: "screen_HdmiTestInfoScreen"
+    - include:
+        file: "screen_HdmiTest"
+    - include:
+        file: "screen_HdmiTestOptions"
+    - include:
+        file: "screen_AutoBouquetsMaker_About"
+    - include:
+        file: "screen_AutoBouquetsMaker_Log"
+    - include:
+        file: "screen_AutoBouquetsMaker_Menu"
+    - include:
+        file: "screen_AutoBouquetsMaker_Ordering"
+    - include:
+        file: "screen_Console"
+    - include:
+        file: "screen_CrossEPG_About"
+    - include:
+        file: "screen_CrossEPG_Extra"
+    - include:
+        file: "screen_CrossEPG_Menu"
+    - include:
+        file: "screen_EPGImportSources"
+    - include:
+        file: "screen_EPGSearchHistory"
+    - include:
+        file: "screen_InputBox"
+    - include:
+        file: "screen_JobView"
+    - include:
+        file: "screen_LCDdisplayFile"
+    - include:
+        file: "screen_MSNWeatherPlugin"
+    - include:
+        file: "screen_NetworkAdapterSelection"
+    - include:
+        file: "screen_PartnerboxAutoTimerOverview"
+    - include:
+        file: "screen_SHOUTcastStreamripperRecordingPath"
+    - include:
+        file: "screen_SatNimSelection"
+    - include:
+        file: "screen_ServiceAppDetectPlayers"
+    - include:
+        file: "screen_StreamingClientsInfo"
+    - include:
+        file: "screen_TimerLog"
+    - include:
+        file: "screen_TimerSanityConflict"
+    - include:
+        file: "screen_TimerSelection"
+    - include:
+        file: "screen_TranslationInfo"
+    - include:
+        file: "screen_YouTubeSearch"
+    - include:
+        file: "screen_CrossEPG_Info"
+    - include:
+        file: "screen_TempFanControl"
+    - include:
+        file: "screen_setPicon"
+    - include:
+        file: "screen_CiSelection"
+    - include:
+        file: "screen_PackageManager"
+    - include:
+        file: "screen_CrossEPG_Ordering"
+    - include:
+        file: "screen_CrossEPG_Providers"
+    - include:
+        file: "screen_FileBrowser"
+    - include:
+        file: "screen_ChannelSelectionRadio"
+    - include:
+        file: "screen_FastScanStatus"
+    - include:
+        file: "screen_CutListEditor"
+    - include:
+        file: "screen_NetworkInadynLog"
+    - include:
+        file: "screen_NetworkVpnLog"
+    - include:
+        file: "screen_Satfinder"
+    - include:
+        file: "screen_picshow"
+    - include:
+        file: "screen_EPGImportLog"
+    - include:
+        file: "screen_LCDdisplayConfig"
+    - include:
+        file: "screen_Pic_Exif"
+    - include:
+        file: "screen_RemoteTimerScreen"
+    - include:
+        file: "screen_EPGSearch"
+    - include:
+        file: "screen_EPGSelectionMulti"
+    - include:
+        file: "screen_MovieSelection"
+    - include:
+        file: "screen_MovieSelectionSlim"
+    - include:
+        file: "screen_SHOUTcastWidget"
+    - include:
+        file: "screen_ServiceScan"
+    - include:
+        file: "screen_MMIDialog"
+    - include:
+        file: "screen_RotorNimSelection"
+    - include:
+        file: "screen_SelectSatsEntryScreen"
     - include:
         file: "screen_ClockScreen"
     - include:
         file: "screen_InfoBar"
-    - screenfamily:
-        position: "fill"
-        body: "screenpart_ScreenPlain"
-        children:
-          - screen:
-              content: "screenpart_SecondInfoBarSimpleBody"
-              name: "SecondInfoBarSimple"
-              title: "Second InfoBar"
-          - screen:
-              content: "screenpart_SecondInfoBarBody"
-              name: "SecondInfoBar"
-              title: "Second InfoBar"
+    - include:
+        file: "screen_SecondInfoBarSimple"
+    - include:
+        file: "screen_SecondInfoBar"
     - include:
         file: "screen_MoviePlayer"
     - include:
@@ -622,144 +334,110 @@ skin:
         file: "screen_GraphMultiEPGList"
     - include:
         file: "screen_GraphicalInfoBarEPG"
-    - screenfamily:
-        body: "screenpart_ConfigScreen"
-        position: "fill"
-        children:
-          - screen:
-              name: "GraphMultiEpgSetup"
-              title: "Electronic Program Guide Setup"
-          - screen:
-              name: "Setup"
-              title: "Setup"
-          - screen:
-              name: "ScanSetup"
-          - screen:
-              name: "ScanSimple"
-          - screen:
-              name: "RecordPathsSettings"
-          - screen:
-              name: "VIXBackupManagerMenu"
-              title: "Backup Manager Setup"
-          - screen:
-              name: "MovieBrowserConfiguration"
-          - screen:
-              name: "TimerEntry"
-              title: "Timer entry"
-          - screen:
-              name: "SoftwareManagerSetup"
-              title: "SoftwareManager setup"
-          - screen:
-              name: "BackupScreen"
-              title: "Backup is running"
-          - screen:
-              name: "InputDeviceSetup"
-              title: "Input device setup"
-          - screen:
-              name: "TimeDateInput"
-              title: "Time/Date Input"
-          - screen:
-              name: "NimSetup"
-              title: "Reception Settings"
-          - screen:
-              name: "ParentalControlSetup"
-              title: "Parental control setup"
-          - screen:
-              name: "OSD3DSetupScreen"
-              title: "Select Location"
-          - screen:
-              name: "EcmInfoConfigMenu"
-              title: "Select Location"
-          - screen:
-              name: "RestoreScreen"
-              title: "Restore is running"
-          - screen:
-              name: "NameserverSetup"
-          - screen:
-              name: "AutoMountEdit"
-              title: "MountEdit"
-          - screen:
-              name: "UserDialog"
-              title: "UserDialog"
-          - screen:
-              name: "ScanIP"
-              title: "Scan IP"
-          - screen:
-              name: "Pic_Setup"
-              title: "Settings"
-          - screen:
-              name: "PartnerboxEntryConfigScreen"
-          - screen:
-              name: "PartnerboxSetup"
-          - screen:
-              name: "RemoteTimerEntry"
-          - screen:
-              name: "OpenWebifConfig"
-          - screen:
-              name: "EPGRefreshConfiguration"
-              title: "Configuration of EPGRefresh"
-          - screen:
-              name: "EPGRefreshServiceEditor"
-              title: "Edit Services to refresh"
-          - screen:
-              name: "EPGRefreshProfile"
-              title: "EPGRefreshProfile"
-          - screen:
-              name: "BluetoothSetupConfig"
-          - screen:
-              name: "MSNWeatherPluginEntryConfigScreen"
-          - screen:
-              name: "FastScanScreen"
-              title: "Fast Scan"
-          - screen:
-              name: "CableScanScreen"
-              title: "Cable Scan"
-          - screen:
-              name: "FilebrowserConfigScreen"
-              title: "File browser config"
-          - screen:
-              name: "SubsSetupGeneral"
-          - screen:
-              name: "SubsSearchSettings"
-          - screen:
-              name: "SubsSetupExternal"
-          - screen:
-              name: "SubsSetupEmbedded"
-          - screen:
-              name: "SubsSetupDVBPlayer"
-          - screen:
-              name: "AnimationSetupConfig"
-          - screen:
-              name: "AnimationSetupScreen"
-          - screen:
-              name: "MovieListTags"
-          - screen:
-              name: "VuplusKexec"
-          - screen:
-              name: "SHOUTcastSetup"
-              title: "SHOUTcast Setup"
-          - screen:
-              name: "TranscodingSetup"
-              title: "Transcoding Setup"
-          - screen:
-              name: "EPGImportProfile"
-              title: "EPG Import Profile"
-    - screenfamily:
-        body: "screenpart_Menu"
-        position: "fill"
-        children:
-          - screen:
-              name: "Menu"
-          - screen:
-              name: "menu_mainmenu"
-          - screen:
-              name: "menu_setup"
-          - screen:
-              name: "menu_system"
-          - screen:
-              name: "menu_information"
-          - screen:
-              name: "menu_scan"
+    - include:
+        file: "screen_GraphMultiEpgSetup"
+    - include:
+        file: "screen_Setup"
+    - include:
+        file: "screen_ScanSetup"
+    - include:
+        file: "screen_ScanSimple"
+    - include:
+        file: "screen_RecordPathsSettings"
+    - include:
+        file: "screen_VIXBackupManagerMenu"
+    - include:
+        file: "screen_MovieBrowserConfiguration"
+    - include:
+        file: "screen_TimerEntry"
+    - include:
+        file: "screen_SoftwareManagerSetup"
+    - include:
+        file: "screen_BackupScreen"
+    - include:
+        file: "screen_InputDeviceSetup"
+    - include:
+        file: "screen_TimeDateInput"
+    - include:
+        file: "screen_NimSetup"
+    - include:
+        file: "screen_ParentalControlSetup"
+    - include:
+        file: "screen_OSD3DSetupScreen"
+    - include:
+        file: "screen_EcmInfoConfigMenu"
+    - include:
+        file: "screen_RestoreScreen"
+    - include:
+        file: "screen_NameserverSetup"
+    - include:
+        file: "screen_AutoMountEdit"
+    - include:
+        file: "screen_UserDialog"
+    - include:
+        file: "screen_ScanIP"
+    - include:
+        file: "screen_Pic_Setup"
+    - include:
+        file: "screen_PartnerboxEntryConfigScreen"
+    - include:
+        file: "screen_PartnerboxSetup"
+    - include:
+        file: "screen_RemoteTimerEntry"
+    - include:
+        file: "screen_OpenWebifConfig"
+    - include:
+        file: "screen_EPGRefreshConfiguration"
+    - include:
+        file: "screen_EPGRefreshServiceEditor"
+    - include:
+        file: "screen_EPGRefreshProfile"
+    - include:
+        file: "screen_BluetoothSetupConfig"
+    - include:
+        file: "screen_MSNWeatherPluginEntryConfigScreen"
+    - include:
+        file: "screen_FastScanScreen"
+    - include:
+        file: "screen_CableScanScreen"
+    - include:
+        file: "screen_FilebrowserConfigScreen"
+    - include:
+        file: "screen_SubsSetupGeneral"
+    - include:
+        file: "screen_SubsSearchSettings"
+    - include:
+        file: "screen_SubsSetupExternal"
+    - include:
+        file: "screen_SubsSetupEmbedded"
+    - include:
+        file: "screen_SubsSetupDVBPlayer"
+    - include:
+        file: "screen_AnimationSetupConfig"
+    - include:
+        file: "screen_AnimationSetupScreen"
+    - include:
+        file: "screen_MovieListTags"
+    - include:
+        file: "screen_VuplusKexec"
+    - include:
+        file: "screen_SHOUTcastSetup"
+    - include:
+        file: "screen_TranscodingSetup"
+    - include:
+        file: "screen_EPGImportProfile"
+    - include:
+        file: "screen_Menu"
+    - include:
+        file: "screen_menu_mainmenu"
+    - include:
+        file: "screen_menu_setup"
+    - include:
+        file: "screen_menu_system"
+    - include:
+        file: "screen_menu_information"
+    - include:
+        file: "screen_menu_scan"
     - include:
         file: "screen_MenuSort"
     - include:
@@ -782,20 +460,14 @@ skin:
         file: "screen_NumberZap"
     - include:
         file: "screen_VideoMode"
-    - screenfamily:
-        body: "screenpart_ConfigScreen"
-        position: "fill"
-        children:
-          - screen:
-              name: "VideoEnhancementSetup"
-              title: "VideoEnhancementSetup"
-          - screen:
-              name: "PositionerSetupLog"
-          - screen:
-              name: "TunerScreen"
-          - screen:
-              name: "RemoteControlCode"
-              title: "Remote Control Code"
+    - include:
+        file: "screen_VideoEnhancementSetup"
+    - include:
+        file: "screen_PositionerSetupLog"
+    - include:
+        file: "screen_TunerScreen"
+    - include:
+        file: "screen_RemoteControlCode"
     - include:
         file: "screen_PVRState"
     - include:
@@ -860,28 +532,18 @@ skin:
         file: "screen_SubservicesQuickzap"
     - include:
         file: "screen_Standby"
-    - screenfamily:
-        body: "screenpart_ScreenWizard"
-        position: "fill"
-        children:
-          - screen:
-              content: "screenpart_DefaultWizardBody"
-              name: "DefaultWizard"
-          - screen:
-              content: "screenpart_DefaultWizardBody"
-              name: "StartWizard"
-          - screen:
-              content: "screenpart_DefaultWizardBody"
-              name: "NetworkWizard"
-          - screen:
-              content: "screenpart_VideoWizardBody"
-              name: "VideoWizard"
-          - screen:
-              content: "screenpart_LanguageWizardBody"
-              name: "LanguageWizard"
-          - screen:
-              content: "screenpart_InstallWizardIpkgUpdaterBody"
-              name: "InstallWizardIpkgUpdater"
+    - include:
+        file: "screen_DefaultWizard"
+    - include:
+        file: "screen_StartWizard"
+    - include:
+        file: "screen_NetworkWizard"
+    - include:
+        file: "screen_VideoWizard"
+    - include:
+        file: "screen_LanguageWizard"
+    - include:
+        file: "screen_InstallWizardIpkgUpdater"
     - include:
         file: "screen_AdapterSetup"
     - include:
@@ -902,21 +564,14 @@ skin:
         file: "screen_MovieTagEditor"
     - include:
         file: "screen_TagEditor"
-    - screenfamily:
-        backgroundColor: "md_surface_overlay"
-        body: "screenpart_DownloadBar"
-        bodyPosition: "10,5"
-        position: "0,0"
-        size: "1920,60"
-        children:
-          - screen:
-              name: "downloader"
-          - screen:
-              name: "AutoBouquetsMaker"
-          - screen:
-              name: "TerrestrialScan"
-          - screen:
-              name: "MisPlsLcnScan"
+    - include:
+        file: "screen_downloader"
+    - include:
+        file: "screen_AutoBouquetsMaker"
+    - include:
+        file: "screen_TerrestrialScan"
+    - include:
+        file: "screen_MisPlsLcnScan"
     - include:
         file: "screen_AutoTimer"
     - include:
@@ -951,16 +606,10 @@ skin:
         file: "screen_AutoDiseqc"
     - include:
         file: "screen_IMDbSetup"
-    - screenfamily:
-        body: "screenpart_tmdb2"
-        position: "fill"
-        children:
-          - screen:
-              name: "tmdbScreen"
-              title: "TMDb - The Movie Database"
-          - screen:
-              name: "tmdbScreenPeople"
-              title: "TMDb - The Movie Database - Cast"
+    - include:
+        file: "screen_tmdbScreen"
+    - include:
+        file: "screen_tmdbScreenPeople"
     - include:
         file: "screen_tmdbScreenPerson"
     - include:
@@ -989,14 +638,10 @@ skin:
         file: "screen_CatchupPlayer"
     - include:
         file: "screen_PlutoTV"
-    - screenfamily:
-        body: "screen_About"
-        position: "fill"
-        children:
-          - screen:
-              name: "AboutOE"
-          - screen:
-              name: "SystemMemoryInfo"
+    - include:
+        file: "screen_AboutOE"
+    - include:
+        file: "screen_SystemMemoryInfo"
     - include:
         file: "screen_SystemNetworkInfo"
     - include:
@@ -1013,53 +658,32 @@ skin:
         file: "screen_LogManagerFb"
     - include:
         file: "screen_uShareSelection"
-    - screenfamily:
-        body: "screenpart_VixList"
-        position: "fill"
-        children:
-          - screen:
-              name: "VIXBackupManager"
-          - screen:
-              name: "VIXBackupManagerLogView"
-          - screen:
-              name: "VIXImageManager"
-          - screen:
-              name: "ImageManagerDownload"
-    - screenfamily:
-        position: "fill"
-        body: "screenpart_ScreenLargeConfig"
-        children:
-          - screen:
-              content: "screenpart_BlindscanStateBody"
-              name: "BlindscanState"
-              title: "Blind scan"
-          - screen:
-              content: "screenpart_ListStatusBody"
-              name: "DeviceMountSetup"
-          - screen:
-              content: "screenpart_ListStatusBody"
-              name: "IpkgInstaller"
-          - screen:
-              content: "screenpart_ListStatusBody"
-              name: "OscamInfoConfigScreen"
-          - screen:
-              content: "screenpart_ListStatusBody"
-              name: "setPiconCfg"
-              title: "SetPicon Setup"
-          - screen:
-              content: "screenpart_ListStatusBody"
-              name: "VIXIPKInstaller"
-          - screen:
-              content: "screenpart_ListStatusBody"
-              name: "VIXScriptRunner"
-    - screenfamily:
-        body: "screenpart_SoftcamSpinner"
-        position: "fill"
-        children:
-          - screen:
-              name: "VIXStartCam"
-          - screen:
-              name: "VIXStopCam"
+    - include:
+        file: "screen_VIXBackupManager"
+    - include:
+        file: "screen_VIXBackupManagerLogView"
+    - include:
+        file: "screen_VIXImageManager"
+    - include:
+        file: "screen_ImageManagerDownload"
+    - include:
+        file: "screen_BlindscanState"
+    - include:
+        file: "screen_DeviceMountSetup"
+    - include:
+        file: "screen_IpkgInstaller"
+    - include:
+        file: "screen_OscamInfoConfigScreen"
+    - include:
+        file: "screen_setPiconCfg"
+    - include:
+        file: "screen_VIXIPKInstaller"
+    - include:
+        file: "screen_VIXScriptRunner"
+    - include:
+        file: "screen_VIXStartCam"
+    - include:
+        file: "screen_VIXStopCam"
     - include:
         file: "screen_RecordTimerQuestion"
     - include:

@@ -34,11 +34,11 @@ msgstr "Cockpit-Eintrag nach unten verschieben"
 msgid "Cockpit Actions"
 msgstr "Cockpit-Aktionen"
 
-msgid "Cockpit - Channels"
-msgstr "Cockpit - Kanäle"
+msgid "Cockpit - Favorites - Channels"
+msgstr "Cockpit - Favoriten - Kanäle"
 
-msgid "Cockpit - Menu"
-msgstr "Cockpit - Menü"
+msgid "Cockpit - Favorites - Menu"
+msgstr "Cockpit - Favoriten - Menü"
 
 msgid "Jump to the media list (the bouquets)"
 msgstr "Zur Medienliste (Bouquets) springen"

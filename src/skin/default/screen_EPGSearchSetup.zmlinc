@@ -8,11 +8,8 @@ screen:
         position: "0,0"
         width: "$screen_width"
         height: "$screen_height"
-    - widget:
-        backgroundColor: "md_surface"
-        font: "md_body_large"
+    - include:
+        file: "screenpart_EPGSearchSetupBody"
         position: "0,0"
-        render: "Label"
-        size: "0,0"
-        source: "help"
-        transparent: "1"
+        width: "$screen_width"
+        height: "$screen_height"

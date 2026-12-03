@@ -1,0 +1,17 @@
+# the content of the screen PlutoTV besides its body
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    pixmap: "extensions/plutotv-backdrop.jpg"
+                    position: "5,$window_header_height+3"
+                    size: "$screen_width-20,$screen_height-$window_header_height-78"
+                    zPosition: "-1"

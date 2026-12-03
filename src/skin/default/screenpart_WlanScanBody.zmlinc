@@ -1,14 +1,23 @@
 - param: {name: "width"}
 - param: {name: "height"}
-- include:
-    file: "screenpart_ListPagerInfo"
-    position: "0,0"
+- table:
     width: "$width"
     height: "$height"
-    info_source: "info"
-    list_gap: "0"
-    list_source: "list"
-    list_template: "screenpart_WlanScanList"
-    row_height: "75"
-    strip_font: "md_body_medium"
-    strip_height: "72"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_ListPagerInfo"
+                    position: "0,0"
+                    width: "$width"
+                    height: "$height"
+                    info_source: "info"
+                    list_gap: "0"
+                    list_source: "list"
+                    list_template: "screenpart_WlanScanList"
+                    row_height: "75"
+                    strip_font: "md_body_medium"
+                    strip_height: "72"

@@ -1,0 +1,12 @@
+screen:
+  name: "ServiceScan"
+  position: "fill"
+  title: "Service scan"
+  children:
+    - include:
+        file: "screenpart_ScreenFull"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_ServiceScanBody"
+        content_dy: "19"

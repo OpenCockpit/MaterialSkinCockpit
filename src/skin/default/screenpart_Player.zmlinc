@@ -1,4 +1,4 @@
-# the panel of the stock players (MoviePlayer, DVDPlayer): the common one of the players (Common screenpart_PlayerPanel),
+# the panel of the stock players (MoviePlayer, DVDPlayer): the common one of the players (Common screenpart_PlayerPanelBody),
 # with the parts of the stock players in it
 screen:
   name: "Player"
@@ -6,7 +6,7 @@ screen:
     - param: {name: "width"}
     - param: {name: "height"}
     - include:
-        file: "screenpart_PlayerPanel"
+        file: "screenpart_PlayerPanelBody"
         position: "0,0"
         width: "$width"
         height: "$height"

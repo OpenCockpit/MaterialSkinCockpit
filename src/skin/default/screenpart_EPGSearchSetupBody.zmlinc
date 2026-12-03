@@ -1,0 +1,20 @@
+# the content of the screen EPGSearchSetup
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    position: "0,0"
+                    render: "Label"
+                    size: "0,0"
+                    source: "help"
+                    transparent: "1"

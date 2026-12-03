@@ -1,0 +1,19 @@
+# the content of the screen VlcServerListScreen besides its body
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "buttons/key_ok.png"
+                    position: "1504,926"
+                    size: "45,45"
+                    transparent: "1"
+                    zPosition: "10"

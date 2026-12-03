@@ -1,0 +1,19 @@
+# the content of the screen AC3LipSyncSetup
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_on_surface_variant"
+                    name: "PluginInfo"
+                    position: "0,0"
+                    size: "0,0"
+                    zPosition: "4"

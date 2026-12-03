@@ -1,0 +1,23 @@
+# the content of the screen PictureInPictureZapping
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_transparent"
+                    borderColor: "md_shadow"
+                    borderWidth: "3"
+                    font: "md_title_large"
+                    halign: "center"
+                    position: "0,0"
+                    size: "180,43"
+                    text: "PiP-Zap"
+                    transparent: "1"
+                    valign: "center"

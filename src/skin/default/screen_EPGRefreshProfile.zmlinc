@@ -1,0 +1,10 @@
+screen:
+  name: "EPGRefreshProfile"
+  position: "fill"
+  title: "EPGRefreshProfile"
+  children:
+    - include:
+        file: "screenpart_ConfigScreen"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"

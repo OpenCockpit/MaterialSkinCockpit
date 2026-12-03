@@ -1,0 +1,13 @@
+screen:
+  name: "FilebrowserScreen"
+  position: "fill"
+  title: "File browser"
+  children:
+    - include:
+        file: "screenpart_ScreenLarge"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_FilebrowserScreenBody"
+        content_dx: "6"
+        content_dy: "4"

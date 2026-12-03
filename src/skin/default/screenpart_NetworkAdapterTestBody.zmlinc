@@ -1,7 +1,16 @@
 - param: {name: "width"}
 - param: {name: "height"}
-- include:
-    file: "screenpart_NetworkAdapterTestPanel"
-    position: "0,0"
-    width: "2625"
-    height: "850"
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_NetworkAdapterTestPanel"
+                    position: "0,0"
+                    width: "2625"
+                    height: "850"

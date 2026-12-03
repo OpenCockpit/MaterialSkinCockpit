@@ -1,0 +1,18 @@
+# the content of the screen DevicesMountPanel besides its body
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "buttons/key_menu.png"
+                    position: "1045,792"
+                    size: "36,26"
+                    zPosition: "2"

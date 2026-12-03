@@ -29,7 +29,6 @@
 		<alias font="Regular" name="PluginBrowser1" size="20"/>
 		<alias font="Regular" height="45" name="PartnerBoxEntryList0" size="28"/>
 		<alias font="Regular" name="PartnerBoxEntryList1" size="28"/>
-		<alias font="Fixed" name="mono_font" size="26"/>
 		<alias font="Console" name="console_font" size="27"/>
 		<alias font="CAID" name="caid_font" size="36"/>
 	</fonts>
@@ -990,7 +989,7 @@ if gridList is not None:
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryPixmapAlphaBlend(pos=(71,14), size=(96,96), png=5, flags=BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER),
+					MultiContentEntryPixmapAlphaBlend(pos=(14,14), size=(210,96), png=5, flags=BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER),
 					MultiContentEntryText(pos=(6,118), size=(226,68), font=0, flags=RT_HALIGN_CENTER|RT_VALIGN_TOP|RT_WRAP, text=0),
 				],
 				"fonts": [parseFont("md_body_medium")],
@@ -1005,7 +1004,7 @@ if gridList is not None:
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryPixmapAlphaBlend(pos=(71,14), size=(96,96), png=5, flags=BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER),
+					MultiContentEntryPixmapAlphaBlend(pos=(14,14), size=(210,96), png=5, flags=BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER),
 					MultiContentEntryText(pos=(6,118), size=(226,68), font=0, flags=RT_HALIGN_CENTER|RT_VALIGN_TOP|RT_WRAP, text=0),
 				],
 				"fonts": [parseFont("md_body_medium")],
@@ -1511,8 +1510,12 @@ for name in ("bouquets", "menu"):
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget font="mono_font" halign="block" name="text" position="122,146" scrollbarMode="showNever" size="1676,754"/>
+		<widget font="console_font" halign="block" name="text" position="122,146" scrollbarMode="showNever" size="1676,754"/>
 		<widget addon="Pager" backgroundColor="md_surface" conditional="text" connection="text" maxPages="20" position="122,914" size="1676,26" transparent="1"/>
+		<applet type="onLayoutFinish">from enigma import eSize
+label = self["text"]
+if getattr(label, "pageHeight", 0):
+    label.instance.resize(eSize(label.instance.size().width(), label.pageHeight))</applet>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="TextBoxPigLess" position="fill" resolution="1920,1080" title="Message">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -1523,8 +1526,12 @@ for name in ("bouquets", "menu"):
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget font="mono_font" halign="left" name="text" position="122,146" scrollbarMode="showNever" size="1676,754"/>
+		<widget font="console_font" halign="left" name="text" position="122,146" scrollbarMode="showNever" size="1676,754"/>
 		<widget addon="Pager" backgroundColor="md_surface" conditional="text" connection="text" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<applet type="onLayoutFinish">from enigma import eSize
+label = self["text"]
+if getattr(label, "pageHeight", 0):
+    label.instance.resize(eSize(label.instance.size().width(), label.pageHeight))</applet>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="TextBoxSplit" position="fill" resolution="1920,1080" title="Message">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -1535,8 +1542,12 @@ for name in ("bouquets", "menu"):
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget colposition="0" dividechar=":" font="mono_font" halign="block" name="text" position="122,146" scrollbarMode="showNever" size="1676,754" split="1"/>
+		<widget colposition="0" dividechar=":" font="console_font" halign="block" name="text" position="122,146" scrollbarMode="showNever" size="1676,754" split="1"/>
 		<widget addon="Pager" backgroundColor="md_surface" conditional="text" connection="text" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<applet type="onLayoutFinish">from enigma import eSize
+label = self["text"]
+if getattr(label, "pageHeight", 0):
+    label.instance.resize(eSize(label.instance.size().width(), label.pageHeight))</applet>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="TimerEditList" position="fill" resolution="1920,1080" title="Timer Overview">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -2220,8 +2231,12 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="396,911" size="1128,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget font="mono_font" foregroundColor="md_on_surface" itemHeight="45" name="text" position="396,213" scrollbarMode="showNever" size="1128,630" transparent="1"/>
+		<widget font="console_font" foregroundColor="md_on_surface" itemHeight="45" name="text" position="396,213" scrollbarMode="showNever" size="1128,630" transparent="1"/>
 		<widget addon="Pager" backgroundColor="md_surface" conditional="text" connection="text" maxPages="20" position="396,845" size="1128,25" transparent="1"/>
+		<applet type="onLayoutFinish">from enigma import eSize
+label = self["text"]
+if getattr(label, "pageHeight", 0):
+    label.instance.resize(eSize(label.instance.size().width(), label.pageHeight))</applet>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="CrossEPG_About" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="370,121" size="1180,838" zPosition="-11"/>
@@ -3221,14 +3236,14 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="InfoBar" position="0,0" resolution="1920,1080" size="1920,1080" title="InfoBar">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="12" position="38,862" size="1839,184" zPosition="-11"/>
 		<eLabel backgroundColor="md_surface" cornerRadius="10" position="370,864" size="1505,180" zPosition="-10"/>
+		<eLabel backgroundColor="md_surface_container_highest" position="380,915" size="1485,2" zPosition="-9"/>
 		<widget alphatest="blend" backgroundColor="md_surface_overlay_soft" cornerRadius="8" position="90,889" render="Picon" size="227,130" source="session.CurrentService" transparent="1" zPosition="1">
 			<convert type="ServiceName">Reference</convert>
 		</widget>
 		<widget backgroundColor="md_surface" font="md_title_large" foregroundColor="md_on_surface" halign="left" noWrap="1" position="390,864" render="Label" size="1200,51" source="session.CurrentService" valign="center" zPosition="100">
 			<convert nostrip="1" type="ServiceName">  •  ,NUMBER,NAME,ORBPOS,PROVIDER</convert>
 		</widget>
-		<widget addon="ServiceInfoBar" alignment="right" autoresizeMode="condensed" backgroundColor="md_surface" connection="session" elements="gamma,videoRes,separator,separator,txt,dolby,audiotrack,subtitletrack,subservices,stream,hbbtv,separator,catchup,separator,servicetype,separator,record" font="md_title_small_emphasized" foregroundColor="md_success" permanent="videoRes" pixmaps="IS_HDR:icons/hdr_on.png,IS_HDR10:icons/hdr10_on.png,IS_HLG:icons/hlg_on.png,IS_HD:icons/HD_s_n.png,IS_4K:icons/4K_s_n.png,IS_SD:icons/SD_s_n.png,txt:icons/ico_txt_on.png,dolby:icons/dd_s.png,audiotrack:icons/ml_s_alt2.png,subtitletrack:icons/subs_s.png,hbbtv:icons/hbbtv_s.png,subservices:icons/ico_subs_on.png,stream:icons/streaming.png,record:icons/rec2.png,catchup:icons/ico_catchup.png,sat:icons/satdish.png,cable:icons/ico_dvb-c.png,terestrial:icons/ico_dvb-t.png,iptv:icons/ico_stream.png" position="1200,876" separatorLineColor="md_outline_variant" separatorLineThickness="1" size="658,28" spacing="20" transparent="1" zPosition="110"/>
-		<eLabel backgroundColor="md_surface_container_highest" position="380,915" size="1485,2" zPosition="-9"/>
+		<widget addon="ServiceInfoBar" alignment="right" autoresizeMode="condensed" backgroundColor="md_surface" connection="session" elements="gamma,videoRes,separator,separator,txt,dolby,audiotrack,subtitletrack,subservices,stream,hbbtv,separator,catchup,separator,servicetype,separator,record" font="md_title_small_emphasized" foregroundColor="md_success" permanent="videoRes" pixmaps="IS_HDR:icons/hdr_on.png,IS_HDR10:icons/hdr10_on.png,IS_HLG:icons/hlg_on.png,IS_HD:icons/HD_s_n.png,IS_4K:icons/4K_s_n.png,IS_SD:icons/SD_s_n.png,txt:icons/ico_txt_on.png,dolby:icons/dd_s.png,audiotrack:icons/ml_s_alt2.png,subtitletrack:icons/subs_s.png,hbbtv:icons/hbbtv_s.png,subservices:icons/ico_subs_on.png,stream:icons/streaming.png,record:icons/rec2.png,catchup:icons/ico_catchup.png,sat:icons/satdish.png,cable:icons/ico_dvb-c.png,terestrial:icons/ico_dvb-t.png,iptv:icons/ico_stream.png" position="1202,876" separatorLineColor="md_outline_variant" separatorLineThickness="1" size="658,28" spacing="20" transparent="1" zPosition="110"/>
 		<widget backgroundColor="md_surface_container_highest" font="md_title_medium_emphasized" foregroundColor="md_secondary" halign="left" noWrap="1" position="390,930" render="Label" size="80,38" source="session.Event_Now" transparent="1" valign="center" zPosition="3">
 			<convert type="EventTime">StartTime</convert>
 			<convert type="ClockToText">Default</convert>
@@ -3243,6 +3258,10 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 		<widget backgroundColor="md_surface_container_highest" font="md_title_medium_emphasized" foregroundColor="md_secondary" halign="right" position="1362,930" render="Label" size="250,38" source="session.Event_Now" transparent="1" valign="center">
 			<convert type="EventTime">Remaining</convert>
 			<convert type="RemainingToText">InMinutes</convert>
+		</widget>
+		<eLabel backgroundColor="md_surface_container_highest" position="1630,930" size="2,100" zPosition="-9"/>
+		<widget backgroundColor="md_surface_container_low" font="md_display_medium_emphasized" foregroundColor="md_on_surface" halign="right" position="1632,930" render="Label" size="228,101" source="session.CurrentService" transparent="1" valign="center" zPosition="20">
+			<convert type="COCServicePosition">EndTime,ShowNoSeconds</convert>
 		</widget>
 		<eLabel backgroundColor="md_surface_container" position="390,979" size="1222,4" transparent="0" zPosition="4"/>
 		<widget cornerRadius="6" foregroundColor="md_primary" position="390,977" render="Progress" size="1222,8" source="session.Event_Now" transparent="1" zPosition="5">
@@ -3263,13 +3282,6 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			<convert type="EventTime">Duration</convert>
 			<convert type="ClockToText">InMinutes</convert>
 		</widget>
-		<eLabel backgroundColor="md_surface_container_highest" position="1630,930" size="2,100" zPosition="-9"/>
-		<widget backgroundColor="md_surface_container_low" font="md_display_medium_emphasized" foregroundColor="md_on_surface" halign="center" position="1632,917" render="Label" size="233,70" source="session.CurrentService" transparent="1" valign="center" zPosition="20">
-			<convert type="COCServicePosition">EndTime,ShowNoSeconds</convert>
-		</widget>
-		<widget backgroundColor="md_surface_container_low" font="md_title_medium_emphasized" foregroundColor="md_on_surface" halign="center" position="1632,992" render="Label" size="233,45" source="global.CurrentTime" transparent="1" valign="center" zPosition="20">
-			<convert type="ClockToText">Format: %d %B %Y</convert>
-		</widget>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="SecondInfoBarSimple" position="fill" resolution="1920,1080" title="Second InfoBar">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,55" size="1728,970" zPosition="-11"/>
@@ -3287,33 +3299,33 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 		<widget alphatest="blend" borderColor="md_shadow" borderWidth="1" cornerRadius="6" extendDirection="left" font="md_title_small_emphasized" halign="center" position="1766,110" render="RatingIconLabel" size="32,32" source="session.Event_Next" valign="center" widgetBorderColor="md_outline_variant" widgetBorderWidth="1" zPosition="1">
 			<convert type="EventName">RatingTextAndColor</convert>
 		</widget>
-		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" halign="left" noWrap="1" position="122,167" render="Label" size="75,40" source="session.Event_Now" valign="center">
+		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" halign="left" noWrap="1" position="122,150" render="Label" size="75,75" source="session.Event_Now" valign="center">
 			<convert type="EventTime">StartTime</convert>
 			<convert type="ClockToText">Default</convert>
 		</widget>
-		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" halign="left" noWrap="1" position="201,167" render="Label" size="95,40" source="session.Event_Now" valign="center">
+		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" halign="left" noWrap="1" position="201,150" render="Label" size="95,75" source="session.Event_Now" valign="center">
 			<convert type="EventTime">EndTime</convert>
 			<convert type="ClockToText">Format:- %H:%M</convert>
 		</widget>
-		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" foregroundColor="md_tertiary" halign="center" position="300,167" render="Label" size="505,40" source="session.Event_Now" valign="center" zPosition="1">
+		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" foregroundColor="md_tertiary" halign="center" position="300,150" render="Label" size="505,75" source="session.Event_Now" valign="center" zPosition="1">
 			<convert type="EventName">Genre</convert>
 		</widget>
-		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" foregroundColor="md_secondary" halign="right" noWrap="1" position="809,167" render="Label" size="130,40" source="session.Event_Now" valign="center">
+		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" foregroundColor="md_secondary" halign="right" noWrap="1" position="809,150" render="Label" size="130,75" source="session.Event_Now" valign="center">
 			<convert type="EventTime">Remaining</convert>
 			<convert type="RemainingToText">InMinutes</convert>
 		</widget>
-		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" halign="left" noWrap="1" position="981,167" render="Label" size="75,40" source="session.Event_Next" valign="center">
+		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" halign="left" noWrap="1" position="981,150" render="Label" size="75,75" source="session.Event_Next" valign="center">
 			<convert type="EventTime">StartTime</convert>
 			<convert type="ClockToText">Default</convert>
 		</widget>
-		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" halign="left" noWrap="1" position="1060,167" render="Label" size="95,40" source="session.Event_Next" valign="center">
+		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" halign="left" noWrap="1" position="1060,150" render="Label" size="95,75" source="session.Event_Next" valign="center">
 			<convert type="EventTime">EndTime</convert>
 			<convert type="ClockToText">Format:- %H:%M</convert>
 		</widget>
-		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" foregroundColor="md_tertiary" halign="center" position="1159,167" render="Label" size="505,40" source="session.Event_Next" valign="center" zPosition="1">
+		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" foregroundColor="md_tertiary" halign="center" position="1159,150" render="Label" size="505,75" source="session.Event_Next" valign="center" zPosition="1">
 			<convert type="EventName">Genre</convert>
 		</widget>
-		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" foregroundColor="md_secondary" halign="right" noWrap="1" position="1668,167" render="Label" size="130,40" source="session.Event_Next" valign="center">
+		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" foregroundColor="md_secondary" halign="right" noWrap="1" position="1668,150" render="Label" size="130,75" source="session.Event_Next" valign="center">
 			<convert type="EventTime">Remaining</convert>
 			<convert type="RemainingToText">InMinutes</convert>
 		</widget>
@@ -3357,33 +3369,33 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 		<widget alphatest="blend" borderColor="md_shadow" borderWidth="1" cornerRadius="6" extendDirection="left" font="md_title_small_emphasized" halign="center" position="1766,110" render="RatingIconLabel" size="32,32" source="session.Event_Next" valign="center" widgetBorderColor="md_outline_variant" widgetBorderWidth="1" zPosition="1">
 			<convert type="EventName">RatingTextAndColor</convert>
 		</widget>
-		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" halign="left" noWrap="1" position="122,167" render="Label" size="75,40" source="session.Event_Now" valign="center">
+		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" halign="left" noWrap="1" position="122,150" render="Label" size="75,75" source="session.Event_Now" valign="center">
 			<convert type="EventTime">StartTime</convert>
 			<convert type="ClockToText">Default</convert>
 		</widget>
-		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" halign="left" noWrap="1" position="201,167" render="Label" size="95,40" source="session.Event_Now" valign="center">
+		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" halign="left" noWrap="1" position="201,150" render="Label" size="95,75" source="session.Event_Now" valign="center">
 			<convert type="EventTime">EndTime</convert>
 			<convert type="ClockToText">Format:- %H:%M</convert>
 		</widget>
-		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" foregroundColor="md_tertiary" halign="center" position="300,167" render="Label" size="505,40" source="session.Event_Now" valign="center" zPosition="1">
+		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" foregroundColor="md_tertiary" halign="center" position="300,150" render="Label" size="505,75" source="session.Event_Now" valign="center" zPosition="1">
 			<convert type="EventName">Genre</convert>
 		</widget>
-		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" foregroundColor="md_secondary" halign="right" noWrap="1" position="809,167" render="Label" size="130,40" source="session.Event_Now" valign="center">
+		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" foregroundColor="md_secondary" halign="right" noWrap="1" position="809,150" render="Label" size="130,75" source="session.Event_Now" valign="center">
 			<convert type="EventTime">Remaining</convert>
 			<convert type="RemainingToText">InMinutes</convert>
 		</widget>
-		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" halign="left" noWrap="1" position="981,167" render="Label" size="75,40" source="session.Event_Next" valign="center">
+		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" halign="left" noWrap="1" position="981,150" render="Label" size="75,75" source="session.Event_Next" valign="center">
 			<convert type="EventTime">StartTime</convert>
 			<convert type="ClockToText">Default</convert>
 		</widget>
-		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" halign="left" noWrap="1" position="1060,167" render="Label" size="95,40" source="session.Event_Next" valign="center">
+		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" halign="left" noWrap="1" position="1060,150" render="Label" size="95,75" source="session.Event_Next" valign="center">
 			<convert type="EventTime">EndTime</convert>
 			<convert type="ClockToText">Format:- %H:%M</convert>
 		</widget>
-		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" foregroundColor="md_tertiary" halign="center" position="1159,167" render="Label" size="505,40" source="session.Event_Next" valign="center" zPosition="1">
+		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" foregroundColor="md_tertiary" halign="center" position="1159,150" render="Label" size="505,75" source="session.Event_Next" valign="center" zPosition="1">
 			<convert type="EventName">Genre</convert>
 		</widget>
-		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" foregroundColor="md_secondary" halign="right" noWrap="1" position="1668,167" render="Label" size="130,40" source="session.Event_Next" valign="center">
+		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" foregroundColor="md_secondary" halign="right" noWrap="1" position="1668,150" render="Label" size="130,75" source="session.Event_Next" valign="center">
 			<convert type="EventTime">Remaining</convert>
 			<convert type="RemainingToText">InMinutes</convert>
 		</widget>
@@ -3455,6 +3467,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="MoviePlayer" position="fill" resolution="1920,1080" title="InfoBar">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="38,862" size="1839,184" zPosition="-11"/>
 		<eLabel backgroundColor="md_surface" cornerRadius="14" position="370,864" size="1505,180" zPosition="-10"/>
+		<eLabel backgroundColor="md_surface_container_highest" position="380,915" size="1485,2" zPosition="-9"/>
 		<widget alphatest="blend" name="statusicon" pixmaps="icons/pvr/play.svg,icons/pvr/pause.svg,icons/pvr/stop.svg,icons/pvr/ff.svg,icons/pvr/rew.svg,icons/pvr/slow.svg" position="160,915" size="90,90" zPosition="3"/>
 		<widget font="md_headline_large_emphasized" foregroundColor="md_on_surface" halign="left" name="speed" position="260,960" size="90,45" transparent="1"/>
 		<widget backgroundColor="md_surface" font="md_title_small_emphasized" foregroundColor="md_on_surface" halign="left" position="705,864" render="Label" size="180,51" source="session.CurrentService" transparent="1" valign="center">
@@ -3504,7 +3517,6 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			<convert type="ServiceInfo">Is4K</convert>
 			<convert type="ConditionalShowHide"/>
 		</widget>
-		<eLabel backgroundColor="md_surface_container_highest" position="380,915" size="1485,2" zPosition="-9"/>
 		<widget backgroundColor="md_surface" font="md_headline_medium" noWrap="1" position="400,935" render="Label" size="1120,50" source="session.CurrentService" transparent="1" valign="center">
 			<convert type="ServiceName">Name</convert>
 		</widget>
@@ -3526,6 +3538,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="DVDPlayer" position="fill" resolution="1920,1080" title="InfoBar">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="38,862" size="1839,184" zPosition="-11"/>
 		<eLabel backgroundColor="md_surface" cornerRadius="14" position="370,864" size="1505,180" zPosition="-10"/>
+		<eLabel backgroundColor="md_surface_container_highest" position="380,915" size="1485,2" zPosition="-9"/>
 		<widget alphatest="blend" name="statusicon" pixmaps="icons/pvr/play.svg,icons/pvr/pause.svg,icons/pvr/stop.svg,icons/pvr/ff.svg,icons/pvr/rew.svg,icons/pvr/slow.svg" position="160,915" size="90,90" zPosition="3"/>
 		<widget font="md_headline_large_emphasized" foregroundColor="md_on_surface" halign="left" name="speed" position="260,960" size="90,45" transparent="1"/>
 		<widget backgroundColor="md_surface" font="md_title_small_emphasized" foregroundColor="md_on_surface" halign="left" position="705,864" render="Label" size="180,51" source="session.CurrentService" transparent="1" valign="center">
@@ -3575,7 +3588,6 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			<convert type="ServiceInfo">Is4K</convert>
 			<convert type="ConditionalShowHide"/>
 		</widget>
-		<eLabel backgroundColor="md_surface_container_highest" position="380,915" size="1485,2" zPosition="-9"/>
 		<widget backgroundColor="md_surface" font="md_headline_medium" noWrap="1" position="400,935" render="Label" size="1120,50" source="session.CurrentService" transparent="1" valign="center">
 			<convert type="ServiceName">Name</convert>
 		</widget>
@@ -4765,7 +4777,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 		<widget alphatest="blend" conditional="HelpWindow" name="HelpWindow" pixmap="icons/vkey_icon.png" position="1920,150" size="1,1" transparent="1" zPosition="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="Menu" position="fill" resolution="1920,1080">
-		<applet type="onContentChanged">from enigma import ePoint, eSize, getDesktop, gRGB, BT_ALPHABLEND
+		<applet type="onContentChanged">from enigma import ePoint, eSize, getDesktop, gRGB, BT_ALPHABLEND, BT_SCALE, BT_KEEP_ASPECT_RATIO, BT_HALIGN_CENTER, BT_VALIGN_CENTER, eListboxPythonMultiContent
 from Components.Label import Label
 from Components.Pixmap import Pixmap
 from Components.Addons.Pager import Pager
@@ -4815,7 +4827,10 @@ if "menu_list" not in self:
                     icon = LoadPixmap(path, cached=True, width=parameters.get("MenuIconSize", (50, 50))[0], height=0)
             cache[key] = icon
         return cache[key]
-    def buildSelectedRow(*item, menuList=menuList, buildRow=menuList.buildEntry, selectedIcon=selectedIcon):
+    # (the icon is scaled into its place: a plugin's own icon (see CockpitMenu) is a picture of any size)
+    def buildSelectedRow(*item, menuList=menuList, buildRow=menuList.buildEntry, selectedIcon=selectedIcon,
+                         pixmapEntry=eListboxPythonMultiContent.TYPE_PIXMAP_ALPHABLEND,
+                         scaled=BT_SCALE | BT_KEEP_ASPECT_RATIO | BT_HALIGN_CENTER | BT_VALIGN_CENTER):
         if len(item) &gt;= 6 and item[5]:
             rows = menuList.source.list
             # the selection is source.index, which the list sets when it changes (MainMenu.selectionChanged); not
@@ -4826,7 +4841,10 @@ if "menu_list" not in self:
                 icon = selectedIcon(item[2])
                 if icon:
                     item = item[:5] + (icon,) + item[6:]
-        return buildRow(*item)
+        row = buildRow(*item)
+        if len(row) &gt; 1 and row[1] and row[1][0] == pixmapEntry:   # (type, x, y, width, height, png, colours, flags, ...)
+            row[1] = row[1][:8] + (scaled,) + row[1][9:]
+        return row
     menuList.l.setBuildFunc(buildSelectedRow)
     self["menu_list"].instance.setItemCornerRadius(radiusItem, edgeValueItem)
     self["menu_list"].instance.setWrapAround(True)
@@ -4880,7 +4898,7 @@ self["header"].instance.resize(eSize(menu_list_size.width() - 10,60))
 self["header"].onContainerShown()</applet>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="menu_mainmenu" position="fill" resolution="1920,1080">
-		<applet type="onContentChanged">from enigma import ePoint, eSize, getDesktop, gRGB, BT_ALPHABLEND
+		<applet type="onContentChanged">from enigma import ePoint, eSize, getDesktop, gRGB, BT_ALPHABLEND, BT_SCALE, BT_KEEP_ASPECT_RATIO, BT_HALIGN_CENTER, BT_VALIGN_CENTER, eListboxPythonMultiContent
 from Components.Label import Label
 from Components.Pixmap import Pixmap
 from Components.Addons.Pager import Pager
@@ -4930,7 +4948,10 @@ if "menu_list" not in self:
                     icon = LoadPixmap(path, cached=True, width=parameters.get("MenuIconSize", (50, 50))[0], height=0)
             cache[key] = icon
         return cache[key]
-    def buildSelectedRow(*item, menuList=menuList, buildRow=menuList.buildEntry, selectedIcon=selectedIcon):
+    # (the icon is scaled into its place: a plugin's own icon (see CockpitMenu) is a picture of any size)
+    def buildSelectedRow(*item, menuList=menuList, buildRow=menuList.buildEntry, selectedIcon=selectedIcon,
+                         pixmapEntry=eListboxPythonMultiContent.TYPE_PIXMAP_ALPHABLEND,
+                         scaled=BT_SCALE | BT_KEEP_ASPECT_RATIO | BT_HALIGN_CENTER | BT_VALIGN_CENTER):
         if len(item) &gt;= 6 and item[5]:
             rows = menuList.source.list
             # the selection is source.index, which the list sets when it changes (MainMenu.selectionChanged); not
@@ -4941,7 +4962,10 @@ if "menu_list" not in self:
                 icon = selectedIcon(item[2])
                 if icon:
                     item = item[:5] + (icon,) + item[6:]
-        return buildRow(*item)
+        row = buildRow(*item)
+        if len(row) &gt; 1 and row[1] and row[1][0] == pixmapEntry:   # (type, x, y, width, height, png, colours, flags, ...)
+            row[1] = row[1][:8] + (scaled,) + row[1][9:]
+        return row
     menuList.l.setBuildFunc(buildSelectedRow)
     self["menu_list"].instance.setItemCornerRadius(radiusItem, edgeValueItem)
     self["menu_list"].instance.setWrapAround(True)
@@ -4995,7 +5019,7 @@ self["header"].instance.resize(eSize(menu_list_size.width() - 10,60))
 self["header"].onContainerShown()</applet>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="menu_setup" position="fill" resolution="1920,1080">
-		<applet type="onContentChanged">from enigma import ePoint, eSize, getDesktop, gRGB, BT_ALPHABLEND
+		<applet type="onContentChanged">from enigma import ePoint, eSize, getDesktop, gRGB, BT_ALPHABLEND, BT_SCALE, BT_KEEP_ASPECT_RATIO, BT_HALIGN_CENTER, BT_VALIGN_CENTER, eListboxPythonMultiContent
 from Components.Label import Label
 from Components.Pixmap import Pixmap
 from Components.Addons.Pager import Pager
@@ -5045,7 +5069,10 @@ if "menu_list" not in self:
                     icon = LoadPixmap(path, cached=True, width=parameters.get("MenuIconSize", (50, 50))[0], height=0)
             cache[key] = icon
         return cache[key]
-    def buildSelectedRow(*item, menuList=menuList, buildRow=menuList.buildEntry, selectedIcon=selectedIcon):
+    # (the icon is scaled into its place: a plugin's own icon (see CockpitMenu) is a picture of any size)
+    def buildSelectedRow(*item, menuList=menuList, buildRow=menuList.buildEntry, selectedIcon=selectedIcon,
+                         pixmapEntry=eListboxPythonMultiContent.TYPE_PIXMAP_ALPHABLEND,
+                         scaled=BT_SCALE | BT_KEEP_ASPECT_RATIO | BT_HALIGN_CENTER | BT_VALIGN_CENTER):
         if len(item) &gt;= 6 and item[5]:
             rows = menuList.source.list
             # the selection is source.index, which the list sets when it changes (MainMenu.selectionChanged); not
@@ -5056,7 +5083,10 @@ if "menu_list" not in self:
                 icon = selectedIcon(item[2])
                 if icon:
                     item = item[:5] + (icon,) + item[6:]
-        return buildRow(*item)
+        row = buildRow(*item)
+        if len(row) &gt; 1 and row[1] and row[1][0] == pixmapEntry:   # (type, x, y, width, height, png, colours, flags, ...)
+            row[1] = row[1][:8] + (scaled,) + row[1][9:]
+        return row
     menuList.l.setBuildFunc(buildSelectedRow)
     self["menu_list"].instance.setItemCornerRadius(radiusItem, edgeValueItem)
     self["menu_list"].instance.setWrapAround(True)
@@ -5110,7 +5140,7 @@ self["header"].instance.resize(eSize(menu_list_size.width() - 10,60))
 self["header"].onContainerShown()</applet>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="menu_system" position="fill" resolution="1920,1080">
-		<applet type="onContentChanged">from enigma import ePoint, eSize, getDesktop, gRGB, BT_ALPHABLEND
+		<applet type="onContentChanged">from enigma import ePoint, eSize, getDesktop, gRGB, BT_ALPHABLEND, BT_SCALE, BT_KEEP_ASPECT_RATIO, BT_HALIGN_CENTER, BT_VALIGN_CENTER, eListboxPythonMultiContent
 from Components.Label import Label
 from Components.Pixmap import Pixmap
 from Components.Addons.Pager import Pager
@@ -5160,7 +5190,10 @@ if "menu_list" not in self:
                     icon = LoadPixmap(path, cached=True, width=parameters.get("MenuIconSize", (50, 50))[0], height=0)
             cache[key] = icon
         return cache[key]
-    def buildSelectedRow(*item, menuList=menuList, buildRow=menuList.buildEntry, selectedIcon=selectedIcon):
+    # (the icon is scaled into its place: a plugin's own icon (see CockpitMenu) is a picture of any size)
+    def buildSelectedRow(*item, menuList=menuList, buildRow=menuList.buildEntry, selectedIcon=selectedIcon,
+                         pixmapEntry=eListboxPythonMultiContent.TYPE_PIXMAP_ALPHABLEND,
+                         scaled=BT_SCALE | BT_KEEP_ASPECT_RATIO | BT_HALIGN_CENTER | BT_VALIGN_CENTER):
         if len(item) &gt;= 6 and item[5]:
             rows = menuList.source.list
             # the selection is source.index, which the list sets when it changes (MainMenu.selectionChanged); not
@@ -5171,7 +5204,10 @@ if "menu_list" not in self:
                 icon = selectedIcon(item[2])
                 if icon:
                     item = item[:5] + (icon,) + item[6:]
-        return buildRow(*item)
+        row = buildRow(*item)
+        if len(row) &gt; 1 and row[1] and row[1][0] == pixmapEntry:   # (type, x, y, width, height, png, colours, flags, ...)
+            row[1] = row[1][:8] + (scaled,) + row[1][9:]
+        return row
     menuList.l.setBuildFunc(buildSelectedRow)
     self["menu_list"].instance.setItemCornerRadius(radiusItem, edgeValueItem)
     self["menu_list"].instance.setWrapAround(True)
@@ -5225,7 +5261,7 @@ self["header"].instance.resize(eSize(menu_list_size.width() - 10,60))
 self["header"].onContainerShown()</applet>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="menu_information" position="fill" resolution="1920,1080">
-		<applet type="onContentChanged">from enigma import ePoint, eSize, getDesktop, gRGB, BT_ALPHABLEND
+		<applet type="onContentChanged">from enigma import ePoint, eSize, getDesktop, gRGB, BT_ALPHABLEND, BT_SCALE, BT_KEEP_ASPECT_RATIO, BT_HALIGN_CENTER, BT_VALIGN_CENTER, eListboxPythonMultiContent
 from Components.Label import Label
 from Components.Pixmap import Pixmap
 from Components.Addons.Pager import Pager
@@ -5275,7 +5311,10 @@ if "menu_list" not in self:
                     icon = LoadPixmap(path, cached=True, width=parameters.get("MenuIconSize", (50, 50))[0], height=0)
             cache[key] = icon
         return cache[key]
-    def buildSelectedRow(*item, menuList=menuList, buildRow=menuList.buildEntry, selectedIcon=selectedIcon):
+    # (the icon is scaled into its place: a plugin's own icon (see CockpitMenu) is a picture of any size)
+    def buildSelectedRow(*item, menuList=menuList, buildRow=menuList.buildEntry, selectedIcon=selectedIcon,
+                         pixmapEntry=eListboxPythonMultiContent.TYPE_PIXMAP_ALPHABLEND,
+                         scaled=BT_SCALE | BT_KEEP_ASPECT_RATIO | BT_HALIGN_CENTER | BT_VALIGN_CENTER):
         if len(item) &gt;= 6 and item[5]:
             rows = menuList.source.list
             # the selection is source.index, which the list sets when it changes (MainMenu.selectionChanged); not
@@ -5286,7 +5325,10 @@ if "menu_list" not in self:
                 icon = selectedIcon(item[2])
                 if icon:
                     item = item[:5] + (icon,) + item[6:]
-        return buildRow(*item)
+        row = buildRow(*item)
+        if len(row) &gt; 1 and row[1] and row[1][0] == pixmapEntry:   # (type, x, y, width, height, png, colours, flags, ...)
+            row[1] = row[1][:8] + (scaled,) + row[1][9:]
+        return row
     menuList.l.setBuildFunc(buildSelectedRow)
     self["menu_list"].instance.setItemCornerRadius(radiusItem, edgeValueItem)
     self["menu_list"].instance.setWrapAround(True)
@@ -5340,7 +5382,7 @@ self["header"].instance.resize(eSize(menu_list_size.width() - 10,60))
 self["header"].onContainerShown()</applet>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="menu_scan" position="fill" resolution="1920,1080">
-		<applet type="onContentChanged">from enigma import ePoint, eSize, getDesktop, gRGB, BT_ALPHABLEND
+		<applet type="onContentChanged">from enigma import ePoint, eSize, getDesktop, gRGB, BT_ALPHABLEND, BT_SCALE, BT_KEEP_ASPECT_RATIO, BT_HALIGN_CENTER, BT_VALIGN_CENTER, eListboxPythonMultiContent
 from Components.Label import Label
 from Components.Pixmap import Pixmap
 from Components.Addons.Pager import Pager
@@ -5390,7 +5432,10 @@ if "menu_list" not in self:
                     icon = LoadPixmap(path, cached=True, width=parameters.get("MenuIconSize", (50, 50))[0], height=0)
             cache[key] = icon
         return cache[key]
-    def buildSelectedRow(*item, menuList=menuList, buildRow=menuList.buildEntry, selectedIcon=selectedIcon):
+    # (the icon is scaled into its place: a plugin's own icon (see CockpitMenu) is a picture of any size)
+    def buildSelectedRow(*item, menuList=menuList, buildRow=menuList.buildEntry, selectedIcon=selectedIcon,
+                         pixmapEntry=eListboxPythonMultiContent.TYPE_PIXMAP_ALPHABLEND,
+                         scaled=BT_SCALE | BT_KEEP_ASPECT_RATIO | BT_HALIGN_CENTER | BT_VALIGN_CENTER):
         if len(item) &gt;= 6 and item[5]:
             rows = menuList.source.list
             # the selection is source.index, which the list sets when it changes (MainMenu.selectionChanged); not
@@ -5401,7 +5446,10 @@ if "menu_list" not in self:
                 icon = selectedIcon(item[2])
                 if icon:
                     item = item[:5] + (icon,) + item[6:]
-        return buildRow(*item)
+        row = buildRow(*item)
+        if len(row) &gt; 1 and row[1] and row[1][0] == pixmapEntry:   # (type, x, y, width, height, png, colours, flags, ...)
+            row[1] = row[1][:8] + (scaled,) + row[1][9:]
+        return row
     menuList.l.setBuildFunc(buildSelectedRow)
     self["menu_list"].instance.setItemCornerRadius(radiusItem, edgeValueItem)
     self["menu_list"].instance.setWrapAround(True)
@@ -5455,7 +5503,7 @@ self["header"].instance.resize(eSize(menu_list_size.width() - 10,60))
 self["header"].onContainerShown()</applet>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="MenuSort" position="fill" resolution="1920,1080">
-		<applet type="onContentChanged">from enigma import ePoint, eSize, getDesktop, gRGB, BT_ALPHABLEND
+		<applet type="onContentChanged">from enigma import ePoint, eSize, getDesktop, gRGB, BT_ALPHABLEND, BT_SCALE, BT_KEEP_ASPECT_RATIO, BT_HALIGN_CENTER, BT_VALIGN_CENTER, eListboxPythonMultiContent
 from Components.Label import Label
 from Components.Pixmap import Pixmap
 from Components.Addons.Pager import Pager
@@ -5505,7 +5553,10 @@ if "menu_list" not in self:
                     icon = LoadPixmap(path, cached=True, width=parameters.get("MenuIconSize", (50, 50))[0], height=0)
             cache[key] = icon
         return cache[key]
-    def buildSelectedRow(*item, menuList=menuList, buildRow=menuList.buildEntry, selectedIcon=selectedIcon):
+    # (the icon is scaled into its place: a plugin's own icon (see CockpitMenu) is a picture of any size)
+    def buildSelectedRow(*item, menuList=menuList, buildRow=menuList.buildEntry, selectedIcon=selectedIcon,
+                         pixmapEntry=eListboxPythonMultiContent.TYPE_PIXMAP_ALPHABLEND,
+                         scaled=BT_SCALE | BT_KEEP_ASPECT_RATIO | BT_HALIGN_CENTER | BT_VALIGN_CENTER):
         if len(item) &gt;= 6 and item[5]:
             rows = menuList.source.list
             # the selection is source.index, which the list sets when it changes (MainMenu.selectionChanged); not
@@ -5516,7 +5567,10 @@ if "menu_list" not in self:
                 icon = selectedIcon(item[2])
                 if icon:
                     item = item[:5] + (icon,) + item[6:]
-        return buildRow(*item)
+        row = buildRow(*item)
+        if len(row) &gt; 1 and row[1] and row[1][0] == pixmapEntry:   # (type, x, y, width, height, png, colours, flags, ...)
+            row[1] = row[1][:8] + (scaled,) + row[1][9:]
+        return row
     menuList.l.setBuildFunc(buildSelectedRow)
     self["menu_list"].instance.setItemCornerRadius(radiusItem, edgeValueItem)
     self["menu_list"].instance.setWrapAround(True)
@@ -5594,7 +5648,11 @@ self["header"].onContainerShown()</applet>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="config" position="122,146" scrollbarMode="showNever" size="1676,135" textOffset="10,0" valign="center"/>
-		<widget font="mono_font" name="info" position="126,308" size="1672,632"/>
+		<widget font="console_font" name="info" position="126,308" size="1672,632"/>
+		<applet type="onLayoutFinish">from enigma import eSize
+label = self["info"]
+if getattr(label, "pageHeight", 0):
+    label.instance.resize(eSize(label.instance.size().width(), label.pageHeight))</applet>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="ExtensionsList" position="fill" resolution="1920,1080" size="1931,1080" title="">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="494,137" size="932,805" zPosition="-11"/>
@@ -6152,7 +6210,6 @@ self["tlayer"].setZPosition(-6)</applet>
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget font="md_body_large" foregroundColor="md_primary" halign="center" name="status_bar" position="795,76" size="330,37"/>
 		<widget backgroundColor="md_surface_overlay_soft" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="list" position="122,146" scrollbarMode="showNever" size="1676,225" textOffset="10,0" transparent="1" valign="center"/>
 		<eLabel backgroundColor="md_surface_overlay_soft" font="md_body_large" position="122,441" size="330,37" text="Frequency:" transparent="1"/>
 		<widget backgroundColor="md_surface_overlay_soft" font="md_body_large" name="frequency_value" position="452,441" size="150,37" transparent="1"/>
@@ -6172,6 +6229,7 @@ self["tlayer"].setZPosition(-6)</applet>
 		<eLabel backgroundColor="md_surface_overlay_soft" font="md_body_large" position="122,903" size="120,37" text="Lock:" transparent="1"/>
 		<widget backgroundColor="md_surface_overlay_soft" font="md_body_large" name="lock_state" position="452,903" size="300,37" transparent="1"/>
 		<widget font="md_body_large" foregroundColor="md_primary" halign="center" name="status_bar" position="1373,903" size="425,37"/>
+		<widget font="md_body_large" foregroundColor="md_primary" halign="center" name="status_bar" position="795,76" size="330,37"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="SubtitleDisplay" position="fill" resolution="1920,1080" zPosition="-1"/>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="About" position="fill" resolution="1920,1080">
@@ -6213,8 +6271,12 @@ self["tlayer"].setZPosition(-6)</applet>
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget font="mono_font" halign="left" name="AboutScrollLabel" position="122,146" scrollbarMode="showNever" size="1676,754" zPosition="2"/>
+		<widget font="console_font" halign="left" name="AboutScrollLabel" position="122,146" scrollbarMode="showNever" size="1676,754" zPosition="2"/>
 		<widget addon="Pager" backgroundColor="md_surface" conditional="AboutScrollLabel" connection="AboutScrollLabel" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<applet type="onLayoutFinish">from enigma import eSize
+label = self["AboutScrollLabel"]
+if getattr(label, "pageHeight", 0):
+    label.instance.resize(eSize(label.instance.size().width(), label.pageHeight))</applet>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="Troubleshoot" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -6225,8 +6287,12 @@ self["tlayer"].setZPosition(-6)</applet>
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget font="mono_font" halign="left" name="AboutScrollLabel" position="122,146" scrollbarMode="showNever" size="1676,754" zPosition="2"/>
+		<widget font="console_font" halign="left" name="AboutScrollLabel" position="122,146" scrollbarMode="showNever" size="1676,754" zPosition="2"/>
 		<widget addon="Pager" backgroundColor="md_surface" conditional="AboutScrollLabel" connection="AboutScrollLabel" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<applet type="onLayoutFinish">from enigma import eSize
+label = self["AboutScrollLabel"]
+if getattr(label, "pageHeight", 0):
+    label.instance.resize(eSize(label.instance.size().width(), label.pageHeight))</applet>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="VirtualKeyBoard" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="370,121" size="1180,838" zPosition="-11"/>
@@ -6808,7 +6874,7 @@ self["tlayer"].setZPosition(-6)</applet>
 		<widget alphatest="blend" name="repeat" position="1784,954" size="105,45" zPosition="10"/>
 	</screen>
 	<screen backgroundColor="md_surface" flags="wfNoBorder" name="Pic_Full_View" position="fill" resolution="1920,1080" title="Picture">
-		<widget alphatest="blend" name="pic" position="fill" zPosition="1"/>
+		<widget alphatest="blend" name="pic" position="0,0" size="1920,1080" zPosition="1"/>
 		<widget alphatest="blend" name="point" pixmap="icons/dotfull.png" position="25,27" size="25,25" zPosition="3"/>
 		<widget alphatest="blend" name="play_icon" pixmap="buttons/key_play.png" position="60,26" size="36,26" zPosition="3"/>
 		<widget backgroundColor="md_shadow" borderWidth="2" font="md_body_large" foregroundColor="md_on_surface" halign="left" noWrap="1" position="110,20" render="Label" size="1200,38" source="file" transparent="1" valign="center" zPosition="3"/>
@@ -6884,94 +6950,10 @@ self["tlayer"].setZPosition(-6)</applet>
 		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="list" position="122,146" scrollbarMode="showNever" size="1676,765" textOffset="10,0" valign="center"/>
 		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="122,913" size="1676,25" transparent="1"/>
 	</screen>
-	<screen backgroundColor="md_surface_overlay" flags="wfNoBorder" name="downloader" position="0,0" resolution="1920,1080" size="1920,60">
-		<widget backgroundColor="md_surface_overlay" font="md_title_large" name="action" position="10,5" size="650,45"/>
-		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="center" name="status" position="700,5" size="650,45"/>
-		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_on.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
-			<convert type="FrontendInfo">LOCK</convert>
-			<convert type="ConditionalShowHide"/>
-		</widget>
-		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_off.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
-			<convert type="FrontendInfo">LOCK</convert>
-			<convert type="ConditionalShowHide">Invert</convert>
-		</widget>
-		<widget backgroundColor="md_surface_overlay" conditional="tuner_text" font="md_title_large" halign="center" name="tuner_text" position="1433,5" size="35,45"/>
-		<widget backgroundColor="md_surface_overlay" conditional="Frontend" font="md_title_large" halign="left" position="1470,5" render="Label" size="130,45" source="Frontend">
-			<convert type="FrontendInfo">SNRdB</convert>
-		</widget>
-		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="right" position="1620,5" render="Label" size="130,45" source="progress_text">
-			<convert type="ProgressToText">InText</convert>
-		</widget>
-		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="left" position="1780,5" render="Label" size="110,45" source="progress_text">
-			<convert type="ProgressToText">InPercent</convert>
-		</widget>
-	</screen>
-	<screen backgroundColor="md_surface_overlay" flags="wfNoBorder" name="AutoBouquetsMaker" position="0,0" resolution="1920,1080" size="1920,60">
-		<widget backgroundColor="md_surface_overlay" font="md_title_large" name="action" position="10,5" size="650,45"/>
-		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="center" name="status" position="700,5" size="650,45"/>
-		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_on.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
-			<convert type="FrontendInfo">LOCK</convert>
-			<convert type="ConditionalShowHide"/>
-		</widget>
-		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_off.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
-			<convert type="FrontendInfo">LOCK</convert>
-			<convert type="ConditionalShowHide">Invert</convert>
-		</widget>
-		<widget backgroundColor="md_surface_overlay" conditional="tuner_text" font="md_title_large" halign="center" name="tuner_text" position="1433,5" size="35,45"/>
-		<widget backgroundColor="md_surface_overlay" conditional="Frontend" font="md_title_large" halign="left" position="1470,5" render="Label" size="130,45" source="Frontend">
-			<convert type="FrontendInfo">SNRdB</convert>
-		</widget>
-		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="right" position="1620,5" render="Label" size="130,45" source="progress_text">
-			<convert type="ProgressToText">InText</convert>
-		</widget>
-		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="left" position="1780,5" render="Label" size="110,45" source="progress_text">
-			<convert type="ProgressToText">InPercent</convert>
-		</widget>
-	</screen>
-	<screen backgroundColor="md_surface_overlay" flags="wfNoBorder" name="TerrestrialScan" position="0,0" resolution="1920,1080" size="1920,60">
-		<widget backgroundColor="md_surface_overlay" font="md_title_large" name="action" position="10,5" size="650,45"/>
-		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="center" name="status" position="700,5" size="650,45"/>
-		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_on.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
-			<convert type="FrontendInfo">LOCK</convert>
-			<convert type="ConditionalShowHide"/>
-		</widget>
-		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_off.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
-			<convert type="FrontendInfo">LOCK</convert>
-			<convert type="ConditionalShowHide">Invert</convert>
-		</widget>
-		<widget backgroundColor="md_surface_overlay" conditional="tuner_text" font="md_title_large" halign="center" name="tuner_text" position="1433,5" size="35,45"/>
-		<widget backgroundColor="md_surface_overlay" conditional="Frontend" font="md_title_large" halign="left" position="1470,5" render="Label" size="130,45" source="Frontend">
-			<convert type="FrontendInfo">SNRdB</convert>
-		</widget>
-		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="right" position="1620,5" render="Label" size="130,45" source="progress_text">
-			<convert type="ProgressToText">InText</convert>
-		</widget>
-		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="left" position="1780,5" render="Label" size="110,45" source="progress_text">
-			<convert type="ProgressToText">InPercent</convert>
-		</widget>
-	</screen>
-	<screen backgroundColor="md_surface_overlay" flags="wfNoBorder" name="MisPlsLcnScan" position="0,0" resolution="1920,1080" size="1920,60">
-		<widget backgroundColor="md_surface_overlay" font="md_title_large" name="action" position="10,5" size="650,45"/>
-		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="center" name="status" position="700,5" size="650,45"/>
-		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_on.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
-			<convert type="FrontendInfo">LOCK</convert>
-			<convert type="ConditionalShowHide"/>
-		</widget>
-		<widget alphatest="blend" conditional="Frontend" pixmap="icons/status_off.png" position="1393,5" render="Pixmap" size="38,36" source="Frontend">
-			<convert type="FrontendInfo">LOCK</convert>
-			<convert type="ConditionalShowHide">Invert</convert>
-		</widget>
-		<widget backgroundColor="md_surface_overlay" conditional="tuner_text" font="md_title_large" halign="center" name="tuner_text" position="1433,5" size="35,45"/>
-		<widget backgroundColor="md_surface_overlay" conditional="Frontend" font="md_title_large" halign="left" position="1470,5" render="Label" size="130,45" source="Frontend">
-			<convert type="FrontendInfo">SNRdB</convert>
-		</widget>
-		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="right" position="1620,5" render="Label" size="130,45" source="progress_text">
-			<convert type="ProgressToText">InText</convert>
-		</widget>
-		<widget backgroundColor="md_surface_overlay" font="md_title_large" halign="left" position="1780,5" render="Label" size="110,45" source="progress_text">
-			<convert type="ProgressToText">InPercent</convert>
-		</widget>
-	</screen>
+	<screen backgroundColor="md_surface_overlay" flags="wfNoBorder" name="downloader" position="0,0" resolution="1920,1080" size="1920,60"/>
+	<screen backgroundColor="md_surface_overlay" flags="wfNoBorder" name="AutoBouquetsMaker" position="0,0" resolution="1920,1080" size="1920,60"/>
+	<screen backgroundColor="md_surface_overlay" flags="wfNoBorder" name="TerrestrialScan" position="0,0" resolution="1920,1080" size="1920,60"/>
+	<screen backgroundColor="md_surface_overlay" flags="wfNoBorder" name="MisPlsLcnScan" position="0,0" resolution="1920,1080" size="1920,60"/>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="AutoTimer" position="fill" resolution="1920,1080" title="Auto Timer">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
 		<eLabel backgroundColor="md_surface" cornerRadius="14" position="98,116" size="1724,848" zPosition="-10"/>
@@ -7480,8 +7462,6 @@ self["tlayer"].setZPosition(-6)</applet>
 		<ePixmap alphatest="blend" pixmap="buttons/key_menu.png" position="1415,913" size="36,26" zPosition="2"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="DeviceMountPanelConf" position="fill" resolution="1920,1080" title="UserManager">
-		<widget backgroundColor="md_surface" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="config" position="122,146" scrollbarMode="showNever" size="1676,720" textOffset="10,0" transparent="1" valign="center"/>
-		<widget backgroundColor="md_surface" font="md_body_small" foregroundColor="md_on_surface" halign="center" name="Linconn" position="122,868" size="1676,72" transparent="1" valign="center"/>
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
 		<eLabel backgroundColor="md_surface" cornerRadius="14" position="98,116" size="1724,848" zPosition="-10"/>
 		<eLabel backgroundColor="md_surface_container_high" position="122,57" size="1556,60" zPosition="19"/>
@@ -7490,10 +7470,10 @@ self["tlayer"].setZPosition(-6)</applet>
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
+		<widget backgroundColor="md_surface" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="config" position="122,146" scrollbarMode="showNever" size="1676,720" textOffset="10,0" transparent="1" valign="center"/>
+		<widget backgroundColor="md_surface" font="md_body_small" foregroundColor="md_on_surface" halign="center" name="Linconn" position="122,868" size="1676,72" transparent="1" valign="center"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="DreamExplorerII" position="fill" resolution="1920,1080" title="Dream-Explorer">
-		<widget backgroundColor="md_surface" font="md_body_medium" foregroundColor="md_on_surface" itemCornerRadius="12" itemHeight="45" name="filelist" position="396,213" scrollbarMode="showNever" size="1128,630" textOffset="10,0" transparent="1" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="filelist" connection="filelist" maxPages="20" position="396,845" size="1128,25" transparent="1"/>
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="370,121" size="1180,838" zPosition="-11"/>
 		<eLabel backgroundColor="md_surface" cornerRadius="14" position="372,183" size="1176,714" zPosition="-10"/>
 		<eLabel backgroundColor="md_surface_container_high" position="396,124" size="1008,60" zPosition="19"/>
@@ -7502,6 +7482,8 @@ self["tlayer"].setZPosition(-6)</applet>
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="396,911" size="1128,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
+		<widget backgroundColor="md_surface" font="md_body_medium" foregroundColor="md_on_surface" itemCornerRadius="12" itemHeight="45" name="filelist" position="396,213" scrollbarMode="showNever" size="1128,630" textOffset="10,0" transparent="1" valign="center"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="filelist" connection="filelist" maxPages="20" position="396,845" size="1128,25" transparent="1"/>
 		<ePixmap alphatest="blend" pixmap="buttons/key_menu.png" position="1388,914" size="36,26" zPosition="2"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="VlcMediaListScreen" position="fill" resolution="1920,1080" title="">
@@ -7513,7 +7495,6 @@ self["tlayer"].setZPosition(-6)</applet>
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget alphatest="blend" conditional="HelpWindow" name="HelpWindow" pixmap="icons/vkey_icon.png" position="1920,150" size="1,1" transparent="1" zPosition="1"/>
 		<ePixmap alphatest="blend" pixmap="border/epg_off.png" position="122,146" size="225,50" zPosition="2"/>
 		<widget alphatest="blend" name="filelist_button_sel" pixmap="border/epg_now_on.png" position="122,146" size="225,50" zPosition="3"/>
 		<widget font="md_body_small" halign="center" name="filelist_text" position="122,146" size="225,50" transparent="1" valign="center" zPosition="4"/>
@@ -7522,6 +7503,7 @@ self["tlayer"].setZPosition(-6)</applet>
 		<widget font="md_body_small" halign="center" name="playlist_text" position="367,146" size="225,50" transparent="1" valign="center" zPosition="4"/>
 		<widget enableWrapAround="1" font="md_body_medium" itemCornerRadius="12" name="filelist" position="122,212" scrollbarMode="showNever" size="1676,728" textOffset="10,0" transparent="1" valign="center" zPosition="3"/>
 		<widget enableWrapAround="1" font="md_body_medium" itemCornerRadius="12" name="playlist" position="122,212" scrollbarMode="showNever" size="1676,728" textOffset="10,0" transparent="1" valign="center" zPosition="3"/>
+		<widget alphatest="blend" conditional="HelpWindow" name="HelpWindow" pixmap="icons/vkey_icon.png" position="1920,150" size="1,1" transparent="1" zPosition="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="VlcServerListScreen" position="fill" resolution="1920,1080" title="">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -7532,13 +7514,13 @@ self["tlayer"].setZPosition(-6)</applet>
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget alphatest="blend" conditional="HelpWindow" name="HelpWindow" pixmap="icons/vkey_icon.png" position="1920,150" size="1,1" transparent="1" zPosition="1"/>
 		<widget font="md_body_large" name="serverlabel" position="122,146" size="1080,38" transparent="1"/>
 		<eLabel backgroundColor="md_surface" font="md_headline_medium" halign="center" position="1183,175" size="615,50" text="Select a VLC-Server Profile" transparent="1"/>
 		<eLabel backgroundColor="md_surface_container_high" position="122,211" size="1080,696" zPosition="1"/>
 		<eLabel backgroundColor="md_surface" position="125,214" size="1074,690" zPosition="2"/>
 		<widget enableWrapAround="1" itemCornerRadius="12" name="serverlist" position="137,229" scrollbarMode="showNever" size="1050,656" textOffset="10,0" transparent="1" valign="center" zPosition="3"/>
 		<ePixmap alphatest="blend" pixmap="MaterialSkinCockpit/icons/db.png" position="1198,841" size="600,99" transparent="1" zPosition="2"/>
+		<widget alphatest="blend" conditional="HelpWindow" name="HelpWindow" pixmap="icons/vkey_icon.png" position="1920,150" size="1,1" transparent="1" zPosition="1"/>
 		<ePixmap alphatest="blend" pixmap="buttons/key_ok.png" position="1600,980" size="45,45" transparent="1" zPosition="10"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="VlcServerConfigScreen" position="fill" resolution="1920,1080" title="VLC Video Player">
@@ -7550,10 +7532,10 @@ self["tlayer"].setZPosition(-6)</applet>
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget alphatest="blend" conditional="HelpWindow" name="HelpWindow" pixmap="icons/vkey_icon.png" position="1920,150" size="1,1" transparent="1" zPosition="1"/>
 		<widget enableWrapAround="1" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="config" position="122,147" scrollbarMode="showNever" size="1056,720" textOffset="10,0" transparent="1" valign="center"/>
 		<eLabel backgroundColor="md_surface" font="md_headline_medium" halign="center" position="1198,146" size="600,50" text="Edit VLC Server" transparent="1"/>
 		<ePixmap alphatest="blend" pixmap="MaterialSkinCockpit/icons/db.png" position="1198,807" size="600,99" transparent="1" zPosition="2"/>
+		<widget alphatest="blend" conditional="HelpWindow" name="HelpWindow" pixmap="icons/vkey_icon.png" position="1920,150" size="1,1" transparent="1" zPosition="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="YouTubeMain" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="370,121" size="1180,838" zPosition="-11"/>
@@ -7648,7 +7630,6 @@ self["tlayer"].setZPosition(-6)</applet>
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="30,1027" size="1860,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<ePixmap pixmap="extensions/plutotv-backdrop.jpg" position="9,69" size="1900,940" zPosition="-1"/>
 		<ePixmap alphatest="blend" pixmap="extensions/transblack.png" position="30,90" size="615,750" transparent="1" zPosition="1"/>
 		<widget enableWrapAround="1" itemCornerRadius="12" name="feedlist" position="30,90" scrollbarMode="showNever" size="615,728" textOffset="10,0" transparent="1" valign="center" zPosition="5"/>
 		<widget alphatest="blend" pixmap="extensions/transblack.png" position="675,90" render="Pixmap" size="1215,750" source="vtitle" transparent="1" zPosition="0">
@@ -7664,6 +7645,7 @@ self["tlayer"].setZPosition(-6)</applet>
 			<convert type="ConditionalShowHide"/>
 		</widget>
 		<widget font="md_body_small" halign="center" position="30,869" render="Label" size="615,50" source="updated" transparent="1" valign="center" zPosition="5"/>
+		<ePixmap pixmap="extensions/plutotv-backdrop.jpg" position="9,69" size="1900,940" zPosition="-1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="AboutOE" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>

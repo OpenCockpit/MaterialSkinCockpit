@@ -1,0 +1,11 @@
+screen:
+  name: "TimerSelection"
+  position: "fill"
+  title: "Timer selection"
+  children:
+    - include:
+        file: "screenpart_ScreenMedium"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_TimerSelectionBody"

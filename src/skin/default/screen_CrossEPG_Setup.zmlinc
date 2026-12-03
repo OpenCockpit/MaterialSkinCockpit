@@ -1,0 +1,10 @@
+screen:
+  name: "CrossEPG_Setup"
+  position: "fill"
+  children:
+    - include:
+        file: "screenpart_ScreenLarge"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
+        content: "screenpart_CrossEPG_SetupBody"

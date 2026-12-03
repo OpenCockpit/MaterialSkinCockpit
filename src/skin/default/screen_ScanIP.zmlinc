@@ -1,0 +1,10 @@
+screen:
+  name: "ScanIP"
+  position: "fill"
+  title: "Scan IP"
+  children:
+    - include:
+        file: "screenpart_ConfigScreen"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"

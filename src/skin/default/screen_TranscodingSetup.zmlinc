@@ -1,0 +1,10 @@
+screen:
+  name: "TranscodingSetup"
+  position: "fill"
+  title: "Transcoding Setup"
+  children:
+    - include:
+        file: "screenpart_ConfigScreen"
+        position: "0,0"
+        width: "$screen_width"
+        height: "$screen_height"
