@@ -5,13 +5,14 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    rows: ["*", 25]
+    rows: ["*"]
     body:
       - row:
           # the AutoTimers
           - cell:
               children:
                 - widget:
+                    pager: {gap: 0}
                     DayNameFont: "$timer_list_font"
                     EventNameFont: "$timer_list_font"
                     ServiceNameFont: "$timer_list_font"
@@ -23,13 +24,3 @@
                     rowHeight: "42"
                     rowSplit1: "50"
                     rowSplit2: "45"
-      - row:
-          # the pager
-          - cell:
-              children:
-                - include:
-                    file: "screenpart_Pager"
-                    position: "0,0"
-                    width: "e"
-                    height: "25"
-                    connection: "entries"

@@ -5,12 +5,13 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    rows: ["*", 25]
+    rows: ["*"]
     body:
       - row:
           - cell:
               children:
                 - widget:
+                    pager: true
                     itemCornerRadius: "$radius_item"
                     itemHeight: "52"
                     name: "list"
@@ -20,14 +21,4 @@
                     setEventItemFont: "md_title_large"
                     setIconDistance: "10"
                     sidesMargin: "$list_indent"
-                    size: "$width,16*52"
                     transparent: "1"
-      - row:
-          - cell:
-              children:
-                - include:
-                    file: "screenpart_Pager"
-                    position: "0,0"
-                    width: "$width"
-                    height: "25"
-                    connection: "list"

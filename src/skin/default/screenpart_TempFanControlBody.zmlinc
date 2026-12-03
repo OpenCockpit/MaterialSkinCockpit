@@ -7,30 +7,19 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    # settings (4 rows), gap, pager, gap, sensors, (free)
-    rows: [180, 2, 25, 30, 320, "*"]
+    # settings (4 rows), gap, sensors, (free)
+    rows: [207, 30, 320, "*"]
     body:
       - row:
           # the settings of the fans
           - cell:
               children:
                 - widget:
+                    pager: true
                     font: "md_body_medium"
                     itemCornerRadius: "$radius_item"
                     itemHeight: "$list_item_height"
                     name: "config"
-      - row:
-          - cell: {}
-      - row:
-          # their pager
-          - cell:
-              children:
-                - include:
-                    file: "screenpart_Pager"
-                    position: "0,0"
-                    width: "e"
-                    height: "e"
-                    connection: "config"
       - row:
           - cell: {}
       - row:

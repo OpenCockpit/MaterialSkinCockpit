@@ -5,7 +5,7 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    rows: [53, 4, 12, 112, 12, 45, 23, 3, "*", 25]
+    rows: [53, 4, 12, 112, 12, 45, 23, 3, "*"]
     body:
       - row:
           # the heading of the CAIDs
@@ -78,6 +78,7 @@
           - cell:
               children:
                 - widget:
+                    pager: {gap: 0}
                     backgroundColor: "md_surface"
                     itemCornerRadius: "$radius_item"
                     itemHeight: "$list_item_height"
@@ -95,13 +96,3 @@
                     source: "ServiceList_info"
                     transparent: "1"
                     zPosition: "2"
-      - row:
-          # the pager
-          - cell:
-              children:
-                - include:
-                    file: "screenpart_Pager"
-                    position: "49,0"
-                    width: "e-175"
-                    height: "25"
-                    connection: "ServiceList"

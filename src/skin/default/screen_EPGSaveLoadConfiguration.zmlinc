@@ -7,11 +7,12 @@ screen:
         position: "0,0"
         width: "$screen_width"
         height: "$screen_height"
+        extra_height: "110"
     - include:
         file: "screenpart_EPGSaveLoadConfigurationBody"
-        position: "$window_large_body_x+20,$window_large_body_y+605"
+        position: "$window_large_body_x+20,$window_large_body_y+$window_large_body_height-110"
         width: "$window_large_body_width-20"
-        height: "$window_large_body_height-605"
+        height: "110"
     # the help text: the screen needs the widget, the skin does not show it (size 0, like EPGSearchSetup's)
     - widget:
         backgroundColor: "md_surface_overlay_soft"

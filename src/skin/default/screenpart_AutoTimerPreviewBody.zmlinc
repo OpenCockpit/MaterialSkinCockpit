@@ -5,7 +5,7 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    rows: ["*", 25]
+    rows: ["*"]
     body:
       - row:
           # the timers
@@ -14,6 +14,7 @@
                 # the timers the AutoTimers would make (the list source "timerlist" of AutoTimerPreview): three lines a timer - its name, the
                 # name of its event, its date and time and the service at the end of the line
                 - list:
+                    pager: {gap: 0}
                     backgroundColor: "md_surface"
                     enableWrapAround: "1"
                     itemCornerRadius: "$radius_item"
@@ -48,13 +49,3 @@
                             - cell:
                                 children:
                                   - text: {font: "md_body_medium", flags: RT_HALIGN_RIGHT|RT_VALIGN_CENTER, value: 2}
-      - row:
-          # the pager
-          - cell:
-              children:
-                - include:
-                    file: "screenpart_Pager"
-                    position: "0,0"
-                    width: "e"
-                    height: "25"
-                    connection: "timerlist"

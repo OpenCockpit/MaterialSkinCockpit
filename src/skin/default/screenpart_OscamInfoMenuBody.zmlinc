@@ -5,26 +5,17 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    rows: ["*", 25]
+    rows: ["*"]
     body:
       - row:
           - cell:
               children:
                 - widget:
+                    pager: {gap: 0}
                     enableWrapAround: "1"
                     font: "md_body_medium"
                     itemCornerRadius: "$radius_item"
                     itemHeight: "$list_item_height"
                     name: "mainmenu"
                     position: "0,0"
-                    size: "$width,17*$list_item_height"
                     zPosition: "10"
-      - row:
-          - cell:
-              children:
-                - include:
-                    file: "screenpart_Pager"
-                    position: "0,0"
-                    width: "$width"
-                    height: "25"
-                    connection: "mainmenu"

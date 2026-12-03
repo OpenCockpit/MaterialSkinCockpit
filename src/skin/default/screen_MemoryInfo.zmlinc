@@ -1,7 +1,6 @@
 screen:
   name: "MemoryInfo"
   position: "fill"
-  size: "1923,1080"
   transparent: "0"
   children:
     - include:

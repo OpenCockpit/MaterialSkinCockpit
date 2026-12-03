@@ -7,8 +7,8 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    # headings, boxes, pager
-    rows: [38, "*", 25]
+    # headings, boxes
+    rows: [38, "*"]
     body:
       - row:
           # the headings of the columns
@@ -55,18 +55,9 @@
           - cell:
               children:
                 - widget:
+                    pager: {gap: 0}
                     font: "md_body_medium"
                     itemCornerRadius: "$radius_item"
                     itemHeight: "$list_item_height"
                     name: "entrylist"
                     position: "0,0"
-      - row:
-          # the pager
-          - cell:
-              children:
-                - include:
-                    file: "screenpart_Pager"
-                    position: "0,0"
-                    width: "e"
-                    height: "25"
-                    connection: "entrylist"

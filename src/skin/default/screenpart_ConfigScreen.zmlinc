@@ -3,6 +3,9 @@ screen:
   children:
     - param: {name: "width", default: "$screen_width"}
     - param: {name: "height", default: "$screen_height"}
+    # the height of what a screen puts under the body (the lower end of the body is made as much shorter, the pager and the description
+    # move up): the screens that show a status line of their own
+    - param: {name: "extra_height", default: "0"}
     - include:
         file: "screenpart_Window"
         position: "center"
@@ -13,7 +16,7 @@ screen:
         file: "screenpart_ConfigScreenBody"
         position: "$window_large_body_x,$window_large_body_y"
         width: "$window_large_body_width"
-        height: "$window_large_body_height"
+        height: "$window_large_body_height-$extra_height"
     - include:
         file: "screenpart_HelpWindow"
         position: "0,0"

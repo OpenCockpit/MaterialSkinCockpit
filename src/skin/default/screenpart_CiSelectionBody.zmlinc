@@ -1,35 +1,19 @@
-# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+# the title, the entries over the rest of the body, the pager at the bottom
 - param: {name: "width"}
 - param: {name: "height"}
-- table:
+- vbox:
     width: "$width"
     height: "$height"
-    columns: ["*"]
-    rows: [43, "*", 25]
     body:
-      - row:
-          - cell:
-              children:
-                - widget:
-                    font: "md_title_large"
-                    name: "text"
-                    position: "0,0"
-                    size: "$width,43"
-      - row:
-          - cell:
-              children:
-                - widget:
-                    font: "md_body_medium"
-                    itemCornerRadius: "$radius_item"
-                    itemHeight: "$list_item_height"
-                    name: "entries"
-                    position: "1,0"
-      - row:
-          - cell:
-              children:
-                - include:
-                    file: "screenpart_Pager"
-                    position: "0,0"
-                    width: "$width"
-                    height: "25"
-                    connection: "entries"
+      - widget:
+          font: "md_title_large"
+          name: "text"
+          height: 43
+      - widget:
+          font: "md_body_medium"
+          itemCornerRadius: "$radius_item"
+          itemHeight: "$list_item_height"
+          name: "entries"
+          position: "1,0"
+          height: "*"
+      - include: {file: "screenpart_Pager", height: 25, connection: "entries"}

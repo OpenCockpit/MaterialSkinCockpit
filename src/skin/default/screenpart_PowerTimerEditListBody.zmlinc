@@ -7,7 +7,7 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    rows: ["*", 25]
+    rows: ["*"]
     body:
       - row:
           # the power timers
@@ -16,6 +16,7 @@
                 # the power timers (the list source "timerlist" of PowerTimerEditList, Screens/PowerTimerEdit.py), two lines a timer in the
                 # font of the timer lists; data 1 state icon, 2 type, 3 at end, 4 state, 5 days and times, 6 repeat icon
                 - list:
+                    pager: {gap: 0}
                     itemCornerRadius: "$radius_item"
                     itemHeight: "$list_item_height_double"
                     position: "0,0"
@@ -72,13 +73,3 @@
                                             - cell:
                                                 children:
                                                   - text: {font: "$timer_list_font", flags: RT_HALIGN_RIGHT|RT_VALIGN_CENTER, value: 5}
-      - row:
-          # the pager
-          - cell:
-              children:
-                - include:
-                    file: "screenpart_Pager"
-                    position: "0,0"
-                    width: "e"
-                    height: "25"
-                    connection: "timerlist"

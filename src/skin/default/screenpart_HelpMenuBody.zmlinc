@@ -5,19 +5,20 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    rows: ["*", 25]
+    rows: ["*"]
     body:
       - row:
           - cell:
               children:
                 - widget:
+                    pager: {gap: 0}
                     conditional: "arrowdown"
                     font: "md_body_medium"
                     itemCornerRadius: "$radius_item"
                     itemHeight: "$list_item_height"
                     name: "list"
                     position: "0,0"
-                    size: "1200,16*$list_item_height"
+                    size: "1200,fit"
                 - widget:
                     conditional: "indicatorU0"
                     itemCornerRadius: "$radius_item"
@@ -103,12 +104,3 @@
                     position: "1425,125"
                     width: "154"
                     height: "500"
-      - row:
-          - cell:
-              children:
-                - include:
-                    file: "screenpart_Pager"
-                    position: "0,0"
-                    width: "$width"
-                    height: "25"
-                    connection: "list"

@@ -5,25 +5,16 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    rows: ["*", 25]
+    rows: ["*"]
     body:
       - row:
           - cell:
               children:
                 - widget:
+                    pager: {gap: 0}
                     font: "md_body_medium"
                     itemHeight: "$list_item_height"
                     name: "infolist"
                     position: "0,0"
                     scrollbarMode: "showNever"
                     selectionDisabled: "1"
-                    size: "$width,16*$list_item_height"
-      - row:
-          - cell:
-              children:
-                - include:
-                    file: "screenpart_Pager"
-                    position: "0,0"
-                    width: "$width"
-                    height: "25"
-                    connection: "infolist"

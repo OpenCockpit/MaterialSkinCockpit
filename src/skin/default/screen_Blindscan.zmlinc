@@ -14,7 +14,7 @@ screen:
         foregroundColor: "md_secondary"
         halign: "center"
         name: "rotorstatus"
-        position: "1824,66"
+        position: "504,283"
         size: "720,405"
         transparent: "1"
         valign: "center"

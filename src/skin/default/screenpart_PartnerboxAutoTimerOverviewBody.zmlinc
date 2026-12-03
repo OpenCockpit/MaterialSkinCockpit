@@ -5,26 +5,16 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    rows: ["*", 25]
+    rows: ["*"]
     body:
       - row:
           # the AutoTimers
           - cell:
               children:
                 - widget:
+                    pager: {gap: 0}
                     font: "md_body_medium"
                     itemCornerRadius: "$radius_item"
                     itemHeight: "$list_item_height"
                     name: "entries"
                     position: "0,0"
-                    size: "e,12*$list_item_height"
-      - row:
-          # the pager
-          - cell:
-              children:
-                - include:
-                    file: "screenpart_Pager"
-                    position: "0,0"
-                    width: "e"
-                    height: "25"
-                    connection: "entries"

@@ -82,7 +82,7 @@
                     halign: "left"
                     position: "117,0"
                     render: "Label"
-                    size: "1200,40"
+                    size: "1154,40"
                     source: "Service"
                     valign: "center"
                     children:

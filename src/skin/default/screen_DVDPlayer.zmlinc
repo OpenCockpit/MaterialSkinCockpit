@@ -1,7 +1,6 @@
 screen:
   name: "DVDPlayer"
-  position: "150,67"
-  size: "1620,352"
+  position: "fill"
   title: "InfoBar"
   children:
     - include:
@@ -11,8 +10,9 @@ screen:
         height: "$screen_height"
     # what the DVD player shows of the disc: the chapter; the audio and the subtitle track, each with its label; the angle,
     # its icon and its label, right of them
+    # (150 px right and 67 px under the corner of the screen it was in, as the screen was a window of its own that far from it)
     - table:
-        position: "270,150"
+        position: "420,217"
         columns: [135, 435, 120, 60, 300]
         # the subtitle track 1 below the audio track, as it always was
         rows: [52, 53, 52]

@@ -5,12 +5,13 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    rows: ["*", 25]
+    rows: ["*"]
     body:
       - row:
           - cell:
               children:
                 - widget:
+                    pager: {gap: 0}
                     enableWrapAround: "1"
                     font: "md_body_medium"
                     foregroundColor: "md_on_surface_variant"
@@ -18,7 +19,6 @@
                     itemHeight: "$list_item_height"
                     position: "0,0"
                     render: "Listbox"
-                    size: "$width,13*$list_item_height"
                     source: "menu"
                     children:
                       - include:
@@ -27,12 +27,3 @@
                           width: "$width"
                           height: "$height"
                           row_text: "0"
-      - row:
-          - cell:
-              children:
-                - include:
-                    file: "screenpart_Pager"
-                    position: "0,0"
-                    width: "$width"
-                    height: "25"
-                    connection: "menu"

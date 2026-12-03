@@ -8,8 +8,9 @@ screen:
         position: "0,0"
         width: "$screen_width"
         height: "$screen_height"
+        extra_height: "140"
     - include:
         file: "screenpart_AutoDiseqcBody"
-        position: "$window_large_body_x+20,$window_large_body_y+595"
+        position: "$window_large_body_x+20,$window_large_body_y+$window_large_body_height-140"
         width: "$window_large_body_width-20"
-        height: "$window_large_body_height-595"
+        height: "140"

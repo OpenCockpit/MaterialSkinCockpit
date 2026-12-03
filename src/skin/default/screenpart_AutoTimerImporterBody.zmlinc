@@ -5,26 +5,17 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    rows: ["*", 25]
+    rows: ["*"]
     body:
       - row:
           # the settings
           - cell:
               children:
                 - widget:
+                    pager: {gap: 0}
                     backgroundColor: "md_surface"
                     enableWrapAround: "1"
                     itemCornerRadius: "$radius_item"
                     itemHeight: "$list_item_height"
                     name: "list"
                     position: "0,0"
-      - row:
-          # the pager
-          - cell:
-              children:
-                - include:
-                    file: "screenpart_Pager"
-                    position: "0,0"
-                    width: "e"
-                    height: "25"
-                    connection: "list"

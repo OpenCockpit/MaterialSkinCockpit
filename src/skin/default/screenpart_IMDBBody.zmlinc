@@ -1,5 +1,5 @@
-# IMDb: the poster and the status left; right of them the title, the rating (stars), and the details, the menu, the
-# extra information or the cast (the one that is shown) with their pagers
+# IMDb: the poster and the status left; right of them the title, the rating (stars, and the rating right of them), and the
+# details, the menu, the extra information or the cast (the one that is shown) with their pagers, all as wide as the cell
 - param: {name: "width"}
 - param: {name: "height"}
 - table:
@@ -36,7 +36,7 @@
                     halign: "left"
                     name: "titellabel"
                     position: "0,0"
-                    size: "765,50"
+                    size: "e,50"
                 - widget:
                     alphatest: "blend"
                     name: "starsbg"
@@ -54,16 +54,17 @@
                 - widget:
                     font: "md_body_large"
                     foregroundColor: "md_on_surface_variant"
-                    halign: "center"
+                    halign: "left"
                     name: "ratinglabel"
-                    position: "35,60"
-                    size: "765,50"
+                    position: "335,60"
+                    size: "e-335,50"
+                    valign: "center"
                 - widget:
                     font: "md_body_large"
                     halign: "left"
                     name: "detailslabel"
                     position: "0,130"
-                    size: "945,245"
+                    size: "e,240"
                 - widget:
                     font: "md_title_large"
                     foregroundColor: "md_on_surface_variant"

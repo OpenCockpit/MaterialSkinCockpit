@@ -4,7 +4,7 @@
 - param: {name: "height"}
 - table:
     columns: [1035]
-    rows: [49, 66, 45, 11, 45, 15, 45, 15, 45, 15, 145, 12, 48, 12, 48]
+    rows: [49, 66, 45, 11, 45, 15, 45, 15, 45, 15, 123, 12, 48, 12, 48, 12, 48]
     body:
       - row:
           - cell:
@@ -170,14 +170,14 @@
               children:
                 - table:
                     columns: [270, 45, 720]
-                    rows: [145]
+                    rows: [123]
                     body:
                       - row:
                           - cell:
                               children:
                                 - table:
                                     columns: [270]
-                                    rows: [45, 52, 45, 3]
+                                    rows: [45]
                                     body:
                                       - row:
                                           - cell:
@@ -195,18 +195,6 @@
                                                                     transparent: "1"
                                                                     valign: "center"
                                                           - cell: {}
-                                      - row:
-                                          - cell: {}
-                                      - row:
-                                          - cell:
-                                              children:
-                                                - widget:
-                                                    font: "md_body_large"
-                                                    name: "inotify"
-                                                    transparent: "1"
-                                                    valign: "center"
-                                      - row:
-                                          - cell: {}
                           - cell: {}
                           - cell:
                               children:
@@ -217,27 +205,44 @@
                                     position: "0,0"
                                     size: "720,123"
                                     valign: "top"
-                                - widget:
-                                    alphatest: "on"
-                                    name: "inotifyinactive"
-                                    pixmap: "icons/status_off.png"
-                                    position: "15,97"
-                                    size: "48,48"
-                                    zPosition: "1"
-                                - widget:
-                                    alphatest: "on"
-                                    name: "inotifyactive"
-                                    pixmap: "icons/status_on.png"
-                                    position: "15,97"
-                                    size: "48,48"
-                                    zPosition: "2"
       - row:
           - cell: {}
       - row:
           - cell:
               children:
                 - table:
-                    columns: [270, 60, 48, 657]
+                    columns: [270, 45, 48, 672]
+                    rows: [48]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    name: "inotify"
+                                    transparent: "1"
+                                    valign: "center"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    alphatest: "on"
+                                    name: "inotifyinactive"
+                                    pixmap: "icons/status_off.png"
+                                    zPosition: "1"
+                                - widget:
+                                    alphatest: "on"
+                                    name: "inotifyactive"
+                                    pixmap: "icons/status_on.png"
+                                    zPosition: "2"
+                          - cell: {}
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [270, 45, 48, 672]
                     rows: [48]
                     body:
                       - row:
@@ -268,7 +273,7 @@
           - cell:
               children:
                 - table:
-                    columns: [300, 30, 48, 657]
+                    columns: [300, 15, 48, 672]
                     rows: [48]
                     body:
                       - row:

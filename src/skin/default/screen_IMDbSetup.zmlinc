@@ -7,8 +7,9 @@ screen:
         position: "0,0"
         width: "$screen_width"
         height: "$screen_height"
+        extra_height: "110"
     - include:
         file: "screenpart_IMDbSetupBody"
-        position: "$window_large_body_x+20,$window_large_body_y+605"
+        position: "$window_large_body_x+20,$window_large_body_y+$window_large_body_height-110"
         width: "$window_large_body_width-20"
-        height: "$window_large_body_height-605"
+        height: "110"

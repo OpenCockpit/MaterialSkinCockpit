@@ -5,17 +5,17 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    rows: ["*", 25]
+    rows: ["*"]
     body:
       - row:
           - cell:
               children:
                 - widget:
+                    pager: {gap: 0}
                     itemCornerRadius: "$radius_item"
                     itemHeight: "$list_item_height_icon"
                     position: "0,0"
                     render: "Listbox"
-                    size: "$width,10*$list_item_height_icon"
                     source: "list"
                     transparent: "0"
                     children:
@@ -26,12 +26,3 @@
                           height: "$height"
                           row_icon: "0"
                           row_text: "1"
-      - row:
-          - cell:
-              children:
-                - include:
-                    file: "screenpart_Pager"
-                    position: "0,0"
-                    width: "$width"
-                    height: "25"
-                    connection: "list"

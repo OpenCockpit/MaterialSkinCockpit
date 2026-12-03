@@ -4,7 +4,7 @@
 - param: {name: "height"}
 - table:
     columns: [1110]
-    rows: [528, 53, 46, 7, 46, 7, 46, 6, 46, 7, 46]
+    rows: [528, 53, 46, 7, 46, 7, 46, 7, 46, 7, 46]
     body:
       - row:
           - cell:
@@ -13,14 +13,14 @@
                     backgroundColor: "md_surface"
                     font: "md_body_large"
                     name: "InfoText"
-                    position: "0,0"
-                    size: "1100,455"
+                    position: "5,5"
+                    size: "1100,518"
                     zPosition: "25"
                 - widget:
                     backgroundColor: "md_surface"
                     name: "InfoTextBorder"
-                    position: "0,3"
-                    size: "1110,525"
+                    position: "0,0"
+                    size: "1110,528"
       - row:
           - cell: {}
       - row:
@@ -116,7 +116,7 @@
               children:
                 - table:
                     columns: [375, 25, 300, 20, 57, 33, 300]
-                    rows: [46, 7, 46, 6, 46, 7, 46]
+                    rows: [46, 7, 46, 7, 46, 7, 46]
                     body:
                       - row:
                           - cell:

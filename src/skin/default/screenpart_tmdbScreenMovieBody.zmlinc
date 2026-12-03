@@ -1,3 +1,4 @@
+# the values (right of the labels) end 20 px before the cover (screenpart_tmdb1Body), which starts 342 px before the end of the body
 # laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
 - param: {name: "width"}
 - param: {name: "height"}
@@ -10,14 +11,14 @@
           - cell:
               children:
                 - table:
-                    columns: [770, 65, 150, 15, 450, "*"]
+                    columns: [700, 40, 150, 15, 389, "*"]
                     rows: [716]
                     body:
                       - row:
                           - cell:
                               children:
                                 - table:
-                                    columns: [770]
+                                    columns: [700]
                                     rows: [60, 656]
                                     body:
                                       - row:
@@ -173,14 +174,14 @@
                           - cell:
                               children:
                                 - table:
-                                    columns: [450]
+                                    columns: [389]
                                     rows: [100, 166, 42, 8, 42, 8, 42, 8, 42, 108, 42, 8, 42, 8, 42, 8]
                                     body:
                                       - row:
                                           - cell:
                                               children:
                                                 - table:
-                                                    columns: [5, 100, 345]
+                                                    columns: [5, 100, 284]
                                                     rows: [100]
                                                     body:
                                                       - row:
@@ -283,14 +284,14 @@
           - cell:
               children:
                 - table:
-                    columns: [770, 65, 150, 15, 450, "*"]
+                    columns: [700, 40, 150, 15, 389, "*"]
                     rows: [46]
                     body:
                       - row:
                           - cell:
                               children:
                                 - table:
-                                    columns: [770]
+                                    columns: [700]
                                     rows: [21, 25]
                                     body:
                                       - row:

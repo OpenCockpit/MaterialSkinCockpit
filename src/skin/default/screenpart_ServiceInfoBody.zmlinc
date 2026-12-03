@@ -3,49 +3,33 @@
 # the same without the HbbTV line (screenpart_ServiceInfoSimpleBody).
 - param: {name: "width"}
 - param: {name: "height"}
-- table:
+- vbox:
     width: "$width"
     height: "$height"
-    columns: ["*"]
-    # information, HbbTV, pager
-    rows: ["*", 43, 25]
-    spacing: "0,8"
+    spacing: 8
     body:
-      - row:
-          # the information: as many rows as fit
-          - cell:
-              children:
-                - widget:
-                    font: "md_body_medium"
-                    itemHeight: "$list_item_height"
-                    name: "infolist"
-                    position: "0,0"
-                    scrollbarMode: "showNever"
-                    selectionDisabled: "1"
-      - row:
-          # whether the service has HbbTV
-          - cell:
-              children:
-                - widget:
-                    font: "md_title_large"
-                    foregroundColor: "md_on_surface"
-                    halign: "center"
-                    render: "Label"
-                    source: "session.CurrentService"
-                    transparent: "1"
-                    valign: "center"
-                    zPosition: "1"
-                    children:
-                      - convert:
-                          type: "ServiceInfo"
-                          text: "HasHBBTV"
-      - row:
-          # the pager of the information
-          - cell:
-              children:
-                - include:
-                    file: "screenpart_Pager"
-                    position: "0,0"
-                    width: "e"
-                    height: "e"
-                    connection: "infolist"
+      # the information: as many rows as fit
+      - widget:
+          font: "md_body_medium"
+          itemHeight: "$list_item_height"
+          name: "infolist"
+          scrollbarMode: "showNever"
+          selectionDisabled: "1"
+          height: "*"
+      # whether the service has HbbTV
+      - widget:
+          font: "md_title_large"
+          foregroundColor: "md_on_surface"
+          halign: "center"
+          render: "Label"
+          source: "session.CurrentService"
+          transparent: "1"
+          valign: "center"
+          zPosition: "1"
+          height: 43
+          children:
+            - convert:
+                type: "ServiceInfo"
+                text: "HasHBBTV"
+      # the pager of the information
+      - include: {file: "screenpart_Pager", height: 25, connection: "infolist"}

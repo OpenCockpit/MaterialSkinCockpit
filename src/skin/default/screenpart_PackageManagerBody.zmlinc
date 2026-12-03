@@ -5,12 +5,13 @@
     width: "$width"
     height: "$height"
     columns: ["*"]
-    rows: ["*", 25]
+    rows: ["*"]
     body:
       - row:
           - cell:
               children:
                 - widget:
+                    pager: {gap: 0}
                     itemCornerRadius: "$radius_item"
                     itemHeight: "54"
                     position: "0,0"
@@ -29,12 +30,3 @@
                                         "fonts": [parseFont("md_body_small"), parseFont("md_label_medium")],
                                         "itemHeight": 54
                                     }
-      - row:
-          - cell:
-              children:
-                - include:
-                    file: "screenpart_Pager"
-                    position: "0,0"
-                    width: "$width"
-                    height: "25"
-                    connection: "list"

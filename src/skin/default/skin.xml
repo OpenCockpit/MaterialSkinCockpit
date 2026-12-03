@@ -366,7 +366,7 @@
 			}
 			</convert>
 		</widget>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="config" connection="config" maxPages="20" position="122,867" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="config" connection="config" maxPages="20" position="122,843" size="1676,25" transparent="1"/>
 		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" position="122,902" render="Label" size="1676,38" source="introduction" valign="center"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="AutoTimerOverview" position="fill" resolution="1920,1080" title="AutoTimer Overview">
@@ -379,7 +379,7 @@
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget DayNameFont="md_body_large" EventNameFont="md_body_large" ServiceNameFont="md_body_large" iconMargin="30" itemCornerRadius="12" itemHeight="90" name="entries" position="122,146" rowHeight="42" rowSplit1="50" rowSplit2="45" scrollbarMode="showNever" size="1676,720" textOffset="10,0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="entries" connection="entries" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="entries" connection="entries" maxPages="20" position="122,890" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="CIconfigMenu" position="fill" resolution="1920,1080" title="CI Assignment">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -398,8 +398,8 @@
 		<eLabel backgroundColor="md_shadow" position="199,407" size="1522,3"/>
 		<eLabel backgroundColor="md_on_surface_variant" position="199,407" size="1522,3"/>
 		<widget backgroundColor="md_surface" itemCornerRadius="12" itemHeight="45" name="ServiceList" position="248,410" scrollbarMode="showNever" size="1424,495" textOffset="10,0" transparent="1" valign="center" zPosition="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="ServiceList" connection="ServiceList" maxPages="20" position="248,910" size="1424,25" transparent="1"/>
 		<widget backgroundColor="md_surface" font="md_title_large" position="199,421" render="Label" size="1522,519" source="ServiceList_info" transparent="1" zPosition="2"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="ServiceList" connection="ServiceList" maxPages="20" position="248,915" size="1424,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="CableScanStatus" position="fill" resolution="1920,1080" title="Cable Scan">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -410,10 +410,10 @@
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget alphatest="on" name="frontend" pixmap="icons/scan-c.png" position="777,176" size="96,96" transparent="1" zPosition="2"/>
-		<widget font="md_body_large" name="scan_state" position="777,341" size="720,45" transparent="1" valign="center" zPosition="2"/>
-		<eLabel backgroundColor="md_surface_container_highest" cornerRadius="11" position="777,393" size="720,22" zPosition="1"/>
-		<widget cornerRadius="11" foregroundColor="md_primary" name="scan_progress" position="777,393" size="720,22" transparent="1" zPosition="2"/>
+		<widget alphatest="on" name="frontend" pixmap="icons/scan-c.png" position="912,441" size="96,96" transparent="1" zPosition="2"/>
+		<widget font="md_body_large" halign="center" name="scan_state" position="600,561" size="720,45" transparent="1" valign="center" zPosition="2"/>
+		<eLabel backgroundColor="md_surface_container_highest" cornerRadius="11" position="600,622" size="720,22" zPosition="1"/>
+		<widget cornerRadius="11" foregroundColor="md_primary" name="scan_progress" position="600,622" size="720,22" transparent="1" zPosition="2"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="CronTimers" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -470,11 +470,11 @@
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget font="md_title_medium_emphasized" position="122,146" render="Label" size="1676,38" source="TunerHeader" transparent="0" zPosition="1"/>
-		<widget font="md_body_medium" noWrap="1" position="122,186" render="Label" size="1676,300" source="nims" transparent="0" zPosition="1"/>
-		<widget font="md_title_medium_emphasized" position="122,494" render="Label" size="1676,38" source="HDDHeader" transparent="0" zPosition="1"/>
-		<widget font="md_body_medium" noWrap="1" position="122,533" render="Label" size="1676,300" source="hdd" transparent="0" zPosition="1"/>
-		<widget font="md_title_medium_emphasized" position="122,719" render="Label" size="1676,38" source="MountsHeader" transparent="0" zPosition="1"/>
-		<widget font="md_body_medium" noWrap="1" position="122,745" render="Label" size="1676,195" source="mounts" transparent="0" zPosition="1"/>
+		<widget font="md_body_medium" noWrap="1" position="122,186" render="Label" size="1676,150" source="nims" transparent="0" zPosition="1"/>
+		<widget font="md_title_medium_emphasized" position="122,344" render="Label" size="1676,38" source="HDDHeader" transparent="0" zPosition="1"/>
+		<widget font="md_body_medium" noWrap="1" position="122,383" render="Label" size="1676,250" source="hdd" transparent="0" zPosition="1"/>
+		<widget font="md_title_medium_emphasized" position="122,633" render="Label" size="1676,38" source="MountsHeader" transparent="0" zPosition="1"/>
+		<widget font="md_body_medium" noWrap="1" position="122,673" render="Label" size="1676,267" source="mounts" transparent="0" zPosition="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="EPGImportConfig" position="fill" resolution="1920,1080" title="EPG Import Configuration">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -571,7 +571,7 @@
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="hddlist" position="122,146" scrollbarMode="showNever" size="1676,765" textOffset="10,0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="hddlist" connection="hddlist" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="hddlist" connection="hddlist" maxPages="20" position="122,913" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="HarddiskSetup" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -620,7 +620,8 @@
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget conditional="arrowdown" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="list" position="122,146" scrollbarMode="showNever" size="1200,720" textOffset="10,0" valign="center"/>
+		<widget conditional="arrowdown" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="list" position="122,146" scrollbarMode="showNever" size="1200,765" textOffset="10,0" valign="center"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="122,913" size="1200,25" transparent="1"/>
 		<widget conditional="indicatorU0" itemCornerRadius="12" position="122,146" render="Listbox" scrollbarMode="showNever" size="1300,741" source="list" textOffset="10,0" transparent="0" valign="center">
 			<convert type="TemplatedMultiContent">
 			{
@@ -709,7 +710,6 @@
 		<widget alphatest="blend" conditional="indicatorU0" name="indicatorL13" offset="11,11" pixmap="yellow_circle23x23.png" position="1547,271" scale="1" size="23,23" zPosition="11"/>
 		<widget alphatest="blend" conditional="indicatorU0" name="indicatorL14" offset="11,11" pixmap="yellow_circle23x23.png" position="1547,271" scale="1" size="23,23" zPosition="11"/>
 		<widget alphatest="blend" conditional="indicatorU0" name="indicatorL15" offset="11,11" pixmap="yellow_circle23x23.png" position="1547,271" scale="1" size="23,23" zPosition="11"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="HistoryZapSelector" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -750,11 +750,11 @@
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget alphatest="blend" backgroundColor="md_transparent" name="poster" position="122,146" size="350,470" transparent="1"/>
 		<widget font="md_body_small" halign="center" name="statusbar" position="122,636" size="350,300" valign="top"/>
-		<widget font="md_body_large" foregroundColor="md_secondary" halign="left" name="titellabel" position="502,146" size="765,50"/>
+		<widget font="md_body_large" foregroundColor="md_secondary" halign="left" name="titellabel" position="502,146" size="1296,50"/>
 		<widget alphatest="blend" name="starsbg" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/IMDb/starsbar_empty.png" position="502,216" size="315,31" zPosition="2"/>
 		<widget name="stars" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/IMDb/starsbar_filled.png" position="502,216" size="315,31" transparent="1" zPosition="3"/>
-		<widget font="md_body_large" foregroundColor="md_on_surface_variant" halign="center" name="ratinglabel" position="537,206" size="765,50"/>
-		<widget font="md_body_large" halign="left" name="detailslabel" position="502,276" size="945,245"/>
+		<widget font="md_body_large" foregroundColor="md_on_surface_variant" halign="left" name="ratinglabel" position="837,206" size="961,50" valign="center"/>
+		<widget font="md_body_large" halign="left" name="detailslabel" position="502,276" size="1296,240"/>
 		<widget font="md_title_large" foregroundColor="md_on_surface_variant" name="extralabel" position="502,386" scrollbarMode="showNever" size="1296,533"/>
 		<widget font="md_body_medium" foregroundColor="md_on_surface_variant" itemCornerRadius="12" itemHeight="45" name="menu" position="502,326" scrollbarMode="showNever" size="1296,585" textOffset="10,0" valign="center" zPosition="3"/>
 		<widget font="md_title_large" foregroundColor="md_on_surface_variant" name="castlabel" position="502,516" scrollbarMode="showNever" size="1296,369"/>
@@ -806,7 +806,7 @@
 			}
 			</convert>
 		</widget>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="languages" connection="languages" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="languages" connection="languages" maxPages="20" position="122,913" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="LocationBox" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -834,7 +834,7 @@
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget enableWrapAround="1" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="list" position="122,146" scrollbarMode="showNever" size="1676,765" textOffset="10,0" transparent="0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="122,913" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="M3UIPTVManagerConfig" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -1169,16 +1169,16 @@ for name in ("bouquets", "menu"):
 		<widget font="md_body_large" name="serialno" position="146,437" size="225,45" transparent="1" valign="center"/>
 		<widget backgroundColor="md_surface" font="md_body_large" name="labserialno" position="461,437" size="465,45" valign="center"/>
 		<widget font="md_body_large" name="sharedir" position="146,497" size="225,45" transparent="1" valign="center"/>
-		<widget font="md_body_large" name="inotify" position="146,594" size="270,45" transparent="1" valign="center"/>
 		<widget backgroundColor="md_surface" font="md_body_large" name="labsharedir" position="461,497" size="720,123" valign="top"/>
-		<widget alphatest="on" name="inotifyinactive" pixmap="icons/status_off.png" position="476,594" size="48,48" zPosition="1"/>
-		<widget alphatest="on" name="inotifyactive" pixmap="icons/status_on.png" position="476,594" size="48,48" zPosition="2"/>
-		<widget font="md_body_large" name="tivo" position="146,654" size="270,48" transparent="1" valign="center"/>
-		<widget alphatest="on" name="tivoinactive" pixmap="icons/status_off.png" position="476,654" size="48,48" zPosition="1"/>
-		<widget alphatest="on" name="tivoactive" pixmap="icons/status_on.png" position="476,654" size="48,48" zPosition="2"/>
-		<widget font="md_body_large" name="dlna" position="146,714" size="300,48" transparent="1" valign="center"/>
-		<widget alphatest="on" name="dlnainactive" pixmap="icons/status_off.png" position="476,714" size="48,48" zPosition="1"/>
-		<widget alphatest="on" name="dlnaactive" pixmap="icons/status_on.png" position="476,714" size="48,48" zPosition="2"/>
+		<widget font="md_body_large" name="inotify" position="146,632" size="270,48" transparent="1" valign="center"/>
+		<widget alphatest="on" name="inotifyinactive" pixmap="icons/status_off.png" position="461,632" size="48,48" zPosition="1"/>
+		<widget alphatest="on" name="inotifyactive" pixmap="icons/status_on.png" position="461,632" size="48,48" zPosition="2"/>
+		<widget font="md_body_large" name="tivo" position="146,692" size="270,48" transparent="1" valign="center"/>
+		<widget alphatest="on" name="tivoinactive" pixmap="icons/status_off.png" position="461,692" size="48,48" zPosition="1"/>
+		<widget alphatest="on" name="tivoactive" pixmap="icons/status_on.png" position="461,692" size="48,48" zPosition="2"/>
+		<widget font="md_body_large" name="dlna" position="146,752" size="300,48" transparent="1" valign="center"/>
+		<widget alphatest="on" name="dlnainactive" pixmap="icons/status_off.png" position="461,752" size="48,48" zPosition="1"/>
+		<widget alphatest="on" name="dlnaactive" pixmap="icons/status_on.png" position="461,752" size="48,48" zPosition="2"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="NetworkMountsMenu" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -1278,7 +1278,7 @@ for name in ("bouquets", "menu"):
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget enableWrapAround="1" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="mainmenu" position="122,146" scrollbarMode="showNever" size="1676,765" textOffset="10,0" valign="center" zPosition="10"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="mainmenu" connection="mainmenu" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="mainmenu" connection="mainmenu" maxPages="20" position="122,913" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="ParentalControlEditor" position="fill" resolution="1920,1080" title="Parental control services Editor">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -1290,7 +1290,7 @@ for name in ("bouquets", "menu"):
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget enableWrapAround="1" itemCornerRadius="12" itemHeight="45" name="servicelist" position="122,146" scrollbarMode="showNever" size="1676,765" textOffset="10,0" transparent="1" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="servicelist" connection="servicelist" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="servicelist" connection="servicelist" maxPages="20" position="122,913" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="PluginBrowser" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -1380,7 +1380,7 @@ for name in ("bouquets", "menu"):
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget backgroundColor="md_surface_container_highest" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="filelist" position="122,146" scrollbarMode="showNever" size="1676,765" textOffset="10,0" transparent="1" valign="center" zPosition="3"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="filelist" connection="filelist" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="filelist" connection="filelist" maxPages="20" position="122,913" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="SelectImage" position="fill" resolution="1920,1080" title="">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -1392,7 +1392,7 @@ for name in ("bouquets", "menu"):
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget backgroundColor="md_surface" enableWrapAround="1" itemCornerRadius="12" itemHeight="45" name="list" position="122,146" scrollbarMode="showNever" size="1676,765" textOffset="10,0" transparent="1" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="122,913" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="SkinSelector" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -1620,7 +1620,7 @@ for name in ("bouquets", "menu"):
 			}
 			</convert>
 		</widget>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="timerlist" connection="timerlist" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="timerlist" connection="timerlist" maxPages="20" position="122,893" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="UpdatePlugin" position="fill" resolution="1920,1080" title="Software Update">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -1824,7 +1824,7 @@ for name in ("bouquets", "menu"):
 			}
 			</convert>
 		</widget>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="timerlist" connection="timerlist" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="timerlist" connection="timerlist" maxPages="20" position="122,866" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="AudioSelection" position="fill" resolution="1920,1080" title="Audio">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="494,137" size="932,805" zPosition="-11"/>
@@ -1935,7 +1935,7 @@ for name in ("bouquets", "menu"):
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="520,894" size="880,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget backgroundColor="md_surface" enableWrapAround="1" itemCornerRadius="12" itemHeight="45" name="list" position="520,229" scrollbarMode="showNever" size="880,585" textOffset="10,0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="520,831" size="880,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="520,822" size="880,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="BluetoothDevicesManager" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="494,137" size="932,805" zPosition="-11"/>
@@ -1960,7 +1960,7 @@ for name in ("bouquets", "menu"):
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="520,894" size="880,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="menu" position="520,229" scrollbarMode="showNever" size="880,585" textOffset="10,0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="menu" connection="menu" maxPages="20" position="520,831" size="880,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="menu" connection="menu" maxPages="20" position="520,822" size="880,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="ChannelContextMenu" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="494,137" size="932,805" zPosition="-11"/>
@@ -1972,7 +1972,7 @@ for name in ("bouquets", "menu"):
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="520,894" size="880,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget itemCornerRadius="12" itemHeight="45" name="menu" position="520,229" scrollbarMode="showNever" size="880,585" textOffset="10,0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="menu" connection="menu" maxPages="20" position="520,831" size="880,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="menu" connection="menu" maxPages="20" position="520,822" size="880,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="ChoiceBox" position="fill" resolution="1920,1080" title="Choice Box">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="494,137" size="932,805" zPosition="-11"/>
@@ -2039,7 +2039,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			}
 			</convert>
 		</widget>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="menu" connection="menu" maxPages="20" position="520,831" size="880,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="menu" connection="menu" maxPages="20" position="520,822" size="880,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="EventViewContextMenu" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="494,137" size="932,805" zPosition="-11"/>
@@ -2051,7 +2051,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="520,894" size="880,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="menu" position="520,229" scrollbarMode="showNever" size="880,585" textOffset="10,0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="menu" connection="menu" maxPages="20" position="520,831" size="880,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="menu" connection="menu" maxPages="20" position="520,822" size="880,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="LCDdisplayMenu" position="fill" resolution="1920,1080" title="LCD4linux - Config">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="494,137" size="932,805" zPosition="-11"/>
@@ -2063,7 +2063,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="520,894" size="880,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget enableWrapAround="1" font="md_body_medium" foregroundColor="md_on_surface_variant" itemCornerRadius="12" itemHeight="45" name="menu" position="520,229" scrollbarMode="showNever" size="880,585" textOffset="10,0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="menu" connection="menu" maxPages="20" position="520,831" size="880,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="menu" connection="menu" maxPages="20" position="520,822" size="880,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="MovieContextMenu" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="494,137" size="932,805" zPosition="-11"/>
@@ -2089,7 +2089,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="520,894" size="880,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="menu" position="520,229" scrollbarMode="showNever" size="880,585" textOffset="10,0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="menu" connection="menu" maxPages="20" position="520,831" size="880,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="menu" connection="menu" maxPages="20" position="520,822" size="880,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="HdmiTestInfoScreen" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="494,137" size="932,805" zPosition="-11"/>
@@ -2163,8 +2163,8 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="396,911" size="1128,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="list" position="396,213" scrollbarMode="showNever" size="1128,585" textOffset="10,0" valign="top"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="396,848" size="1128,25" transparent="1"/>
+		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="list" position="396,213" scrollbarMode="showNever" size="1128,630" textOffset="10,0" valign="top"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="396,845" size="1128,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="AutoBouquetsMaker_Menu" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="370,121" size="1180,838" zPosition="-11"/>
@@ -2187,7 +2187,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			}
 			</convert>
 		</widget>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="396,848" size="1128,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="396,830" size="1128,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="AutoBouquetsMaker_Ordering" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="370,121" size="1180,838" zPosition="-11"/>
@@ -2221,7 +2221,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="396,911" size="1128,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget font="mono_font" foregroundColor="md_on_surface" itemHeight="45" name="text" position="396,213" scrollbarMode="showNever" size="1128,630" transparent="1"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="text" connection="text" maxPages="20" position="396,848" size="1128,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="text" connection="text" maxPages="20" position="396,845" size="1128,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="CrossEPG_About" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="370,121" size="1180,838" zPosition="-11"/>
@@ -2243,8 +2243,8 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="396,911" size="1128,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="menu" position="396,213" scrollbarMode="showNever" size="1128,450" textOffset="10,0" transparent="1" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="menu" connection="menu" maxPages="20" position="396,848" size="1128,25" transparent="1"/>
+		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="menu" position="396,213" scrollbarMode="showNever" size="1128,630" textOffset="10,0" transparent="1" valign="center"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="menu" connection="menu" maxPages="20" position="396,845" size="1128,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="CrossEPG_Menu" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="370,121" size="1180,838" zPosition="-11"/>
@@ -2267,7 +2267,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			}
 			</convert>
 		</widget>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="396,848" size="1128,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="396,830" size="1128,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="EPGImportSources" position="fill" resolution="1920,1080" title="EPG Import Sources">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="370,121" size="1180,838" zPosition="-11"/>
@@ -2290,11 +2290,11 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="396,911" size="1128,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget backgroundColor="md_surface" font="md_body_medium" itemCornerRadius="12" itemHeight="45" position="396,213" render="Listbox" scrollbarMode="showNever" size="1128,585" source="history" textOffset="10,0" transparent="1" valign="center">
+		<widget backgroundColor="md_surface" font="md_body_medium" itemCornerRadius="12" itemHeight="45" position="396,213" render="Listbox" scrollbarMode="showNever" size="1128,630" source="history" textOffset="10,0" transparent="1" valign="center">
 			<convert type="StringList"/>
 		</widget>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="history" connection="history" maxPages="20" position="396,845" size="1128,25" transparent="1"/>
 		<widget backgroundColor="md_surface" font="md_body_large" position="396,213" render="Label" size="0,0" source="help" transparent="1"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="history" connection="history" maxPages="20" position="396,848" size="1128,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="InputBox" position="fill" resolution="1920,1080" title="Input">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="370,121" size="1180,838" zPosition="-11"/>
@@ -2409,8 +2409,8 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="396,911" size="1128,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="entries" position="396,248" scrollbarMode="showNever" size="1128,540" textOffset="10,0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="entries" connection="entries" maxPages="20" position="396,848" size="1128,25" transparent="1"/>
+		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="entries" position="396,248" scrollbarMode="showNever" size="1128,585" textOffset="10,0" valign="center"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="entries" connection="entries" maxPages="20" position="396,840" size="1128,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="SHOUTcastStreamripperRecordingPath" position="fill" resolution="1920,1080" title="Select record path for streamripper">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="370,121" size="1180,838" zPosition="-11"/>
@@ -2457,8 +2457,8 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="396,911" size="1128,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="menu" position="396,213" scrollbarMode="showNever" size="1128,630" textOffset="10,0" valign="center"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="menu" connection="menu" maxPages="20" position="396,845" size="1128,25" transparent="1"/>
 		<widget font="md_body_medium" halign="center" name="info" position="408,216" size="1110,38" transparent="1" zPosition="2"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="menu" connection="menu" maxPages="20" position="396,848" size="1128,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="TimerLog" position="fill" resolution="1920,1080" title="Timer log">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="370,121" size="1180,838" zPosition="-11"/>
@@ -2498,7 +2498,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="396,911" size="1128,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget iconMargin="30" itemCornerRadius="12" itemHeight="90" name="timerlist" position="396,213" rowSplit="45" satPosLeft="250" scrollbarMode="showNever" setEventNameFont="md_body_large" setFont="md_body_large" setServiceNameFont="md_body_large" sidesMargin="10" size="1128,630" textOffset="10,0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="timerlist" connection="timerlist" maxPages="20" position="396,848" size="1128,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="timerlist" connection="timerlist" maxPages="20" position="396,845" size="1128,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="TranslationInfo" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="370,121" size="1180,838" zPosition="-11"/>
@@ -2566,7 +2566,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="396,911" size="1128,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="config" position="396,213" scrollbarMode="showNever" size="1128,180" textOffset="10,0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="config" connection="config" maxPages="20" position="396,395" size="1128,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="config" connection="config" maxPages="20" position="396,394" size="1128,25" transparent="1"/>
 		<widget font="md_body_medium" foregroundColor="md_on_surface_variant" halign="left" noWrap="1" position="396,450" render="Label" size="384,40" source="SensorTempText0" transparent="1" valign="center"/>
 		<widget font="md_body_medium" halign="right" position="780,450" render="Label" size="150,40" source="SensorTemp0" transparent="1" valign="center">
 			<convert type="SensorToText"/>
@@ -2693,7 +2693,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			}
 			</convert>
 		</widget>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="122,908" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="CrossEPG_Ordering" position="fill" resolution="1920,1080" title="Cross EPG - Providers start order">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="370,121" size="1180,838" zPosition="-11"/>
@@ -2705,7 +2705,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="396,911" size="1128,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="list" position="396,213" scrollbarMode="showNever" size="1128,630" textOffset="10,0" transparent="1" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="396,848" size="1128,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="396,845" size="1128,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="CrossEPG_Providers" position="fill" resolution="1920,1080" title="CrossEPG Providers">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="370,121" size="1180,838" zPosition="-11"/>
@@ -3078,7 +3078,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 		<eLabel backgroundColor="md_surface" cornerRadius="6" position="30,392" size="1860,607" widgetBorderColor="md_outline_variant" widgetBorderWidth="1" zPosition="-2"/>
 		<widget alphatest="blend" name="movie_sort" pixmaps="icons/az.png,icons/newtop.png,icons/shuffle.png,icons/za.png,icons/oldtop.png,icons/faz.png,icons/fza.png,icons/default.png,icons/azold.png,icons/za.png,icons/longest.png,icons/shortest.png,icons/dtsrt.png,icons/dtsdt.png" position="45,381" size="42,30" zPosition="1"/>
 		<widget alphatest="blend" name="movie_off" pixmaps="icons/ask.png,icons/movielist.png,icons/quit.png,icons/pause.png,icons/playlist.png,icons/playlistquit.png,icons/loop.png,icons/rep.png" position="90,381" size="52,30" zPosition="1"/>
-		<widget backgroundColor="md_surface" font="md_body_medium" foregroundColor="md_primary" halign="left" position="147,373" render="Label" size="1200,40" source="Service" valign="center">
+		<widget backgroundColor="md_surface" font="md_body_medium" foregroundColor="md_primary" halign="left" position="147,373" render="Label" size="1154,40" source="Service" valign="center">
 			<convert nostrip="1" type="MovieInfo">  •  ,RECSERVICE,TIMECREATED,DURATION,FILESIZE</convert>
 		</widget>
 		<widget backgroundColor="md_surface" font="md_body_small" halign="right" name="freeDiskSpace" position="1316,375" size="525,34" valign="center" zPosition="1"/>
@@ -3221,7 +3221,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="InfoBar" position="0,0" resolution="1920,1080" size="1920,1080" title="InfoBar">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="12" position="38,862" size="1839,184" zPosition="-11"/>
 		<eLabel backgroundColor="md_surface" cornerRadius="10" position="370,864" size="1505,180" zPosition="-10"/>
-		<widget alphatest="blend" backgroundColor="md_surface_overlay_soft" cornerRadius="8" position="90,891" render="Picon" size="227,130" source="session.CurrentService" transparent="1" zPosition="1">
+		<widget alphatest="blend" backgroundColor="md_surface_overlay_soft" cornerRadius="8" position="90,889" render="Picon" size="227,130" source="session.CurrentService" transparent="1" zPosition="1">
 			<convert type="ServiceName">Reference</convert>
 		</widget>
 		<widget backgroundColor="md_surface" font="md_title_large" foregroundColor="md_on_surface" halign="left" noWrap="1" position="390,864" render="Label" size="1200,51" source="session.CurrentService" valign="center" zPosition="100">
@@ -3229,37 +3229,37 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 		</widget>
 		<widget addon="ServiceInfoBar" alignment="right" autoresizeMode="condensed" backgroundColor="md_surface" connection="session" elements="gamma,videoRes,separator,separator,txt,dolby,audiotrack,subtitletrack,subservices,stream,hbbtv,separator,catchup,separator,servicetype,separator,record" font="md_title_small_emphasized" foregroundColor="md_success" permanent="videoRes" pixmaps="IS_HDR:icons/hdr_on.png,IS_HDR10:icons/hdr10_on.png,IS_HLG:icons/hlg_on.png,IS_HD:icons/HD_s_n.png,IS_4K:icons/4K_s_n.png,IS_SD:icons/SD_s_n.png,txt:icons/ico_txt_on.png,dolby:icons/dd_s.png,audiotrack:icons/ml_s_alt2.png,subtitletrack:icons/subs_s.png,hbbtv:icons/hbbtv_s.png,subservices:icons/ico_subs_on.png,stream:icons/streaming.png,record:icons/rec2.png,catchup:icons/ico_catchup.png,sat:icons/satdish.png,cable:icons/ico_dvb-c.png,terestrial:icons/ico_dvb-t.png,iptv:icons/ico_stream.png" position="1200,876" separatorLineColor="md_outline_variant" separatorLineThickness="1" size="658,28" spacing="20" transparent="1" zPosition="110"/>
 		<eLabel backgroundColor="md_surface_container_highest" position="380,915" size="1485,2" zPosition="-9"/>
-		<widget backgroundColor="md_surface_container_highest" font="md_title_medium_emphasized" foregroundColor="md_secondary" halign="left" noWrap="1" position="390,935" render="Label" size="80,36" source="session.Event_Now" transparent="1" zPosition="3">
+		<widget backgroundColor="md_surface_container_highest" font="md_title_medium_emphasized" foregroundColor="md_secondary" halign="left" noWrap="1" position="390,930" render="Label" size="80,38" source="session.Event_Now" transparent="1" valign="center" zPosition="3">
 			<convert type="EventTime">StartTime</convert>
 			<convert type="ClockToText">Default</convert>
 		</widget>
-		<widget backgroundColor="md_surface_container_highest" font="md_title_medium_emphasized" halign="left" noWrap="1" position="470,935" render="FixedLabel" size="20,36" source="session.Event_Now" text="•" transparent="1">
+		<widget backgroundColor="md_surface_container_highest" font="md_title_medium_emphasized" halign="left" noWrap="1" position="470,930" render="FixedLabel" size="20,38" source="session.Event_Now" text="•" transparent="1" valign="center">
 			<convert type="EventName">Name</convert>
 			<convert type="ConditionalShowHide"/>
 		</widget>
-		<widget backgroundColor="md_surface_container_highest" font="md_body_large" foregroundColor="md_primary" halign="left" position="500,930" render="Label" size="862,38" source="session.Event_Now" transparent="1">
+		<widget backgroundColor="md_surface_container_highest" font="md_body_large" foregroundColor="md_primary" halign="left" position="500,930" render="Label" size="862,38" source="session.Event_Now" transparent="1" valign="center">
 			<convert type="EventName">Name</convert>
 		</widget>
-		<widget backgroundColor="md_surface_container_highest" font="md_title_medium_emphasized" foregroundColor="md_secondary" halign="right" position="1362,935" render="Label" size="250,36" source="session.Event_Now" transparent="1">
+		<widget backgroundColor="md_surface_container_highest" font="md_title_medium_emphasized" foregroundColor="md_secondary" halign="right" position="1362,930" render="Label" size="250,38" source="session.Event_Now" transparent="1" valign="center">
 			<convert type="EventTime">Remaining</convert>
 			<convert type="RemainingToText">InMinutes</convert>
 		</widget>
-		<eLabel backgroundColor="md_surface_container" position="390,979" size="1220,4" transparent="0" zPosition="4"/>
-		<widget cornerRadius="6" foregroundColor="md_primary" position="390,977" render="Progress" size="1220,8" source="session.Event_Now" transparent="1" zPosition="5">
+		<eLabel backgroundColor="md_surface_container" position="390,979" size="1222,4" transparent="0" zPosition="4"/>
+		<widget cornerRadius="6" foregroundColor="md_primary" position="390,977" render="Progress" size="1222,8" source="session.Event_Now" transparent="1" zPosition="5">
 			<convert type="EventTime">Progress</convert>
 		</widget>
-		<widget backgroundColor="md_shadow" font="md_title_medium_emphasized" halign="left" noWrap="1" position="390,998" render="Label" size="80,36" source="session.Event_Next" transparent="1">
+		<widget backgroundColor="md_shadow" font="md_title_medium_emphasized" halign="left" noWrap="1" position="390,993" render="Label" size="80,38" source="session.Event_Next" transparent="1" valign="center">
 			<convert type="EventTime">StartTime</convert>
 			<convert type="ClockToText">Default</convert>
 		</widget>
-		<widget backgroundColor="md_surface_container_highest" font="md_title_medium_emphasized" halign="left" noWrap="1" position="470,998" render="FixedLabel" size="20,36" source="session.Event_Next" text="•" transparent="1">
+		<widget backgroundColor="md_surface_container_highest" font="md_title_medium_emphasized" halign="left" noWrap="1" position="470,993" render="FixedLabel" size="20,38" source="session.Event_Next" text="•" transparent="1" valign="center">
 			<convert type="EventName">Name</convert>
 			<convert type="ConditionalShowHide"/>
 		</widget>
-		<widget backgroundColor="md_surface_container_highest" font="md_body_large" halign="left" noWrap="1" position="500,993" render="Label" size="862,38" source="session.Event_Next" transparent="1" zPosition="2">
+		<widget backgroundColor="md_surface_container_highest" font="md_body_large" halign="left" noWrap="1" position="500,993" render="Label" size="862,38" source="session.Event_Next" transparent="1" valign="center" zPosition="2">
 			<convert type="EventName">Name</convert>
 		</widget>
-		<widget backgroundColor="md_surface_container_highest" font="md_title_medium_emphasized" halign="right" position="1362,998" render="Label" size="250,36" source="session.Event_Next" transparent="1">
+		<widget backgroundColor="md_surface_container_highest" font="md_title_medium_emphasized" halign="right" position="1362,993" render="Label" size="250,38" source="session.Event_Next" transparent="1" valign="center">
 			<convert type="EventTime">Duration</convert>
 			<convert type="ClockToText">InMinutes</convert>
 		</widget>
@@ -3523,7 +3523,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			<convert type="ClockToText">Format: %d %B</convert>
 		</widget>
 	</screen>
-	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="DVDPlayer" position="150,67" resolution="1920,1080" size="1620,352" title="InfoBar">
+	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="DVDPlayer" position="fill" resolution="1920,1080" title="InfoBar">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="38,862" size="1839,184" zPosition="-11"/>
 		<eLabel backgroundColor="md_surface" cornerRadius="14" position="370,864" size="1505,180" zPosition="-10"/>
 		<widget alphatest="blend" name="statusicon" pixmaps="icons/pvr/play.svg,icons/pvr/pause.svg,icons/pvr/stop.svg,icons/pvr/ff.svg,icons/pvr/rew.svg,icons/pvr/slow.svg" position="160,915" size="90,90" zPosition="3"/>
@@ -3593,13 +3593,13 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" foregroundColor="md_on_surface" halign="center" position="1632,990" render="Label" size="233,40" source="global.CurrentTime" transparent="1" valign="top" zPosition="20">
 			<convert type="ClockToText">Format: %d %B</convert>
 		</widget>
-		<widget backgroundColor="md_transparent" borderColor="md_shadow" borderWidth="2" font="md_body_large" halign="left" name="chapterLabel" noWrap="1" position="270,150" size="570,52" valign="center" zPosition="3"/>
-		<widget alphatest="on" name="anglePix" position="960,192" size="39,24" zPosition="3"/>
-		<widget backgroundColor="md_shadow" font="md_body_large" name="angleLabel" position="1020,181" size="300,38" transparent="1" zPosition="3"/>
-		<eLabel backgroundColor="md_surface_overlay_soft" borderColor="md_shadow" borderWidth="2" font="md_body_large" halign="left" position="270,202" size="135,52" text="Audio: " transparent="1" valign="center"/>
-		<widget backgroundColor="md_transparent" borderColor="md_shadow" borderWidth="2" font="md_body_large" halign="left" name="audioLabel" noWrap="1" position="405,202" size="435,52" valign="center" zPosition="3"/>
-		<eLabel backgroundColor="md_surface_overlay_soft" borderColor="md_shadow" borderWidth="2" font="md_body_large" halign="left" position="270,255" size="135,52" text="Subtitle: " transparent="1" valign="center"/>
-		<widget backgroundColor="md_transparent" borderColor="md_shadow" borderWidth="2" font="md_body_large" halign="left" name="subtitleLabel" noWrap="1" position="405,255" size="435,52" valign="center" zPosition="3"/>
+		<widget backgroundColor="md_transparent" borderColor="md_shadow" borderWidth="2" font="md_body_large" halign="left" name="chapterLabel" noWrap="1" position="420,217" size="570,52" valign="center" zPosition="3"/>
+		<widget alphatest="on" name="anglePix" position="1110,259" size="39,24" zPosition="3"/>
+		<widget backgroundColor="md_shadow" font="md_body_large" name="angleLabel" position="1170,248" size="300,38" transparent="1" zPosition="3"/>
+		<eLabel backgroundColor="md_surface_overlay_soft" borderColor="md_shadow" borderWidth="2" font="md_body_large" halign="left" position="420,269" size="135,52" text="Audio: " transparent="1" valign="center"/>
+		<widget backgroundColor="md_transparent" borderColor="md_shadow" borderWidth="2" font="md_body_large" halign="left" name="audioLabel" noWrap="1" position="555,269" size="435,52" valign="center" zPosition="3"/>
+		<eLabel backgroundColor="md_surface_overlay_soft" borderColor="md_shadow" borderWidth="2" font="md_body_large" halign="left" position="420,322" size="135,52" text="Subtitle: " transparent="1" valign="center"/>
+		<widget backgroundColor="md_transparent" borderColor="md_shadow" borderWidth="2" font="md_body_large" halign="left" name="subtitleLabel" noWrap="1" position="555,322" size="435,52" valign="center" zPosition="3"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="ChapterZap" position="778,497" resolution="1920,1080" size="364,86" title="Chapter">
 		<ePixmap alphatest="blend" pixmap="chzap_bg.png" position="0,0" size="364,86" zPosition="-9"/>
@@ -3716,7 +3716,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="30,1027" size="1860,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget itemCornerRadius="12" itemHeight="52" name="list" position="30,90" scrollbarMode="showNever" setColGap="40" setColWidths="120,220" setEventItemFont="md_title_large" setIconDistance="10" sidesMargin="10" size="1095,832" textOffset="10,0" transparent="1" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="30,974" size="1095,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="30,948" size="1095,25" transparent="1"/>
 		<eLabel backgroundColor="md_outline_variant" position="1139,104" size="1,870" zPosition="-5"/>
 		<widget alphatest="blend" position="1154,135" render="Picon" size="200,120" source="Service" zPosition="12">
 			<convert type="ServiceName">Reference</convert>
@@ -5606,7 +5606,7 @@ self["header"].onContainerShown()</applet>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="520,894" size="880,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget itemCornerRadius="12" itemHeight="45" name="list" position="520,229" scrollbarMode="showNever" size="880,585" textOffset="10,0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="520,831" size="880,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="520,822" size="880,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="SortbyChoiceBox" position="fill" resolution="1920,1080" title="">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="494,137" size="932,805" zPosition="-11"/>
@@ -5652,14 +5652,14 @@ itemHeight = self["list"].l.getItemSize().height()
 rows = max(1, (bottom - top) // itemHeight)
 self["list"].move(bodyX, top)
 self["list"].resize(bodyWidth, rows * itemHeight)</applet>
-		<ePixmap alphatest="blend" pixmap="icons/default.png" position="2332,245" size="52,30" transparent="1" zPosition="2"/>
-		<ePixmap alphatest="blend" pixmap="icons/newtop.png" position="2332,283" size="52,30" transparent="1" zPosition="2"/>
-		<ePixmap alphatest="blend" pixmap="icons/az.png" position="2332,321" size="52,30" transparent="1" zPosition="2"/>
-		<ePixmap alphatest="blend" pixmap="icons/faz.png" position="2332,359" size="52,30" transparent="1" zPosition="2"/>
-		<ePixmap alphatest="blend" pixmap="icons/shuffle.png" position="2332,397" size="52,30" transparent="1" zPosition="2"/>
-		<ePixmap alphatest="blend" pixmap="icons/oldtop.png" position="2332,435" size="52,30" transparent="1" zPosition="2"/>
-		<ePixmap alphatest="blend" pixmap="icons/za.png" position="2332,473" size="52,30" transparent="1" zPosition="2"/>
-		<ePixmap alphatest="blend" pixmap="icons/fza.png" position="2332,511" size="52,30" transparent="1" zPosition="2"/>
+		<ePixmap alphatest="blend" pixmap="icons/default.png" position="1336,236" size="52,30" transparent="1" zPosition="2"/>
+		<ePixmap alphatest="blend" pixmap="icons/newtop.png" position="1336,281" size="52,30" transparent="1" zPosition="2"/>
+		<ePixmap alphatest="blend" pixmap="icons/az.png" position="1336,326" size="52,30" transparent="1" zPosition="2"/>
+		<ePixmap alphatest="blend" pixmap="icons/faz.png" position="1336,371" size="52,30" transparent="1" zPosition="2"/>
+		<ePixmap alphatest="blend" pixmap="icons/shuffle.png" position="1336,416" size="52,30" transparent="1" zPosition="2"/>
+		<ePixmap alphatest="blend" pixmap="icons/oldtop.png" position="1336,461" size="52,30" transparent="1" zPosition="2"/>
+		<ePixmap alphatest="blend" pixmap="icons/za.png" position="1336,506" size="52,30" transparent="1" zPosition="2"/>
+		<ePixmap alphatest="blend" pixmap="icons/fza.png" position="1336,551" size="52,30" transparent="1" zPosition="2"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="MovieoffChoiceBox" position="fill" resolution="1920,1080" title="Sorting">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="494,137" size="932,805" zPosition="-11"/>
@@ -5705,14 +5705,14 @@ itemHeight = self["list"].l.getItemSize().height()
 rows = max(1, (bottom - top) // itemHeight)
 self["list"].move(bodyX, top)
 self["list"].resize(bodyWidth, rows * itemHeight)</applet>
-		<ePixmap alphatest="blend" pixmap="icons/ask.png" position="2332,245" size="52,30" transparent="1" zPosition="2"/>
-		<ePixmap alphatest="blend" pixmap="icons/movielist.png" position="2332,283" size="52,30" transparent="1" zPosition="2"/>
-		<ePixmap alphatest="blend" pixmap="icons/quit.png" position="2332,321" size="52,30" transparent="1" zPosition="2"/>
-		<ePixmap alphatest="blend" pixmap="icons/pause.png" position="2332,359" size="52,30" transparent="1" zPosition="2"/>
-		<ePixmap alphatest="blend" pixmap="icons/playlist.png" position="2332,397" size="52,30" transparent="1" zPosition="2"/>
-		<ePixmap alphatest="blend" pixmap="icons/playlistquit.png" position="2332,435" size="52,30" transparent="1" zPosition="2"/>
-		<ePixmap alphatest="blend" pixmap="icons/loop.png" position="2332,473" size="52,30" transparent="1" zPosition="2"/>
-		<ePixmap alphatest="blend" pixmap="icons/rep.png" position="2332,511" size="52,30" transparent="1" zPosition="2"/>
+		<ePixmap alphatest="blend" pixmap="icons/ask.png" position="1336,236" size="52,30" transparent="1" zPosition="2"/>
+		<ePixmap alphatest="blend" pixmap="icons/movielist.png" position="1336,281" size="52,30" transparent="1" zPosition="2"/>
+		<ePixmap alphatest="blend" pixmap="icons/quit.png" position="1336,326" size="52,30" transparent="1" zPosition="2"/>
+		<ePixmap alphatest="blend" pixmap="icons/pause.png" position="1336,371" size="52,30" transparent="1" zPosition="2"/>
+		<ePixmap alphatest="blend" pixmap="icons/playlist.png" position="1336,416" size="52,30" transparent="1" zPosition="2"/>
+		<ePixmap alphatest="blend" pixmap="icons/playlistquit.png" position="1336,461" size="52,30" transparent="1" zPosition="2"/>
+		<ePixmap alphatest="blend" pixmap="icons/loop.png" position="1336,506" size="52,30" transparent="1" zPosition="2"/>
+		<ePixmap alphatest="blend" pixmap="icons/rep.png" position="1336,551" size="52,30" transparent="1" zPosition="2"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="HotkeySetup" position="fill" resolution="1920,1080" title="">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -5888,8 +5888,8 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget font="md_body_medium" itemHeight="45" name="infolist" position="122,146" scrollbarMode="showNever" selectionDisabled="1" size="1676,720"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="infolist" connection="infolist" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget font="md_body_medium" itemHeight="45" name="infolist" position="122,146" scrollbarMode="showNever" selectionDisabled="1" size="1676,765"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="infolist" connection="infolist" maxPages="20" position="122,913" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="ServiceInfo" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -5916,7 +5916,7 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="checkList" position="122,146" scrollbarMode="showNever" size="1676,765" textOffset="10,0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="checkList" connection="checkList" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="checkList" connection="checkList" maxPages="20" position="122,913" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" cornerRadius="16" flags="wfNoBorder" name="Processing" position="center,center" resolution="1920,1080" size="800,239" title="Processing" zPosition="99">
 		<widget backgroundColor="md_surface_container_high" font="md_title_small_emphasized" foregroundColor="md_primary" halign="left" position="24,3" render="Label" size="752,40" source="Title" valign="center" zPosition="2"/>
@@ -6186,7 +6186,7 @@ self["tlayer"].setZPosition(-6)</applet>
 		<widget backgroundColor="md_surface" colposition="0" dividechar=":" font="md_body_medium" name="AboutScrollLabel" position="122,146" scrollbarMode="showNever" size="1676,726" split="1" zPosition="2"/>
 		<widget addon="Pager" backgroundColor="md_surface" conditional="AboutScrollLabel" connection="AboutScrollLabel" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
 	</screen>
-	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="MemoryInfo" position="fill" resolution="1920,1080" size="1923,1080" transparent="0">
+	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="MemoryInfo" position="fill" resolution="1920,1080" transparent="0">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
 		<eLabel backgroundColor="md_surface" cornerRadius="14" position="98,116" size="1724,848" zPosition="-10"/>
 		<eLabel backgroundColor="md_surface_container_high" position="122,57" size="1556,60" zPosition="19"/>
@@ -6196,13 +6196,13 @@ self["tlayer"].setZPosition(-6)</applet>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget backgroundColor="md_surface_overlay_soft" font="md_body_large" halign="left" name="lmemtext" position="122,149" size="750,791" transparent="1" zPosition="1"/>
-		<widget backgroundColor="md_surface_overlay_soft" font="md_body_large" halign="right" name="lmemvalue" position="123,149" size="750,782" transparent="1" zPosition="2"/>
-		<widget backgroundColor="md_surface_overlay_soft" font="md_body_large" halign="left" name="rmemtext" position="998,147" size="800,783" transparent="1" zPosition="1"/>
-		<widget backgroundColor="md_surface_overlay_soft" font="md_body_large" halign="right" name="rmemvalue" position="998,148" size="800,782" transparent="1" zPosition="2"/>
-		<widget backgroundColor="md_surface_overlay_soft" font="md_label_medium" halign="right" name="pfree" position="851,353" size="105,30" transparent="1" zPosition="1"/>
-		<widget backgroundColor="md_surface_overlay_soft" font="md_label_medium" halign="right" name="pused" position="855,687" size="105,30" transparent="1" zPosition="1"/>
-		<widget borderWidth="1" cornerRadius="4" name="slide" orientation="orBottomToTop" position="968,146" render="Progress" size="20,782" zPosition="1"/>
-		<widget name="params" position="123,148" rowsincolumn="26" size="1675,782"/>
+		<widget backgroundColor="md_surface_overlay_soft" font="md_body_large" halign="right" name="lmemvalue" position="122,149" size="750,791" transparent="1" zPosition="2"/>
+		<widget backgroundColor="md_surface_overlay_soft" font="md_body_large" halign="left" name="rmemtext" position="998,149" size="800,791" transparent="1" zPosition="1"/>
+		<widget backgroundColor="md_surface_overlay_soft" font="md_body_large" halign="right" name="rmemvalue" position="998,149" size="800,791" transparent="1" zPosition="2"/>
+		<widget backgroundColor="md_surface_overlay_soft" font="md_label_medium" halign="right" name="pfree" position="876,353" size="88,30" transparent="1" zPosition="1"/>
+		<widget backgroundColor="md_surface_overlay_soft" font="md_label_medium" halign="right" name="pused" position="876,687" size="88,30" transparent="1" zPosition="1"/>
+		<widget borderWidth="1" cornerRadius="4" name="slide" orientation="orBottomToTop" position="968,149" render="Progress" size="20,791" zPosition="1"/>
+		<widget name="params" position="122,149" rowsincolumn="26" size="1676,791"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="CommitInfo" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -6741,8 +6741,8 @@ self["tlayer"].setZPosition(-6)</applet>
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="30,1027" size="1860,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget backgroundColor="md_surface" font="md_body_large" name="InfoText" position="79,90" size="1100,455" zPosition="25"/>
-		<widget backgroundColor="md_surface" name="InfoTextBorder" position="79,93" size="1110,525"/>
+		<widget backgroundColor="md_surface" font="md_body_large" name="InfoText" position="84,95" size="1100,518" zPosition="25"/>
+		<widget backgroundColor="md_surface" name="InfoTextBorder" position="79,90" size="1110,528"/>
 		<widget backgroundColor="md_surface" font="md_body_large" foregroundColors="md_outline,md_success" halign="left" name="Adaptertext" position="79,672" size="300,38" zPosition="1"/>
 		<widget backgroundColor="md_surface" font="md_body_large" foregroundColors="md_outline,md_error,md_success" halign="center" name="Adapter" position="479,672" size="300,38" zPosition="2"/>
 		<widget alphatest="blend" name="AdapterInfo_OK" pixmap="icons/status_on.png" position="799,671" size="57,46" zPosition="2"/>
@@ -6758,16 +6758,16 @@ self["tlayer"].setZPosition(-6)</applet>
 		<widget alphatest="blend" name="DhcpInfo_Check" pixmaps="icons/status_on.png,icons/lock_error.png" position="799,777" size="57,46" zPosition="2"/>
 		<widget backgroundColor="md_secondary_container" cornerRadius="6" font="md_body_large" foregroundColors="md_outline,md_on_surface_variant,md_success" halign="center" name="DhcpInfo_Text" position="889,778" size="300,38" valign="center" zPosition="2"/>
 		<widget alphatest="blend" name="DhcpInfo" pixmaps="icons/info_button_off.svg,icons/info_button_on.svg" position="889,778" size="300,38" zPosition="3"/>
-		<widget backgroundColor="md_surface" font="md_body_large" foregroundColors="md_outline,md_success" halign="left" name="IPtext" position="79,830" size="375,38" zPosition="1"/>
-		<widget backgroundColor="md_surface" font="md_body_large" foregroundColors="md_outline,md_error,md_success" halign="center" name="IP" position="479,830" size="300,38" zPosition="2"/>
-		<widget alphatest="blend" name="IPInfo_Check" pixmaps="icons/status_on.png,icons/lock_error.png" position="799,829" size="57,46" zPosition="2"/>
-		<widget backgroundColor="md_secondary_container" cornerRadius="6" font="md_body_large" foregroundColors="md_outline,md_on_surface_variant,md_success" halign="center" name="IPInfo_Text" position="889,830" size="300,38" valign="center" zPosition="2"/>
-		<widget alphatest="blend" name="IPInfo" pixmaps="icons/info_button_off.svg,icons/info_button_on.svg" position="889,830" size="300,38" zPosition="3"/>
-		<widget backgroundColor="md_surface" font="md_body_large" foregroundColors="md_outline,md_success" halign="left" name="DNStext" position="79,883" size="375,38" zPosition="1"/>
-		<widget backgroundColor="md_surface" font="md_body_large" foregroundColors="md_outline,md_error,md_success" halign="center" name="DNS" position="479,883" size="300,38" zPosition="2"/>
-		<widget alphatest="blend" name="DNSInfo_Check" pixmaps="icons/status_on.png,icons/lock_error.png" position="799,882" size="57,46" zPosition="2"/>
-		<widget backgroundColor="md_secondary_container" cornerRadius="6" font="md_body_large" foregroundColors="md_outline,md_on_surface_variant,md_success" halign="center" name="DNSInfo_Text" position="889,883" size="300,38" valign="center" zPosition="2"/>
-		<widget alphatest="blend" name="DNSInfo" pixmaps="icons/info_button_off.svg,icons/info_button_on.svg" position="889,883" size="300,38" zPosition="3"/>
+		<widget backgroundColor="md_surface" font="md_body_large" foregroundColors="md_outline,md_success" halign="left" name="IPtext" position="79,831" size="375,38" zPosition="1"/>
+		<widget backgroundColor="md_surface" font="md_body_large" foregroundColors="md_outline,md_error,md_success" halign="center" name="IP" position="479,831" size="300,38" zPosition="2"/>
+		<widget alphatest="blend" name="IPInfo_Check" pixmaps="icons/status_on.png,icons/lock_error.png" position="799,830" size="57,46" zPosition="2"/>
+		<widget backgroundColor="md_secondary_container" cornerRadius="6" font="md_body_large" foregroundColors="md_outline,md_on_surface_variant,md_success" halign="center" name="IPInfo_Text" position="889,831" size="300,38" valign="center" zPosition="2"/>
+		<widget alphatest="blend" name="IPInfo" pixmaps="icons/info_button_off.svg,icons/info_button_on.svg" position="889,831" size="300,38" zPosition="3"/>
+		<widget backgroundColor="md_surface" font="md_body_large" foregroundColors="md_outline,md_success" halign="left" name="DNStext" position="79,884" size="375,38" zPosition="1"/>
+		<widget backgroundColor="md_surface" font="md_body_large" foregroundColors="md_outline,md_error,md_success" halign="center" name="DNS" position="479,884" size="300,38" zPosition="2"/>
+		<widget alphatest="blend" name="DNSInfo_Check" pixmaps="icons/status_on.png,icons/lock_error.png" position="799,883" size="57,46" zPosition="2"/>
+		<widget backgroundColor="md_secondary_container" cornerRadius="6" font="md_body_large" foregroundColors="md_outline,md_on_surface_variant,md_success" halign="center" name="DNSInfo_Text" position="889,884" size="300,38" valign="center" zPosition="2"/>
+		<widget alphatest="blend" name="DNSInfo" pixmaps="icons/info_button_off.svg,icons/info_button_on.svg" position="889,884" size="300,38" zPosition="3"/>
 		<widget alphatest="blend" backgroundColor="md_surface_container_high" name="EditSettingsButton" pixmaps="buttons/key_grey.png,buttons/key_blue.png" position="884,1034" size="40,20" zPosition="20"/>
 		<widget backgroundColor="md_surface_container_high" font="md_body_small" foregroundColors="md_on_surface,md_outline,md_success" halign="left" name="EditSettings_Text" position="934,1024" size="370,40" valign="center" zPosition="21"/>
 	</screen>
@@ -6827,7 +6827,7 @@ self["tlayer"].setZPosition(-6)</applet>
 		<widget font="md_title_small_emphasized" foregroundColor="md_primary" halign="left" name="port" position="1122,146" size="150,38" transparent="1" valign="center"/>
 		<widget font="md_title_small_emphasized" foregroundColor="md_primary" halign="left" name="type" position="1302,146" size="300,38" transparent="1" valign="center"/>
 		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="entrylist" position="122,184" scrollbarMode="showNever" size="1676,720" textOffset="10,0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="entrylist" connection="entrylist" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="entrylist" connection="entrylist" maxPages="20" position="122,909" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="RemotePlayer" position="424,270" resolution="1920,1080" size="1080,864" title="Partnerbox - RemotePlayer">
 		<widget backgroundColor="md_surface_overlay" font="md_body_large" foregroundColor="md_on_surface" halign="center" name="ServiceName" position="75,606" size="915,88" valign="center" zPosition="1"/>
@@ -6870,7 +6870,7 @@ self["tlayer"].setZPosition(-6)</applet>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="list" position="122,146" scrollbarMode="showNever" size="1676,765" textOffset="10,0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="122,913" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="TagEditor" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -6882,7 +6882,7 @@ self["tlayer"].setZPosition(-6)</applet>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="list" position="122,146" scrollbarMode="showNever" size="1676,765" textOffset="10,0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="122,913" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_surface_overlay" flags="wfNoBorder" name="downloader" position="0,0" resolution="1920,1080" size="1920,60">
 		<widget backgroundColor="md_surface_overlay" font="md_title_large" name="action" position="10,5" size="650,45"/>
@@ -6982,7 +6982,7 @@ self["tlayer"].setZPosition(-6)</applet>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget conditional="config" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="config" position="122,146" scrollbarMode="showNever" size="1676,765" textOffset="10,0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="config" connection="config" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="config" connection="config" maxPages="20" position="122,913" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="AutoTimerSettings" position="fill" resolution="1920,1080" title="AutoTimer Settings">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -7021,7 +7021,7 @@ self["tlayer"].setZPosition(-6)</applet>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget conditional="config" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="config" position="122,146" scrollbarMode="showNever" size="1676,765" textOffset="10,0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="config" connection="config" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="config" connection="config" maxPages="20" position="122,913" size="1676,25" transparent="1"/>
 		<widget name="HelpWindow" position="1920,450" size="80,0"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="AutoTimerServiceEditor" position="fill" resolution="1920,1080" title="Edit AutoTimer Services">
@@ -7034,7 +7034,7 @@ self["tlayer"].setZPosition(-6)</applet>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget conditional="config" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="config" position="122,146" scrollbarMode="showNever" size="1676,765" textOffset="10,0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="config" connection="config" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="config" connection="config" maxPages="20" position="122,913" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="EPGSaveLoadConfiguration" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -7045,17 +7045,17 @@ self["tlayer"].setZPosition(-6)</applet>
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget conditional="config" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="config" position="122,146" scrollbarMode="showNever" separatorLineColor="md_outline_variant" size="1676,630" textOffset="10,0" valign="center"/>
-		<widget conditional="list" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="list" position="122,146" scrollbarMode="showNever" size="1676,630" textOffset="10,0" valign="center"/>
+		<widget conditional="config" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="config" position="122,146" scrollbarMode="showNever" separatorLineColor="md_outline_variant" size="1676,540" textOffset="10,0" valign="center"/>
+		<widget conditional="list" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="list" position="122,146" scrollbarMode="showNever" size="1676,540" textOffset="10,0" valign="center"/>
 		<widget conditional="introduction" name="introduction" position="122,146" size="0,0"/>
-		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" name="description" objectTypes="description,Button,Label" position="122,809" size="1676,72" valign="center"/>
-		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" objectTypes="description,StaticText" position="122,809" render="Label" size="1676,72" source="description" valign="center"/>
-		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" name="footnote" objectTypes="footnote,Button,Label" position="122,881" size="1676,34" transparent="1" valign="center" zPosition="5"/>
-		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" objectTypes="footnote,StaticText" position="122,881" render="Label" size="1676,34" source="footnote" transparent="1" valign="center" zPosition="1000"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="config" connection="config" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" name="description" objectTypes="description,Button,Label" position="122,699" size="1676,72" valign="center"/>
+		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" objectTypes="description,StaticText" position="122,699" render="Label" size="1676,72" source="description" valign="center"/>
+		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" name="footnote" objectTypes="footnote,Button,Label" position="122,771" size="1676,34" transparent="1" valign="center" zPosition="5"/>
+		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" objectTypes="footnote,StaticText" position="122,771" render="Label" size="1676,34" source="footnote" transparent="1" valign="center" zPosition="1000"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="config" connection="config" maxPages="20" position="122,805" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="122,805" size="1676,25" transparent="1"/>
 		<widget alphatest="blend" conditional="HelpWindow" name="HelpWindow" pixmap="icons/vkey_icon.png" position="1920,150" size="1,1" transparent="1" zPosition="1"/>
-		<widget backgroundColor="md_surface_overlay_soft" font="md_body_medium" halign="left" position="142,751" render="Label" size="1630,100" source="epgcachelocation" transparent="1" zPosition="1"/>
+		<widget backgroundColor="md_surface_overlay_soft" font="md_body_medium" halign="left" position="142,830" render="Label" size="1630,100" source="epgcachelocation" transparent="1" zPosition="1"/>
 		<widget backgroundColor="md_surface_overlay_soft" font="md_body_medium" foregroundColor="md_primary" halign="left" position="96,54" render="Label" size="0,0" source="help" transparent="1" zPosition="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="Blindscan" position="fill" resolution="1920,1080" title="Blind scan">
@@ -7077,7 +7077,7 @@ self["tlayer"].setZPosition(-6)</applet>
 		<widget addon="Pager" backgroundColor="md_surface" conditional="config" connection="config" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
 		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
 		<widget alphatest="blend" conditional="HelpWindow" name="HelpWindow" pixmap="icons/vkey_icon.png" position="1920,150" size="1,1" transparent="1" zPosition="1"/>
-		<widget conditional="rotorstatus" font="md_display_small" foregroundColor="md_secondary" halign="center" name="rotorstatus" position="1920,120" size="720,405" transparent="1" valign="center" zPosition="1"/>
+		<widget conditional="rotorstatus" font="md_display_small" foregroundColor="md_secondary" halign="center" name="rotorstatus" position="600,337" size="720,405" transparent="1" valign="center" zPosition="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="RemoteTimerSetup" position="fill" resolution="1920,1080" title="Timer entry">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -7225,7 +7225,7 @@ self["tlayer"].setZPosition(-6)</applet>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="520,894" size="880,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="CiList" position="520,229" scrollbarMode="showNever" size="880,585" textOffset="10,0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="CiList" connection="CiList" maxPages="20" position="520,831" size="880,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="CiList" connection="CiList" maxPages="20" position="520,822" size="880,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="MSNWeatherPluginEntriesListConfigScreen" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -7282,19 +7282,19 @@ self["tlayer"].setZPosition(-6)</applet>
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget conditional="config" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="config" position="122,146" scrollbarMode="showNever" separatorLineColor="md_outline_variant" size="1676,630" textOffset="10,0" valign="center"/>
-		<widget conditional="list" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="list" position="122,146" scrollbarMode="showNever" size="1676,630" textOffset="10,0" valign="center"/>
+		<widget conditional="config" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="config" position="122,146" scrollbarMode="showNever" separatorLineColor="md_outline_variant" size="1676,495" textOffset="10,0" valign="center"/>
+		<widget conditional="list" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="list" position="122,146" scrollbarMode="showNever" size="1676,495" textOffset="10,0" valign="center"/>
 		<widget conditional="introduction" name="introduction" position="122,146" size="0,0"/>
-		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" name="description" objectTypes="description,Button,Label" position="122,809" size="1676,72" valign="center"/>
-		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" objectTypes="description,StaticText" position="122,809" render="Label" size="1676,72" source="description" valign="center"/>
-		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" name="footnote" objectTypes="footnote,Button,Label" position="122,881" size="1676,34" transparent="1" valign="center" zPosition="5"/>
-		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" objectTypes="footnote,StaticText" position="122,881" render="Label" size="1676,34" source="footnote" transparent="1" valign="center" zPosition="1000"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="config" connection="config" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" name="description" objectTypes="description,Button,Label" position="122,669" size="1676,72" valign="center"/>
+		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" objectTypes="description,StaticText" position="122,669" render="Label" size="1676,72" source="description" valign="center"/>
+		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" name="footnote" objectTypes="footnote,Button,Label" position="122,741" size="1676,34" transparent="1" valign="center" zPosition="5"/>
+		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" objectTypes="footnote,StaticText" position="122,741" render="Label" size="1676,34" source="footnote" transparent="1" valign="center" zPosition="1000"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="config" connection="config" maxPages="20" position="122,775" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="122,775" size="1676,25" transparent="1"/>
 		<widget alphatest="blend" conditional="HelpWindow" name="HelpWindow" pixmap="icons/vkey_icon.png" position="1920,150" size="1,1" transparent="1" zPosition="1"/>
-		<ePixmap alphatest="blend" pixmap="icons/scan-s.png" position="142,741" size="96,96" zPosition="2"/>
-		<widget font="md_title_large" foregroundColor="md_warning" halign="left" position="252,741" render="Label" shadowColor="md_shadow" shadowOffset="-1,-1" size="1520,96" source="statusbar" transparent="1" valign="center" zPosition="10"/>
-		<widget font="md_title_large" foregroundColor="md_warning" halign="left" position="252,826" render="Label" shadowColor="md_shadow" shadowOffset="-1,-1" size="1520,45" source="tunerstatusbar" transparent="1" valign="center" zPosition="10"/>
+		<ePixmap alphatest="blend" pixmap="icons/scan-s.png" position="142,800" size="96,96" zPosition="2"/>
+		<widget font="md_title_large" foregroundColor="md_warning" halign="left" position="252,800" render="Label" shadowColor="md_shadow" shadowOffset="-1,-1" size="1520,90" source="statusbar" transparent="1" valign="center" zPosition="10"/>
+		<widget font="md_title_large" foregroundColor="md_warning" halign="left" position="252,895" render="Label" shadowColor="md_shadow" shadowOffset="-1,-1" size="1520,45" source="tunerstatusbar" transparent="1" valign="center" zPosition="10"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="IMDbSetup" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -7305,17 +7305,17 @@ self["tlayer"].setZPosition(-6)</applet>
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget conditional="config" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="config" position="122,146" scrollbarMode="showNever" separatorLineColor="md_outline_variant" size="1676,630" textOffset="10,0" valign="center"/>
-		<widget conditional="list" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="list" position="122,146" scrollbarMode="showNever" size="1676,630" textOffset="10,0" valign="center"/>
+		<widget conditional="config" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="config" position="122,146" scrollbarMode="showNever" separatorLineColor="md_outline_variant" size="1676,540" textOffset="10,0" valign="center"/>
+		<widget conditional="list" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="list" position="122,146" scrollbarMode="showNever" size="1676,540" textOffset="10,0" valign="center"/>
 		<widget conditional="introduction" name="introduction" position="122,146" size="0,0"/>
-		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" name="description" objectTypes="description,Button,Label" position="122,809" size="1676,72" valign="center"/>
-		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" objectTypes="description,StaticText" position="122,809" render="Label" size="1676,72" source="description" valign="center"/>
-		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" name="footnote" objectTypes="footnote,Button,Label" position="122,881" size="1676,34" transparent="1" valign="center" zPosition="5"/>
-		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" objectTypes="footnote,StaticText" position="122,881" render="Label" size="1676,34" source="footnote" transparent="1" valign="center" zPosition="1000"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="config" connection="config" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" name="description" objectTypes="description,Button,Label" position="122,699" size="1676,72" valign="center"/>
+		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" objectTypes="description,StaticText" position="122,699" render="Label" size="1676,72" source="description" valign="center"/>
+		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" name="footnote" objectTypes="footnote,Button,Label" position="122,771" size="1676,34" transparent="1" valign="center" zPosition="5"/>
+		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" objectTypes="footnote,StaticText" position="122,771" render="Label" size="1676,34" source="footnote" transparent="1" valign="center" zPosition="1000"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="config" connection="config" maxPages="20" position="122,805" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="list" connection="list" maxPages="20" position="122,805" size="1676,25" transparent="1"/>
 		<widget alphatest="blend" conditional="HelpWindow" name="HelpWindow" pixmap="icons/vkey_icon.png" position="1920,150" size="1,1" transparent="1" zPosition="1"/>
-		<widget font="md_body_medium" foregroundColor="md_primary" position="142,751" render="Label" size="1630,100" source="help"/>
+		<widget font="md_body_medium" foregroundColor="md_primary" position="142,830" render="Label" size="1630,100" source="help"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="tmdbScreen" position="fill" resolution="1920,1080" title="TMDb - The Movie Database">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -7380,28 +7380,28 @@ self["tlayer"].setZPosition(-6)</applet>
 		<widget alphatest="blend" conditional="backdrop" name="backdrop" position="150,161" size="0,0" zPosition="-5"/>
 		<widget backgroundColor="md_surface" font="md_title_large" foregroundColor="md_primary" name="searchinfo" position="150,162" size="830,42"/>
 		<widget alphatest="blend" cornerRadius="6" name="cover" position="1470,163" size="320,480" zPosition="100"/>
-		<widget font="md_title_large" halign="block" name="fulldescription" position="150,223" scrollbarMode="showNever" size="770,656" transparent="1"/>
-		<ePixmap alphatest="blend" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/tmdb/pic/star.png" position="985,163" scale="1" size="100,100" transparent="1" zPosition="0"/>
-		<widget backgroundColor="md_primary" font="md_body_small" foregroundColor="md_shadow" halign="center" name="rating" position="985,168" size="100,100" transparent="1" valign="center" zPosition="2"/>
-		<widget font="md_body_small" halign="center" name="votes_brackets" position="985,272" size="100,34" transparent="1" zPosition="2"/>
-		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="year_txt" position="985,429" size="150,42" transparent="1" zPosition="2"/>
-		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="country_txt" position="985,479" size="150,42" transparent="1" zPosition="2"/>
-		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="runtime_txt" position="985,529" size="150,42" transparent="1" zPosition="2"/>
-		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="votes_txt" position="985,579" size="150,42" transparent="1" zPosition="2"/>
-		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="director_txt" position="985,729" size="150,42" transparent="1" zPosition="2"/>
-		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="author_txt" position="985,779" size="150,42" transparent="1" zPosition="2"/>
-		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="genre_txt" position="985,829" size="150,42" transparent="1"/>
-		<widget alphatest="blend" name="fsklogo" position="1155,163" size="100,100" zPosition="2"/>
-		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="year" position="1150,429" size="450,42" transparent="1" zPosition="2"/>
-		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="country" position="1150,479" size="450,42" transparent="1" zPosition="2"/>
-		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="runtime" position="1150,529" size="450,42" transparent="1" zPosition="2"/>
-		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="votes" position="1150,579" size="450,42" transparent="1" zPosition="2"/>
-		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="director" position="1150,729" size="450,42" transparent="1" zPosition="2"/>
-		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="author" position="1150,779" size="450,42" transparent="1" zPosition="2"/>
-		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="genre" position="1150,829" size="450,42" transparent="1" zPosition="2"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="fulldescription" connection="fulldescription" maxPages="20" position="150,900" size="770,25" transparent="1"/>
-		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="studio_txt" position="985,879" size="150,46" transparent="1"/>
-		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="studio" position="1150,879" size="450,46" transparent="1" zPosition="2"/>
+		<widget font="md_title_large" halign="block" name="fulldescription" position="150,223" scrollbarMode="showNever" size="700,656" transparent="1"/>
+		<ePixmap alphatest="blend" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/tmdb/pic/star.png" position="890,163" scale="1" size="100,100" transparent="1" zPosition="0"/>
+		<widget backgroundColor="md_primary" font="md_body_small" foregroundColor="md_shadow" halign="center" name="rating" position="890,168" size="100,100" transparent="1" valign="center" zPosition="2"/>
+		<widget font="md_body_small" halign="center" name="votes_brackets" position="890,272" size="100,34" transparent="1" zPosition="2"/>
+		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="year_txt" position="890,429" size="150,42" transparent="1" zPosition="2"/>
+		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="country_txt" position="890,479" size="150,42" transparent="1" zPosition="2"/>
+		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="runtime_txt" position="890,529" size="150,42" transparent="1" zPosition="2"/>
+		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="votes_txt" position="890,579" size="150,42" transparent="1" zPosition="2"/>
+		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="director_txt" position="890,729" size="150,42" transparent="1" zPosition="2"/>
+		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="author_txt" position="890,779" size="150,42" transparent="1" zPosition="2"/>
+		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="genre_txt" position="890,829" size="150,42" transparent="1"/>
+		<widget alphatest="blend" name="fsklogo" position="1060,163" size="100,100" zPosition="2"/>
+		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="year" position="1055,429" size="389,42" transparent="1" zPosition="2"/>
+		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="country" position="1055,479" size="389,42" transparent="1" zPosition="2"/>
+		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="runtime" position="1055,529" size="389,42" transparent="1" zPosition="2"/>
+		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="votes" position="1055,579" size="389,42" transparent="1" zPosition="2"/>
+		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="director" position="1055,729" size="389,42" transparent="1" zPosition="2"/>
+		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="author" position="1055,779" size="389,42" transparent="1" zPosition="2"/>
+		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="genre" position="1055,829" size="389,42" transparent="1" zPosition="2"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="fulldescription" connection="fulldescription" maxPages="20" position="150,900" size="700,25" transparent="1"/>
+		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="studio_txt" position="890,879" size="150,46" transparent="1"/>
+		<widget backgroundColor="md_surface_container_highest" font="md_title_large" foregroundColor="md_on_surface" name="studio" position="1055,879" size="389,46" transparent="1" zPosition="2"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="tmdbTemplate" position="fill" resolution="1920,1080" title="TMDb - The Movie Database">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -7493,7 +7493,7 @@ self["tlayer"].setZPosition(-6)</applet>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="DreamExplorerII" position="fill" resolution="1920,1080" title="Dream-Explorer">
 		<widget backgroundColor="md_surface" font="md_body_medium" foregroundColor="md_on_surface" itemCornerRadius="12" itemHeight="45" name="filelist" position="396,213" scrollbarMode="showNever" size="1128,630" textOffset="10,0" transparent="1" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="filelist" connection="filelist" maxPages="20" position="396,848" size="1128,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="filelist" connection="filelist" maxPages="20" position="396,845" size="1128,25" transparent="1"/>
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="370,121" size="1180,838" zPosition="-11"/>
 		<eLabel backgroundColor="md_surface" cornerRadius="14" position="372,183" size="1176,714" zPosition="-10"/>
 		<eLabel backgroundColor="md_surface_container_high" position="396,124" size="1008,60" zPosition="19"/>
@@ -7651,14 +7651,14 @@ self["tlayer"].setZPosition(-6)</applet>
 		<ePixmap pixmap="extensions/plutotv-backdrop.jpg" position="9,69" size="1900,940" zPosition="-1"/>
 		<ePixmap alphatest="blend" pixmap="extensions/transblack.png" position="30,90" size="615,750" transparent="1" zPosition="1"/>
 		<widget enableWrapAround="1" itemCornerRadius="12" name="feedlist" position="30,90" scrollbarMode="showNever" size="615,728" textOffset="10,0" transparent="1" valign="center" zPosition="5"/>
-		<widget alphatest="blend" pixmap="extensions/transblack.png" position="615,90" render="Pixmap" size="1165,750" source="vtitle" transparent="1" zPosition="0">
+		<widget alphatest="blend" pixmap="extensions/transblack.png" position="675,90" render="Pixmap" size="1215,750" source="vtitle" transparent="1" zPosition="0">
 			<convert type="ConditionalShowHide"/>
 		</widget>
-		<widget font="md_title_large" foregroundColor="md_warning" position="738,100" render="Label" size="1065,48" source="vtitle" transparent="1" zPosition="5"/>
+		<widget font="md_title_large" foregroundColor="md_warning" position="693,100" render="Label" size="1179,48" source="vtitle" transparent="1" zPosition="5"/>
 		<widget alphatest="blend" backgroundColor="md_shadow" cornerRadius="22" font="Regular;0" foregroundColor="md_shadow" name="posterBG" position="693,153" size="472,679" widgetBorderColor="md_primary" widgetBorderWidth="2" zPosition="3"/>
 		<widget alphatest="blend" backgroundColor="md_shadow" cornerRadius="20" name="poster" position="695,155" size="468,675" transparent="1" zPosition="5"/>
-		<widget font="md_body_small" name="info" position="1183,155" size="619,651" transparent="1" zPosition="5"/>
-		<widget backgroundColor="md_shadow" font="md_display_small" halign="center" name="loading" position="521,459" size="800,64" transparent="0" valign="center" zPosition="10"/>
+		<widget font="md_body_small" name="info" position="1183,153" size="689,679" transparent="1" zPosition="5"/>
+		<widget backgroundColor="md_shadow" font="md_display_small" halign="center" name="loading" position="560,433" size="800,64" transparent="0" valign="center" zPosition="10"/>
 		<widget addon="Pager" backgroundColor="md_surface" conditional="feedlist" connection="feedlist" maxPages="20" position="30,842" size="615,25" transparent="1"/>
 		<widget alphatest="blend" pixmap="extensions/transblack.png" position="30,869" render="Pixmap" size="615,50" source="updated" transparent="1" zPosition="1">
 			<convert type="ConditionalShowHide"/>
@@ -7823,7 +7823,7 @@ self["tlayer"].setZPosition(-6)</applet>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="checkList" position="122,146" scrollbarMode="showNever" size="1676,765" textOffset="10,0" valign="center"/>
-		<widget addon="Pager" backgroundColor="md_surface" conditional="checkList" connection="checkList" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" conditional="checkList" connection="checkList" maxPages="20" position="122,913" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="VIXBackupManager" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
