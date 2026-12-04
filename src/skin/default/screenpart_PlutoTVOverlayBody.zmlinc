@@ -13,5 +13,5 @@
                 - ePixmap:
                     pixmap: "extensions/plutotv-backdrop.jpg"
                     position: "5,$window_header_height+3"
-                    size: "$screen_width-20,$screen_height-$window_header_height-78"
+                    size: "$width-20,$height-$window_header_height-78"
                     zPosition: "-1"
