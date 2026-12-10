@@ -1,0 +1,124 @@
+# M3U IPTV, the movies: the list (an overlay over it) and its pager left, a vertical line, the poster in its frame
+# right; under a line over the whole width the description
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [1320, 25, 2, "*"]
+    rows: ["*", 2, 72]
+    body:
+      - row:
+          # the movies, the overlay, the pager
+          - cell:
+              children:
+                - table:
+                    columns: [1320]
+                    rows: ["($height-110)/$list_item_height*$list_item_height", 25]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_medium"
+                                    halign: "center"
+                                    name: "overlay"
+                                    shadowColor: "md_shadow"
+                                    shadowOffset: "-1,-1"
+                                    size: "e,e"
+                                    valign: "center"
+                                    zPosition: "12"
+                                - widget:
+                                    itemCornerRadius: "$radius_item"
+                                    render: "Listbox"
+                                    size: "e,e"
+                                    source: "list"
+                                    children:
+                                      - convert:
+                                          type: "TemplatedMultiContent"
+                                          text: |
+                                                    {
+                                                        "template": [
+                                                            MultiContentEntryText(pos = ($list_indent+40, 0), size = (1250, 45), flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = 1),
+                                                            MultiContentEntryPixmapAlphaBlend(pos = ($list_indent, 8), size = (30, 30), png = 2, flags=BT_SCALE|BT_KEEP_ASPECT_RATIO),
+                                                        ],
+                                                        "fonts": [parseFont("md_body_large")],
+                                                        "itemHeight": $list_item_height
+                                                    }
+                      - row:
+                          - cell:
+                              children:
+                                - include:
+                                    file: "screenpart_Pager"
+                                    position: "0,0"
+                                    width: "e"
+                                    height: "e"
+                                    connection: "list"
+          - cell: {}
+          # the vertical line
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: ["*"]
+                    padding: "0,0,0,13"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - eLabel:
+                                    backgroundColor: "md_outline_variant"
+                                    zPosition: "-7"
+          # the poster in its frame, at the end
+          - cell:
+              children:
+                - table:
+                    columns: ["*", 302]
+                    rows: [447]
+                    body:
+                      - row:
+                          - cell: {}
+                          - cell:
+                              children:
+                                - eLabel:
+                                    backgroundColor: "md_surface"
+                                    cornerRadius: "$radius_poster_frame"
+                                    widgetBorderColor: "md_outline_variant"
+                                    widgetBorderWidth: "1"
+                                - table:
+                                    columns: [300]
+                                    rows: [445]
+                                    padding: "1"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    cornerRadius: "$radius_poster"
+                                                    name: "poster"
+                                                    size: "e,e"
+                                                    zPosition: "12"
+      - row:
+          # a line
+          - cell:
+              colspan: 4
+              children:
+                - eLabel:
+                    backgroundColor: "md_outline_variant"
+                    zPosition: "-7"
+      - row:
+          # the description
+          - cell:
+              colspan: 4
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    halign: "center"
+                    render: "Label"
+                    shadowColor: "md_shadow"
+                    shadowOffset: "-1,-1"
+                    source: "description"
+                    valign: "center"
+                    zPosition: "10"

@@ -1,0 +1,31 @@
+# the network mounts: their menu, the information strip under it
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*", 72]
+    body:
+      - row:
+          # the menu
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "menulist"
+                    position: "0,0"
+                    zPosition: "10"
+      - row:
+          # the information strip
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_InfoStrip"
+                    position: "0,0"
+                    width: "e"
+                    height: "72"
+                    strip_font: "md_body_medium"
+                    strip_source: "introduction"

@@ -1,0 +1,21 @@
+# the AutoTimers of a partner box: their list, the pager under it
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    padding: "0,0,35,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    size: "e,e"
+                    pager: {gap: 0}
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "entries"
+                    position: "0,0"

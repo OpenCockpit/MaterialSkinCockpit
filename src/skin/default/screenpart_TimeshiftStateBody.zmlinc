@@ -1,0 +1,114 @@
+# the content of the screen TimeshiftState: a bar with rounded top corners, 2 px under the top of the screen; in it the status icon,
+# the speed, the position, the gauge and the remaining time
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    padding: "0,0,2,0"
+    body:
+      - row:
+          # the panel: a rim of 2 px at the top and at the sides around the inner area
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_container_high"
+                    cornerRadius: "$radius_infobar;top"
+                    zPosition: "-11"
+                - table:
+                    columns: ["*"]
+                    rows: ["*"]
+                    padding: "2,2,2,0"
+                    body:
+                      - row:
+                          # the inner area: the status icon, the speed, the position, the gauge, the remaining time
+                          - cell:
+                              children:
+                                - eLabel:
+                                    backgroundColor: "md_surface"
+                                    cornerRadius: "$radius_infobar_inner;top"
+                                    zPosition: "-10"
+                                - table:
+                                    columns: [40, 15, 35, 15, 135, 10, 1100, 30, 175]
+                                    rows: ["*"]
+                                    padding: "13,0"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              valign: "center"
+                                              children:
+                                                - widget:
+                                                    alphatest: "blend"
+                                                    name: "statusicon"
+                                                    pixmaps: "icons/pvr/play.svg,icons/pvr/pause.svg,icons/pvr/stop.svg,icons/pvr/ff.svg,icons/pvr/rew.svg,icons/pvr/slow.svg"
+                                                    size: "e,35"
+                                                    zPosition: "3"
+                                          - cell: {}
+                                          - cell:
+                                              valign: "center"
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    font: "md_title_medium_emphasized"
+                                                    foregroundColor: "md_on_surface"
+                                                    halign: "left"
+                                                    name: "speed"
+                                                    size: "e,40"
+                                                    valign: "center"
+                                          - cell: {}
+                                          - cell:
+                                              valign: "center"
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    borderColor: "md_outline_variant"
+                                                    borderWidth: "2"
+                                                    font: "md_title_large"
+                                                    foregroundColor: "md_on_surface"
+                                                    halign: "left"
+                                                    render: "Label"
+                                                    size: "e,50"
+                                                    source: "session.CurrentService"
+                                                    valign: "center"
+                                                    zPosition: "4"
+                                                    children:
+                                                      - convert:
+                                                          type: "ServicePosition"
+                                                          text: "Position,ShowHours"
+                                          - cell: {}
+                                          - cell:
+                                              valign: "center"
+                                              children:
+                                                - widget:
+                                                    pointer: "dvr/position_pointer1100.png:1100,4"
+                                                    render: "PositionGauge"
+                                                    size: "e,18"
+                                                    source: "session.CurrentService"
+                                                    transparent: "1"
+                                                    zPosition: "4"
+                                                    children:
+                                                      - convert:
+                                                          type: "ServicePosition"
+                                                          text: "Gauge"
+                                          - cell: {}
+                                          - cell:
+                                              valign: "center"
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    borderColor: "md_outline_variant"
+                                                    borderWidth: "2"
+                                                    font: "md_title_large"
+                                                    foregroundColor: "md_on_surface"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    size: "e,50"
+                                                    source: "session.CurrentService"
+                                                    valign: "center"
+                                                    zPosition: "4"
+                                                    children:
+                                                      - convert:
+                                                          type: "ServicePosition"
+                                                          text: "Remaining,Plus,ShowHours"

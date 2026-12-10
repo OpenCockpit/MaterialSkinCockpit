@@ -1,0 +1,141 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: [96, 19, "*", 25, 5, 170]
+    body:
+      - row:
+          - cell:
+              children:
+                # the event name is the title of the window: there is no epg_eventname widget of its own
+                - table:
+                    columns: ["$width-590", "*", 96]
+                    rows: ["*"]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_headline_medium"
+                                    foregroundColor: "md_on_surface"
+                                    halign: "left"
+                                    name: "channel"
+                                    size: "e,50"
+                                    transparent: "1"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    alphatest: "blend"
+                                    borderColor: "md_shadow"
+                                    borderWidth: "1"
+                                    cornerRadius: "$radius_rating_large"
+                                    extendDirection: "left"
+                                    font: "md_display_medium_emphasized"
+                                    halign: "center"
+                                    render: "RatingIconLabel"
+                                    size: "e,e"
+                                    source: "Event"
+                                    valign: "center"
+                                    widgetBorderColor: "md_outline_variant"
+                                    widgetBorderWidth: "2"
+                                    zPosition: "1"
+                                    children:
+                                      - convert:
+                                          type: "EventName"
+                                          text: "RatingTextAndColor"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_large"
+                    halign: "block"
+                    name: "FullDescription"
+                    scrollbarMode: "showNever"
+                    size: "e,e"
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "e"
+                    height: "25"
+                    connection: "FullDescription"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: ["*", 220]
+                    rows: [130]
+                    body:
+                      - row:
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    render: "Picon"
+                                    size: "e,e"
+                                    source: "Service"
+                                    transparent: "1"
+                                    zPosition: "1"
+                                    children:
+                                      - convert:
+                                          type: "ServiceName"
+                                          text: "Reference"
+                - table:
+                    columns: [670]
+                    rows: [45]
+                    padding: "685,0,125,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_title_large"
+                                    foregroundColor: "md_tertiary"
+                                    halign: "left"
+                                    render: "Label"
+                                    size: "e,e"
+                                    source: "Event"
+                                    zPosition: "1"
+                                    children:
+                                      - convert:
+                                          type: "EventName"
+                                          text: "Genre"
+                - table:
+                    columns: [340, 340]
+                    rows: [40]
+                    padding: "0,0,130,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_title_small_emphasized"
+                                    halign: "left"
+                                    name: "datetime"
+                                    size: "e,e"
+                                    transparent: "1"
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_title_small_emphasized"
+                                    foregroundColor: "md_secondary"
+                                    halign: "left"
+                                    name: "duration"
+                                    size: "e,e"
+                                    transparent: "1"

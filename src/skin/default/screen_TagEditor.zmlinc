@@ -1,0 +1,6 @@
+screen:
+  name: "TagEditor"
+  children:
+    - include:
+        file: "screen_MovieTagEditor"
+        position: "0,0"

@@ -1,0 +1,43 @@
+# the context menu of the movie selection: the menu or the settings (the one that is shown), each with its pager at the bottom
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*", 25]
+    body:
+      - row:
+          # the settings, the menu
+          - cell:
+              children:
+                - widget:
+                    conditional: "config"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+                    position: "0,0"
+                    size: "e,13*$list_item_height"
+                - widget:
+                    conditional: "menu"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "menu"
+                    position: "0,0"
+                    size: "e,13*$list_item_height"
+      - row:
+          # their pagers
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "e"
+                    height: "25"
+                    connection: "config"
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "e"
+                    height: "25"
+                    connection: "menu"

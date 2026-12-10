@@ -1,0 +1,99 @@
+# the content of the screen MessageBoxSimple: the title, the icon and the text next to it, the list of the choices under them. The
+# heights of the text and of the list are set by the screen, so the text has none here.
+- param: {name: "width"}
+- param: {name: "height"}
+# the title
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [250]
+    rows: [40]
+    padding: "15,0,3,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_container_high"
+                    font: "md_title_small_emphasized"
+                    foregroundColor: "md_primary"
+                    halign: "left"
+                    render: "Label"
+                    size: "e,e"
+                    source: "Title"
+                    valign: "center"
+                    zPosition: "2"
+# the icon (one of them is shown), the text right of it; under them the list, which has its place right of the icon column
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [10, 80, 10, 50, 720, 10, "*"]
+    rows: [10, 80, 60, "*"]
+    body:
+      - row:
+          - cell: {}
+      - row:
+          - cell: {}
+          - cell:
+              children:
+                - widget:
+                    alphatest: "blend"
+                    conditional: "icon"
+                    name: "icon"
+                    pixmaps: "icons/input_question.png,icons/input_info.png,icons/input_warning.png,icons/input_error.png,icons/input_message.svg"
+                    size: "e,e"
+                - widget:
+                    alphatest: "blend"
+                    conditional: "ErrorPixmap"
+                    name: "ErrorPixmap"
+                    pixmap: "icons/input_error.png"
+                    size: "e,e"
+                - widget:
+                    alphatest: "blend"
+                    conditional: "QuestionPixmap"
+                    name: "QuestionPixmap"
+                    pixmap: "icons/input_question.png"
+                    size: "e,e"
+                - widget:
+                    alphatest: "blend"
+                    conditional: "InfoPixmap"
+                    name: "InfoPixmap"
+                    pixmap: "icons/input_info.png"
+                    size: "e,e"
+                - widget:
+                    alphatest: "blend"
+                    conditional: "WarningPixmap"
+                    name: "WarningPixmap"
+                    pixmap: "icons/input_warning.png"
+                    size: "e,e"
+          - cell: {}
+          - cell:
+              colspan: 3
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_large"
+                    name: "text"
+                    size: "e,0"
+      - row:
+          - cell: {}
+      - row:
+          - cell: {colspan: 4}
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_transparent"
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "list"
+                    size: "e,12*$list_item_height"
+                    transparent: "1"
+                    zPosition: "2"
+- widget:
+    conditional: "autoresize"
+    font: "md_body_medium"
+    name: "autoresize"
+    noWrap: "1"
+    position: "0,0"
+    size: "0,0"

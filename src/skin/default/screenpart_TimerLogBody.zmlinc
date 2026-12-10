@@ -1,0 +1,57 @@
+# the log of a timer: its entries, under a line the selected entry, the pager at the bottom
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: [550, 2, 27, 43, "*", 25]
+    body:
+      - row:
+          # the entries
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "loglist"
+                    position: "0,0"
+                    size: "e,11*$list_item_height"
+      - row:
+          # a line
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_outline_variant"
+                    zPosition: "-5"
+      - row:
+          - cell: {}
+      - row:
+          # the selected entry
+          - cell:
+              children:
+                - table:
+                    columns: [1090]
+                    rows: ["*"]
+                    padding: "29,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_title_large"
+                                    halign: "center"
+                                    name: "logentry"
+      - row:
+          - cell: {}
+      - row:
+          # the pager
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "e"
+                    height: "25"
+                    connection: "loglist"

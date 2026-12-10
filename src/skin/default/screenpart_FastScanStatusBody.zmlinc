@@ -1,0 +1,57 @@
+# The state of a fast scan (FastScanStatus, SystemPlugins/FastScan), in a window of the full size: in the middle of the body the
+# picture of the frontend, the state of the scan under it and its progress over the whole width (a blue bar with round ends on
+# its track).
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    # (free), frontend, gap, state, gap, progress, (free)
+    rows: ["*", 96, 24, 45, 16, 22, "*"]
+    body:
+      - row:
+          - cell: {}
+      - row:
+          # the picture of the frontend
+          - cell:
+              halign: "center"
+              children:
+                - widget:
+                    alphatest: "blend"
+                    name: "frontend"
+                    pixmap: "icons/scan-s.png"
+                    size: "96,96"
+                    transparent: "1"
+                    zPosition: "2"
+      - row:
+          - cell: {}
+      - row:
+          # the state of the scan
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    halign: "center"
+                    name: "scan_state"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "2"
+      - row:
+          - cell: {}
+      - row:
+          # the progress of the scan: a blue bar with round ends (half its height) on its track
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_container_highest"
+                    cornerRadius: "11"
+                    zPosition: "1"
+                - widget:
+                    cornerRadius: "11"
+                    foregroundColor: "md_primary"
+                    name: "scan_progress"
+                    transparent: "1"
+                    zPosition: "2"
+      - row:
+          - cell: {}

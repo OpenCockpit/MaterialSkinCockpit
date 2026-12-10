@@ -1,0 +1,29 @@
+# the list of the streaming clients, with the information text over its first line
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    size: "$width,$height"
+    pager: {gap: 0}
+    font: "md_body_medium"
+    itemCornerRadius: "$radius_item"
+    itemHeight: "$list_item_height"
+    name: "menu"
+    position: "0,0"
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [1110]
+    rows: [44]
+    padding: "12,0"
+    body:
+      - row:
+          - cell:
+              valign: "center"
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    halign: "center"
+                    name: "info"
+                    size: "e,38"
+                    transparent: "1"
+                    zPosition: "2"

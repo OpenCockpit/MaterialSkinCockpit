@@ -1,0 +1,14 @@
+# the content of the screen Blindscan
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    conditional: "rotorstatus"
+    font: "md_display_small"
+    foregroundColor: "md_secondary"
+    halign: "center"
+    name: "rotorstatus"
+    position: "0,0"
+    size: "$width,$height"
+    transparent: "1"
+    valign: "center"
+    zPosition: "1"

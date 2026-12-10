@@ -1,0 +1,12 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+screen:
+  name: "RemotePlayer"
+  position: "424,270"
+  size: "1080,864"
+  title: "Partnerbox - RemotePlayer"
+  children:
+    - include:
+        file: "screenpart_RemotePlayerBody"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

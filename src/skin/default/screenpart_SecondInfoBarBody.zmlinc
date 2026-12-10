@@ -1,0 +1,268 @@
+# The body of the second infobar (SecondInfoBar), in a window without header and footer (screenpart_ScreenPlain): the one of
+# SecondInfoBarSimple (screenpart_SecondInfoBarSimpleBody) with the details of the service between the picon and the clock.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [309, "*"]
+    rows: ["*", 151]
+    padding: "0,340,0,91"
+    body:
+      - row:
+          # the body of SecondInfoBarSimple, over the whole body
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_SecondInfoBarSimpleBody"
+                    width: "$width"
+                    height: "$height"
+      - row:
+          - cell: {}
+          # the details of the service: between the picon (58 px after it, at its top) and the clock (20 px before it) of the
+          # body; three lines of information, under them the signal - SNR and AGC (a label, the value, a bar under them), BER (a
+          # label, the value)
+          - cell:
+              children:
+                - table:
+                    columns: [420, 420, "*"]
+                    rows: [38, 38, 38, 37]
+                    body:
+                      # the service
+                      - row:
+                          - cell:
+                              colspan: 3
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_small"
+                                    foregroundColor: "md_on_surface"
+                                    halign: "center"
+                                    render: "Label"
+                                    source: "session.CurrentService"
+                                    valign: "center"
+                                    zPosition: "1"
+                                    children:
+                                      - convert:
+                                          type: "PliExtraInfo"
+                                          text: "ServiceInfo"
+                      # the crypto system
+                      - row:
+                          - cell:
+                              colspan: 3
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_small"
+                                    halign: "center"
+                                    render: "Label"
+                                    source: "session.CurrentService"
+                                    valign: "center"
+                                    zPosition: "21"
+                                    children:
+                                      - convert:
+                                          type: "CryptoInfo"
+                                          text: "FullInfo"
+                      # the stream url
+                      - row:
+                          - cell:
+                              colspan: 3
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_small"
+                                    halign: "center"
+                                    render: "Label"
+                                    source: "session.CurrentService"
+                                    valign: "center"
+                                    zPosition: "21"
+                                    children:
+                                      - convert:
+                                          type: "ServiceName"
+                                          text: "StreamUrl"
+                      # the signal: SNR and AGC (a label, the value, a bar under them), BER (a label, the value)
+                      - row:
+                          # SNR
+                          - cell:
+                              children:
+                                - table:
+                                    columns: [7, 75, 75, 150, "*"]
+                                    rows: [31, 6]
+                                    body:
+                                      - row:
+                                          - cell: {}
+                                          - cell:
+                                              valign: "center"
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    borderColor: "md_shadow"
+                                                    borderWidth: "1"
+                                                    font: "md_label_medium"
+                                                    render: "FixedLabel"
+                                                    size: "e,26"
+                                                    source: "session.FrontendStatus"
+                                                    text: "SNR"
+                                                    zPosition: "2"
+                                                    children:
+                                                      - convert:
+                                                          type: "FrontendInfo"
+                                                          text: "SNR"
+                                                      - convert:
+                                                          type: "ConditionalShowHide"
+                                          - cell: {}
+                                          - cell:
+                                              valign: "center"
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    borderColor: "md_shadow"
+                                                    borderWidth: "1"
+                                                    font: "md_label_medium"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    size: "e,26"
+                                                    source: "session.FrontendStatus"
+                                                    zPosition: "2"
+                                                    children:
+                                                      - convert:
+                                                          type: "FrontendInfo"
+                                                          text: "SNRdB"
+                                                      - convert:
+                                                          type: "ConditionalShowHide"
+                                      - row:
+                                          - cell: {}
+                                          - cell:
+                                              colspan: 3
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    borderColor: "md_outline"
+                                                    borderWidth: "1"
+                                                    cornerRadius: "$radius_bar"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    render: "Progress"
+                                                    source: "session.FrontendStatus"
+                                                    zPosition: "1"
+                                                    children:
+                                                      - convert:
+                                                          type: "FrontendInfo"
+                                                          text: "SNR"
+                                                      - convert:
+                                                          type: "ConditionalShowHide"
+                          # AGC
+                          - cell:
+                              children:
+                                - table:
+                                    columns: [7, 75, 75, 150, "*"]
+                                    rows: [31, 6]
+                                    body:
+                                      - row:
+                                          - cell: {}
+                                          - cell:
+                                              valign: "center"
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    borderColor: "md_shadow"
+                                                    borderWidth: "1"
+                                                    font: "md_label_medium"
+                                                    render: "FixedLabel"
+                                                    size: "e,26"
+                                                    source: "session.FrontendStatus"
+                                                    text: "AGC"
+                                                    zPosition: "2"
+                                                    children:
+                                                      - convert:
+                                                          type: "FrontendInfo"
+                                                          text: "AGC"
+                                                      - convert:
+                                                          type: "ConditionalShowHide"
+                                          - cell: {}
+                                          - cell:
+                                              valign: "center"
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    borderColor: "md_shadow"
+                                                    borderWidth: "1"
+                                                    font: "md_label_medium"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    size: "e,26"
+                                                    source: "session.FrontendStatus"
+                                                    zPosition: "2"
+                                                    children:
+                                                      - convert:
+                                                          type: "FrontendInfo"
+                                                          text: "AGC"
+                                                      - convert:
+                                                          type: "ConditionalShowHide"
+                                      - row:
+                                          - cell: {}
+                                          - cell:
+                                              colspan: 3
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    borderColor: "md_outline"
+                                                    borderWidth: "1"
+                                                    cornerRadius: "$radius_bar"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    render: "Progress"
+                                                    source: "session.FrontendStatus"
+                                                    zPosition: "1"
+                                                    children:
+                                                      - convert:
+                                                          type: "FrontendInfo"
+                                                          text: "AGC"
+                                                      - convert:
+                                                          type: "ConditionalShowHide"
+                          # BER
+                          - cell:
+                              children:
+                                - table:
+                                    columns: [60, 75]
+                                    rows: [31]
+                                    padding: "7,0,0,6"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              valign: "center"
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    borderColor: "md_shadow"
+                                                    borderWidth: "1"
+                                                    font: "md_label_medium"
+                                                    halign: "left"
+                                                    render: "FixedLabel"
+                                                    size: "e,26"
+                                                    source: "session.FrontendStatus"
+                                                    text: "BER"
+                                                    zPosition: "1"
+                                                    children:
+                                                      - convert:
+                                                          type: "FrontendInfo"
+                                                          text: "BER"
+                                                      - convert:
+                                                          type: "ConditionalShowHide"
+                                          - cell:
+                                              valign: "center"
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    borderColor: "md_shadow"
+                                                    borderWidth: "1"
+                                                    font: "md_label_medium"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    size: "e,26"
+                                                    source: "session.FrontendStatus"
+                                                    zPosition: "1"
+                                                    children:
+                                                      - convert:
+                                                          type: "FrontendInfo"
+                                                          text: "BER"
+                                                      - convert:
+                                                          type: "ConditionalShowHide"

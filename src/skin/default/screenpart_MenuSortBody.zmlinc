@@ -1,0 +1,22 @@
+# the content of the screen MenuSort: the keys previous and next, next to each other; the screen places them
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [52, 52]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "buttons/key_prev.png"
+                    size: "e,e"
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "buttons/key_next.png"
+                    size: "e,e"

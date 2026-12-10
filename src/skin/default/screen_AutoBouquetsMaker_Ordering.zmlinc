@@ -1,0 +1,9 @@
+screen:
+  name: "AutoBouquetsMaker_Ordering"
+  children:
+    - include:
+        file: "screenpart_ScreenMedium"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+        content: "screenpart_AutoBouquetsMaker_OrderingBody"

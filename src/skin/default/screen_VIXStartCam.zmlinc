@@ -1,0 +1,8 @@
+screen:
+  name: "VIXStartCam"
+  children:
+    - include:
+        file: "screenpart_SoftcamSpinner"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

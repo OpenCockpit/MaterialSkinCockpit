@@ -1,0 +1,76 @@
+# The partner boxes (PartnerboxEntriesListConfigScreen, Extensions/Partnerbox): the headings of the columns (name, ip, port,
+# type), the list of the boxes under them, the pager. The columns of a row are the parameters PartnerBoxEntryList* (the same x
+# and width as the headings), its font and height the aliases PartnerBoxEntryList0/1.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    # headings, boxes
+    rows: [38, "*"]
+    body:
+      - row:
+          # the headings of the columns
+          - cell:
+              children:
+                - table:
+                    columns: [600, "40-$list_indent", 330, 30, 150, 30, 300]
+                    rows: ["*"]
+                    padding: "$list_indent,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_title_small_emphasized"
+                                    foregroundColor: "md_primary"
+                                    halign: "left"
+                                    name: "name"
+                                    size: "e,e"
+                                    transparent: "1"
+                                    valign: "center"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_title_small_emphasized"
+                                    foregroundColor: "md_primary"
+                                    halign: "left"
+                                    name: "ip"
+                                    size: "e,e"
+                                    transparent: "1"
+                                    valign: "center"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_title_small_emphasized"
+                                    foregroundColor: "md_primary"
+                                    halign: "left"
+                                    name: "port"
+                                    size: "e,e"
+                                    transparent: "1"
+                                    valign: "center"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_title_small_emphasized"
+                                    foregroundColor: "md_primary"
+                                    halign: "left"
+                                    name: "type"
+                                    size: "e,e"
+                                    transparent: "1"
+                                    valign: "center"
+      - row:
+          # the partner boxes
+          - cell:
+              children:
+                - widget:
+                    pager: {gap: 0}
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "entrylist"
+                    position: "0,0"

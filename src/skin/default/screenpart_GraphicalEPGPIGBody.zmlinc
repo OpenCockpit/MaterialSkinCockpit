@@ -1,0 +1,12 @@
+# the content of the screen GraphicalEPGPIG
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    font: "md_body_medium"
+    itemCornerRadius: "$radius_item"
+    itemHeight: "$list_item_height"
+    name: "bouquetlist"
+    position: "0,0"
+    size: "$width,$height"
+    transparent: "0"
+    zPosition: "100"

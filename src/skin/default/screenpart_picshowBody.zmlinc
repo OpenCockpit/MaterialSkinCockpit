@@ -1,0 +1,63 @@
+# The picture player (picshow, Extensions/PicturePlayer), in a window of the full size: at the left the thumbnail of the
+# selected picture (thn: the player decodes it to the size of the widget, keeping its aspect) and its information under it
+# (label: the size, the date, ...); at the right the files and folders (filelist) with their pager.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [560, "*"]
+    # files, gap, pager
+    rows: ["*", 8, 25]
+    spacing: "30,0"
+    body:
+      - row:
+          # the thumbnail and its information
+          - cell:
+              rowspan: 3
+              children:
+                - table:
+                    columns: ["*"]
+                    # thumbnail (4:3), information
+                    rows: [420, "*"]
+                    spacing: "0,20"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    alphatest: "blend"
+                                    name: "thn"
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_medium"
+                                    foregroundColor: "md_on_surface"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "label"
+                                    transparent: "1"
+                                    valign: "top"
+          # the files: as many rows as fit
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "filelist"
+                    position: "0,0"
+                    zPosition: "3"
+      - row:
+          - cell: {}
+      - row:
+          # their pager
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "e"
+                    height: "e"
+                    connection: "filelist"

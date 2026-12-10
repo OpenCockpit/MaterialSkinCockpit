@@ -1,0 +1,99 @@
+# TMDb, a season: the search, its episodes and their pager, the data and its pager left; the cover right
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [830, "*"]
+    rows: ["*"]
+    padding: "25,0"
+    body:
+      - row:
+          # the search, the list, its pager, the data, its pager
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: [42, 20, "7*$list_item_height", 15, 25, 62, 246, 24, 25]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_title_large"
+                                    foregroundColor: "md_primary"
+                                    name: "searchinfo"
+                                    transparent: "1"
+                      - row:
+                          - cell: {}
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    conditional: "list"
+                                    itemCornerRadius: "$radius_item"
+                                    itemHeight: "$list_item_height"
+                                    name: "list"
+                                    transparent: "1"
+                      - row:
+                          - cell: {}
+                      - row:
+                          - cell:
+                              children:
+                                - include:
+                                    file: "screenpart_Pager"
+                                    position: "0,0"
+                                    width: "e"
+                                    height: "25"
+                                    connection: "list"
+                      - row:
+                          - cell: {}
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    conditional: "data"
+                                    font: "md_title_large"
+                                    name: "data"
+                                    scrollbarMode: "showNever"
+                      - row:
+                          - cell: {}
+                      - row:
+                          - cell:
+                              children:
+                                - include:
+                                    file: "screenpart_Pager"
+                                    position: "0,0"
+                                    width: "e"
+                                    height: "25"
+                                    connection: "data"
+          # the cover in its frame, at the end: 2 px of the frame around it
+          - cell:
+              children:
+                - table:
+                    columns: ["*", 324]
+                    rows: [484]
+                    padding: "0,18"
+                    body:
+                      - row:
+                          - cell: {}
+                          - cell:
+                              children:
+                                - eLabel:
+                                    backgroundColor: "md_surface"
+                                    cornerRadius: "$radius_panel"
+                                    widgetBorderColor: "md_outline_variant"
+                                    widgetBorderWidth: "1"
+                                - table:
+                                    columns: [320]
+                                    rows: [480]
+                                    padding: "2,0,2,0"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    alphatest: "blend"
+                                                    cornerRadius: "$radius_panel"
+                                                    name: "cover"
+                                                    zPosition: "100"

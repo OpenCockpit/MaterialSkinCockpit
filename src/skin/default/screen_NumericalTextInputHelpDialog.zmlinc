@@ -1,0 +1,13 @@
+# The keys of the numerical text input, a grid of 3 columns and 4 rows over the panel: the keys 1-9, then the help, 0, the help
+screen:
+  backgroundColor: "md_surface"
+  name: "NumericalTextInputHelpDialog"
+  position: "$screen_center-423,675"
+  size: "846,246"
+  zPosition: "2"
+  children:
+    - include:
+        file: "screenpart_NumericalTextInputHelpDialogBody"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

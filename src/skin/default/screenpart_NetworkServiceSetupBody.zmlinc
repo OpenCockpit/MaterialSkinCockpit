@@ -1,0 +1,58 @@
+# a network service: whether it starts with the box (a label, its state), whether it runs (a label, stopped or running over each other)
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    padding: "0,0,15,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [225, 375]
+                    rows: [45, 45]
+                    spacing: "15,120"
+                    body:
+                      # autostart
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    name: "lab1"
+                                    transparent: "0"
+                                    valign: "center"
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    name: "labactive"
+                                    transparent: "0"
+                                    valign: "center"
+                      # running
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    name: "lab2"
+                                    transparent: "0"
+                                    valign: "top"
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_key_red"
+                                    font: "md_body_large"
+                                    halign: "center"
+                                    name: "labstop"
+                                    valign: "center"
+                                - widget:
+                                    backgroundColor: "md_key_green"
+                                    font: "md_body_large"
+                                    halign: "center"
+                                    name: "labrun"
+                                    valign: "center"
+                                    zPosition: "1"

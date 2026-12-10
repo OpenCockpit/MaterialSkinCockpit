@@ -1,0 +1,36 @@
+# the channel selection: the list of the services left, a vertical line, the information of the selected service right
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [1152, 23, 1, 31, "*"]
+    rows: ["*"]
+    padding: "8,0"
+    body:
+      - row:
+          # the services
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_ChannelSelectionBodyList"
+                    position: "0,0"
+                    width: "e"
+                    height: "e"
+          - cell: {}
+          # the vertical line
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_outline_variant"
+                    size: "e,$height-39"
+                    zPosition: "-5"
+          - cell: {}
+          # the selected service
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_ChannelSelectionBodyInfo"
+                    position: "0,0"
+                    width: "e"
+                    height: "e"

@@ -1,0 +1,12 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+screen:
+  name: "ChapterZap"
+  position: "$screen_center-182,$screen_center-43"
+  size: "364,86"
+  title: "Chapter"
+  children:
+    - include:
+        file: "screenpart_ChapterZapBody"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

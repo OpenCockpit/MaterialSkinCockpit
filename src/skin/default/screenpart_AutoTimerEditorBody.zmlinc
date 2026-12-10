@@ -1,0 +1,41 @@
+# the editor of an AutoTimer (and its settings): the list of the settings, the help of the selected one under it, the pager
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*", 72, 25]
+    body:
+      - row:
+          # the settings
+          - cell:
+              children:
+                - widget:
+                    conditional: "config"
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+                    position: "0,0"
+      - row:
+          # the help of the selected setting
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    render: "Label"
+                    source: "help"
+                    valign: "center"
+      - row:
+          # the pager
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "e"
+                    height: "25"
+                    connection: "config"

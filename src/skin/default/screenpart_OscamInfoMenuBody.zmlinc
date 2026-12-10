@@ -1,0 +1,13 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    size: "$width,$height"
+    pager: {gap: 0}
+    enableWrapAround: "1"
+    font: "md_body_medium"
+    itemCornerRadius: "$radius_item"
+    itemHeight: "$list_item_height"
+    name: "mainmenu"
+    position: "0,0"
+    zPosition: "10"

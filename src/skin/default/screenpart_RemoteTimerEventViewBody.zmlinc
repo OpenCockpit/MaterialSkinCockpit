@@ -1,0 +1,54 @@
+# an event of the remote box: its channel, date and duration left, its description right
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [720, "*"]
+    rows: ["*"]
+    spacing: "30,0"
+    body:
+      - row:
+          # the channel, the date and the duration
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: [45]
+                    padding: "0,0,440,0"
+                    body:
+                      - row:
+                          # the channel; the date and time, the duration at the end (over each other: the one that applies is shown)
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    foregroundColor: "md_secondary"
+                                    name: "channel"
+                                    transparent: "1"
+                                - table:
+                                    columns: [345]
+                                    rows: ["*"]
+                                    padding: "375,0"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_large"
+                                                    foregroundColor: "md_secondary"
+                                                    name: "datetime"
+                                                    transparent: "1"
+                                                - widget:
+                                                    font: "md_body_large"
+                                                    foregroundColor: "md_secondary"
+                                                    halign: "right"
+                                                    name: "duration"
+                                                    transparent: "1"
+          # the description
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "epg_description"
+                    transparent: "1"

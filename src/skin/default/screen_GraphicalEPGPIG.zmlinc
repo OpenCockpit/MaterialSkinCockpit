@@ -1,0 +1,11 @@
+screen:
+  name: "GraphicalEPGPIG"
+  children:
+    - include:
+        file: "screen_GraphMultiEPG"
+        position: "0,0"
+    - include:
+        file: "screenpart_GraphicalEPGPIGBody"
+        position: "1507,75"
+        width: "384"
+        height: "5*$list_item_height"

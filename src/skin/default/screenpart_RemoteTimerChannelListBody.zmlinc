@@ -1,0 +1,36 @@
+# the channels of the remote box, the pager under them; the message of the screen is over them
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*", 25]
+    body:
+      - row:
+          # the channels
+          - cell:
+              children:
+                - widget:
+                    itemCornerRadius: "$radius_item"
+                    name: "channellist"
+
+      - row:
+          # the pager
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "e"
+                    height: "25"
+                    connection: "channellist"
+# the message of the screen, over the whole body
+- widget:
+    font: "md_title_large"
+    halign: "center"
+    name: "text"
+    position: "0,0"
+    size: "$width,$height"
+    valign: "center"
+    zPosition: "1"

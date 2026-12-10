@@ -1,0 +1,6 @@
+screen:
+  name: "GraphicalEPG"
+  children:
+    - include:
+        file: "screen_GraphMultiEPGList"
+        position: "0,0"

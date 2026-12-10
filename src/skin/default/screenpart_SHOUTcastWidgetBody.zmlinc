@@ -1,0 +1,133 @@
+# SHOUTcast: the list of the stations left (the header over it, the status text over its middle) with its pager under it; a vertical
+# line; the cover right of it and under it the title, the station and the console text
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [1070, 20, 1, 19, "*"]
+    rows: [876, "*", 25]
+    body:
+      - row:
+          # the header, the list; over the middle of it the status text
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: [43, 726]
+                    padding: "0,0,19,0"
+                    spacing: "0,38"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_title_large"
+                                    foregroundColor: "md_secondary"
+                                    name: "headertext"
+                                    size: "e,e"
+                                    transparent: "1"
+                                    zPosition: "1"
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    enableWrapAround: "1"
+                                    foregroundColor: "md_on_surface_variant"
+                                    itemCornerRadius: "$radius_item"
+                                    name: "list"
+                                    size: "e,e"
+                                    zPosition: "2"
+                - table:
+                    columns: ["*"]
+                    rows: [135]
+                    padding: "0,0,400,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    halign: "center"
+                                    name: "statustext"
+                                    size: "e,e"
+                                    transparent: "0"
+                                    valign: "center"
+                                    zPosition: "1"
+          - cell: {}
+          # the vertical line
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_outline_variant"
+                    size: "e,e"
+                    zPosition: "-5"
+          - cell: {}
+          # the cover at the end; under it the title, the station and the console text
+          - cell:
+              children:
+                - table:
+                    columns: ["*", 750]
+                    rows: [580]
+                    body:
+                      - row:
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    alphatest: "on"
+                                    halign: "left"
+                                    name: "cover"
+                                    size: "e,e"
+                                    valign: "center"
+                                    zPosition: "2"
+                - table:
+                    columns: [720]
+                    rows: [100, 68, 62]
+                    padding: "0,0,615,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_small"
+                                    foregroundColor: "md_primary"
+                                    halign: "center"
+                                    name: "titel"
+                                    size: "e,93"
+                                    transparent: "1"
+                                    zPosition: "1"
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_small"
+                                    foregroundColor: "md_secondary"
+                                    halign: "center"
+                                    name: "station"
+                                    size: "e,62"
+                                    transparent: "1"
+                                    zPosition: "1"
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_small"
+                                    foregroundColor: "md_error"
+                                    name: "console"
+                                    size: "e,e"
+                                    transparent: "1"
+                                    zPosition: "1"
+      - row:
+          - cell: {}
+      # the pager of the list
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "e"
+                    height: "e"
+                    connection: "list"
+                    pager_max_pages: "15"

@@ -1,0 +1,92 @@
+# laid out by a table: the left panel (750 px wide), the percentages, the bar and the right panel (800 px wide, at the right edge);
+# the percentages are right of the left panel and left of the bar, between them, not over the values
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    position: "0,0"
+    width: "$width"
+    height: "$height"
+    columns: [750, 88, 20, "*", 800]
+    rows: ["*"]
+    spacing: "4,0"
+    body:
+      - row:
+          # the left panel; the parameters are a list over the whole width, under the texts and the values (zPosition)
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_large"
+                    halign: "left"
+                    name: "lmemtext"
+                    transparent: "1"
+                    zPosition: "1"
+                - widget:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_large"
+                    halign: "right"
+                    name: "lmemvalue"
+                    transparent: "1"
+                    zPosition: "2"
+                - widget:
+                    name: "params"
+                    rowsincolumn: "26"
+                    size: "$width,e"
+          # the percentages free / used, beside the first and the last line of the panel
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: [30, 30]
+                    padding: "0,0,204,0"
+                    spacing: "0,304"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface_overlay_soft"
+                                    font: "md_label_medium"
+                                    halign: "right"
+                                    name: "pfree"
+                                    size: "e,e"
+                                    transparent: "1"
+                                    zPosition: "1"
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface_overlay_soft"
+                                    font: "md_label_medium"
+                                    halign: "right"
+                                    name: "pused"
+                                    size: "e,e"
+                                    transparent: "1"
+                                    zPosition: "1"
+          - cell:
+              children:
+                - widget:
+                    borderWidth: "1"
+                    cornerRadius: "$radius_bar"
+                    name: "slide"
+                    orientation: "orBottomToTop"
+                    render: "Progress"
+                    zPosition: "1"
+          # the free space between the bar and the right panel
+          - cell: {}
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_large"
+                    halign: "left"
+                    name: "rmemtext"
+                    transparent: "1"
+                    zPosition: "1"
+                - widget:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_large"
+                    halign: "right"
+                    name: "rmemvalue"
+                    transparent: "1"
+                    zPosition: "2"

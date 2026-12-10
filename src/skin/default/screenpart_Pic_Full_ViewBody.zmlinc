@@ -1,0 +1,54 @@
+# the content of the screen Pic_Full_View
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    alphatest: "blend"
+    name: "pic"
+    position: "0,0"
+    size: "$width,$height"
+    zPosition: "1"
+# the bar at the top left: the dot, the play key, the name of the file; all centred on the bar
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [25, 10, 36, 14, 1200]
+    rows: [78]
+    padding: "25,0"
+    body:
+      - row:
+          - cell:
+              valign: "center"
+              children:
+                - widget:
+                    alphatest: "blend"
+                    name: "point"
+                    pixmap: "icons/dotfull.png"
+                    size: "e,25"
+                    zPosition: "3"
+          - cell: {}
+          - cell:
+              valign: "center"
+              children:
+                - widget:
+                    alphatest: "blend"
+                    name: "play_icon"
+                    pixmap: "buttons/key_play.png"
+                    size: "e,26"
+                    zPosition: "3"
+          - cell: {}
+          - cell:
+              valign: "center"
+              children:
+                - widget:
+                    backgroundColor: "md_shadow"
+                    borderWidth: "2"
+                    font: "md_body_large"
+                    foregroundColor: "md_on_surface"
+                    halign: "left"
+                    noWrap: "1"
+                    render: "Label"
+                    size: "e,38"
+                    source: "file"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "3"

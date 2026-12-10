@@ -1,0 +1,50 @@
+# the status of the auto diseqc scan: the icon left, the status of the scan and of the tuner right of it, one under the other
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [96, 14, 1520, "*"]
+    rows: [90, 6, 44, "*"]
+    body:
+      - row:
+          - cell:
+              rowspan: 2
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/scan-s.png"
+                    size: "e,e"
+                    zPosition: "2"
+          - cell: {}
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    foregroundColor: "md_warning"
+                    halign: "left"
+                    render: "Label"
+                    shadowColor: "md_shadow"
+                    shadowOffset: "-1,-1"
+                    source: "statusbar"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "10"
+      - row:
+          - cell: {}
+      - row:
+          - cell: {}
+          - cell: {}
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    foregroundColor: "md_warning"
+                    halign: "left"
+                    render: "Label"
+                    shadowColor: "md_shadow"
+                    shadowOffset: "-1,-1"
+                    source: "tunerstatusbar"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "10"

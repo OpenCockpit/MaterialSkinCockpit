@@ -1,0 +1,9 @@
+screen:
+  name: "GraphMultiEpgSetup"
+  title: "Electronic Program Guide Setup"
+  children:
+    - include:
+        file: "screenpart_ConfigScreen"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

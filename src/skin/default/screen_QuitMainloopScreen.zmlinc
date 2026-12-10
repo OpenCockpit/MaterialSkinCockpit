@@ -1,0 +1,10 @@
+screen:
+  backgroundColor: "md_shadow"
+  name: "QuitMainloopScreen"
+  zPosition: "100"
+  children:
+    - include:
+        file: "screenpart_QuitMainloopScreenBody"
+        position: "$screen_center-885,$screen_center+15"
+        width: "1770"
+        height: "140"

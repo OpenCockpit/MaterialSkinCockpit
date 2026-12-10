@@ -1,0 +1,62 @@
+# the software update: the list of the choices (a whole number of rows, 235 px above the end), under it the text, at the end the
+# pager; over the first line under the list the message about the feed
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["($height-235)/$list_item_height*$list_item_height", "*", 175, 25]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "list"
+                    size: "e,e"
+      - row:
+          - cell: {}
+      # the text
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    name: "text"
+                    size: "e,e"
+                    valign: "center"
+                    zPosition: "2"
+      # the pager
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    width: "e"
+                    height: "e"
+                    connection: "list"
+# the message about the feed, right under the list
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["$list_item_height"]
+    padding: "0,0,($height-235)/$list_item_height*$list_item_height,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    conditional: "feedStatusMSG"
+                    font: "md_body_medium"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    name: "feedStatusMSG"
+                    size: "e,e"
+                    valign: "center"
+                    zPosition: "1000"

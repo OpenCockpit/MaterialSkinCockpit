@@ -1,0 +1,17 @@
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    padding: "$width-1664,0,$height-786,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_FilebrowserScreenPanel"
+                    position: "0,0"
+                    width: "1690"
+                    height: "902"

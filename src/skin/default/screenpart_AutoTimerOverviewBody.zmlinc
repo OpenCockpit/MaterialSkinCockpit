@@ -1,0 +1,17 @@
+# the AutoTimers: their list (two lines each, in the font of the timer lists), the pager under it
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    size: "$width,$height"
+    pager: {gap: 0}
+    DayNameFont: "$timer_list_font"
+    EventNameFont: "$timer_list_font"
+    ServiceNameFont: "$timer_list_font"
+    iconMargin: "30"
+    itemCornerRadius: "$radius_item"
+    itemHeight: "$list_item_height_double"
+    name: "entries"
+    position: "0,0"
+    rowHeight: "42"
+    rowSplit1: "50"
+    rowSplit2: "45"

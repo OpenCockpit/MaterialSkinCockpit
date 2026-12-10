@@ -1,0 +1,68 @@
+# the content of the screen Standby: three lines, a name at the left and its value right of it; the clients that stream take the rest
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [400, "*"]
+    rows: [100, 100, "*"]
+    padding: "50,0,50,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    font: "md_display_small"
+                    size: "e,100"
+                    text: "Tuners in Use:"
+          - cell:
+              children:
+                - widget:
+                    font: "md_display_small"
+                    halign: "left"
+                    render: "Label"
+                    source: "session.FrontendInfo"
+                    valign: "top"
+                    children:
+                      - convert:
+                          type: "FrontendInfo"
+                          text: "STRING,24,0"
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    font: "md_display_small"
+                    size: "e,100"
+                    text: "Current Time:"
+          - cell:
+              children:
+                - widget:
+                    font: "md_display_small"
+                    halign: "left"
+                    render: "Label"
+                    source: "global.CurrentTime"
+                    valign: "top"
+                    children:
+                      - convert:
+                          type: "ClockToText"
+                          text: "Format:%F %H:%M"
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    font: "md_display_small"
+                    size: "e,100"
+                    text: "Streaming Info:"
+          - cell:
+              children:
+                - widget:
+                    font: "md_display_small"
+                    halign: "left"
+                    noWrap: "1"
+                    render: "Label"
+                    source: "session.CurrentService"
+                    valign: "top"
+                    children:
+                      - convert:
+                          type: "ClientsStreaming"
+                          text: "INFO_RESOLVE_SHORT"

@@ -1,0 +1,22 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    size: "$width,$height"
+    pager: {gap: 0}
+    font: "console_font"
+    foregroundColor: "md_on_surface"
+    itemHeight: "$list_item_height"
+    name: "text"
+    position: "0,0"
+    scrollbarMode: "showNever"
+    transparent: "1"
+# A ScrollLabel is a sixth of a line higher than its whole lines. The console font has no space above its letters, so the tops of
+# the letters of the next line would show in that strip: the window of the text is cut to its whole lines.
+- applet:
+    type: "onLayoutFinish"
+    text: |
+      from enigma import eSize
+      label = self["text"]
+      if getattr(label, "pageHeight", 0):
+          label.instance.resize(eSize(label.instance.size().width(), label.pageHeight))

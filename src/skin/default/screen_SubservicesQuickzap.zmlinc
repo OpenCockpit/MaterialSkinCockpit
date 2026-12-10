@@ -1,0 +1,12 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+screen:
+  name: "SubservicesQuickzap"
+  position: "$screen_center-384,$screen_center-15"
+  size: "768,300"
+  title: "Subservices"
+  children:
+    - include:
+        file: "screenpart_SubservicesQuickzapBody"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

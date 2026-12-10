@@ -1,0 +1,13 @@
+screen:
+  alphaBlend: "1"
+  name: "UnhandledKey"
+  position: "1797,41"
+  size: "56,68"
+  title: "UnhandledKey"
+  zPosition: "100"
+  children:
+    - include:
+        file: "screenpart_UnhandledKeyBody"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

@@ -1,0 +1,48 @@
+# the setup of AutoBouquetsMaker: the settings (the waiting text over them), their description, the pager
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*", 72, 25]
+    body:
+      - row:
+          # the settings, the waiting text
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+                    position: "0,0"
+                - widget:
+                    font: "md_body_medium"
+                    halign: "center"
+                    name: "pleasewait"
+                    position: "0,0"
+                    size: "e,($height-97)/$list_item_height*$list_item_height"
+                    transparent: "0"
+                    valign: "center"
+                    zPosition: "5"
+      - row:
+          # the description
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    name: "description"
+                    valign: "top"
+      - row:
+          # the pager
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "e"
+                    height: "25"
+                    connection: "config"

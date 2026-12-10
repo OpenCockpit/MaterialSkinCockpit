@@ -1,0 +1,26 @@
+# the content of the screen Mute: a rounded surface with the icon in the middle
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              halign: "center"
+              valign: "center"
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface"
+                    cornerRadius: "$radius_panel"
+                    size: "e,e"
+                    widgetBorderColor: "md_surface_container_high"
+                    widgetBorderWidth: "2"
+                    zPosition: "-11"
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/mute.svg"
+                    size: "50,50"
+                    zPosition: "12"

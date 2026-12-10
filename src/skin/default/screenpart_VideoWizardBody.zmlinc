@@ -1,0 +1,96 @@
+# The body of the video wizard (VideoWizard): the text of the step at the top; under it the picture of the port (portpic) and
+# beside it the choices (list) with their pager; the language (the red key, the active language) at the bottom; the remote
+# control at the right over the whole height.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    # the step | the remote control
+    columns: ["*", 154]
+    # text, gap, choices, gap, pager, (free), language
+    rows: [360, 12, "5*$list_item_height", 2, 25, "*", 50]
+    spacing: "20,0"
+    body:
+      - row:
+          # the text of the step
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "text"
+                    valign: "center"
+          # the remote control (the keys of the step)
+          - cell:
+              rowspan: 7
+              children:
+                - include:
+                    file: "screenpart_RemoteControl"
+                    position: "0,0"
+                    width: "e"
+                    height: "e"
+      - row:
+          - cell: {}
+      - row:
+          # the picture of the port; the choices beside it
+          - cell:
+              children:
+                - table:
+                    columns: [150, "*"]
+                    rows: ["*"]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    alphatest: "on"
+                                    name: "portpic"
+                                    size: "e,150"
+                                    transparent: "1"
+                                    zPosition: "10"
+                          - cell:
+                              children:
+                                - widget:
+                                    itemCornerRadius: "$radius_item"
+                                    itemHeight: "$list_item_height"
+                                    render: "Listbox"
+                                    size: "e,e"
+                                    source: "list"
+                                    children:
+                                      - include:
+                                          file: "screenpart_RowText"
+                                          position: "0,0"
+                                          width: "$width"
+                                          height: "$height"
+                                          row_text: "0"
+      - row:
+          - cell: {}
+      - row:
+          # the pager of the choices
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: ["*"]
+                    padding: "150,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - include:
+                                    file: "screenpart_Pager"
+                                    position: "0,0"
+                                    width: "e"
+                                    height: "e"
+                                    connection: "list"
+      - row:
+          - cell: {}
+      - row:
+          # the language
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_WizardPictureLang"
+                    position: "0,0"
+                    width: "e"
+                    height: "e"

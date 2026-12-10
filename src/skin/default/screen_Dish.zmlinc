@@ -1,0 +1,15 @@
+# The rotor while it turns (Dish, Screens/Dish.py): on a panel at the top right - the dish (blinking while the rotor turns:
+# Dishpixmap, a BlinkingPixmapConditional), the time it takes under it; from where, to where, on which tuner (a label and its
+# value each); the speed of the turn; the signal of the tuner (SNR) as a bar. The same as Dishpip, which has its own components.
+screen:
+  name: "Dish"
+  position: "1500,75"
+  size: "300,384"
+  title: "Dish"
+  zPosition: "-1"
+  children:
+    - include:
+        file: "screenpart_DishBody"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

@@ -1,0 +1,107 @@
+# laid out by tables: a row for each line of elements (and for the space between two lines); the elements of a line are
+# in the columns of a table of their own
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    columns: ["*"]
+    rows: [75, 64, 90, 45]
+    body:
+      # the autostart: its icon (off and on share the place), its text
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [48, 950]
+                    rows: ["*"]
+                    spacing: "31,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    alphatest: "blend"
+                                    name: "autostart_off"
+                                    pixmap: "icons/status_off.png"
+                                    size: "e,48"
+                                    zPosition: "1"
+                                - widget:
+                                    alphatest: "blend"
+                                    name: "autostart_on"
+                                    pixmap: "icons/status_on.png"
+                                    size: "e,48"
+                                    zPosition: "2"
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    foregroundColor: "md_primary"
+                                    name: "lab1"
+      - row:
+          - cell: {}
+      # the place and the size of the swap file
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [224, 330, "*"]
+                    rows: [45, 45]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    name: "lab2"
+                                    valign: "center"
+                          - cell:
+                              colspan: 2
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    name: "labplace"
+                                    valign: "center"
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    name: "lab3"
+                                    valign: "center"
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    name: "labsize"
+                                    valign: "center"
+                          - cell: {}
+      # the state: inactive and active share the place
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [224, 150]
+                    rows: ["*"]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    name: "lab4"
+                                    valign: "center"
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_key_red"
+                                    font: "md_body_large"
+                                    halign: "center"
+                                    name: "inactive"
+                                    valign: "center"
+                                - widget:
+                                    backgroundColor: "md_key_green"
+                                    font: "md_body_large"
+                                    halign: "center"
+                                    name: "active"
+                                    valign: "center"
+                                    zPosition: "1"

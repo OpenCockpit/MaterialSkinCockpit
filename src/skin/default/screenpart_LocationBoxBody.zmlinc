@@ -1,0 +1,60 @@
+# laid out by two tables: the upper one chooses the directory (heading, the chosen target, the directories), the lower one the
+# bookmarks (heading, list, pager)
+- param: {name: "width"}
+- param: {name: "height"}
+# upper: heading, the directories; the target lies in the first line of the directories
+- table:
+    width: "$width"
+    columns: ["*"]
+    rows: [43, 310]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "text"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "target"
+                    size: "e,43"
+                    valign: "center"
+                - widget:
+                    name: "filelist"
+                    scrollbarMode: "showOnDemand"
+                    selectionDisabled: "1"
+                    size: "e,e"
+                    zPosition: "1"
+# lower: heading, the bookmarks (6 lines), pager
+- table:
+    width: "$width"
+    columns: ["*"]
+    rows: [43, "6*$list_item_height", 25]
+    padding: "0,0,411,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "textbook"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "booklist"
+                    zPosition: "2"
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    width: "e"
+                    height: "25"
+                    connection: "booklist"

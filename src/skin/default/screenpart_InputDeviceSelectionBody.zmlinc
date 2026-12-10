@@ -1,0 +1,15 @@
+- param: {name: "width"}
+- param: {name: "height"}
+- include:
+    file: "screenpart_ListPagerInfo"
+    position: "0,0"
+    width: "$width"
+    height: "$height"
+    info_source: "introduction"
+    list_gap: "0"
+    list_source: "list"
+    list_template: "screenpart_RowText"
+    row_height: "$list_item_height"
+    row_text: "1"
+    strip_font: "md_body_medium"
+    strip_height: "72"

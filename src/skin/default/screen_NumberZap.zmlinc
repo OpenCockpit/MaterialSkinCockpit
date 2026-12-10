@@ -1,0 +1,12 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+screen:
+  name: "NumberZap"
+  position: "150,67"
+  size: "860,155"
+  title: "Channel"
+  children:
+    - include:
+        file: "screenpart_NumberZapBody"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

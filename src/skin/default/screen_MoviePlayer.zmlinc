@@ -1,0 +1,9 @@
+screen:
+  name: "MoviePlayer"
+  title: "InfoBar"
+  children:
+    - include:
+        file: "screenpart_Player"
+        position: "38,860"
+        width: "$width"
+        height: "$height"

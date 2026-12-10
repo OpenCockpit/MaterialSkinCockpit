@@ -1,0 +1,86 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    columns: ["*"]
+    rows: [39, 50, 342, 39]
+    spacing: "0,39"
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    name: "prompt"
+                    noWrap: "1"
+                    size: "810,39"
+                    valign: "top"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    foregroundColor: "md_on_surface_variant"
+                    halign: "right"
+                    name: "language"
+                    position: "0,0"
+                    size: "0,0"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_headline_medium"
+                    halign: "right"
+                    name: "text"
+                    noWrap: "1"
+                    position: "0,0"
+                    size: "968,50"
+                    valign: "center"
+                    widgetBorderColor: "md_outline_variant"
+                    widgetBorderWidth: "1"
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface"
+                    position: "0,0"
+                    size: "968,342"
+                    widgetBorderColor: "md_outline_variant"
+                    widgetBorderWidth: "1"
+                    zPosition: "-5"
+                - table:
+                    columns: [968]
+                    rows: [340]
+                    padding: "1,0,1,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    name: "list"
+                                    selectionDisabled: "1"
+                                    transparent: "1"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    foregroundColor: "md_on_surface_variant"
+                    name: "locale"
+                    size: "800,39"
+                - table:
+                    columns: [100]
+                    rows: ["*"]
+                    padding: "856,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    halign: "right"
+                                    name: "mode"
+                                    valign: "center"

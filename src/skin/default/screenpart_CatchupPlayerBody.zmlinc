@@ -1,0 +1,343 @@
+# the content of the screen CatchupPlayer: the panel at the bottom of the screen. Left the status of the player (icon, speed), right of it
+# the area with the time, the icons of the stream and the recording, a line, the name of the service with the progress bar and
+# the clock with the date, right of a vertical line. Everything is laid out by tables, no element is moved by a few pixels.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [1839]
+    rows: ["*", 184]
+    padding: "38,0,0,34"
+    body:
+      - row:
+      - row:
+          # the panel: a rounded surface with the inner area in a rim of 2 px; the status is in front of it, left
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_container_high"
+                    cornerRadius: "$radius_window"
+                    zPosition: "-11"
+                - table:
+                    columns: [332, "*"]
+                    rows: ["*"]
+                    padding: "0,2,2,2"
+                    body:
+                      - row:
+                          # the status: the icon in the middle of the area, the speed right of it
+                          - cell:
+                              children:
+                                - table:
+                                    columns: ["*", 90, "*"]
+                                    rows: ["*", 90, "*"]
+                                    body:
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell: {}
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    alphatest: "blend"
+                                                    name: "statusicon"
+                                                    pixmaps: "icons/pvr/play.svg,icons/pvr/pause.svg,icons/pvr/stop.svg,icons/pvr/ff.svg,icons/pvr/rew.svg,icons/pvr/slow.svg"
+                                                    zPosition: "3"
+                                          - cell:
+                                              children:
+                                                - table:
+                                                    columns: [90]
+                                                    rows: ["*"]
+                                                    padding: "10,0"
+                                                    body:
+                                                      - row:
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    font: "md_headline_large_emphasized"
+                                                                    foregroundColor: "md_on_surface"
+                                                                    halign: "left"
+                                                                    name: "speed"
+                                                                    transparent: "1"
+                                                                    valign: "center"
+                                      - row:
+                                          - cell: {}
+                          # the inner area
+                          - cell:
+                              children:
+                                - eLabel:
+                                    backgroundColor: "md_surface"
+                                    cornerRadius: "$radius_window_inner"
+                                    zPosition: "-10"
+                                - table:
+                                    columns: [30, 1170, 60, 2, "*"]
+                                    rows: [51, 2, 88, 12, "*"]
+                                    body:
+                                      # the time, the recording, the audio and the video icons
+                                      - row:
+                                          - cell:
+                                              colspan: 5
+                                              children:
+                                                - table:
+                                                    columns: [440, 445, 49, 266, 85, 10, 80, 80]
+                                                    rows: ["*"]
+                                                    padding: "35,15"
+                                                    body:
+                                                      - row:
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    backgroundColor: "md_surface"
+                                                                    font: "md_title_small_emphasized"
+                                                                    foregroundColor: "md_on_surface"
+                                                                    halign: "left"
+                                                                    name: "time_info"
+                                                                    transparent: "1"
+                                                                    valign: "center"
+                                                          - cell: {}
+                                                          - cell:
+                                                              halign: "center"
+                                                              valign: "center"
+                                                              children:
+                                                                - widget:
+                                                                    pixmap: "icons/rec2.png"
+                                                                    render: "Pixmap"
+                                                                    size: "49,22"
+                                                                    source: "session.RecordState"
+                                                                    zPosition: "2"
+                                                                    children:
+                                                                      - convert:
+                                                                          type: "ConditionalShowHide"
+                                                                          text: "Blink,4000,1000"
+                                                          - cell: {}
+                                                          - cell:
+                                                              halign: "center"
+                                                              valign: "center"
+                                                              children:
+                                                                - widget:
+                                                                    alphatest: "blend"
+                                                                    path: "icons/audioicon"
+                                                                    render: "AudioIcon"
+                                                                    size: "85,50"
+                                                                    source: "session.CurrentService"
+                                                                    zPosition: "10"
+                                                                    children:
+                                                                      - convert:
+                                                                          type: "VAudioInfo"
+                                                                          text: "AudioIcon"
+                                                          - cell: {}
+                                                          # the codec
+                                                          - cell:
+                                                              halign: "center"
+                                                              valign: "center"
+                                                              children:
+                                                                - widget:
+                                                                    pixmap: "icons/videoicon/mpeg2.png"
+                                                                    render: "Pixmap"
+                                                                    size: "80,40"
+                                                                    source: "session.CurrentService"
+                                                                    zPosition: "2"
+                                                                    children:
+                                                                      - convert:
+                                                                          type: "ServiceInfo"
+                                                                          text: "IsVideoMPEG2"
+                                                                      - convert:
+                                                                          type: "ConditionalShowHide"
+                                                                - widget:
+                                                                    pixmap: "icons/videoicon/h264.png"
+                                                                    render: "Pixmap"
+                                                                    size: "80,40"
+                                                                    source: "session.CurrentService"
+                                                                    zPosition: "2"
+                                                                    children:
+                                                                      - convert:
+                                                                          type: "ServiceInfo"
+                                                                          text: "IsVideoAVC"
+                                                                      - convert:
+                                                                          type: "ConditionalShowHide"
+                                                                - widget:
+                                                                    pixmap: "icons/videoicon/h265.png"
+                                                                    render: "Pixmap"
+                                                                    size: "80,40"
+                                                                    source: "session.CurrentService"
+                                                                    zPosition: "2"
+                                                                    children:
+                                                                      - convert:
+                                                                          type: "ServiceInfo"
+                                                                          text: "IsVideoHEVC"
+                                                                      - convert:
+                                                                          type: "ConditionalShowHide"
+                                                          # the resolution
+                                                          - cell:
+                                                              halign: "center"
+                                                              valign: "center"
+                                                              children:
+                                                                - widget:
+                                                                    pixmap: "icons/videoicon/480.png"
+                                                                    render: "Pixmap"
+                                                                    size: "80,40"
+                                                                    source: "session.CurrentService"
+                                                                    zPosition: "2"
+                                                                    children:
+                                                                      - convert:
+                                                                          type: "ServiceInfo"
+                                                                          text: "Is480"
+                                                                      - convert:
+                                                                          type: "ConditionalShowHide"
+                                                                - widget:
+                                                                    pixmap: "icons/videoicon/576.png"
+                                                                    render: "Pixmap"
+                                                                    size: "80,40"
+                                                                    source: "session.CurrentService"
+                                                                    zPosition: "2"
+                                                                    children:
+                                                                      - convert:
+                                                                          type: "ServiceInfo"
+                                                                          text: "Is576"
+                                                                      - convert:
+                                                                          type: "ConditionalShowHide"
+                                                                - widget:
+                                                                    pixmap: "icons/videoicon/720.png"
+                                                                    render: "Pixmap"
+                                                                    size: "80,40"
+                                                                    source: "session.CurrentService"
+                                                                    zPosition: "2"
+                                                                    children:
+                                                                      - convert:
+                                                                          type: "ServiceInfo"
+                                                                          text: "Is720"
+                                                                      - convert:
+                                                                          type: "ConditionalShowHide"
+                                                                - widget:
+                                                                    pixmap: "icons/videoicon/1080.png"
+                                                                    render: "Pixmap"
+                                                                    size: "80,40"
+                                                                    source: "session.CurrentService"
+                                                                    zPosition: "2"
+                                                                    children:
+                                                                      - convert:
+                                                                          type: "ServiceInfo"
+                                                                          text: "Is1080"
+                                                                      - convert:
+                                                                          type: "ConditionalShowHide"
+                                                                - widget:
+                                                                    pixmap: "icons/videoicon/4k.png"
+                                                                    render: "Pixmap"
+                                                                    size: "80,40"
+                                                                    source: "session.CurrentService"
+                                                                    zPosition: "2"
+                                                                    children:
+                                                                      - convert:
+                                                                          type: "ServiceInfo"
+                                                                          text: "Is4K"
+                                                                      - convert:
+                                                                          type: "ConditionalShowHide"
+                                      # the line under them
+                                      - row:
+                                          - cell:
+                                              colspan: 5
+                                              children:
+                                                - table:
+                                                    columns: ["*"]
+                                                    rows: ["*"]
+                                                    padding: "10,10"
+                                                    body:
+                                                      - row:
+                                                          - cell:
+                                                              children:
+                                                                - eLabel:
+                                                                    backgroundColor: "md_surface_container_highest"
+                                                                    zPosition: "-9"
+                                      # the name of the service; right of it the vertical line, the clock and the date
+                                      - row:
+                                          - cell: {}
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    font: "md_headline_medium"
+                                                    noWrap: "1"
+                                                    render: "Label"
+                                                    source: "session.CurrentService"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    children:
+                                                      - convert:
+                                                          type: "ServiceName"
+                                                          text: "Name"
+                                          - cell: {}
+                                          - cell:
+                                              rowspan: 3
+                                              valign: "center"
+                                              children:
+                                                - eLabel:
+                                                    backgroundColor: "md_surface_container_highest"
+                                                    size: "e,100"
+                                                    zPosition: "-9"
+                                          - cell:
+                                              rowspan: 3
+                                              children:
+                                                - table:
+                                                    columns: ["*"]
+                                                    rows: ["*", 60, 40, "*"]
+                                                    body:
+                                                      - row:
+                                                          - cell: {}
+                                                      - row:
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    backgroundColor: "md_surface"
+                                                                    font: "md_display_medium_emphasized"
+                                                                    foregroundColor: "md_on_surface"
+                                                                    halign: "center"
+                                                                    render: "Label"
+                                                                    source: "global.CurrentTime"
+                                                                    transparent: "1"
+                                                                    valign: "center"
+                                                                    zPosition: "20"
+                                                                    children:
+                                                                      - convert:
+                                                                          type: "ClockToText"
+                                                                          text: "Default"
+                                                      - row:
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    backgroundColor: "md_surface"
+                                                                    font: "md_title_medium_emphasized"
+                                                                    foregroundColor: "md_on_surface"
+                                                                    halign: "center"
+                                                                    render: "Label"
+                                                                    source: "global.CurrentTime"
+                                                                    transparent: "1"
+                                                                    valign: "center"
+                                                                    zPosition: "20"
+                                                                    children:
+                                                                      - convert:
+                                                                          type: "ClockToText"
+                                                                          text: "Format: %d %B"
+                                                      - row:
+                                                          - cell: {}
+                                      # the progress bar over its track
+                                      - row:
+                                          - cell: {}
+                                          - cell:
+                                              valign: "center"
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    cornerRadius: "$radius_bar_thick"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    render: "Progress"
+                                                    source: "progress"
+                                                    transparent: "1"
+                                                    zPosition: "2"
+                                                - eLabel:
+                                                    backgroundColor: "md_surface_container"
+                                                    size: "e,4"
+                                                    transparent: "0"
+                                                    zPosition: "1"
+                                          - cell: {}
+                                      - row:
+                                          - cell: {}

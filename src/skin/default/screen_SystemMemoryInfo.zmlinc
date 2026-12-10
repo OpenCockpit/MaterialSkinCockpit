@@ -1,0 +1,8 @@
+screen:
+  name: "SystemMemoryInfo"
+  children:
+    - include:
+        file: "screen_About"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

@@ -1,0 +1,35 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*", 25]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    itemCornerRadius: "$radius_item"
+                    position: "0,0"
+                    render: "Listbox"
+                    size: "$width,($height-25)/$list_item_height*$list_item_height"
+                    source: "list"
+                    transparent: "0"
+                    children:
+                      - include:
+                          file: "screenpart_RowText"
+                          position: "0,0"
+                          width: "$width"
+                          height: "$height"
+                          row_text: "0"
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "$width"
+                    height: "25"
+                    connection: "list"

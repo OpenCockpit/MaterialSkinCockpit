@@ -1,0 +1,26 @@
+screen:
+  name: "DreamExplorerII"
+  title: "Dream-Explorer"
+  children:
+    - include:
+        file: "screenpart_ScreenMedium"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+        content: "screenpart_DreamExplorerIIBody"
+    # the menu key
+    - table:
+        width: "$width"
+        height: "$height"
+        columns: [36]
+        rows: [26]
+        padding: "1018,0,793,0"
+        body:
+          - row:
+              - cell:
+                  children:
+                    - ePixmap:
+                        alphatest: "blend"
+                        pixmap: "buttons/key_menu.png"
+                        size: "e,e"
+                        zPosition: "2"

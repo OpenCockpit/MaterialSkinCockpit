@@ -1,0 +1,83 @@
+# the content of the screen SortbyChoiceBox
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: [30, 30, 30, 30, 30, 30, 30, 30]
+    spacing: "0,15"
+    padding: "$window_small_body_x+$window_small_body_width-64,0,$window_small_body_y+7,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/default.png"
+                    size: "52,e"
+                    transparent: "1"
+                    zPosition: "2"
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/newtop.png"
+                    size: "52,e"
+                    transparent: "1"
+                    zPosition: "2"
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/az.png"
+                    size: "52,e"
+                    transparent: "1"
+                    zPosition: "2"
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/faz.png"
+                    size: "52,e"
+                    transparent: "1"
+                    zPosition: "2"
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/shuffle.png"
+                    size: "52,e"
+                    transparent: "1"
+                    zPosition: "2"
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/oldtop.png"
+                    size: "52,e"
+                    transparent: "1"
+                    zPosition: "2"
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/za.png"
+                    size: "52,e"
+                    transparent: "1"
+                    zPosition: "2"
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/fza.png"
+                    size: "52,e"
+                    transparent: "1"
+                    zPosition: "2"

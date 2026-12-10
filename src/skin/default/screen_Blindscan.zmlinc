@@ -1,0 +1,14 @@
+screen:
+  name: "Blindscan"
+  title: "Blind scan"
+  children:
+    - include:
+        file: "screenpart_ConfigScreen"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+    - include:
+        file: "screenpart_BlindscanBody"
+        position: "504,283"
+        width: "720"
+        height: "405"

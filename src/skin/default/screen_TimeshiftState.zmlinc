@@ -1,0 +1,12 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+screen:
+  name: "TimeshiftState"
+  position: "163,804"
+  size: "1600,58"
+  zPosition: "0"
+  children:
+    - include:
+        file: "screenpart_TimeshiftStateBody"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

@@ -1,0 +1,280 @@
+- param: {name: "width"}
+- param: {name: "height"}
+# The weather of a place (MSNWeather): at the top its name (left), the time and the place of the observation (right); the weather
+# of now - the icon, the temperatures, the condition, the wind, the humidity; the next five days, each a column: the day, its icon, its
+# temperatures.
+- table:
+    width: "$width"
+    columns: ["*", "*", "*", "*", "*"]
+    # header, gap, the weather of now, gap, the five days: the day, gap, the icon, gap, the temperatures
+    rows: [80, 30, 240, 30, 40, 20, 132, 8, 70]
+    body:
+      - row:
+          - cell:
+              colspan: 5
+              children:
+                - table:
+                    columns: [600, "*", 450]
+                    rows: ["*"]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_headline_large_emphasized"
+                                    render: "Label"
+                                    source: "caption"
+                                    zPosition: "1"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - table:
+                                    columns: ["*"]
+                                    rows: [30, 40]
+                                    spacing: "0,10"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    font: "md_label_medium"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    source: "observationtime"
+                                                    zPosition: "1"
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    font: "md_label_medium"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    source: "observationpoint"
+                                                    zPosition: "1"
+      - row:
+          - cell: {colspan: 5}
+      - row:
+          - cell:
+              colspan: 5
+              children:
+                - table:
+                    columns: [350, 80, 200, 40, 300]
+                    rows: ["*"]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    alphatest: "blend"
+                                    name: "currenticon"
+                                    zPosition: "1"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - table:
+                                    columns: ["*"]
+                                    rows: [80, 40]
+                                    padding: "0,0,50,0"
+                                    spacing: "0,10"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    font: "md_headline_large_emphasized"
+                                                    render: "Label"
+                                                    source: "currentTemp"
+                                                    valign: "center"
+                                                    zPosition: "1"
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    font: "md_headline_small_emphasized"
+                                                    render: "Label"
+                                                    source: "feelsliketemp"
+                                                    valign: "center"
+                                                    zPosition: "1"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - table:
+                                    columns: ["*"]
+                                    rows: [40, 40, 40]
+                                    padding: "0,0,50,0"
+                                    spacing: "0,10"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    font: "md_headline_small_emphasized"
+                                                    render: "Label"
+                                                    source: "condition"
+                                                    valign: "center"
+                                                    zPosition: "1"
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    font: "md_headline_small_emphasized"
+                                                    render: "Label"
+                                                    source: "wind_condition"
+                                                    valign: "center"
+                                                    zPosition: "1"
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    font: "md_headline_small_emphasized"
+                                                    render: "Label"
+                                                    source: "humidity"
+                                                    valign: "center"
+                                                    zPosition: "1"
+      - row:
+          - cell: {colspan: 5}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_headline_small_emphasized"
+                    halign: "center"
+                    render: "Label"
+                    source: "weekday1"
+                    valign: "center"
+                    zPosition: "1"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_headline_small_emphasized"
+                    halign: "center"
+                    render: "Label"
+                    source: "weekday2"
+                    valign: "center"
+                    zPosition: "1"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_headline_small_emphasized"
+                    halign: "center"
+                    render: "Label"
+                    source: "weekday3"
+                    valign: "center"
+                    zPosition: "1"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_headline_small_emphasized"
+                    halign: "center"
+                    render: "Label"
+                    source: "weekday4"
+                    valign: "center"
+                    zPosition: "1"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_headline_small_emphasized"
+                    halign: "center"
+                    render: "Label"
+                    source: "weekday5"
+                    valign: "center"
+                    zPosition: "1"
+      - row:
+          - cell: {colspan: 5}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    alphatest: "blend"
+                    name: "weekday1_icon"
+                    zPosition: "1"
+          - cell:
+              children:
+                - widget:
+                    alphatest: "blend"
+                    name: "weekday2_icon"
+                    zPosition: "1"
+          - cell:
+              children:
+                - widget:
+                    alphatest: "blend"
+                    name: "weekday3_icon"
+                    zPosition: "1"
+          - cell:
+              children:
+                - widget:
+                    alphatest: "blend"
+                    name: "weekday4_icon"
+                    zPosition: "1"
+          - cell:
+              children:
+                - widget:
+                    alphatest: "blend"
+                    name: "weekday5_icon"
+                    zPosition: "1"
+      - row:
+          - cell: {colspan: 5}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_small_emphasized"
+                    halign: "center"
+                    render: "Label"
+                    source: "weekday1_temp"
+                    valign: "top"
+                    zPosition: "1"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_small_emphasized"
+                    halign: "center"
+                    render: "Label"
+                    source: "weekday2_temp"
+                    valign: "top"
+                    zPosition: "1"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_small_emphasized"
+                    halign: "center"
+                    render: "Label"
+                    source: "weekday3_temp"
+                    valign: "top"
+                    zPosition: "1"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_small_emphasized"
+                    halign: "center"
+                    render: "Label"
+                    source: "weekday4_temp"
+                    valign: "top"
+                    zPosition: "1"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_small_emphasized"
+                    halign: "center"
+                    render: "Label"
+                    source: "weekday5_temp"
+                    valign: "top"
+                    zPosition: "1"

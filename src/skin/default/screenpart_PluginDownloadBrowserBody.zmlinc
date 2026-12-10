@@ -1,0 +1,41 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*", 25]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    itemCornerRadius: "$radius_item"
+                    name: "list"
+                    position: "0,0"
+                    size: "$width,$height-54"
+                - table:
+                    columns: [1110]
+                    rows: [130]
+                    padding: "280,0,15,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_title_large"
+                                    halign: "center"
+                                    name: "text"
+                                    transparent: "1"
+                                    valign: "center"
+                                    zPosition: "-1"
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "$width"
+                    height: "25"
+                    connection: "list"

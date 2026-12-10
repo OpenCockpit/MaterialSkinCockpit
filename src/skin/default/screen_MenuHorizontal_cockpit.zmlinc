@@ -1,0 +1,16 @@
+# The cockpit menu as two grids of icons, each on a panel of its own (screenpart_CockpitGridBody): the panels are 8 px wider than the body
+# of the window on both sides and start 20 px above it, so the body is placed by the screen here, like the window, not by the frame.
+screen:
+  name: "MenuHorizontal_cockpit"
+  children:
+    - include:
+        file: "screenpart_Window"
+        position: "center"
+        width: "$window_large_width"
+        height: "$window_large_height"
+        window_inset_x: "$window_large_body_x"
+    - include:
+        file: "screenpart_CockpitGridBody"
+        position: "$window_large_body_x-8,$window_large_body_y-20"
+        width: "$window_large_body_width+16"
+        height: "830"

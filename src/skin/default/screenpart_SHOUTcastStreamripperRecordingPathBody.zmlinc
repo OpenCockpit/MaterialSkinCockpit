@@ -1,0 +1,44 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: [560, "*", 35, 25]
+    padding: "14,0,15,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    enableWrapAround: "1"
+                    font: "md_body_small"
+                    foregroundColor: "md_on_surface_variant"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "35"
+                    name: "filelist"
+                    position: "0,0"
+                    size: "e,560"
+                    zPosition: "1"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_secondary"
+                    name: "target"
+                    position: "0,0"
+                    size: "e,35"
+                    valign: "center"
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "e"
+                    height: "25"
+                    connection: "filelist"

@@ -1,0 +1,85 @@
+# The body of the wizards (DefaultWizard, StartWizard, NetworkWizard): the text of the step at the top; under it the choices
+# (a list, or the settings of the step: config, over each other - the wizard has one of them) with their pager; the language
+# (the red key, the active language) at the bottom; the remote control at the right over the whole height.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    # the step | the remote control
+    columns: ["*", 154]
+    # text, gap, choices, gap, pager, (free), language
+    rows: [360, 12, "5*$list_item_height", 2, 25, "*", 50]
+    spacing: "20,0"
+    body:
+      - row:
+          # the text of the step
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "text"
+                    valign: "center"
+          # the remote control (the keys of the step)
+          - cell:
+              rowspan: 7
+              children:
+                - include:
+                    file: "screenpart_RemoteControl"
+                    position: "0,0"
+                    width: "e"
+                    height: "e"
+      - row:
+          - cell: {}
+      - row:
+          # the choices: a list, or the settings of the step (over it)
+          - cell:
+              children:
+                - widget:
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    render: "Listbox"
+                    source: "list"
+                    children:
+                      - include:
+                          file: "screenpart_RowText"
+                          position: "0,0"
+                          width: "$width"
+                          height: "$height"
+                          row_text: "0"
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+                    transparent: "1"
+                    zPosition: "1"
+      - row:
+          - cell: {}
+      - row:
+          # their pager
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "e"
+                    height: "e"
+                    connection: "list"
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "e"
+                    height: "e"
+                    connection: "config"
+      - row:
+          - cell: {}
+      - row:
+          # the language
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_WizardPictureLang"
+                    position: "0,0"
+                    width: "e"
+                    height: "e"

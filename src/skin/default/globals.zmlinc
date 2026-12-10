@@ -1,0 +1,45 @@
+# the key icons of the button bar (Common/screenpart_ButtonsBar): in the directory of this skin
+- global:
+    name: "buttons_dir"
+    value: "buttons"
+
+# plain: the frame of a window without header and footer (the second infobar), defined like the frames of Common
+# (frames.zmlinc): its size, the edge around its surface (window_surface_x at the sides, window_plain_surface_y at the top and
+# the bottom), the padding between its surface and its body, and the body rectangle that follows from all of them.
+# screenpart_ScreenPlain draws it (screenpart_WindowPlain) and places the body that a screen_* file hands in (content=) in it.
+- global:
+    name: "window_plain_width"
+    value: "1728"
+- global:
+    name: "window_plain_height"
+    value: "990"
+- global:
+    name: "window_plain_surface_y"
+    value: "20"
+- global:
+    name: "window_plain_padding_x"
+    value: "$window_padding_x"
+- global:
+    name: "window_plain_padding_top"
+    value: "$window_padding_top"
+- global:
+    name: "window_plain_padding_bottom"
+    value: "$window_padding_bottom"
+- global:
+    name: "window_plain_body_x"
+    value: "$window_surface_x+$window_plain_padding_x"
+- global:
+    name: "window_plain_body_y"
+    value: "$window_plain_surface_y+$window_plain_padding_top"
+- global:
+    name: "window_plain_trim_x"
+    value: "2*$window_surface_x+2*$window_plain_padding_x"
+- global:
+    name: "window_plain_trim_y"
+    value: "20+2*$window_plain_surface_y+$window_plain_padding_top+$window_plain_padding_bottom"
+- global:
+    name: "window_plain_body_width"
+    value: "$window_plain_width-$window_plain_trim_x"
+- global:
+    name: "window_plain_body_height"
+    value: "$window_plain_height-$window_plain_trim_y"

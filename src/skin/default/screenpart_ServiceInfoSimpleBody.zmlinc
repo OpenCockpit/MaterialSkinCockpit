@@ -1,0 +1,12 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    size: "$width,$height"
+    pager: {gap: 0}
+    font: "md_body_medium"
+    itemHeight: "$list_item_height"
+    name: "infolist"
+    position: "0,0"
+    scrollbarMode: "showNever"
+    selectionDisabled: "1"

@@ -1,0 +1,23 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    size: "$width,$height"
+    pager: {gap: 0}
+    itemCornerRadius: "$radius_item"
+    itemHeight: "$list_item_height"
+    position: "0,0"
+    render: "Listbox"
+    source: "languages"
+    children:
+      - convert:
+          type: "TemplatedMultiContent"
+          text: |
+                    {
+                        "template": [
+                            MultiContentEntryText(pos = ($list_indent+100, 0), size = (300, $list_item_height), flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = 1), # index 1 is the language name,
+                            MultiContentEntryPixmap(pos = ($list_indent, 2), size = (60, 40), png = 2), # index 2 is the pixmap
+                        ],
+                        "fonts": [parseFont("md_body_medium")],
+                        "itemHeight": $list_item_height
+                    }

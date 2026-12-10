@@ -1,0 +1,15 @@
+# The messages received by the test of HDMI-CEC (HdmiTestInfoScreen, Extensions/HdmiTest), in a window of the small size: the
+# list of the messages (rxtext), as many rows as fit in the body.
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    position: "0,0"
+    size: "$width,$height//$list_item_height*$list_item_height"
+    backgroundColor: "md_surface"
+    enableWrapAround: "1"
+    font: "md_title_large"
+    foregroundColor: "md_on_surface"
+    itemHeight: "$list_item_height"
+    name: "rxtext"
+    scrollbarMode: "showNever"
+    transparent: "1"

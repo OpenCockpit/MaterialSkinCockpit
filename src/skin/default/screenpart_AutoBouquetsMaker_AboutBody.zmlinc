@@ -1,0 +1,35 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*", 142]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_medium"
+                    name: "about"
+                    position: "0,0"
+                    size: "$width,$height"
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: ["*", 176]
+                    rows: [142]
+                    body:
+                      - row:
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    alphatest: "blend"
+                                    backgroundColor: "md_surface"
+                                    conditional: "oealogo"
+                                    name: "oealogo"
+                                    transparent: "1"

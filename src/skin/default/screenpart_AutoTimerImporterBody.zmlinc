@@ -1,0 +1,12 @@
+# the import of an AutoTimer: the list of its settings, the pager under it
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    size: "$width,$height"
+    pager: {gap: 0}
+    backgroundColor: "md_surface"
+    enableWrapAround: "1"
+    itemCornerRadius: "$radius_item"
+    itemHeight: "$list_item_height"
+    name: "list"
+    position: "0,0"

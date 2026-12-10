@@ -1,0 +1,173 @@
+# Inadyn: autostart and state (disabled/active, stopped/running over each other), then a line for each setting - its name, its value;
+# the system with its icon (active/inactive over each other)
+# a line is as high as its row less the space under it: the widgets have the height of the line
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    columns: [150, 165, 270, 195]
+    rows: [115, 116, 60, 60, 97, 48]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    name: "autostart"
+                    size: "e,49"
+                    transparent: "0"
+                    valign: "center"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_key_red"
+                    font: "md_body_large"
+                    halign: "center"
+                    name: "labdisabled"
+                    size: "150,49"
+                    valign: "center"
+                    zPosition: "1"
+                - widget:
+                    backgroundColor: "md_key_green"
+                    font: "md_body_large"
+                    halign: "center"
+                    name: "labactive"
+                    size: "150,49"
+                    valign: "center"
+                    zPosition: "2"
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    foregroundColor: "md_warning"
+                    name: "status"
+                    position: "30,0"
+                    size: "225,49"
+                    transparent: "0"
+                    valign: "center"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_key_red"
+                    font: "md_body_large"
+                    halign: "center"
+                    name: "labstop"
+                    size: "150,49"
+                    valign: "center"
+                    zPosition: "1"
+                - widget:
+                    backgroundColor: "md_key_green"
+                    font: "md_body_large"
+                    halign: "center"
+                    name: "labrun"
+                    size: "150,49"
+                    valign: "center"
+                    zPosition: "2"
+      - row:
+          - cell:
+              colspan: 2
+              children:
+                - widget:
+                    font: "md_body_large"
+                    name: "time"
+                    size: "225,90"
+                    transparent: "1"
+                    valign: "center"
+          - cell:
+              colspan: 2
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    name: "labtime"
+                    size: "e,90"
+                    valign: "center"
+      - row:
+          - cell:
+              colspan: 2
+              children:
+                - widget:
+                    font: "md_body_large"
+                    name: "username"
+                    size: "225,45"
+                    transparent: "1"
+                    valign: "center"
+          - cell:
+              colspan: 2
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    name: "labuser"
+                    size: "e,45"
+                    valign: "center"
+      - row:
+          - cell:
+              colspan: 2
+              children:
+                - widget:
+                    font: "md_body_large"
+                    name: "password"
+                    size: "225,45"
+                    transparent: "1"
+                    valign: "center"
+          - cell:
+              colspan: 2
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    name: "labpass"
+                    size: "e,45"
+                    valign: "center"
+      - row:
+          - cell:
+              colspan: 2
+              children:
+                - widget:
+                    font: "md_body_large"
+                    name: "alias"
+                    size: "225,45"
+                    transparent: "1"
+                    valign: "center"
+          - cell:
+              colspan: 2
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    name: "labalias"
+                    size: "e,45"
+                    valign: "top"
+      - row:
+          - cell:
+              colspan: 2
+              children:
+                - widget:
+                    alphatest: "on"
+                    name: "sinactive"
+                    pixmap: "icons/status_off.png"
+                    position: "0,center"
+                    size: "32,32"
+                    zPosition: "1"
+                - widget:
+                    alphatest: "on"
+                    name: "sactive"
+                    pixmap: "icons/status_on.png"
+                    position: "0,center"
+                    size: "32,32"
+                    zPosition: "2"
+                - widget:
+                    font: "md_body_large"
+                    name: "system"
+                    position: "60,0"
+                    size: "225,e"
+                    transparent: "1"
+                    valign: "center"
+          - cell:
+              colspan: 2
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    name: "labsys"
+                    valign: "center"

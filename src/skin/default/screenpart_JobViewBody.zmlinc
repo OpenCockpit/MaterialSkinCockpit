@@ -1,0 +1,83 @@
+# The progress of a job (JobView, Screens/TaskView.py): its name, the current task, the progress bar with its percentage centred
+# on it, the status, the setting under it (what to do after the job).
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    padding: "0,0,36,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: [52, 45, 54, 43, "*"]
+                    spacing: "0,58"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_title_large"
+                                    position: "0,0"
+                                    render: "Label"
+                                    size: "e,52"
+                                    source: "job_name"
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_title_large"
+                                    position: "0,0"
+                                    render: "Label"
+                                    size: "e,45"
+                                    source: "job_task"
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    cornerRadius: $radius_bar_thick*3
+                                    backgroundColor: "md_surface_container"
+                                    borderWidth: "2"
+                                    foregroundColor: "md_primary"
+                                    position: "0,0"
+                                    render: "Progress"
+                                    size: "e,54"
+                                    transparent: "0"
+                                    source: "job_progress"
+                                - widget:
+                                    font: "md_headline_medium"
+                                    foregroundColor: "md_primary_container"
+                                    halign: "center"
+                                    position: "0,0"
+                                    render: "Label"
+                                    size: "e,54"
+                                    source: "job_progress"
+                                    transparent: "1"
+                                    valign: "center"
+                                    zPosition: "2"
+                                    children:
+                                      - convert:
+                                          type: "ProgressToText"
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_title_large"
+                                    position: "0,0"
+                                    render: "Label"
+                                    size: "e,43"
+                                    source: "job_status"
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_medium"
+                                    itemCornerRadius: "$radius_item"
+                                    itemHeight: "$list_item_height"
+                                    name: "config"
+                                    position: "0,0"
+                                    size: "e,1*$list_item_height"

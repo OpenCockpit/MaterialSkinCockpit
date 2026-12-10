@@ -1,0 +1,317 @@
+# the values (right of the labels) end 20 px before the cover (screenpart_tmdb1Body), which starts 342 px before the end of the body
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    columns: ["*"]
+    rows: [716, 46]
+    body:
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [700, 40, 150, 15, 389]
+                    rows: [716]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - table:
+                                    columns: [700]
+                                    rows: [656]
+                                    padding: "0,0,60,0"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_title_large"
+                                                    halign: "block"
+                                                    name: "fulldescription"
+                                                    scrollbarMode: "showNever"
+                                                    transparent: "1"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - table:
+                                    columns: [150]
+                                    rows: [105, 4, 34, 123, 42, 8, 42, 8, 42, 8, 42, 108, 42, 8, 42, 8, 42, 8]
+                                    body:
+                                      - row:
+                                          - cell:
+                                              rowspan: 3
+                                              children:
+                                                - table:
+                                                    columns: [100]
+                                                    rows: [105, 34]
+                                                    padding: "0,50"
+                                                    spacing: "0,4"
+                                                    body:
+                                                      - row:
+                                                          - cell:
+                                                              children:
+                                                                - ePixmap:
+                                                                    alphatest: "blend"
+                                                                    pixmap: "/usr/lib/enigma2/python/Plugins/Extensions/tmdb/pic/star.png"
+                                                                    position: "0,0"
+                                                                    scale: "1"
+                                                                    size: "100,100"
+                                                                    transparent: "1"
+                                                                    zPosition: "0"
+                                                                - widget:
+                                                                    backgroundColor: "md_primary"
+                                                                    font: "md_body_small"
+                                                                    foregroundColor: "md_shadow"
+                                                                    halign: "center"
+                                                                    name: "rating"
+                                                                    size: "100,100"
+                                                                    transparent: "1"
+                                                                    valign: "center"
+                                                                    zPosition: "2"
+                                                      - row:
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    font: "md_body_small"
+                                                                    halign: "center"
+                                                                    name: "votes_brackets"
+                                                                    transparent: "1"
+                                                                    zPosition: "2"
+                                      - row:
+                                      - row:
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface_container_highest"
+                                                    font: "md_title_large"
+                                                    foregroundColor: "md_on_surface"
+                                                    name: "year_txt"
+                                                    transparent: "1"
+                                                    zPosition: "2"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface_container_highest"
+                                                    font: "md_title_large"
+                                                    foregroundColor: "md_on_surface"
+                                                    name: "country_txt"
+                                                    transparent: "1"
+                                                    zPosition: "2"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface_container_highest"
+                                                    font: "md_title_large"
+                                                    foregroundColor: "md_on_surface"
+                                                    name: "runtime_txt"
+                                                    transparent: "1"
+                                                    zPosition: "2"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface_container_highest"
+                                                    font: "md_title_large"
+                                                    foregroundColor: "md_on_surface"
+                                                    name: "votes_txt"
+                                                    transparent: "1"
+                                                    zPosition: "2"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface_container_highest"
+                                                    font: "md_title_large"
+                                                    foregroundColor: "md_on_surface"
+                                                    name: "director_txt"
+                                                    transparent: "1"
+                                                    zPosition: "2"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface_container_highest"
+                                                    font: "md_title_large"
+                                                    foregroundColor: "md_on_surface"
+                                                    name: "author_txt"
+                                                    transparent: "1"
+                                                    zPosition: "2"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface_container_highest"
+                                                    font: "md_title_large"
+                                                    foregroundColor: "md_on_surface"
+                                                    name: "genre_txt"
+                                                    transparent: "1"
+                                      - row:
+                                          - cell: {}
+                          - cell: {}
+                          - cell:
+                              children:
+                                - table:
+                                    columns: [389]
+                                    rows: [100, 166, 42, 8, 42, 8, 42, 8, 42, 108, 42, 8, 42, 8, 42]
+                                    padding: "0,0,0,8"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - table:
+                                                    columns: [100]
+                                                    rows: [100]
+                                                    padding: "5,284"
+                                                    body:
+                                                      - row:
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    alphatest: "blend"
+                                                                    name: "fsklogo"
+                                                                    zPosition: "2"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface_container_highest"
+                                                    font: "md_title_large"
+                                                    foregroundColor: "md_on_surface"
+                                                    name: "year"
+                                                    transparent: "1"
+                                                    zPosition: "2"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface_container_highest"
+                                                    font: "md_title_large"
+                                                    foregroundColor: "md_on_surface"
+                                                    name: "country"
+                                                    transparent: "1"
+                                                    zPosition: "2"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface_container_highest"
+                                                    font: "md_title_large"
+                                                    foregroundColor: "md_on_surface"
+                                                    name: "runtime"
+                                                    transparent: "1"
+                                                    zPosition: "2"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface_container_highest"
+                                                    font: "md_title_large"
+                                                    foregroundColor: "md_on_surface"
+                                                    name: "votes"
+                                                    transparent: "1"
+                                                    zPosition: "2"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface_container_highest"
+                                                    font: "md_title_large"
+                                                    foregroundColor: "md_on_surface"
+                                                    name: "director"
+                                                    transparent: "1"
+                                                    zPosition: "2"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface_container_highest"
+                                                    font: "md_title_large"
+                                                    foregroundColor: "md_on_surface"
+                                                    name: "author"
+                                                    transparent: "1"
+                                                    zPosition: "2"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface_container_highest"
+                                                    font: "md_title_large"
+                                                    foregroundColor: "md_on_surface"
+                                                    name: "genre"
+                                                    transparent: "1"
+                                                    zPosition: "2"
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [700, 40, 150, 15, 389]
+                    rows: [46]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - table:
+                                    columns: [700]
+                                    rows: [25]
+                                    padding: "0,0,21,0"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - include:
+                                                    file: "screenpart_Pager"
+                                                    position: "0,0"
+                                                    width: "e"
+                                                    height: "e"
+                                                    connection: "fulldescription"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface_container_highest"
+                                    font: "md_title_large"
+                                    foregroundColor: "md_on_surface"
+                                    name: "studio_txt"
+                                    transparent: "1"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface_container_highest"
+                                    font: "md_title_large"
+                                    foregroundColor: "md_on_surface"
+                                    name: "studio"
+                                    transparent: "1"
+                                    zPosition: "2"

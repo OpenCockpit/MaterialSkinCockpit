@@ -1,0 +1,41 @@
+screen:
+  name: "NetworkAdapterTest"
+  title: "Network test"
+  children:
+    - include:
+        file: "screenpart_ScreenFull"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+        content: "screenpart_NetworkAdapterTestBody"
+    # the key and the text of "edit settings" next to each other
+    - table:
+        width: "$width"
+        height: "$height"
+        columns: [40, 370]
+        rows: [40]
+        spacing: "10,0"
+        padding: "880,0,1020,0"
+        body:
+          - row:
+              - cell:
+                  valign: "center"
+                  children:
+                    - widget:
+                        alphatest: "blend"
+                        backgroundColor: "md_surface_container_high"
+                        name: "EditSettingsButton"
+                        pixmaps: "buttons/key_grey.png,buttons/key_blue.png"
+                        size: "e,20"
+                        zPosition: "20"
+              - cell:
+                  children:
+                    - widget:
+                        backgroundColor: "md_surface_container_high"
+                        font: "md_body_small"
+                        foregroundColors: "md_on_surface,md_outline,md_success"
+                        halign: "left"
+                        name: "EditSettings_Text"
+                        size: "e,e"
+                        valign: "center"
+                        zPosition: "21"

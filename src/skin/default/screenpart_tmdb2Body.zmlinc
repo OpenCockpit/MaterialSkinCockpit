@@ -1,0 +1,31 @@
+# TMDb, the list: the list of what was found and its pager (the data is not shown: size 0)
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    conditional: "data"
+    font: "md_label_medium"
+    name: "data"
+    position: "0,0"
+    size: "0,0"
+- table:
+    columns: [830]
+    rows: ["15*$list_item_height", 25]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    conditional: "list"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "list"
+                    transparent: "1"
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "e"
+                    height: "25"
+                    connection: "list"

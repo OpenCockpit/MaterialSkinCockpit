@@ -1,0 +1,14 @@
+screen:
+  name: "DVDPlayer"
+  title: "InfoBar"
+  children:
+    - include:
+        file: "screenpart_Player"
+        position: "38,860"
+        width: "$width"
+        height: "$height"
+    - include:
+        file: "screenpart_DVDPlayerBody"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

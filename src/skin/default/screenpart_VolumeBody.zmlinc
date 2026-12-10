@@ -1,0 +1,61 @@
+# the content of the screen Volume: a panel with the speaker icon, the bar and the value
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    # the panel, the icon with the gap to the bar (42+17), the bar with the gap to the value (320+10), the value
+    columns: [8, 59, 330, 72]
+    rows: ["*"]
+    padding: "0,5"
+    body:
+      - row:
+          - cell:
+              children:
+                # the panel
+                - eLabel:
+                    backgroundColor: "md_surface"
+                    cornerRadius: "$radius_panel"
+                    position: "0,0"
+                    size: "$width,$height"
+                    widgetBorderColor: "md_surface_container_high"
+                    widgetBorderWidth: "2"
+                    zPosition: "-11"
+          - cell:
+              valign: "center"
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "menu/audio_icon.svg"
+                    size: "42,38"
+                    zPosition: "-9"
+          # the bar over its track
+          - cell:
+              valign: "center"
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_container"
+                    cornerRadius: "$radius_bar_thin"
+                    size: "320,4"
+                    zPosition: "1"
+                - widget:
+                    backgroundColor: "md_surface"
+                    cornerRadius: "$radius_bar_thin"
+                    foregroundColor: "md_tertiary"
+                    name: "Volume"
+                    orientation: "orLeftToRight"
+                    size: "320,4"
+                    zPosition: "2"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_headline_small_emphasized"
+                    foregroundColor: "md_on_surface"
+                    halign: "center"
+                    render: "VolumeText"
+                    size: "e,e"
+                    source: "global.CurrentTime"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "20"

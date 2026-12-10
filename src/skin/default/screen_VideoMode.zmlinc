@@ -1,0 +1,11 @@
+screen:
+  name: "VideoMode"
+  position: "127,67"
+  size: "600,75"
+  title: "VideoMode"
+  children:
+    - include:
+        file: "screenpart_VideoModeBody"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

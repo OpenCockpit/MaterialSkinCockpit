@@ -1,0 +1,61 @@
+# the list of the timers (the TimerList component), the description of the selected timer at its right
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*", 1, 530]
+    rows: ["*"]
+    spacing: "19,0"
+    body:
+      - row:
+          # the timers, the pager under them
+          - cell:
+              children:
+                - widget:
+                    itemCornerRadius: "$radius_item"
+                    name: "timerlist"
+                    satPosLeft: "250"
+                    size: "$width-570,($height-25)/$list_item_height_double*$list_item_height_double"
+                - table:
+                    columns: ["*"]
+                    rows: ["*", 25]
+                    body:
+                      - row:
+                          - cell: {}
+                      - row:
+                          - cell:
+                              children:
+                                - include:
+                                    file: "screenpart_Pager"
+                                    position: "0,0"
+                                    width: "e"
+                                    height: "25"
+                                    connection: "timerlist"
+          # the vertical line
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_outline_variant"
+                    position: "0,0"
+                    size: "e,$height"
+                    zPosition: "-5"
+          # the description of the selected timer
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: ["*"]
+                    padding: "0,0,20,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface_container_low"
+                                    font: "md_body_large"
+                                    halign: "block"
+                                    name: "description"
+                                    size: "e,e"
+                                    transparent: "1"
+                                    valign: "center"

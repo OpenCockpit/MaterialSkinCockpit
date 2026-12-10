@@ -1,0 +1,431 @@
+# The fans and the temperatures (TempFanControl, SystemPlugins/TempFanControl), in a window of the medium size: the settings of
+# the fans (voltage, PWM) with their pager; under them the temperature sensors at the left and the fans (their speed) at the
+# right: the name and the value of each, 8 rows. Cancel and save are the red and the green key of the window (its footer).
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    # settings (4 rows), gap, sensors, (free)
+    rows: [207, 320]
+    spacing: "0,30"
+    body:
+      - row:
+          # the settings of the fans
+          - cell:
+              children:
+                - widget:
+                    pager: true
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+      - row:
+          # the temperatures at the left, the fans at the right
+          - cell:
+              children:
+                - table:
+                    columns: ["*", "*"]
+                    rows: ["*"]
+                    spacing: "60,0"
+                    body:
+                      - row:
+                          # the temperatures: the name of a sensor and its value, 8 rows
+                          - cell:
+                              children:
+                                - table:
+                                    columns: ["*", 150]
+                                    rows: [40, 40, 40, 40, 40, 40, 40, 40]
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    halign: "left"
+                                                    noWrap: "1"
+                                                    render: "Label"
+                                                    source: "SensorTempText0"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    source: "SensorTemp0"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    children:
+                                                      - convert:
+                                                          type: "SensorToText"
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    halign: "left"
+                                                    noWrap: "1"
+                                                    render: "Label"
+                                                    source: "SensorTempText1"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    source: "SensorTemp1"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    children:
+                                                      - convert:
+                                                          type: "SensorToText"
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    halign: "left"
+                                                    noWrap: "1"
+                                                    render: "Label"
+                                                    source: "SensorTempText2"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    source: "SensorTemp2"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    children:
+                                                      - convert:
+                                                          type: "SensorToText"
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    halign: "left"
+                                                    noWrap: "1"
+                                                    render: "Label"
+                                                    source: "SensorTempText3"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    source: "SensorTemp3"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    children:
+                                                      - convert:
+                                                          type: "SensorToText"
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    halign: "left"
+                                                    noWrap: "1"
+                                                    render: "Label"
+                                                    source: "SensorTempText4"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    source: "SensorTemp4"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    children:
+                                                      - convert:
+                                                          type: "SensorToText"
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    halign: "left"
+                                                    noWrap: "1"
+                                                    render: "Label"
+                                                    source: "SensorTempText5"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    source: "SensorTemp5"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    children:
+                                                      - convert:
+                                                          type: "SensorToText"
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    halign: "left"
+                                                    noWrap: "1"
+                                                    render: "Label"
+                                                    source: "SensorTempText6"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    source: "SensorTemp6"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    children:
+                                                      - convert:
+                                                          type: "SensorToText"
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    halign: "left"
+                                                    noWrap: "1"
+                                                    render: "Label"
+                                                    source: "SensorTempText7"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    source: "SensorTemp7"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    children:
+                                                      - convert:
+                                                          type: "SensorToText"
+                          # the fans: the name of a sensor and its value, 8 rows
+                          - cell:
+                              children:
+                                - table:
+                                    columns: ["*", 225]
+                                    rows: [40, 40, 40, 40, 40, 40, 40, 40]
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    halign: "left"
+                                                    noWrap: "1"
+                                                    render: "Label"
+                                                    source: "SensorFanText0"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    source: "SensorFan0"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    children:
+                                                      - convert:
+                                                          type: "SensorToText"
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    halign: "left"
+                                                    noWrap: "1"
+                                                    render: "Label"
+                                                    source: "SensorFanText1"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    source: "SensorFan1"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    children:
+                                                      - convert:
+                                                          type: "SensorToText"
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    halign: "left"
+                                                    noWrap: "1"
+                                                    render: "Label"
+                                                    source: "SensorFanText2"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    source: "SensorFan2"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    children:
+                                                      - convert:
+                                                          type: "SensorToText"
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    halign: "left"
+                                                    noWrap: "1"
+                                                    render: "Label"
+                                                    source: "SensorFanText3"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    source: "SensorFan3"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    children:
+                                                      - convert:
+                                                          type: "SensorToText"
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    halign: "left"
+                                                    noWrap: "1"
+                                                    render: "Label"
+                                                    source: "SensorFanText4"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    source: "SensorFan4"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    children:
+                                                      - convert:
+                                                          type: "SensorToText"
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    halign: "left"
+                                                    noWrap: "1"
+                                                    render: "Label"
+                                                    source: "SensorFanText5"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    source: "SensorFan5"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    children:
+                                                      - convert:
+                                                          type: "SensorToText"
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    halign: "left"
+                                                    noWrap: "1"
+                                                    render: "Label"
+                                                    source: "SensorFanText6"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    source: "SensorFan6"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    children:
+                                                      - convert:
+                                                          type: "SensorToText"
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    foregroundColor: "md_on_surface_variant"
+                                                    halign: "left"
+                                                    noWrap: "1"
+                                                    render: "Label"
+                                                    source: "SensorFanText7"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_medium"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    source: "SensorFan7"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    children:
+                                                      - convert:
+                                                          type: "SensorToText"

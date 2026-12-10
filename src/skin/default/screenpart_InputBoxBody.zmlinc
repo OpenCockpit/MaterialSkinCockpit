@@ -1,0 +1,43 @@
+# the text over the input line: a field on a picture of a key
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    columns: ["*"]
+    rows: [42, 78]
+    spacing: "0,63"
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "text"
+                    size: "e,e"
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [816]
+                    rows: [78]
+                    padding: "147,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - ePixmap:
+                                    alphatest: "blend"
+                                    pixmap: "buttons/vkey_text.png"
+                                    zPosition: "-1"
+                - table:
+                    columns: [806]
+                    rows: [50]
+                    padding: "152,0,14,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_headline_medium"
+                                    name: "input"
+                                    valign: "center"

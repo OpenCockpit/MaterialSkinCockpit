@@ -1,0 +1,52 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    padding: "29,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: ["11*$list_item_height", 21, 25, 75]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    enableWrapAround: "1"
+                                    font: "md_body_medium"
+                                    itemCornerRadius: "$radius_item"
+                                    itemHeight: "$list_item_height"
+                                    name: "devicelist"
+                                    size: "e,e"
+                                    transparent: "1"
+                      - row:
+                          - cell: {}
+                      - row:
+                          - cell:
+                              children:
+                                - include:
+                                    file: "screenpart_Pager"
+                                    position: "0,0"
+                                    width: "e"
+                                    height: "25"
+                                    connection: "devicelist"
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    alphatest: "blend"
+                                    font: "md_label_medium"
+                                    foregroundColor: "md_primary"
+                                    halign: "center"
+                                    name: "ConnStatus"
+                                    size: "e,e"
+                                    transparent: "1"
+                                    valign: "center"
+                                    zPosition: "1"

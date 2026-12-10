@@ -1,0 +1,232 @@
+# the slim movie selection: the list of the recordings left (the pager under it), a vertical line, the selected recording right
+# (picon and picture of the service, the service, the name, time/length/size, the description; under a line the free disk space)
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [1160, 20, 1, 34, "*"]
+    rows: ["*"]
+    body:
+      - row:
+          # the recordings (the waiting text over them while they are read), the pager
+          - cell:
+              children:
+                - widget:
+                    conditional: "waitingtext"
+                    font: "md_title_large"
+                    halign: "center"
+                    name: "waitingtext"
+                    size: "e,860"
+                    valign: "center"
+                    zPosition: "1"
+                - widget:
+                    columnsCompactDescription: "280,240,200"
+                    columnsOriginal: "270,300"
+                    compactColumn: "400"
+                    dateWidth: "260"
+                    dirShift: "10"
+                    font: "md_body_large"
+                    fontSizesCompact: "36,28"
+                    fontSizesMinimal: "34,30"
+                    fontSizesOriginal: "36,26,24"
+                    iconsWidth: "33"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "55"
+                    itemHeights: "107,78,50"
+                    name: "list"
+                    partIconeShiftCompact: "8"
+                    partIconeShiftMinimal: "12"
+                    partIconeShiftOriginal: "12"
+                    pbarHeight: "20"
+                    pbarLargeWidth: "72"
+                    pbarShift: "17"
+                    size: "e,825"
+                    spaceIconeText: "6"
+                    spaceLeft: "25"
+                    spaceRight: "25"
+                    transparent: "1"
+                    trashShift: "10"
+                    treeDescription: "250"
+                - table:
+                    columns: ["*"]
+                    rows: ["*", 25]
+                    body:
+                      - row:
+                          - cell: {}
+                      - row:
+                          - cell:
+                              children:
+                                - include:
+                                    file: "screenpart_Pager"
+                                    position: "0,0"
+                                    width: "e"
+                                    height: "25"
+                                    connection: "list"
+                                    pager_max_pages: "15"
+          - cell: {}
+          # the vertical line
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: [870]
+                    padding: "0,0,10,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - eLabel:
+                                    backgroundColor: "md_outline_variant"
+                                    size: "e,e"
+                                    zPosition: "-5"
+          - cell: {}
+          # the selected recording
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: [305, 40, 9, 43, 8, 40, 30, 280, 55, 2, 26, 38]
+                    body:
+                      - row:
+                          # the picon, the picture of the service
+                          - cell:
+                              children:
+                                - table:
+                                    columns: [200, "*", 435]
+                                    rows: [248]
+                                    body:
+                                      - row:
+                                          - cell:
+                                              valign: "center"
+                                              children:
+                                                - widget:
+                                                    render: "Picon"
+                                                    size: "e,120"
+                                                    source: "Service"
+                                                    zPosition: "12"
+                                                    children:
+                                                      - convert:
+                                                          type: "ServiceName"
+                                                          text: "Reference"
+                                          - cell: {}
+                                          - cell:
+                                              children:
+                                                - include:
+                                                    file: "screenpart_Pig"
+                                                    position: "0,0"
+                                                    width: "435"
+                                                    height: "248"
+                      - row:
+                          # the service of the recording
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_headline_small_emphasized"
+                                    foregroundColor: "md_on_surface"
+                                    halign: "left"
+                                    render: "Label"
+                                    size: "610,e"
+                                    source: "Service"
+                                    valign: "center"
+                                    children:
+                                      - convert:
+                                          type: "MovieInfo"
+                                          text: "RecordServiceName"
+                      - row:
+                          - cell: {}
+                      - row:
+                          # its name
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_title_large"
+                                    foregroundColor: "md_primary"
+                                    halign: "left"
+                                    render: "Label"
+                                    size: "610,e"
+                                    source: "Service"
+                                    transparent: "1"
+                                    valign: "center"
+                                    children:
+                                      - convert:
+                                          type: "EventName"
+                                          text: "Name"
+                      - row:
+                          - cell: {}
+                      - row:
+                          # its time, length and size
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_medium"
+                                    foregroundColor: "md_primary"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "Service"
+                                    valign: "center"
+                                    children:
+                                      - convert:
+                                          nostrip: "1"
+                                          type: "MovieInfo"
+                                          text: "  •  ,TIMECREATED,DURATION,FILESIZE"
+                      - row:
+                          - cell: {}
+                      - row:
+                          # its description
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface_container_low"
+                                    font: "md_body_large"
+                                    halign: "left"
+                                    options: "movetype=swimming,direction=top,startdelay=4000,pause=3000,steptime=50,pagelength=0,wrap,repeat=1"
+                                    render: "COCRunningText"
+                                    source: "Service"
+                                    transparent: "1"
+                                    valign: "top"
+                                    children:
+                                      - convert:
+                                          type: "EventName"
+                                          text: "ExtendedDescription"
+                      - row:
+                          - cell: {}
+                      - row:
+                          # a line
+                          - cell:
+                              children:
+                                - eLabel:
+                                    backgroundColor: "md_outline_variant"
+                                    text: ""
+                      - row:
+                          - cell: {}
+                      - row:
+                          # the free disk space
+                          - cell:
+                              children:
+                                - table:
+                                    columns: [32, 555]
+                                    rows: ["*"]
+                                    spacing: "23,0"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              valign: "center"
+                                              children:
+                                                - ePixmap:
+                                                    alphatest: "blend"
+                                                    pixmap: "icons/hddfree.png"
+                                                    scale: "1"
+                                                    size: "e,32"
+                                                    zPosition: "1"
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    font: "md_body_large"
+                                                    halign: "left"
+                                                    name: "freeDiskSpace"
+                                                    size: "e,e"

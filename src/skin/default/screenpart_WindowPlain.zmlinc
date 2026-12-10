@@ -1,0 +1,22 @@
+# A window without header and footer (the frame "plain", see globals.zmlinc): its edge and its surface, which leaves
+# window_surface_x of the edge at the left and the right, window_plain_surface_y at the top and the bottom. Drawn by
+# screenpart_ScreenPlain; width x height is the size of the frame, its last 20 px are free (like the windows of Common).
+# A frame (like screenpart_Window): what the screen places after it is relative to the window.
+screen:
+  frame: "true"
+  name: "WindowPlain"
+  children:
+    - param: {name: "width"}
+    - param: {name: "height"}
+    - eLabel:
+        backgroundColor: "md_surface_container_high"
+        cornerRadius: "$radius_window"
+        position: "0,0"
+        size: "$width,$height-20"
+        zPosition: "-11"
+    - eLabel:
+        backgroundColor: "md_surface"
+        cornerRadius: "$radius_window_inner"
+        position: "$window_surface_x,$window_plain_surface_y"
+        size: "$width-2*$window_surface_x,$height-20-2*$window_plain_surface_y"
+        zPosition: "-10"

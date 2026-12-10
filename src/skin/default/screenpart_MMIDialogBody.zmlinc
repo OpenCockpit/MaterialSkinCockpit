@@ -1,0 +1,65 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: [79, "*", 25]
+    body:
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [900]
+                    rows: [43]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_title_large"
+                                    name: "title"
+                - table:
+                    columns: [900]
+                    rows: [43]
+                    padding: "0,0,36,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_title_large"
+                                    name: "subtitle"
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: ["10*$list_item_height", 43]
+                    spacing: "0,52"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_medium"
+                                    itemCornerRadius: "$radius_item"
+                                    itemHeight: "$list_item_height"
+                                    name: "entries"
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_title_large"
+                                    name: "bottom"
+                                    size: "900,e"
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "$width"
+                    height: "25"
+                    connection: "entries"

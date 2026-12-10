@@ -1,0 +1,12 @@
+screen:
+  name: "AutoTimerSettings"
+  title: "AutoTimer Settings"
+  children:
+    - include:
+        file: "screen_AutoTimerEditor"
+        position: "0,0"
+    - include:
+        file: "screenpart_AutoTimerSettingsBody"
+        position: "1824,596"
+        width: "80"
+        height: "0"

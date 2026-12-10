@@ -1,0 +1,104 @@
+# the CI configuration over the whole body: the CAIDs (heading, lines, list), the services (heading, line, list over the rest of
+# the body; their information over it), the pager at the bottom
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    # heading, lines, gap, CAIDs, gap, heading, gap, line, services, pager
+    rows: [43, 1, 3, 12, 112, 12, 43, 3, 1, "*", 25]
+    body:
+      - row:
+          # the heading of the CAIDs
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_large"
+                    position: "0,0"
+                    render: "Label"
+                    source: "CAidList_desc"
+                    transparent: "1"
+      - row:
+          # the lines: a light one over a dark one
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_on_surface_variant"
+                    position: "0,0"
+                    size: "e,e"
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_shadow"
+                    position: "0,0"
+                    size: "e,e"
+      - row:
+          - cell: {}
+      - row:
+          # the CAIDs
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_large"
+                    position: "0,0"
+                    render: "Label"
+                    source: "CAidList"
+                    transparent: "1"
+      - row:
+          - cell: {}
+      - row:
+          # the heading of the services
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_large"
+                    position: "0,0"
+                    render: "Label"
+                    source: "ServiceList_desc"
+                    transparent: "1"
+      - row:
+          - cell: {}
+      - row:
+          # the line
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_on_surface_variant"
+                    position: "0,0"
+                    size: "e,e"
+      - row:
+          # the services: as many rows as fit; their information over them
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "ServiceList"
+                    position: "0,0"
+                    transparent: "1"
+                    zPosition: "1"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_large"
+                    position: "0,0"
+                    render: "Label"
+                    source: "ServiceList_info"
+                    transparent: "1"
+                    zPosition: "2"
+      - row:
+          # its pager
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "e"
+                    height: "e"
+                    connection: "ServiceList"

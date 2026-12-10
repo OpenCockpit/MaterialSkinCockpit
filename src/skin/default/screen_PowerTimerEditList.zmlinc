@@ -1,0 +1,10 @@
+screen:
+  name: "PowerTimerEditList"
+  title: "Power Timer List"
+  children:
+    - include:
+        file: "screenpart_ScreenLarge"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+        content: "screenpart_PowerTimerEditListBody"

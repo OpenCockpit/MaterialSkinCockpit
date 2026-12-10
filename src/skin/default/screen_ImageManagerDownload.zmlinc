@@ -1,0 +1,8 @@
+screen:
+  name: "ImageManagerDownload"
+  children:
+    - include:
+        file: "screenpart_VixList"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

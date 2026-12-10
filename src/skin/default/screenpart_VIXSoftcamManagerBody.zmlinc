@@ -1,0 +1,67 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: [225, "*"]
+    spacing: "0,46"
+    body:
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [255, 22, 360]
+                    rows: [45, 180]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_title_large"
+                                    foregroundColor: "md_on_surface"
+                                    halign: "left"
+                                    name: "lab2"
+                                    size: "e,e"
+                                    zPosition: "2"
+                          - cell: {}
+                          - cell:
+                              rowspan: 2
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    foregroundColor: "md_on_surface"
+                                    halign: "left"
+                                    name: "activecam"
+                                    noWrap: "1"
+                                    size: "e,e"
+                                    zPosition: "2"
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [255, 450]
+                    rows: ["9*$list_item_height"]
+                    spacing: "22,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    foregroundColor: "md_on_surface"
+                                    halign: "left"
+                                    name: "lab1"
+                                    size: "e,40"
+                                    zPosition: "2"
+                          - cell:
+                              children:
+                                - widget:
+                                    enableWrapAround: "1"
+                                    font: "md_body_medium"
+                                    foregroundColor: "md_on_surface"
+                                    itemCornerRadius: "$radius_item"
+                                    itemHeight: "$list_item_height"
+                                    name: "list"
+                                    size: "e,e"

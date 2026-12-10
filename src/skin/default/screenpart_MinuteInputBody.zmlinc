@@ -1,0 +1,43 @@
+# the content of the screen MinuteInput
+- param: {name: "width"}
+- param: {name: "height"}
+- ePixmap:
+    alphatest: "blend"
+    pixmap: "chzap_bg.png"
+    position: "0,0"
+    size: "364,86"
+    zPosition: "-9"
+- ePixmap:
+    alphatest: "blend"
+    pixmap: "chzap_overlay.png"
+    size: "360,82"
+    zPosition: "-8"
+# the label and the minutes, vertically centred in the panel
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [150, 150]
+    rows: ["*"]
+    padding: "30,0"
+    body:
+      - row:
+          - cell:
+              valign: "center"
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_title_large"
+                    foregroundColor: "md_secondary"
+                    size: "e,43"
+                    text: "Seek"
+                    transparent: "1"
+          - cell:
+              valign: "center"
+              children:
+                - widget:
+                    font: "md_title_large"
+                    halign: "right"
+                    name: "minutes"
+                    size: "e,43"
+                    transparent: "1"
+                    zPosition: "1"

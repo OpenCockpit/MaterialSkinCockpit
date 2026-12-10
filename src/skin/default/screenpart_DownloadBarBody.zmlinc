@@ -1,0 +1,110 @@
+# the line of a download or scan shown over the top of the screen: the action, the status, the tuner, the progress
+# (the screens downloader, AutoBouquetsMaker, TerrestrialScan, MisPlsLcnScan)
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [650, 40, 650, 43, 40, 37, 130, 20, 130, 30, 110]
+    rows: [45]
+    body:
+      - row:
+          # the action, the status
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_overlay"
+                    font: "md_title_large"
+                    name: "action"
+                    size: "e,e"
+          - cell: {}
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_overlay"
+                    font: "md_title_large"
+                    halign: "center"
+                    name: "status"
+                    size: "e,e"
+          - cell: {}
+          # the tuner: the lock (on / off, one of them shown), its number, the signal
+          - cell:
+              valign: "center"
+              children:
+                - widget:
+                    conditional: "Frontend"
+                    pixmap: "icons/status_on.png"
+                    render: "Pixmap"
+                    size: "38,36"
+                    source: "Frontend"
+                    children:
+                      - convert:
+                          type: "FrontendInfo"
+                          text: "LOCK"
+                      - convert:
+                          type: "ConditionalShowHide"
+                - widget:
+                    conditional: "Frontend"
+                    pixmap: "icons/status_off.png"
+                    render: "Pixmap"
+                    size: "38,36"
+                    source: "Frontend"
+                    children:
+                      - convert:
+                          type: "FrontendInfo"
+                          text: "LOCK"
+                      - convert:
+                          type: "ConditionalShowHide"
+                          text: "Invert"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_overlay"
+                    conditional: "tuner_text"
+                    font: "md_title_large"
+                    halign: "center"
+                    name: "tuner_text"
+                    size: "e,e"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_overlay"
+                    conditional: "Frontend"
+                    font: "md_title_large"
+                    halign: "left"
+                    render: "Label"
+                    size: "e,e"
+                    source: "Frontend"
+                    children:
+                      - convert:
+                          type: "FrontendInfo"
+                          text: "SNRdB"
+          - cell: {}
+          # the progress
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_overlay"
+                    font: "md_title_large"
+                    halign: "right"
+                    render: "Label"
+                    size: "e,e"
+                    source: "progress_text"
+                    children:
+                      - convert:
+                          type: "ProgressToText"
+                          text: "InText"
+          - cell: {}
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_overlay"
+                    font: "md_title_large"
+                    halign: "left"
+                    render: "Label"
+                    size: "e,e"
+                    source: "progress_text"
+                    children:
+                      - convert:
+                          type: "ProgressToText"
+                          text: "InPercent"

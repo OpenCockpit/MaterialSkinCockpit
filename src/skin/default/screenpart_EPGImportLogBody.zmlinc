@@ -1,0 +1,38 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*", 25]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "list"
+                    position: "0,0"
+                    size: "$width,12*$list_item_height"
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [1630]
+                    rows: ["*"]
+                    padding: "10,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    connection: "list"
+                                    pagerBackground: "md_surface"
+                                    pagerForeground: "md_on_surface"
+                                    render: "Pager"
+                                    size: "e,e"
+                                    transparent: "1"

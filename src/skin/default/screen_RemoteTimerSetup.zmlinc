@@ -1,0 +1,9 @@
+screen:
+  name: "RemoteTimerSetup"
+  title: "Timer entry"
+  children:
+    - include:
+        file: "screenpart_ConfigScreen"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

@@ -1,0 +1,50 @@
+# the content of the screen Processing: the title in the header, under it (24 px below) the description and, 20 px under that, the progress
+# bar. The screen moves the bar to the end of the window when the description changes its height.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [752]
+    rows: ["$window_popup_header_height", 24, 100, 20, 24]
+    padding: "24,0"
+    body:
+      # the title, centred in the header
+      - row:
+          - cell:
+              valign: "center"
+              children:
+                - widget:
+                    backgroundColor: "md_surface_container_high"
+                    font: "md_title_small_emphasized"
+                    foregroundColor: "md_primary"
+                    halign: "left"
+                    render: "Label"
+                    size: "e,40"
+                    source: "Title"
+                    valign: "center"
+                    zPosition: "2"
+      - row:
+      # the description
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_medium"
+                    halign: "center"
+                    name: "description"
+                    size: "e,e"
+                    valign: "top"
+      - row:
+      # the progress bar
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_container"
+                    cornerRadius: "$radius_bar_thick"
+                    foregroundColor: "md_primary"
+                    name: "progress"
+                    size: "e,e"
+                    transparent: "0"

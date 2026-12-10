@@ -1,0 +1,36 @@
+# the softcam settings, the information about the softcam under them
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["3*$list_item_height", "*"]
+    spacing: "0,27"
+    body:
+      - row:
+          # the settings
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+
+      - row:
+          # the information
+          - cell:
+              children:
+                - widget:
+                    font: "console_font"
+                    name: "info"
+# A ScrollLabel is a sixth of a line higher than its whole lines. The console font has no space above its letters, so the tops of
+# the letters of the next line would show in that strip: the window of the text is cut to its whole lines.
+- applet:
+    type: "onLayoutFinish"
+    text: |
+      from enigma import eSize
+      label = self["info"]
+      if getattr(label, "pageHeight", 0):
+          label.instance.resize(eSize(label.instance.size().width(), label.pageHeight))

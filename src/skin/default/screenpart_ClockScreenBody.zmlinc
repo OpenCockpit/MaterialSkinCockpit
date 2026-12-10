@@ -1,0 +1,28 @@
+# the content of the screen ClockScreen
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [180]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_transparent"
+                    borderColor: "md_shadow"
+                    borderWidth: "2"
+                    font: "md_headline_large_emphasized"
+                    foregroundColor: "md_warning"
+                    halign: "right"
+                    render: "Label"
+                    source: "global.CurrentTime"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "0"
+                    children:
+                      - convert:
+                          type: "ClockToText"
+                          text: "Format:%H:%M"

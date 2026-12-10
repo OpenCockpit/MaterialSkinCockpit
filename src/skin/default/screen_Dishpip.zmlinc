@@ -1,0 +1,15 @@
+# The rotor while it turns, in picture in picture (Dishpip, Screens/Dish.py): the same as Dish, with the components of Dishpip -
+# the dish blinks by its source (Dishpixmap, a Boolean), the tuner has no label of its own (the skin's, the same text as Dish's),
+# the signal is the one of the tuner of the picture in picture (Frontend).
+screen:
+  name: "Dishpip"
+  position: "1500,75"
+  size: "300,384"
+  title: ""
+  zPosition: "1"
+  children:
+    - include:
+        file: "screenpart_DishpipBody"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

@@ -1,0 +1,97 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    columns: ["*"]
+    rows: [43, 43, 43, 43, 43, 43, 43, 43, 43, 43, 43]
+    spacing: "0,2"
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "version"
+                    position: "0,0"
+                    size: "900,43"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "create"
+                    position: "0,0"
+                    size: "900,43"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "last_update"
+                    position: "0,0"
+                    size: "900,43"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "headersdb_size"
+                    position: "0,0"
+                    size: "900,43"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "descriptorsdb_size"
+                    position: "0,0"
+                    size: "900,43"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "indexesdb_size"
+                    position: "0,0"
+                    size: "900,43"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "aliasesdb_size"
+                    position: "0,0"
+                    size: "900,43"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "total_size"
+                    position: "0,0"
+                    size: "900,43"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "channels_count"
+                    position: "0,0"
+                    size: "900,43"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "events_count"
+                    position: "0,0"
+                    size: "900,43"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "hashes_count"
+                    position: "0,0"
+                    size: "900,43"

@@ -1,0 +1,116 @@
+# the graphical EPG of the infobar: the time line over three rows of the grid of the events, the marker of the current time along
+# the grid, in a frame; the bouquet list opens over the grid, the message while the events are gathered (lab1) is shown over it
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [20, "*"]
+    rows: [35, "*"]
+    body:
+      - row:
+          - cell: {}
+          # the frame (over all of the body), the line at the left of the grid; the time line
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface"
+                    cornerRadius: "$radius_panel"
+                    size: "e,$height"
+                    widgetBorderColor: "md_outline_variant"
+                    widgetBorderWidth: "1"
+                    zPosition: "-2"
+                # the line at the left of the grid, between the round corners of the frame
+                - table:
+                    position: "0,0"
+                    width: "1"
+                    height: "$height"
+                    columns: [1]
+                    rows: ["*"]
+                    padding: "0,0,$radius_panel,$radius_panel"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - eLabel:
+                                    backgroundColor: "md_outline_variant"
+                                    zPosition: "3"
+                # the time line, in the frame
+                - table:
+                    columns: ["*"]
+                    rows: ["*"]
+                    padding: "2,0"
+                    body:
+                      - row:
+                          - cell:
+                              valign: "center"
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    cornerRadius: "$radius_panel;top"
+                                    foregroundColor: "md_on_surface"
+                                    itemCornerRadius: "$radius_panel;top"
+                                    name: "timeline_text"
+                                    size: "e,29"
+                                    zPosition: "2"
+      - row:
+          # the marker of the current time, along the grid
+          - cell:
+              children:
+                - widget:
+                    alphatest: "blend"
+                    name: "timeline_now"
+                    pixmap: "window/timeline-now.png"
+                    scale: "1"
+                    size: "28,e"
+                    zPosition: "2"
+          # the grid of the events, over it the message and the bouquet list
+          - cell:
+              halign: "right"
+              children:
+                - widget:
+                    EntryActiveBackgroundColor: "md_error_container"
+                    EntryActiveBackgroundColorSelected: "md_inverse_surface"
+                    EntryBackgroundColor: "md_surface"
+                    EntryBackgroundColorSelected: "md_inverse_surface"
+                    EntryBorderColor: "md_outline_variant"
+                    EntryFont: "md_body_medium"
+                    EntryForegroundColor: "md_on_surface"
+                    EntryForegroundColorNowSelected: "md_inverse_on_surface"
+                    EntryForegroundColorSelected: "md_inverse_on_surface"
+                    EventBorderWidth: "1"
+                    EventNamePadding: "6"
+                    EventTextSidesMargin: "10"
+                    IconXPadding: "6"
+                    IconYPadding: "4"
+                    itemCornerRadius: "$radius_item"
+                    RecIconSize: "32"
+                    ServiceBorderWidth: "1"
+                    ServiceFont: "md_body_medium"
+                    ServiceForegroundColorNow: "md_primary"
+                    ServiceNameBackgroundColor: "md_surface_container_high"
+                    ServiceNameBackgroundColorSelected: "md_primary_container"
+                    ServiceNameForegroundColor: "md_on_surface"
+                    ServiceNamePadding: "6"
+                    backgroundColor: "md_surface"
+                    enableWrapAround: "1"
+                    itemHeight: "72"
+                    name: "list"
+                    size: "e,e"
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    foregroundColor: "md_on_surface"
+                    halign: "center"
+                    name: "lab1"
+                    size: "e,e"
+                    valign: "center"
+                    zPosition: "20"
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "bouquetlist"
+                    size: "384,e"
+                    transparent: "0"
+                    zPosition: "100"

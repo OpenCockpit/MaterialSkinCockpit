@@ -1,0 +1,12 @@
+screen:
+  name: "ClockScreen"
+  position: "$screen_center-118,30"
+  size: "235,55"
+  title: "Clock"
+  zPosition: "-1"
+  children:
+    - include:
+        file: "screenpart_ClockScreenBody"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

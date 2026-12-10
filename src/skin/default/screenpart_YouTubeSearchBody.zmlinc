@@ -1,0 +1,58 @@
+# YouTube, the search: the setting (the text to search for), the list of the searches under it; the help window over it
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: [80, "*"]
+    body:
+      - row:
+          # the setting, the help window (15 over it)
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: ["$list_item_height"]
+                    padding: "0,0,15,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_medium"
+                                    halign: "center"
+                                    itemCornerRadius: "$radius_item"
+                                    itemHeight: "$list_item_height"
+                                    name: "config"
+                                    zPosition: "1"
+                - table:
+                    columns: ["*"]
+                    rows: ["$list_item_height"]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - include:
+                                    file: "screenpart_HelpWindow"
+                                    position: "0,0"
+                                    width: "e"
+                                    height: "e"
+      - row:
+          # the searches
+          - cell:
+              children:
+                - widget:
+                    itemCornerRadius: "$radius_item"
+                    position: "0,0"
+                    render: "Listbox"
+                    size: "e,($height-15-65)/$list_item_height*$list_item_height"
+                    source: "list"
+                    transparent: "0"
+                    children:
+                      - include:
+                          file: "screenpart_RowText"
+                          position: "0,0"
+                          width: "$width"
+                          height: "$height-15"
+                          row_text: "0"

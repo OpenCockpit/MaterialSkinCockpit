@@ -1,0 +1,28 @@
+# the search of the weather plugin: the list of the places, the pager under it
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["13*$list_item_height", 25]
+    spacing: "0,765-13*$list_item_height"
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    conditional: "entrylist"
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "entrylist"
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "e"
+                    height: "25"
+                    connection: "entrylist"

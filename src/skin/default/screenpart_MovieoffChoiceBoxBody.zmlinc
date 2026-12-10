@@ -1,0 +1,83 @@
+# the content of the screen MovieoffChoiceBox
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: [30, 30, 30, 30, 30, 30, 30, 30]
+    spacing: "0,15"
+    padding: "$window_small_body_x+$window_small_body_width-64,0,$window_small_body_y+7,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/ask.png"
+                    size: "52,e"
+                    transparent: "1"
+                    zPosition: "2"
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/movielist.png"
+                    size: "52,e"
+                    transparent: "1"
+                    zPosition: "2"
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/quit.png"
+                    size: "52,e"
+                    transparent: "1"
+                    zPosition: "2"
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/pause.png"
+                    size: "52,e"
+                    transparent: "1"
+                    zPosition: "2"
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/playlist.png"
+                    size: "52,e"
+                    transparent: "1"
+                    zPosition: "2"
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/playlistquit.png"
+                    size: "52,e"
+                    transparent: "1"
+                    zPosition: "2"
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/loop.png"
+                    size: "52,e"
+                    transparent: "1"
+                    zPosition: "2"
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "icons/rep.png"
+                    size: "52,e"
+                    transparent: "1"
+                    zPosition: "2"

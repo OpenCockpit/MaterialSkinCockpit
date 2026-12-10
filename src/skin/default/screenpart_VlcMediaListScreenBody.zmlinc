@@ -1,0 +1,73 @@
+# The media of a VLC server (VlcMediaListScreen, Extensions/VlcPlayer), in a window of the large size: two tabs at the top, the
+# files and the play list (a pill each, filled while it is the selected one: filelist_button_sel, playlist_button_sel), the
+# list of the selected tab under them over the whole body (filelist and playlist at the same place: the screen shows one).
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [225, 20, 225, "*"]
+    # tabs, list
+    rows: [50, "*"]
+    spacing: "0,16"
+    body:
+      - row:
+          # the tab of the files
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "border/epg_off.png"
+                    zPosition: "2"
+                - widget:
+                    alphatest: "blend"
+                    name: "filelist_button_sel"
+                    pixmap: "border/epg_now_on.png"
+                    zPosition: "3"
+                - widget:
+                    font: "md_body_small"
+                    halign: "center"
+                    name: "filelist_text"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "4"
+          - cell: {}
+          # the tab of the play list
+          - cell:
+              children:
+                - ePixmap:
+                    alphatest: "blend"
+                    pixmap: "border/epg_off.png"
+                    zPosition: "2"
+                - widget:
+                    alphatest: "blend"
+                    name: "playlist_button_sel"
+                    pixmap: "border/epg_now_on.png"
+                    zPosition: "3"
+                - widget:
+                    font: "md_body_small"
+                    halign: "center"
+                    name: "playlist_text"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "4"
+          - cell: {}
+      - row:
+          # the list of the selected tab
+          - cell:
+              colspan: 4
+              children:
+                - widget:
+                    enableWrapAround: "1"
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    name: "filelist"
+                    transparent: "1"
+                    zPosition: "3"
+                - widget:
+                    enableWrapAround: "1"
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    name: "playlist"
+                    transparent: "1"
+                    zPosition: "3"

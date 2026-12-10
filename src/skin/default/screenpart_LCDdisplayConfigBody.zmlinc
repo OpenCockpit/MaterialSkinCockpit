@@ -1,0 +1,191 @@
+# the display: its settings left (their introduction and the pager under them); a vertical line; the three displays right, with their names, the version, the library and the about at the bottom
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["$width//2", 10, 1, 9, "*"]
+    rows: ["*"]
+    body:
+      - row:
+          # the settings, their introduction, the pager
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: ["*", 40, 25]
+                    padding: "0,0,0,24"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    enableWrapAround: "1"
+                                    font: "md_body_medium"
+                                    foregroundColor: "md_on_surface_variant"
+                                    itemCornerRadius: "$radius_item"
+                                    itemHeight: "$list_item_height"
+                                    name: "config"
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_small"
+                                    foregroundColor: "md_primary"
+                                    halign: "center"
+                                    noWrap: "1"
+                                    render: "Label"
+                                    size: "e,e"
+                                    source: "introduction"
+                                    valign: "center"
+                                    zPosition: "2"
+                      - row:
+                          - cell:
+                              children:
+                                - include:
+                                    file: "screenpart_Pager"
+                                    position: "0,0"
+                                    width: "e"
+                                    height: "e"
+                                    connection: "config"
+                                    pager_max_pages: "12"
+          - cell: {}
+          # the vertical line
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: ["*"]
+                    padding: "0,0,0,31"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - eLabel:
+                                    backgroundColor: "md_outline_variant"
+                                    zPosition: "-5"
+          - cell: {}
+          # the displays, their names; the version, the library, the about
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: ["($width/2-20)*540/922", 20, 215, "*", 34]
+                    body:
+                      # the first display, its name over it
+                      - row:
+                          - cell:
+                              halign: "center"
+                              valign: "center"
+                              children:
+                                - widget:
+                                    alphatest: "on"
+                                    name: "LCD1"
+                                    size: "e,e"
+                                    transparent: "1"
+                                    zPosition: "3"
+                                - widget:
+                                    font: "md_body_small"
+                                    foregroundColor: "md_secondary"
+                                    halign: "center"
+                                    render: "Label"
+                                    size: "461,35"
+                                    source: "LCD1text"
+                                    zPosition: "2"
+                      - row:
+                          - cell: {}
+                      # the second and the third display, their names over them
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    alphatest: "on"
+                                    name: "LCD2"
+                                    position: "0,0"
+                                    scale: "1"
+                                    size: "400,e"
+                                    transparent: "1"
+                                    zPosition: "3"
+                                - table:
+                                    columns: ["*", 400]
+                                    rows: ["*"]
+                                    body:
+                                      - row:
+                                          - cell: {}
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    alphatest: "on"
+                                                    name: "LCD3"
+                                                    scale: "1"
+                                                    size: "e,e"
+                                                    transparent: "1"
+                                                    zPosition: "3"
+                                - table:
+                                    columns: [400, "*", 400]
+                                    rows: [35]
+                                    padding: "0,0,109,0"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_small"
+                                                    foregroundColor: "md_secondary"
+                                                    halign: "center"
+                                                    render: "Label"
+                                                    size: "e,e"
+                                                    source: "LCD2text"
+                                                    zPosition: "2"
+                                          - cell: {}
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_small"
+                                                    foregroundColor: "md_secondary"
+                                                    halign: "center"
+                                                    render: "Label"
+                                                    size: "e,e"
+                                                    source: "LCD3text"
+                                                    zPosition: "2"
+                      - row:
+                          - cell: {}
+                      # the version, the library, the about
+                      - row:
+                          - cell:
+                              children:
+                                - table:
+                                    columns: ["*", 164, 264]
+                                    rows: ["*"]
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_small"
+                                                    foregroundColor: "md_surface_container_highest"
+                                                    halign: "left"
+                                                    render: "Label"
+                                                    size: "e,e"
+                                                    source: "Version"
+                                                    zPosition: "2"
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_small"
+                                                    foregroundColor: "md_error"
+                                                    halign: "center"
+                                                    render: "Label"
+                                                    size: "e,e"
+                                                    source: "LibUSB"
+                                                    zPosition: "2"
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_small"
+                                                    foregroundColor: "md_surface_container_highest"
+                                                    halign: "right"
+                                                    render: "Label"
+                                                    size: "e,e"
+                                                    source: "About"
+                                                    zPosition: "2"

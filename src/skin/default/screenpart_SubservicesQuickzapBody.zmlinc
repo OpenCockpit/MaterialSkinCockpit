@@ -1,0 +1,61 @@
+# the content of the screen SubservicesQuickzap: the heading and the number and the name of the subservice under it; the
+# recording marker over the end of the heading
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [21]
+    rows: [30]
+    padding: "675,0"
+    body:
+      - row:
+          - cell:
+              valign: "center"
+              children:
+                - widget:
+                    alphatest: "on"
+                    pixmap: "icons/record.png"
+                    render: "Pixmap"
+                    size: "e,21"
+                    source: "session.RecordState"
+                    zPosition: "2"
+                    children:
+                      - convert:
+                          type: "ConditionalShowHide"
+                          text: "Blink,1000,4000"
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [75, 630]
+    rows: [30, 43]
+    body:
+      - row:
+          - cell:
+              colspan: 2
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_container_lowest"
+                    font: "md_label_medium"
+                    size: "e,e"
+                    text: "Subservices"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_container_lowest"
+                    font: "md_title_large"
+                    name: "CurrentSubserviceNumber"
+                    size: "e,e"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_container_lowest"
+                    font: "md_title_large"
+                    render: "Label"
+                    size: "e,e"
+                    source: "session.CurrentService"
+                    children:
+                      - convert:
+                          type: "ServiceName"
+                          text: "Name"

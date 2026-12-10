@@ -1,0 +1,10 @@
+screen:
+  name: "CrossEPG_Providers"
+  title: "CrossEPG Providers"
+  children:
+    - include:
+        file: "screenpart_ScreenMedium"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+        content: "screenpart_CrossEPG_ProvidersBody"

@@ -1,0 +1,16 @@
+# the icons right of the entries of the list (one row of the list - $list_item_height - each, the first row at the top of the body)
+screen:
+  name: "SortbyChoiceBox"
+  title: ""
+  children:
+    - include:
+        file: "screenpart_ScreenSmall"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+        content: "screenpart_ChoiceBoxBody"
+    - include:
+        file: "screenpart_SortbyChoiceBoxBody"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

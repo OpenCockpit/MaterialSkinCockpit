@@ -1,0 +1,9 @@
+screen:
+  name: "TimeDateInput"
+  title: "Time/Date Input"
+  children:
+    - include:
+        file: "screenpart_ConfigScreen"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

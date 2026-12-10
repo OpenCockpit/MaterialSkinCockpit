@@ -1,0 +1,38 @@
+# the setup of CrossEPG: the settings, the information about the selected one, the pager
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*", 72, 25]
+    body:
+      - row:
+          # the settings
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+                    position: "0,0"
+      - row:
+          # the description
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    halign: "center"
+                    name: "information"
+                    valign: "top"
+      - row:
+          # the pager
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "e"
+                    height: "25"
+                    connection: "config"

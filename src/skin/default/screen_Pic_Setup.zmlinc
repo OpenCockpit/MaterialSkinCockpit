@@ -1,0 +1,9 @@
+screen:
+  name: "Pic_Setup"
+  title: "Settings"
+  children:
+    - include:
+        file: "screenpart_ConfigScreen"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

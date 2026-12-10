@@ -1,0 +1,56 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    columns: ["*"]
+    rows: [45, 30, 45, 330, 20, 6]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    foregroundColor: "md_on_surface"
+                    position: "0,0"
+                    render: "Label"
+                    size: "$width,45"
+                    source: "package"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    foregroundColor: "md_warning"
+                    position: "0,0"
+                    render: "Label"
+                    size: "$width,45"
+                    source: "status"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    cornerRadius: "$radius_bar"
+                    name: "slider"
+                    position: "0,0"
+                    size: "$width,20"
+                    zPosition: "100"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    alphatest: "blend"
+                    backgroundColor: "md_surface"
+                    cornerRadius: "$radius_bar_thin"
+                    foregroundColor: "md_on_surface_variant"
+                    name: "activityslider"
+                    position: "0,0"
+                    size: "$width,6"
+                    zPosition: "100"

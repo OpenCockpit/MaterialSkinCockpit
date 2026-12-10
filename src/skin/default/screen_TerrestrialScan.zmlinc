@@ -1,0 +1,11 @@
+screen:
+  name: "TerrestrialScan"
+  position: "0,0"
+  size: "1920,60"
+  backgroundColor: "md_surface_overlay"
+  children:
+    - include:
+        file: "screenpart_DownloadBarBody"
+        position: "10,5"
+        width: "$width"
+        height: "$height"

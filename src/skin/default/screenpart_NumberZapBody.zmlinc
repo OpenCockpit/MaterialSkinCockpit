@@ -1,0 +1,69 @@
+# the content of the screen NumberZap
+- param: {name: "width"}
+- param: {name: "height"}
+- ePixmap:
+    alphatest: "blend"
+    pixmap: "extzap_bg.png"
+    position: "0,0"
+    size: "860,155"
+    zPosition: "-12"
+- ePixmap:
+    alphatest: "blend"
+    pixmap: "extzap_overlay.png"
+    size: "856,151"
+    zPosition: "-11"
+# the channel number and name over the name of the service
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [10, 180, 150, "*"]
+    rows: [10, 62, 70, "*"]
+    body:
+      - row:
+          - cell: {}
+      - row:
+          - cell: {}
+          - cell:
+              valign: "center"
+              children:
+                - widget:
+                    alphatest: "blend"
+                    backgroundColor: "md_transparent"
+                    borderColor: "md_shadow"
+                    borderWidth: "2"
+                    font: "md_headline_medium"
+                    halign: "left"
+                    name: "channel"
+                    size: "e,60"
+                    transparent: "1"
+                    valign: "center"
+          - cell:
+              valign: "center"
+              children:
+                - widget:
+                    alphatest: "blend"
+                    backgroundColor: "md_transparent"
+                    borderColor: "md_shadow"
+                    borderWidth: "2"
+                    font: "md_headline_medium"
+                    halign: "left"
+                    name: "number"
+                    size: "e,60"
+                    transparent: "1"
+                    valign: "center"
+      - row:
+          - cell: {}
+          - cell:
+              colspan: 3
+              children:
+                - widget:
+                    alphatest: "blend"
+                    backgroundColor: "md_transparent"
+                    borderColor: "md_shadow"
+                    borderWidth: "2"
+                    font: "md_title_large"
+                    halign: "left"
+                    name: "servicename"
+                    size: "651,e"
+                    transparent: "1"
+                    valign: "center"

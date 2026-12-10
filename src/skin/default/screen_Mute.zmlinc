@@ -1,0 +1,14 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+screen:
+  cornerRadius: "$radius_popup"
+  name: "Mute"
+  position: "$screen_center-45,30"
+  size: "90,90"
+  title: "Mute"
+  zPosition: "10"
+  children:
+    - include:
+        file: "screenpart_MuteBody"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

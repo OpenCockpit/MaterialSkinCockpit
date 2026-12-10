@@ -1,0 +1,174 @@
+# IMDb: the poster and the status left; right of them the title, the rating (stars, and the rating right of them), and the
+# details, the menu, the extra information or the cast (the one that is shown) with their pagers, all as wide as the cell. What is
+# shown instead of each other is each a table of its own over the same space.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [350, "*"]
+    rows: ["*"]
+    spacing: "30,0"
+    body:
+      - row:
+          # the poster, the status
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: [470, 300]
+                    spacing: "0,20"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    alphatest: "blend"
+                                    backgroundColor: "md_transparent"
+                                    name: "poster"
+                                    size: "e,e"
+                                    transparent: "1"
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_small"
+                                    halign: "center"
+                                    name: "statusbar"
+                                    size: "e,e"
+                                    valign: "top"
+          # the title, the rating; the details, the extra information, the menu, the cast (the one that is shown) and their pagers
+          - cell:
+              children:
+                # the title; under it the stars and the rating right of them
+                - table:
+                    columns: [315, 20, "*"]
+                    rows: [50, 10, 50, "*"]
+                    body:
+                      - row:
+                          - cell:
+                              colspan: 3
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    foregroundColor: "md_secondary"
+                                    halign: "left"
+                                    name: "titellabel"
+                                    size: "e,e"
+                      - row:
+                          - cell: {}
+                      - row:
+                          - cell:
+                              valign: "center"
+                              children:
+                                - widget:
+                                    alphatest: "blend"
+                                    name: "starsbg"
+                                    pixmap: "/usr/lib/enigma2/python/Plugins/Extensions/IMDb/starsbar_empty.png"
+                                    size: "e,31"
+                                    zPosition: "2"
+                                - widget:
+                                    name: "stars"
+                                    pixmap: "/usr/lib/enigma2/python/Plugins/Extensions/IMDb/starsbar_filled.png"
+                                    size: "e,31"
+                                    transparent: "1"
+                                    zPosition: "3"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    foregroundColor: "md_on_surface_variant"
+                                    halign: "left"
+                                    name: "ratinglabel"
+                                    size: "e,e"
+                                    valign: "center"
+                # the details
+                - table:
+                    columns: ["*"]
+                    rows: [240]
+                    padding: "0,0,130,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    halign: "left"
+                                    name: "detailslabel"
+                                    size: "e,e"
+                # the menu
+                - table:
+                    columns: ["*"]
+                    rows: ["13*$list_item_height"]
+                    padding: "0,0,180,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_medium"
+                                    foregroundColor: "md_on_surface_variant"
+                                    itemCornerRadius: "$radius_item"
+                                    itemHeight: "$list_item_height"
+                                    name: "menu"
+                                    size: "e,e"
+                                    zPosition: "3"
+                # the extra information
+                - table:
+                    columns: ["*"]
+                    rows: [533]
+                    padding: "0,0,240,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_title_large"
+                                    foregroundColor: "md_on_surface_variant"
+                                    name: "extralabel"
+                                    scrollbarMode: "showNever"
+                                    size: "e,e"
+                # the cast
+                - table:
+                    columns: ["*"]
+                    rows: [369]
+                    padding: "0,0,370,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_title_large"
+                                    foregroundColor: "md_on_surface_variant"
+                                    name: "castlabel"
+                                    scrollbarMode: "showNever"
+                                    size: "e,e"
+                # the pagers (the one of the list that is shown), at the end
+                - table:
+                    columns: ["*"]
+                    rows: ["*", 25]
+                    body:
+                      - row:
+                          - cell: {}
+                      - row:
+                          - cell:
+                              children:
+                                - include:
+                                    file: "screenpart_Pager"
+                                    position: "0,0"
+                                    width: "e"
+                                    height: "e"
+                                    connection: "extralabel"
+                                - include:
+                                    file: "screenpart_Pager"
+                                    position: "0,0"
+                                    width: "e"
+                                    height: "e"
+                                    connection: "menu"
+                                - include:
+                                    file: "screenpart_Pager"
+                                    position: "0,0"
+                                    width: "e"
+                                    height: "e"
+                                    connection: "castlabel"

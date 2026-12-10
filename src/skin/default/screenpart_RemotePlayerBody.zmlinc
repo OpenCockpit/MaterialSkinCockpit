@@ -1,0 +1,63 @@
+# the content of the screen RemotePlayer
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    columns: [991]
+    rows: [88, 45]
+    padding: "0,0,606,0"
+    spacing: "0,15"
+    body:
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [915]
+                    rows: ["*"]
+                    padding: "75,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface_overlay"
+                                    font: "md_body_large"
+                                    foregroundColor: "md_on_surface"
+                                    halign: "center"
+                                    name: "ServiceName"
+                                    valign: "center"
+                                    zPosition: "1"
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [750]
+                    rows: ["*"]
+                    padding: "78,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface_overlay"
+                                    font: "md_body_small"
+                                    foregroundColor: "md_on_surface"
+                                    halign: "left"
+                                    name: "DateTime"
+                                    transparent: "1"
+                                    zPosition: "1"
+                - table:
+                    columns: [450]
+                    rows: ["*"]
+                    padding: "541,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface_overlay"
+                                    font: "md_body_small"
+                                    foregroundColor: "md_on_surface"
+                                    halign: "right"
+                                    name: "IP"
+                                    transparent: "1"
+                                    zPosition: "2"

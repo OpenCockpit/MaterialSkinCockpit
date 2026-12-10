@@ -1,0 +1,10 @@
+screen:
+  name: "IMDB"
+  title: "Internet Movie Database Details Plugin"
+  children:
+    - include:
+        file: "screenpart_ScreenLarge"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+        content: "screenpart_IMDBBody"

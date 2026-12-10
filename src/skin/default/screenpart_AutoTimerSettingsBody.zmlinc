@@ -1,0 +1,7 @@
+# the content of the screen AutoTimerSettings
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    name: "HelpWindow"
+    position: "0,0"
+    size: "$width,$height"

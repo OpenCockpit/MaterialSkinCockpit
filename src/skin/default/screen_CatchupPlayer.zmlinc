@@ -1,0 +1,9 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+screen:
+  name: "CatchupPlayer"
+  children:
+    - include:
+        file: "screenpart_CatchupPlayerBody"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

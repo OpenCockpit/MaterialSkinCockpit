@@ -1,0 +1,24 @@
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    backgroundColor: "md_surface_overlay_soft"
+    font: "md_body_medium"
+    halign: "left"
+    position: "0,0"
+    render: "Label"
+    size: "1630,100"
+    source: "epgcachelocation"
+    transparent: "1"
+    zPosition: "1"
+# the help text: the screen needs the widget, the skin does not show it (size 0, like EPGSearchSetup's)
+- widget:
+    backgroundColor: "md_surface_overlay_soft"
+    font: "md_body_medium"
+    foregroundColor: "md_primary"
+    halign: "left"
+    position: "0,0"
+    render: "Label"
+    size: "0,0"
+    source: "help"
+    transparent: "1"
+    zPosition: "1"

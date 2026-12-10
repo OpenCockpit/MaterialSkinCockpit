@@ -1,0 +1,10 @@
+# the content of the screen UnhandledKey
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    alphatest: "blend"
+    name: "UnhandledKeyPixmap"
+    pixmap: "icons/unhandled-key.png"
+    position: "0,0"
+    size: "56,68"
+    zPosition: "12"

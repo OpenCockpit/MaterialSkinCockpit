@@ -1,0 +1,35 @@
+# The information about the service (ServiceInfo, Screens/ServiceInfo.py), in a window of the large size: the list of the
+# information (as many rows as fit), under it whether the service has HbbTV, the pager at the bottom. ServiceInfoSimple is
+# the same without the HbbTV line (screenpart_ServiceInfoSimpleBody).
+- param: {name: "width"}
+- param: {name: "height"}
+- vbox:
+    width: "$width"
+    height: "$height"
+    spacing: 8
+    body:
+      # the information: as many rows as fit
+      - widget:
+          font: "md_body_medium"
+          itemHeight: "$list_item_height"
+          name: "infolist"
+          scrollbarMode: "showNever"
+          selectionDisabled: "1"
+          height: "*"
+      # whether the service has HbbTV
+      - widget:
+          font: "md_title_large"
+          foregroundColor: "md_on_surface"
+          halign: "center"
+          render: "Label"
+          source: "session.CurrentService"
+          transparent: "1"
+          valign: "center"
+          zPosition: "1"
+          height: 43
+          children:
+            - convert:
+                type: "ServiceInfo"
+                text: "HasHBBTV"
+      # the pager of the information
+      - include: {file: "screenpart_Pager", width: "e", height: 25, connection: "infolist"}

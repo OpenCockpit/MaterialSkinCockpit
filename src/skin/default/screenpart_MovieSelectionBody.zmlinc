@@ -1,0 +1,233 @@
+# the movie selection: the selected recording at the top (its name, its description, the picture of the service right of it),
+# a line of information (sort order, what happens at the end of a movie, service/time/length/size of the recording, the
+# free disk space at the end), the list of the recordings in a frame under it, the pager at the bottom
+- param: {name: "width"}
+- param: {name: "height"}
+# the frame of the list, 607 high from the bottom up: it begins 19 px above the line of information
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    padding: "0,0,302,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface"
+                    cornerRadius: "$radius_panel"
+                    widgetBorderColor: "md_outline_variant"
+                    widgetBorderWidth: "1"
+                    zPosition: "-2"
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: [283, 41, 1, 8, 495, 16, 1, 9, 25]
+    body:
+      - row:
+          # the name and the description of the recording, the picture of the service; the frame of the list
+          - cell:
+              children:
+                - table:
+                    columns: [1385, "*", 435]
+                    rows: [43, 28, 175, "*"]
+                    body:
+                      - row:
+                          # the name
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_title_large"
+                                    foregroundColor: "md_primary"
+                                    halign: "left"
+                                    render: "Label"
+                                    size: "e,e"
+                                    source: "Service"
+                                    transparent: "1"
+                                    valign: "center"
+                                    children:
+                                      - convert:
+                                          type: "EventName"
+                                          text: "Name"
+                          - cell: {}
+                          # the picture of the service
+                          - cell:
+                              rowspan: 4
+                              children:
+                                - include:
+                                    file: "screenpart_Pig"
+                                    position: "0,0"
+                                    width: "435"
+                                    height: "248"
+                      - row:
+                          - cell: {}
+                      # the description
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface_container_low"
+                                    font: "md_body_large"
+                                    halign: "left"
+                                    options: "movetype=swimming,direction=top,startdelay=4000,pause=3000,steptime=50,pagelength=0,wrap,repeat=1"
+                                    render: "COCRunningText"
+                                    size: "e,e"
+                                    source: "Service"
+                                    transparent: "1"
+                                    valign: "top"
+                                    children:
+                                      - convert:
+                                          type: "EventName"
+                                          text: "FullDescription"
+                      - row:
+                          - cell: {}
+      # the sort order, what happens at the end of a movie, the information about the recording; the free disk space at the
+      # end (right aligned over the end of the information)
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [42, 3, 52, 5, 1154, 15, 525, "*", 24]
+                    rows: ["*"]
+                    padding: "15,15"
+                    body:
+                      - row:
+                          - cell:
+                              valign: "center"
+                              children:
+                                - widget:
+                                    alphatest: "blend"
+                                    name: "movie_sort"
+                                    pixmaps: "icons/az.png,icons/newtop.png,icons/shuffle.png,icons/za.png,icons/oldtop.png,icons/faz.png,icons/fza.png,icons/default.png,icons/azold.png,icons/za.png,icons/longest.png,icons/shortest.png,icons/dtsrt.png,icons/dtsdt.png"
+                                    size: "e,30"
+                                    zPosition: "1"
+                          - cell: {}
+                          - cell:
+                              valign: "center"
+                              children:
+                                - widget:
+                                    alphatest: "blend"
+                                    name: "movie_off"
+                                    pixmaps: "icons/ask.png,icons/movielist.png,icons/quit.png,icons/pause.png,icons/playlist.png,icons/playlistquit.png,icons/loop.png,icons/rep.png"
+                                    size: "e,30"
+                                    zPosition: "1"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_medium"
+                                    foregroundColor: "md_primary"
+                                    halign: "left"
+                                    render: "Label"
+                                    size: "e,e"
+                                    source: "Service"
+                                    valign: "center"
+                                    children:
+                                      - convert:
+                                          nostrip: "1"
+                                          type: "MovieInfo"
+                                          text: "  •  ,RECSERVICE,TIMECREATED,DURATION,FILESIZE"
+                          - cell: {}
+                          - cell:
+                              valign: "center"
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_small"
+                                    halign: "right"
+                                    name: "freeDiskSpace"
+                                    size: "e,34"
+                                    valign: "center"
+                                    zPosition: "1"
+                          - cell: {}
+                          - cell:
+                              valign: "center"
+                              children:
+                                - ePixmap:
+                                    alphatest: "blend"
+                                    pixmap: "icons/hddfree.png"
+                                    scale: "1"
+                                    size: "e,24"
+                                    zPosition: "1"
+      - row:
+          # a line
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_outline_variant"
+                    text: ""
+      - row:
+          - cell: {}
+      - row:
+          # the recordings (the waiting text over them while they are read)
+          - cell:
+              children:
+                - table:
+                    columns: [1845]
+                    rows: ["*"]
+                    padding: "10,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    conditional: "waitingtext"
+                                    font: "md_title_large"
+                                    halign: "center"
+                                    name: "waitingtext"
+                                    size: "e,e"
+                                    valign: "center"
+                                    zPosition: "1"
+                                - widget:
+                                    columnsCompactDescription: "280,240,200"
+                                    columnsOriginal: "270,300"
+                                    compactColumn: "400"
+                                    dateWidth: "260"
+                                    dirShift: "10"
+                                    font: "md_body_large"
+                                    fontSizesCompact: "36,28"
+                                    fontSizesMinimal: "34,30"
+                                    fontSizesOriginal: "36,26,24"
+                                    iconsWidth: "33"
+                                    itemCornerRadius: "$radius_item"
+                                    itemHeight: "55"
+                                    itemHeights: "107,78,50"
+                                    name: "list"
+                                    partIconeShiftCompact: "8"
+                                    partIconeShiftMinimal: "12"
+                                    partIconeShiftOriginal: "12"
+                                    pbarHeight: "20"
+                                    pbarLargeWidth: "72"
+                                    pbarShift: "17"
+                                    size: "e,e"
+                                    spaceIconeText: "6"
+                                    spaceLeft: "10"
+                                    spaceRight: "25"
+                                    transparent: "1"
+                                    trashShift: "10"
+                                    treeDescription: "250"
+      - row:
+          - cell: {}
+      - row:
+          # a line
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_outline_variant"
+                    text: ""
+      - row:
+          - cell: {}
+      - row:
+          # the pager
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    width: "e"
+                    height: "e"
+                    connection: "list"
+                    pager_max_pages: "15"

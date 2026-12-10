@@ -1,0 +1,10 @@
+screen:
+  name: "myProviderSelection"
+  title: "Select provider to add..."
+  children:
+    - include:
+        file: "screenpart_ScreenSmall"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+        content: "screenpart_CAidSelectBody"

@@ -1,0 +1,200 @@
+# The channel selection as a carousel (needs the python list of the plugin, python_servicelist, see PyServiceList.py):
+# the genres above the services: "All" and the markers of the bouquet (PyGenreBar), a row of chips (not a carousel: a carousel keeps the selected one in its first
+# slot and scrolls the ones before it out of view, "All" would be gone) that stays where it is, "All" first, and scrolls an item at a time when there are more
+# genres than fit. The selected one is the genre that the services show: the services of its section only, all of them for "All". The keys for the next and the previous marker
+# move in it (it has no focus: left and right move in the services). The background of a selected cell is the one of the body, so that only the chip is seen, with its own rounded corners.
+#
+# The layout: a column of 30 px left and right of the services (their chevrons); the genres at the top, the services under
+# them, the selected service at the bottom (the name and the time of its event, its description). The genres, the tiles
+# and the event begin at x 45: the first tile is 15 into its cell, a genre chip 3 into its cell (the genres are at 42), the
+# text of the event is at 43 (the first letter has about 2 px of space before it). The description is a Label (wrapped,
+# from the top of its box): a COCRunningText of it was drawn at the bottom of the screen, about 200 px under its box.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    columns: [30, 1800, 30]
+    rows: [30, 40, 175, 230, 174, 43, 7, 200]
+    body:
+      - row:
+          - cell: {}
+      - row:
+          - cell: {}
+          # the genres: 12 px into the cell, 1800 wide
+          - cell:
+              colspan: 2
+              children:
+                - table:
+                    columns: [1800]
+                    rows: ["*"]
+                    padding: "12,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    backgroundColorSelected: "md_surface"
+                                    enableWrapAround: "0"
+                                    itemCornerRadius: "$radius_item"
+                                    listOrientation: "horizontal"
+                                    name: "genrelist"
+                                    scrollType: "item"
+                                    scrollbarMode: "showNever"
+                                    template: |
+                                          {
+                                              'fonts': [parseFont('md_label_medium')],
+                                              'itemHeight': 40,
+                                              'itemWidth': 150,
+                                              'template': [
+                                                  MultiContentEntryRectangle(pos = (3, 3), size = (144, 34), backgroundColor = 'md_surface_container_high', backgroundColorSelected = 'md_inverse_surface', cornerRadius = 17),
+                                                  MultiContentEntryText(pos = (10, 3), size = (130, 34), font = 0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = ROW_DIRECTORY_NAME, color = 'md_on_surface', color_sel = 'md_inverse_on_surface'),
+                                              ]
+                                          }
+      - row:
+          - cell: {colspan: 3}
+      # the services, the chevrons beside them (centred on the tiles)
+      - row:
+          - cell:
+              valign: "center"
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface"
+                    font: "md_display_medium_emphasized"
+                    foregroundColor: "md_on_surface_variant"
+                    halign: "center"
+                    size: "e,100"
+                    text: "‹"
+                    transparent: "1"
+                    valign: "center"
+          # the services
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    backgroundColorSelected: "md_surface"
+                    backgroundColorMarked: "md_surface_container_low"
+                    backgroundColorMarkedSelected: "md_success"
+                    colorEventProgressbar: "md_on_surface_variant"
+                    colorEventProgressbarBorder: "md_outline"
+                    colorEventProgressbarBorderSelected: "md_inverse_primary"
+                    colorEventProgressbarSelected: "md_inverse_primary"
+                    colorServiceDescription: "md_on_surface"
+                    colorServiceDescriptionSelected: "md_inverse_on_surface"
+                    enableWrapAround: "1"
+                    foregroundColorEventRemaining: "md_secondary"
+                    foregroundColorEventRemainingSelected: "md_inverse_primary"
+                    foregroundColorMarkedSelected: "md_inverse_on_surface"
+                    foregroundColorServiceNotAvail: "md_outline"
+                    itemCornerRadius: "$radius_item"
+                    listOrientation: "horizontal"
+                    carousel: "1"
+                    carouselZoom: "130"
+                    name: "list"
+                    scrollbarMode: "showNever"
+                    template: |
+                          {
+                              'fonts': [parseFont('md_label_large'), parseFont('md_label_medium'), parseFont('md_label_medium'), parseFont('md_label_small_emphasized')],
+                              'itemHeight': 230,
+                              'itemWidth': 200,
+                              'template': [
+                                  MultiContentEntryRectangle(pos = (15, 30), size = (170, 170), backgroundColor = 'md_surface_container', backgroundColorSelected = 'md_inverse_surface', cornerRadius = $radius_item),
+                                  MultiContentEntryRectangle(pos = (15, 30), size = (170, 170), backgroundColor = COLOR_BG, backgroundColorSelected = COLOR_BG_SELECTED, cornerRadius = $radius_item),
+                                  MultiContentEntryPixmapAlphaBlend(pos = (23, 46), size = (154, 56), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER, png = ROW_PICON),
+                                  MultiContentEntryText(pos = (23, 108), size = (154, 26), font = 2, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_NAME, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),
+                                  MultiContentEntryText(pos = (23, 138), size = (154, 24), font = 2, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_EVENT, color = COLOR_EVENT_FG, color_sel = COLOR_EVENT_FG_SELECTED),
+                                  MultiContentEntryProgress(pos = (23, 166), size = (154, 6), percent = PERCENT_PROGRESS, borderWidth = 1, foreColor = 'md_on_surface_variant', foreColorSelected = 'md_inverse_primary'),
+                                  MultiContentEntryText(pos = (23, 174), size = (154, 22), font = 1, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = ROW_NEXT_EVENT, color = COLOR_REMAINING_FG, color_sel = COLOR_REMAINING_FG_SELECTED),
+                                  MultiContentEntryText(pos = (23, 30), size = (154, 170), font = 0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER|RT_WRAP, text = ROW_DIRECTORY_NAME, color = COLOR_FG, color_sel = COLOR_FG_SELECTED),
+                                  MultiContentEntryText(pos = (23, 30), size = (154, 170), font = 0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER|RT_WRAP, text = ROW_MARKER_NAME, color = 'md_primary', color_sel = 'md_inverse_primary'),
+                              ]
+                          }
+          - cell:
+              valign: "center"
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface"
+                    font: "md_display_medium_emphasized"
+                    foregroundColor: "md_on_surface_variant"
+                    halign: "center"
+                    size: "e,100"
+                    text: "›"
+                    transparent: "1"
+                    valign: "center"
+      - row:
+          - cell: {colspan: 3}
+      # the event of the selected service: its name, its time at the end of the line
+      - row:
+          - cell: {}
+          - cell:
+              children:
+                - table:
+                    columns: [1347]
+                    rows: ["*"]
+                    padding: "13,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_title_large"
+                                    foregroundColor: "md_primary"
+                                    halign: "left"
+                                    noWrap: "1"
+                                    render: "Label"
+                                    source: "ServiceEvent"
+                                    transparent: "1"
+                                    children:
+                                      - convert:
+                                          type: "EventName"
+                                          text: "Name"
+                - table:
+                    columns: ["*", 450]
+                    rows: ["*"]
+                    body:
+                      - row:
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_title_medium_emphasized"
+                                    halign: "right"
+                                    render: "Label"
+                                    source: "ServiceEvent"
+                                    transparent: "1"
+                                    valign: "center"
+                                    children:
+                                      - convert:
+                                          type: "EventName"
+                                          text: "•,TIMERANGE"
+          - cell: {}
+      - row:
+          - cell: {colspan: 3}
+      # its description
+      - row:
+          - cell: {}
+          - cell:
+              colspan: 2
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: ["*"]
+                    padding: "13,8"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_medium"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "ServiceEvent"
+                                    transparent: "1"
+                                    valign: "top"
+                                    children:
+                                      - convert:
+                                          type: "EventName"
+                                          text: "FullDescription"

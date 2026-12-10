@@ -1,0 +1,13 @@
+# The picture over the whole screen (Pic_Full_View, Extensions/PicturePlayer). At the top left, on one line (y 20..58), side by
+# side: the dot while the next picture is decoded (point), the play key while the slide show runs (play_icon), the name of
+# the file (outlined, to be read on any picture).
+screen:
+  backgroundColor: "md_surface"
+  name: "Pic_Full_View"
+  title: "Picture"
+  children:
+    - include:
+        file: "screenpart_Pic_Full_ViewBody"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

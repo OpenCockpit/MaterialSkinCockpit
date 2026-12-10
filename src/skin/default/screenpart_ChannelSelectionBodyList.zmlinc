@@ -1,0 +1,57 @@
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["$height-77", 77]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    backgroundColorMarked: "md_surface_container_low"
+                    backgroundColorMarkedSelected: "md_success"
+                    colorEventProgressbar: "md_on_surface_variant"
+                    colorEventProgressbarSelected: "md_inverse_primary"
+                    colorServiceDescription: "md_on_surface"
+                    colorServiceDescriptionSelected: "md_inverse_on_surface"
+                    enableWrapAround: "1"
+                    foregroundColorEventRemaining: "md_secondary"
+                    foregroundColorEventRemainingSelected: "md_inverse_primary"
+                    foregroundColorMarkedSelected: "md_inverse_on_surface"
+                    foregroundColorServiceNotAvail: "md_outline"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "52"
+                    itemHeightTwoLine: "84"
+                    markerTextAlignment: "center"
+                    name: "list"
+                    piconMargin: "4"
+                    progressBarWidth: "60"
+                    progressPercentWidth: "80"
+                    progressbarHeight: "10"
+                    serviceInfoFont: "md_body_small"
+                    serviceNameFont: "md_body_large"
+                    serviceNumberFont: "md_body_large"
+                    serviceRemainingInfoFont: "md_body_small"
+                    sidesMargin: "$list_indent"
+                    size: "e,e"
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: [25]
+                    padding: "0,0,26,26"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - include:
+                                    file: "screenpart_Pager"
+                                    position: "0,0"
+                                    width: "e"
+                                    height: "25"
+                                    connection: "list"
+                                    pager_max_pages: "15"

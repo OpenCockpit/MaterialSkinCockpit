@@ -1,0 +1,31 @@
+# The infobar: laid out like the panel of the players (Common screenpart_PlayerPanelBody): the picon left of a surface. Here the
+# panel with its horizontal line; its content is screenpart_InfoBarBody.
+screen:
+  name: "InfoBar"
+  children:
+    # the frame: the panel, and in it the surface of the content, right of the picon
+    - param: {name: "width"}
+    - param: {name: "height"}
+    - eLabel:
+        backgroundColor: "md_surface_container_high"
+        cornerRadius: "$radius_infobar"
+        position: "0,0"
+        size: "1839,184"
+        zPosition: "-11"
+    - eLabel:
+        backgroundColor: "md_surface"
+        cornerRadius: "$radius_infobar_inner"
+        position: "332,2"
+        size: "1505,180"
+        zPosition: "-10"
+    # the horizontal line under the service name
+    - eLabel:
+        backgroundColor: "md_surface_container_highest"
+        position: "342,53"
+        size: "1485,2"
+        zPosition: "-9"
+    - include:
+        file: "screenpart_InfoBarBody"
+        position: "0,0"
+        width: "1839"
+        height: "184"

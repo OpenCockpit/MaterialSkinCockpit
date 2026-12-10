@@ -1,0 +1,68 @@
+# the M3U IPTV manager: the list, the progress under it, the description, the pager
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*", 6, 72, 25]
+    body:
+      - row:
+          # the list
+          - cell:
+              children:
+                - widget:
+                    itemCornerRadius: "$radius_item"
+                    position: "0,0"
+                    render: "Listbox"
+                    size: "e,($height-111)/$list_item_height*$list_item_height"
+                    source: "list"
+                    children:
+                      - convert:
+                          type: "TemplatedMultiContent"
+                          text: |
+                                    {
+                                        "template": [
+                                            MultiContentEntryText(pos = ($list_indent, 5), size = (950, 35), flags = RT_HALIGN_LEFT, text = 1), # index 0 is the MenuText,
+                                            MultiContentEntryText(pos = ($list_indent+960, 10), size = (500, 35), font=1, flags = RT_HALIGN_RIGHT, text = 4),
+                                            MultiContentEntryPixmapAlphaBlend(pos = ($list_indent+1510, 1), size = (42, 42), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO, png = 3),
+                                            MultiContentEntryPixmapAlphaBlend(pos = ($list_indent+1562, 12), size = (88, 20), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO, png = 2),
+                                        ],
+                                        "fonts": [parseFont("md_body_medium"), parseFont("md_label_medium")],
+                                        "itemHeight": $list_item_height
+                                    }
+      - row:
+          # the progress
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    borderColor: "md_outline"
+                    borderWidth: "0"
+                    cornerRadius: "$radius_bar"
+                    foregroundColor: "md_on_surface_variant"
+                    render: "Progress"
+                    source: "progress"
+                    zPosition: "1"
+      - row:
+          # the description
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    objectTypes: "description,StaticText"
+                    render: "Label"
+                    source: "description"
+                    valign: "center"
+      - row:
+          # the pager
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "e"
+                    height: "25"
+                    connection: "list"

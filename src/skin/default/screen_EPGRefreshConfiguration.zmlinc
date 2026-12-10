@@ -1,0 +1,9 @@
+screen:
+  name: "EPGRefreshConfiguration"
+  title: "Configuration of EPGRefresh"
+  children:
+    - include:
+        file: "screenpart_ConfigScreen"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

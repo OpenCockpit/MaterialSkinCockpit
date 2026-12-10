@@ -1,0 +1,40 @@
+# the content of the screen NumberZapExt
+- param: {name: "width"}
+- param: {name: "height"}
+- ePixmap:
+    alphatest: "blend"
+    pixmap: "extzap_bg.png"
+    position: "0,0"
+    size: "860,155"
+    zPosition: "-12"
+- ePixmap:
+    alphatest: "blend"
+    pixmap: "extzap_overlay.png"
+    size: "856,151"
+    zPosition: "-11"
+# the picon of the channel, its number and name next to it
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [220, 560]
+    rows: [132]
+    padding: "30,0,10,0"
+    spacing: "40,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    alphatest: "blend"
+                    name: "chPicon"
+                    scale: "1"
+          - cell:
+              valign: "center"
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_headline_medium"
+                    halign: "left"
+                    name: "chNumName"
+                    size: "e,55"
+                    valign: "center"

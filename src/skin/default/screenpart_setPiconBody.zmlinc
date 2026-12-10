@@ -1,0 +1,296 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    columns: ["*"]
+    rows: [142, 8, 37, 68, 37, 15, 128, 5, 34, 36, 33, 79, 33]
+    body:
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [645, 150]
+                    rows: [142]
+                    spacing: "15,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - table:
+                                    columns: [645]
+                                    rows: [45, 15, 37, 8, 37]
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - table:
+                                                    columns: [450, 150]
+                                                    rows: [45]
+                                                    spacing: "45,0"
+                                                    body:
+                                                      - row:
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    font: "md_title_large"
+                                                                    foregroundColor: "md_on_surface"
+                                                                    halign: "left"
+                                                                    name: "name"
+                                                                    valign: "center"
+                                                                    zPosition: "2"
+                                                          - cell:
+                                                              children:
+                                                                - table:
+                                                                    columns: [150]
+                                                                    rows: [33]
+                                                                    padding: "0,0,7,5"
+                                                                    body:
+                                                                      - row:
+                                                                          - cell:
+                                                                              children:
+                                                                                - widget:
+                                                                                    font: "md_body_small"
+                                                                                    foregroundColor: "md_on_surface"
+                                                                                    halign: "right"
+                                                                                    name: "current"
+                                                                                    valign: "top"
+                                                                                    zPosition: "2"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    font: "md_body_large"
+                                                    foregroundColor: "md_on_surface"
+                                                    halign: "left"
+                                                    name: "reference"
+                                                    valign: "center"
+                                                    zPosition: "2"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - table:
+                                                    columns: [150]
+                                                    rows: [37]
+                                                    padding: "0,495"
+                                                    body:
+                                                      - row:
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    font: "md_body_large"
+                                                                    foregroundColor: "md_on_surface"
+                                                                    halign: "left"
+                                                                    name: "orbital"
+                                                                    valign: "center"
+                                                                    zPosition: "2"
+                          - cell:
+                              children:
+                                - table:
+                                    columns: [150]
+                                    rows: [112]
+                                    padding: "0,0,0,30"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    alphatest: "on"
+                                                    name: "nowpicon"
+                                                    zPosition: "2"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [645]
+                    rows: [37]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_large"
+                                    foregroundColor: "md_on_surface"
+                                    halign: "left"
+                                    name: "provider"
+                                    valign: "center"
+                                    zPosition: "2"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [810]
+                    rows: [37]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_small"
+                                    foregroundColor: "md_on_surface"
+                                    halign: "left"
+                                    name: "text"
+                                    valign: "center"
+                                    zPosition: "2"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [150, 15, 150, 7, 165, 8, 150, 15, 150]
+                    rows: [128]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - table:
+                                    columns: [150]
+                                    rows: [112]
+                                    padding: "0,0,8,8"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    alphatest: "on"
+                                                    name: "picon2l"
+                                                    zPosition: "2"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - table:
+                                    columns: [150]
+                                    rows: [112]
+                                    padding: "0,0,8,8"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    alphatest: "on"
+                                                    name: "picon1l"
+                                                    zPosition: "2"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - ePixmap:
+                                    pixmap: "~/img/borderhd.png"
+                                    zPosition: "1"
+                                - table:
+                                    columns: [150]
+                                    rows: [112]
+                                    padding: "8,0,8,0"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - table:
+                                                    width: "150"
+                                                    height: "112"
+                                                    columns: ["*"]
+                                                    rows: ["*"]
+                                                    body:
+                                                      - row:
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    alphatest: "on"
+                                                                    name: "picon"
+                                                                    zPosition: "2"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - table:
+                                    columns: [150]
+                                    rows: [112]
+                                    padding: "0,0,8,8"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    alphatest: "on"
+                                                    name: "picon1p"
+                                                    zPosition: "2"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - table:
+                                    columns: [150]
+                                    rows: [112]
+                                    padding: "0,0,8,8"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    alphatest: "on"
+                                                    name: "picon2p"
+                                                    zPosition: "2"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [150]
+                    rows: [34]
+                    padding: "330,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_small"
+                                    foregroundColor: "md_on_surface"
+                                    halign: "center"
+                                    name: "message"
+                                    valign: "center"
+                                    zPosition: "2"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [810]
+                    rows: [33]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_small"
+                                    foregroundColor: "md_on_surface"
+                                    halign: "center"
+                                    name: "path"
+                                    valign: "center"
+                                    zPosition: "2"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: [300]
+                    rows: [33]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_small"
+                                    foregroundColor: "md_on_surface"
+                                    halign: "left"
+                                    name: "search"
+                                    valign: "center"
+                                    zPosition: "2"

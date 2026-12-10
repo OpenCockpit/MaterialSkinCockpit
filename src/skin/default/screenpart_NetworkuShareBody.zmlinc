@@ -1,0 +1,17 @@
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    padding: "24,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_NetworkuSharePanel"
+                    position: "0,0"
+                    width: "e"
+                    height: "e"

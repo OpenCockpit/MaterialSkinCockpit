@@ -1,0 +1,66 @@
+# The body of a large screen that is a list with a page indicator and a line of information under it, from top to bottom:
+# the list (cut to a whole number of rows), the info strip, the pager (screenpart_Pager) at the bottom edge. The list's
+# convert (TemplatedMultiContent) differs from screen to screen, so it is a part of its own that the screen names.
+# Parameters of the include:
+#   list_source     the source of the list, also the list the pager follows
+#   list_template   the part (without extension) that holds the convert of the list: one of the standard rows (screenpart_RowText,
+#                   screenpart_RowIconText, which take their row_text and row_icon from the include as well) or a part of its own
+#   list_gap        the room between the last row and the info strip that no row may use
+#   row_height      the height of one row
+#   info_source     the source of the info strip
+#   strip_height    the height of the info strip
+#   strip_font      the font of the info strip
+- param: {name: "width"}
+- param: {name: "height"}
+- param: {name: "info_source"}
+- param: {name: "list_gap"}
+- param: {name: "list_source"}
+- param: {name: "list_template"}
+- param: {name: "row_height"}
+- param: {name: "row_text", default: ""}
+- param: {name: "strip_font"}
+- param: {name: "strip_height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*", "$strip_height", 25]
+    body:
+      - row:
+          # the list (a whole number of rows, list_gap free under them)
+          - cell:
+              children:
+                - widget:
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$row_height"
+                    position: "0,0"
+                    render: "Listbox"
+                    source: "$list_source"
+                    transparent: "1"
+                    children:
+                      - include:
+                          file: "$list_template"
+                          position: "0,0"
+                          width: "$width"
+                          height: "$height"
+      - row:
+          # the info strip
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_InfoStrip"
+                    position: "0,0"
+                    width: "e"
+                    height: "$strip_height"
+                    strip_font: "$strip_font"
+                    strip_source: "$info_source"
+      - row:
+          # the pager
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "e"
+                    height: "25"
+                    connection: "$list_source"

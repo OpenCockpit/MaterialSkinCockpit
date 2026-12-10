@@ -1,0 +1,27 @@
+screen:
+  name: "PositionerSetup"
+  title: "Positioner setup"
+  children:
+    - include:
+        file: "screenpart_ScreenLarge"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+        content: "screenpart_PositionerSetupBody"
+    # the status bar in the middle of the window
+    - table:
+        width: "$width"
+        height: "$height"
+        columns: [330]
+        rows: [37]
+        padding: "($window_large_width-330)/2,0,22,0"
+        body:
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        font: "md_body_large"
+                        foregroundColor: "md_primary"
+                        halign: "center"
+                        name: "status_bar"
+                        size: "e,e"

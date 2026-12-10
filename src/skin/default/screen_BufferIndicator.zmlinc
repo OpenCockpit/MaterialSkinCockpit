@@ -1,0 +1,12 @@
+screen:
+  name: "BufferIndicator"
+  position: "$screen_center-300,45"
+  size: "600,48"
+  title: ""
+  zPosition: "100"
+  children:
+    - include:
+        file: "screenpart_BufferIndicatorBody"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

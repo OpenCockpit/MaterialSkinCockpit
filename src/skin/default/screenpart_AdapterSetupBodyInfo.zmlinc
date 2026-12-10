@@ -1,0 +1,183 @@
+# the information about a network adapter: an introduction, the addresses (a grid of 1150 in the middle), an introduction at the bottom
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: [36, 14, 144, "*", 40]
+    body:
+      - row:
+          # the introduction
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_medium"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    render: "Label"
+                    source: "introduction"
+      - row:
+          - cell: {}
+      - row:
+          # the addresses: IP, mask, gateway, adapter; the name servers right of them
+          - cell:
+              halign: "center"
+              children:
+                - table:
+                    width: 1150
+                    columns: [225, 12, 300, 76, 225, 12, 300]
+                    rows: [36, 36, 36, 36]
+                    body:
+                      - row:
+                          # the IP address
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_medium"
+                                    foregroundColor: "md_on_surface_variant"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "IPtext"
+                                    valign: "center"
+                                    zPosition: "1"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_medium"
+                                    render: "Label"
+                                    source: "IP"
+                                    valign: "center"
+                                    zPosition: "1"
+                          - cell: {}
+                          # the first name server
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_medium"
+                                    foregroundColor: "md_on_surface_variant"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "DNS1text"
+                                    transparent: "1"
+                                    valign: "center"
+                                    zPosition: "1"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_medium"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "DNS1"
+                                    transparent: "1"
+                                    valign: "center"
+                                    zPosition: "1"
+                      - row:
+                          # the net mask
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_medium"
+                                    foregroundColor: "md_on_surface_variant"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "Netmasktext"
+                                    valign: "center"
+                                    zPosition: "1"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_medium"
+                                    render: "Label"
+                                    source: "Mask"
+                                    valign: "center"
+                                    zPosition: "1"
+                          - cell: {}
+                          # the second name server
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_medium"
+                                    foregroundColor: "md_on_surface_variant"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "DNS2text"
+                                    transparent: "1"
+                                    valign: "center"
+                                    zPosition: "1"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_medium"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "DNS2"
+                                    transparent: "1"
+                                    valign: "center"
+                                    zPosition: "1"
+                      - row:
+                          # the gateway
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_medium"
+                                    foregroundColor: "md_on_surface_variant"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "Gatewaytext"
+                                    valign: "center"
+                                    zPosition: "1"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_medium"
+                                    render: "Label"
+                                    source: "Gateway"
+                                    valign: "center"
+                                    zPosition: "1"
+                          - cell: {colspan: 4}
+                      - row:
+                          # the adapter
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_medium"
+                                    foregroundColor: "md_on_surface_variant"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "Adaptertext"
+                                    transparent: "1"
+                                    zPosition: "10"
+                          - cell: {}
+                          - cell:
+                              colspan: 5
+                              children:
+                                - widget:
+                                    font: "md_body_medium"
+                                    halign: "left"
+                                    position: "0,0"
+                                    render: "Label"
+                                    size: "600,e"
+                                    source: "Adapter"
+                                    transparent: "1"
+                                    zPosition: "10"
+      - row:
+          - cell: {}
+      - row:
+          # the second introduction
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    render: "Label"
+                    source: "introduction2"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "10"

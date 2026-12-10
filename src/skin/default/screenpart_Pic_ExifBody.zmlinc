@@ -1,0 +1,42 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: [572, "*", 25]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    position: "0,0"
+                    render: "Listbox"
+                    scrollbarMode: "showNever"
+                    selectionDisabled: "1"
+                    size: "$width,572"
+                    source: "menu"
+                    children:
+                      - convert:
+                          type: "TemplatedMultiContent"
+                          text: |
+                                    {
+                                        "template": [
+                                            MultiContentEntryText(pos = ($list_indent, 10), size = (375, 45), flags = RT_HALIGN_LEFT, text = 0),
+                                            MultiContentEntryText(pos = ($list_indent+383, 10), size = (645, 45), flags = RT_HALIGN_LEFT, text = 1)
+                                        ],
+                                        "fonts": [parseFont("md_body_large")],
+                                        "itemHeight": 52
+                                    }
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    width: "$width"
+                    height: "25"
+                    connection: "menu"

@@ -1,0 +1,6 @@
+screen:
+  name: "AutoBouquetsMaker_KeepBouquets"
+  children:
+    - include:
+        file: "screen_AutoBouquetsMaker_HideSections"
+        position: "0,0"

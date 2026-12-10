@@ -1,0 +1,11 @@
+screen:
+  name: "PiPSetup"
+  position: "360,390"
+  size: "1200,300"
+  zPosition: "2"
+  children:
+    - include:
+        file: "screenpart_PiPSetupBody"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

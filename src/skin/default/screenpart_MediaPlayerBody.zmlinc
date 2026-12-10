@@ -1,0 +1,325 @@
+# The media player (MediaPlayer, Extensions/MediaPlayer), in a window of the full size: the file list left, the play list right,
+# each under its heading; the title of what plays and its tags under them (the cover at the left); at the bottom the progress:
+# the position, the slider, the remaining time, the repeat mode at the right.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [922, "*", 922]
+    # headings, gap, lists, gap, title and tags, (free), year and genre, gap, progress
+    rows: [43, 1, 550, 20, 194, "*", 37, 15, 45]
+    body:
+      - row:
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_on_surface_variant"
+                    font: "md_title_large"
+                    foregroundColor: "md_shadow"
+                    halign: "center"
+                    text: "F i l e l i s t"
+                    zPosition: "5"
+          - cell: {}
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_on_surface_variant"
+                    font: "md_title_large"
+                    foregroundColor: "md_shadow"
+                    halign: "center"
+                    text: "P l a y l i s t"
+                    zPosition: "5"
+      - row:
+          - cell: {colspan: 3}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    itemCornerRadius: "$radius_item"
+                    name: "filelist"
+          - cell: {}
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    name: "playlist"
+                    scrollbarMode: "showNever"
+                    selectionDisabled: "1"
+      - row:
+          - cell: {colspan: 3}
+      - row:
+          - cell:
+              colspan: 3
+              children:
+                - table:
+                    columns: [116, 1540]
+                    rows: [194]
+                    spacing: "44,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - table:
+                                    columns: [116]
+                                    rows: [116]
+                                    padding: "0,0,52,26"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    alphatest: "blend"
+                                                    name: "coverArt"
+                                                    pixmap: "no_coverArt.png"
+                                                    transparent: "1"
+                          - cell:
+                              children:
+                                - table:
+                                    columns: [1540]
+                                    rows: [60, 7, 37, 8, 37, 8, 37]
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - table:
+                                                    columns: [1520]
+                                                    rows: ["*"]
+                                                    padding: "10,0"
+                                                    body:
+                                                      - row:
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    backgroundColor: "md_surface"
+                                                                    font: "md_headline_medium"
+                                                                    halign: "center"
+                                                                    name: "title"
+                                                                    transparent: "1"
+                                                                    valign: "top"
+                                                # the line under it
+                                                - table:
+                                                    columns: ["*"]
+                                                    rows: [3]
+                                                    padding: "0,0,52,0"
+                                                    body:
+                                                      - row:
+                                                          - cell:
+                                                              children:
+                                                                - eLabel:
+                                                                    backgroundColor: "md_surface_container_highest"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - table:
+                                                    columns: [150, 1200]
+                                                    rows: [37]
+                                                    padding: "10,180"
+                                                    body:
+                                                      - row:
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    backgroundColor: "md_surface"
+                                                                    font: "md_body_large"
+                                                                    foregroundColor: "md_surface_container_highest"
+                                                                    name: "titletext"
+                                                                    transparent: "1"
+                                                                    valign: "top"
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    backgroundColor: "md_surface"
+                                                                    font: "md_body_large"
+                                                                    foregroundColor: "md_surface_container_highest"
+                                                                    name: "currenttext"
+                                                                    transparent: "1"
+                                                                    valign: "top"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              rowspan: 3
+                                              children:
+                                                - table:
+                                                    columns: [150, 1020]
+                                                    rows: [37, 37]
+                                                    padding: "10,360"
+                                                    spacing: "0,8"
+                                                    body:
+                                                      - row:
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    backgroundColor: "md_surface"
+                                                                    font: "md_body_large"
+                                                                    foregroundColor: "md_surface_container_highest"
+                                                                    name: "artisttext"
+                                                                    transparent: "1"
+                                                                    valign: "top"
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    backgroundColor: "md_surface"
+                                                                    font: "md_body_large"
+                                                                    name: "artist"
+                                                                    transparent: "1"
+                                                                    valign: "top"
+                                                      - row:
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    backgroundColor: "md_surface"
+                                                                    font: "md_body_large"
+                                                                    foregroundColor: "md_surface_container_highest"
+                                                                    name: "albumtext"
+                                                                    transparent: "1"
+                                                                    valign: "top"
+                                                          - cell:
+                                                              children:
+                                                                - widget:
+                                                                    backgroundColor: "md_surface"
+                                                                    font: "md_body_large"
+                                                                    name: "album"
+                                                                    transparent: "1"
+                                                                    valign: "top"
+                                      - row:
+                                      - row:
+      - row:
+          - cell: {colspan: 3}
+      - row:
+          - cell:
+              colspan: 3
+              children:
+                - table:
+                    columns: [150, 375, 100, 150, 517]
+                    rows: [37]
+                    padding: "170,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    foregroundColor: "md_surface_container_highest"
+                                    name: "yeartext"
+                                    transparent: "1"
+                                    valign: "top"
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    name: "year"
+                                    transparent: "1"
+                                    valign: "top"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    foregroundColor: "md_surface_container_highest"
+                                    name: "genretext"
+                                    transparent: "1"
+                                    valign: "top"
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    foregroundColor: "md_surface_container_highest"
+                                    name: "genre"
+                                    transparent: "1"
+                                    valign: "top"
+      - row:
+          - cell: {colspan: 3}
+      - row:
+          # the progress: the position, the slider (the pointer on it), the remaining time; the repeat mode at the right
+          - cell:
+              colspan: 3
+              children:
+                - table:
+                    columns: ["*", 150, 20, 900, 20, 150, "*", 105]
+                    rows: ["*"]
+                    body:
+                      - row:
+                          - cell: {}
+                          # the position
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    halign: "right"
+                                    render: "Label"
+                                    source: "session.CurrentService"
+                                    transparent: "1"
+                                    valign: "center"
+                                    zPosition: "2"
+                                    children:
+                                      - convert:
+                                          type: "ServicePosition"
+                                          text: "Position"
+                          - cell: {}
+                          # the slider and its pointer
+                          - cell:
+                              children:
+                                - table:
+                                    columns: ["*"]
+                                    rows: ["*"]
+                                    body:
+                                      - row:
+                                          - cell:
+                                              valign: "center"
+                                              children:
+                                                - ePixmap:
+                                                    alphatest: "blend"
+                                                    backgroundColor: "md_surface"
+                                                    pixmap: "dvr/mpslider.png"
+                                                    size: "e,24"
+                                                    zPosition: "13"
+                                - table:
+                                    columns: [836]
+                                    rows: ["*"]
+                                    padding: "32,0"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              valign: "center"
+                                              children:
+                                                - widget:
+                                                    name: "PositionGauge"
+                                                    pointer: "dvr/pointer.png:20,5"
+                                                    size: "e,21"
+                                                    transparent: "0"
+                                                    zPosition: "12"
+                          - cell: {}
+                          # the remaining time
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_body_large"
+                                    halign: "left"
+                                    render: "Label"
+                                    source: "session.CurrentService"
+                                    transparent: "1"
+                                    valign: "center"
+                                    zPosition: "2"
+                                    children:
+                                      - convert:
+                                          type: "ServicePosition"
+                                          text: "Remaining"
+                          - cell: {}
+                          # the repeat mode
+                          - cell:
+                              children:
+                                - widget:
+                                    alphatest: "blend"
+                                    name: "repeat"
+                                    zPosition: "10"

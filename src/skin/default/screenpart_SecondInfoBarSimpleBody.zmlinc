@@ -1,0 +1,431 @@
+# The body of the second infobar without the service details (SecondInfoBarSimple; SecondInfoBar puts them on it, see
+# screenpart_SecondInfoBarBody), in a window without header and footer (screenpart_ScreenPlain): the now and the next event
+# side by side (name and rating, times and genre, description), a vertical line between them; a horizontal line; under it the
+# picon left, the clock, the date and the crypto bar right; at the bottom the service name and the icons of the service.
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    # now: start, end, genre, remaining | the vertical line | next: the same; the line is 20 px from the events on both sides
+    columns: [80, 100, "*", 130, 40, 80, 100, "*", 130]
+    # names, times, descriptions, the horizontal line, picon and clock, service name
+    rows: [45, 75, "*", 51, 238, 60]
+    body:
+      # the names of the events now and next, their rating at the end; between the two the vertical line
+      - row:
+          - cell:
+              colspan: 4
+              children:
+                - table:
+                    columns: ["*", 32]
+                    rows: ["*"]
+                    spacing: "12,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_title_large"
+                                    foregroundColor: "md_primary"
+                                    noWrap: "1"
+                                    render: "Label"
+                                    size: "e,e"
+                                    source: "session.Event_Now"
+                                    children:
+                                      - convert:
+                                          type: "EventName"
+                                          text: "Name"
+                          - cell:
+                              valign: "center"
+                              children:
+                                - widget:
+                                    alphatest: "blend"
+                                    borderColor: "md_shadow"
+                                    borderWidth: "1"
+                                    cornerRadius: "$radius_rating"
+                                    extendDirection: "left"
+                                    font: "md_title_small_emphasized"
+                                    halign: "center"
+                                    render: "RatingIconLabel"
+                                    size: "e,32"
+                                    source: "session.Event_Now"
+                                    valign: "center"
+                                    widgetBorderColor: "md_outline_variant"
+                                    widgetBorderWidth: "1"
+                                    zPosition: "1"
+                                    children:
+                                      - convert:
+                                          type: "EventName"
+                                          text: "RatingTextAndColor"
+          # the vertical line, beside the names, the times and the descriptions
+          - cell:
+              rowspan: 3
+              halign: "center"
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_container_highest"
+                    zPosition: "-5"
+                    size: "2,e"
+          - cell:
+              colspan: 4
+              children:
+                - table:
+                    columns: ["*", 32]
+                    rows: ["*"]
+                    spacing: "12,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_title_large"
+                                    noWrap: "1"
+                                    render: "Label"
+                                    size: "e,e"
+                                    source: "session.Event_Next"
+                                    children:
+                                      - convert:
+                                          type: "EventName"
+                                          text: "Name"
+                          - cell:
+                              valign: "center"
+                              children:
+                                - widget:
+                                    alphatest: "blend"
+                                    borderColor: "md_shadow"
+                                    borderWidth: "1"
+                                    cornerRadius: "$radius_rating"
+                                    extendDirection: "left"
+                                    font: "md_title_small_emphasized"
+                                    halign: "center"
+                                    render: "RatingIconLabel"
+                                    size: "e,32"
+                                    source: "session.Event_Next"
+                                    valign: "center"
+                                    widgetBorderColor: "md_outline_variant"
+                                    widgetBorderWidth: "1"
+                                    zPosition: "1"
+                                    children:
+                                      - convert:
+                                          type: "EventName"
+                                          text: "RatingTextAndColor"
+      # the times: start, end, genre, remaining time - of the event now, of the event next
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_medium_emphasized"
+                    halign: "left"
+                    noWrap: "1"
+                    render: "Label"
+                    source: "session.Event_Now"
+                    valign: "center"
+                    children:
+                      - convert:
+                          type: "EventTime"
+                          text: "StartTime"
+                      - convert:
+                          type: "ClockToText"
+                          text: "Default"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_medium_emphasized"
+                    halign: "left"
+                    noWrap: "1"
+                    render: "Label"
+                    source: "session.Event_Now"
+                    valign: "center"
+                    children:
+                      - convert:
+                          type: "EventTime"
+                          text: "EndTime"
+                      - convert:
+                          type: "ClockToText"
+                          text: "Format:- %H:%M"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_medium_emphasized"
+                    foregroundColor: "md_tertiary"
+                    halign: "center"
+                    render: "Label"
+                    source: "session.Event_Now"
+                    valign: "center"
+                    zPosition: "1"
+                    children:
+                      - convert:
+                          type: "EventName"
+                          text: "Genre"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_medium_emphasized"
+                    foregroundColor: "md_secondary"
+                    halign: "right"
+                    noWrap: "1"
+                    render: "Label"
+                    source: "session.Event_Now"
+                    valign: "center"
+                    children:
+                      - convert:
+                          type: "EventTime"
+                          text: "Remaining"
+                      - convert:
+                          type: "RemainingToText"
+                          text: "InMinutes"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_medium_emphasized"
+                    halign: "left"
+                    noWrap: "1"
+                    render: "Label"
+                    source: "session.Event_Next"
+                    valign: "center"
+                    children:
+                      - convert:
+                          type: "EventTime"
+                          text: "StartTime"
+                      - convert:
+                          type: "ClockToText"
+                          text: "Default"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_medium_emphasized"
+                    halign: "left"
+                    noWrap: "1"
+                    render: "Label"
+                    source: "session.Event_Next"
+                    valign: "center"
+                    children:
+                      - convert:
+                          type: "EventTime"
+                          text: "EndTime"
+                      - convert:
+                          type: "ClockToText"
+                          text: "Format:- %H:%M"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_medium_emphasized"
+                    foregroundColor: "md_tertiary"
+                    halign: "center"
+                    render: "Label"
+                    source: "session.Event_Next"
+                    valign: "center"
+                    zPosition: "1"
+                    children:
+                      - convert:
+                          type: "EventName"
+                          text: "Genre"
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_title_medium_emphasized"
+                    foregroundColor: "md_secondary"
+                    halign: "right"
+                    noWrap: "1"
+                    render: "Label"
+                    source: "session.Event_Next"
+                    valign: "center"
+                    children:
+                      - convert:
+                          type: "EventTime"
+                          text: "Remaining"
+                      - convert:
+                          type: "RemainingToText"
+                          text: "InMinutes"
+      # the descriptions
+      - row:
+          - cell:
+              colspan: 4
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    foregroundColor: "md_on_surface"
+                    options: "movetype=swimming,direction=top,startdelay=4000,pause=3000,steptime=50,pagelength=0,wrap,repeat=1"
+                    render: "COCRunningText"
+                    source: "session.Event_Now"
+                    valign: "top"
+                    children:
+                      - convert:
+                          type: "EventName"
+                          text: "FullDescription"
+          - cell:
+              colspan: 4
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_large"
+                    options: "movetype=swimming,direction=top,startdelay=4000,pause=3000,steptime=50,pagelength=0,wrap,repeat=1"
+                    render: "COCRunningText"
+                    source: "session.Event_Next"
+                    valign: "top"
+                    children:
+                      - convert:
+                          type: "EventName"
+                          text: "FullDescription"
+      # the horizontal line
+      - row:
+          - cell:
+              colspan: 9
+              valign: "center"
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_container_highest"
+                    size: "e,2"
+                    zPosition: "-5"
+      # the picon left; the clock, the date and the crypto bar right, centred under each other (the service details of SecondInfoBar
+      # between them)
+      - row:
+          - cell:
+              colspan: 9
+              children:
+                - table:
+                    columns: [227, "*", 320]
+                    rows: ["*"]
+                    padding: "24,0"
+                    body:
+                      - row:
+                          - cell:
+                              valign: "center"
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    cornerRadius: "$radius_icon"
+                                    render: "Picon"
+                                    size: "e,130"
+                                    source: "session.CurrentService"
+                                    zPosition: "1"
+                                    children:
+                                      - convert:
+                                          type: "ServiceName"
+                                          text: "Reference"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - table:
+                                    columns: ["*"]
+                                    rows: [70, 45, 18, 40]
+                                    padding: "0,0,36,0"
+                                    body:
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface_container_low"
+                                                    font: "md_display_medium_emphasized"
+                                                    foregroundColor: "md_on_surface"
+                                                    halign: "center"
+                                                    render: "Label"
+                                                    size: "e,e"
+                                                    source: "global.CurrentTime"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    zPosition: "20"
+                                                    children:
+                                                      - convert:
+                                                          type: "ClockToText"
+                                                          text: "Default"
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface_container_low"
+                                                    font: "md_title_medium_emphasized"
+                                                    foregroundColor: "md_on_surface"
+                                                    halign: "center"
+                                                    render: "Label"
+                                                    size: "e,e"
+                                                    source: "global.CurrentTime"
+                                                    transparent: "1"
+                                                    valign: "center"
+                                                    zPosition: "20"
+                                                    children:
+                                                      - convert:
+                                                          type: "ClockToText"
+                                                          text: "Format: %d %B %Y"
+                                      - row:
+                                          - cell: {}
+                                      - row:
+                                          - cell:
+                                              children:
+                                                - widget:
+                                                    backgroundColor: "md_surface"
+                                                    font: "caid_font"
+                                                    foregroundColor: "md_on_surface"
+                                                    halign: "center"
+                                                    render: "Label"
+                                                    size: "e,e"
+                                                    source: "session.CurrentService"
+                                                    valign: "center"
+                                                    zPosition: "1"
+                                                    children:
+                                                      - convert:
+                                                          type: "PliExtraInfo"
+                                                          text: "CryptoBar"
+      # the service name; the icons of the service at the end of the line
+      - row:
+          - cell:
+              colspan: 9
+              children:
+                - table:
+                    columns: [1200, "*", 700]
+                    rows: ["*"]
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    font: "md_title_large"
+                                    foregroundColor: "md_on_surface"
+                                    halign: "left"
+                                    noWrap: "1"
+                                    render: "Label"
+                                    size: "e,e"
+                                    source: "session.CurrentService"
+                                    valign: "center"
+                                    zPosition: "100"
+                                    children:
+                                      - convert:
+                                          nostrip: "1"
+                                          type: "ServiceName"
+                                          text: "  •  ,NUMBER,NAME,ORBPOS,PROVIDER"
+                          - cell: {}
+                          - cell:
+                              valign: "center"
+                              children:
+                                - widget:
+                                    addon: "ServiceInfoBar"
+                                    alignment: "right"
+                                    autoresizeMode: "condensed"
+                                    backgroundColor: "md_surface"
+                                    connection: "session"
+                                    elements: "gamma,videoRes,txt,dolby,audiotrack,subtitletrack,subservices,stream,hbbtv,separator,catchup,separator,servicetype,separator,record,separator,tuners"
+                                    font: "md_title_medium_emphasized"
+                                    foregroundColor: "md_success"
+                                    pixmaps: "IS_HDR:icons/hdr_on.png,IS_HDR10:icons/hdr10_on.png,IS_HLG:icons/hlg_on.png,IS_HD:icons/HD_s_n.png,IS_4K:icons/4K_s_n.png,IS_SD:icons/SD_s_n.png,txt:icons/ico_txt_on.png,dolby:icons/dd_s.png,crypt:icons/crypt_s.png,cryptscsa:icons/cryptscsa.png,audiotrack:icons/ml_s_alt2.png,subtitletrack:icons/subs_s.png,hbbtv:icons/hbbtv_s.png,subservices:icons/ico_subs_on.png,stream:icons/streaming.png,record:icons/rec2.png,catchup:icons/ico_catchup.png,sat:icons/satdish.png,cable:icons/ico_dvb-c.png,terestrial:icons/ico_dvb-t.png,iptv:icons/ico_stream.png"
+                                    separatorLineColor: "md_outline_variant"
+                                    separatorLineThickness: "1"
+                                    size: "e,30"
+                                    spacing: "20"
+                                    textBackColor: "md_surface"
+                                    # the tuners (a text) centred like the icons
+                                    textValign: "center"
+                                    transparent: "1"
+                                    zPosition: "110"

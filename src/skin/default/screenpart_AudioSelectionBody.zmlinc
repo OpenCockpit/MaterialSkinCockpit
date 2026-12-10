@@ -1,0 +1,173 @@
+# the audio and subtitle selection: the settings (a colour marker at each of their four rows), under them their pager;
+# a line; the streams (over the whole width) and their pager
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [20, 4, 6, "*"]
+    rows: [45, 45, 45, 45, 10, 25, 11, 2, 33, 315, 25, 25]
+    body:
+      - row:
+          - cell: {}
+          # the marker of the colour key of the row
+          - cell:
+              valign: "center"
+              children:
+                - widget:
+                    alphatest: "on"
+                    backgroundColor: "md_key_red"
+                    render: "FixedLabel"
+                    size: "e,35"
+                    source: "key_red"
+                    zPosition: "2"
+                    children:
+                      - convert:
+                          type: "ConditionalShowHide"
+          - cell: {}
+          # the settings
+          - cell:
+              rowspan: 4
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    enableWrapAround: "1"
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+                    size: "e,e"
+                    transparent: "1"
+      - row:
+          - cell: {}
+          # the marker of the colour key of the row
+          - cell:
+              valign: "center"
+              children:
+                - widget:
+                    alphatest: "on"
+                    backgroundColor: "md_key_green"
+                    render: "FixedLabel"
+                    size: "e,35"
+                    source: "key_green"
+                    zPosition: "2"
+                    children:
+                      - convert:
+                          type: "ConditionalShowHide"
+          - cell: {}
+      - row:
+          - cell: {}
+          # the marker of the colour key of the row
+          - cell:
+              valign: "center"
+              children:
+                - widget:
+                    alphatest: "on"
+                    backgroundColor: "md_key_yellow"
+                    render: "FixedLabel"
+                    size: "e,35"
+                    source: "key_yellow"
+                    zPosition: "2"
+                    children:
+                      - convert:
+                          type: "ConditionalShowHide"
+          - cell: {}
+      - row:
+          - cell: {}
+          # the marker of the colour key of the row
+          - cell:
+              valign: "center"
+              children:
+                - widget:
+                    alphatest: "on"
+                    backgroundColor: "md_key_blue"
+                    render: "FixedLabel"
+                    size: "e,35"
+                    source: "key_blue"
+                    zPosition: "2"
+                    children:
+                      - convert:
+                          type: "ConditionalShowHide"
+          - cell: {}
+      - row:
+          - cell: {}
+      # the pager of the settings
+      - row:
+          - cell: {colspan: 3}
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    width: "e"
+                    height: "e"
+                    connection: "config"
+      - row:
+          - cell: {}
+      # the line
+      - row:
+          - cell:
+              colspan: 4
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_container_highest"
+                    zPosition: "-5"
+      - row:
+          - cell: {}
+      # the audio and subtitle streams: one row a stream (key, description, language, the selected one marked), drawn by
+      # TemplatedMultiContent; the source chooses the style: "subs" for the subtitles, "notselected" while the list is not active
+      - row:
+          - cell:
+              colspan: 4
+              children:
+                - list:
+                    enableWrapAround: "1"
+                    itemCornerRadius: "$radius_item"
+                    size: "e,e"
+                    source: "streams"
+                    transparent: "1"
+                    zPosition: "3"
+                    fonts: ["md_body_medium"]
+                    items:
+                      default:
+                        height: "$list_item_height"
+                        padding: "$list_indent,0"
+                        selectionEnabled: true
+                        scrollbarMode: "showNever"
+                        columns: [65, 330, 420, 32]
+                        body:
+                          - row:
+                              # key
+                              - cell:
+                                  valign: "center"
+                                  children:
+                                    - text: {size: "e-5,40", font: "md_body_medium", flags: RT_HALIGN_RIGHT|RT_VALIGN_CENTER, value: 2}
+                              # description
+                              - cell:
+                                  valign: "center"
+                                  children:
+                                    - text: {size: "e-20,40", font: "md_body_medium", flags: RT_HALIGN_CENTER|RT_VALIGN_CENTER, value: 3}
+                              # language
+                              - cell:
+                                  valign: "center"
+                                  children:
+                                    - text: {size: "e-20,40", font: "md_body_medium", flags: RT_HALIGN_LEFT|RT_VALIGN_CENTER, value: 4}
+                              # selection
+                              - cell:
+                                  valign: "center"
+                                  children:
+                                    - icon: {size: "32,32", value: 6}
+                      notselected: {base: "default", selectionEnabled: false}
+                      subs: {base: "default"}
+                      subs_notselected: {base: "default", selectionEnabled: false}
+      - row:
+          - cell: {}
+      # the pager of the streams
+      - row:
+          - cell: {colspan: 3}
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    width: "e"
+                    height: "e"
+                    connection: "streams"

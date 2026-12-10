@@ -1,0 +1,21 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "width"}
+- param: {name: "height"}
+- widget:
+    size: "$width,$height"
+    pager: {gap: 0}
+    enableWrapAround: "1"
+    font: "md_body_medium"
+    foregroundColor: "md_on_surface_variant"
+    itemCornerRadius: "$radius_item"
+    itemHeight: "$list_item_height"
+    position: "0,0"
+    render: "Listbox"
+    source: "menu"
+    children:
+      - include:
+          file: "screenpart_RowText"
+          position: "0,0"
+          width: "$width"
+          height: "$height"
+          row_text: "0"

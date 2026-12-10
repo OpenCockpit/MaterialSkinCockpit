@@ -1,0 +1,9 @@
+screen:
+  name: "tmdbScreen"
+  title: "TMDb - The Movie Database"
+  children:
+    - include:
+        file: "screenpart_tmdb2"
+        position: "0,0"
+        width: "$width"
+        height: "$height"

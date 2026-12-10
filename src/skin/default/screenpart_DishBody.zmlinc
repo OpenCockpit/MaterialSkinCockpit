@@ -1,0 +1,168 @@
+# the content of the screen Dish
+- param: {name: "width"}
+- param: {name: "height"}
+# the panel
+- eLabel:
+    backgroundColor: "md_surface"
+    cornerRadius: "$radius_panel"
+    position: "0,0"
+    size: "300,384"
+    widgetBorderColor: "md_surface_container_high"
+    widgetBorderWidth: "2"
+    zPosition: "-11"
+- table:
+    width: "$width+16"
+    height: "$height+16"
+    columns: [16, 90, 10, 168]
+    # dish, gap, turn time, gap, from, goto, tuner, gap, speed, gap, signal
+    rows: [16, 128, 8, 36, 8, 36, 36, 36, 8, 36, 8, 12]
+    body:
+      - row:
+          - cell: {}
+      - row:
+          - cell: {}
+          # the dish, blinking while the rotor turns
+          - cell:
+              colspan: 3
+              halign: "center"
+              children:
+                - widget:
+                    alphatest: "blend"
+                    name: "Dishpixmap"
+                    pixmap: "icons/dish.png"
+                    scale: "1"
+                    size: "104,128"
+      - row:
+          - cell: {}
+          - cell: {colspan: 3}
+      - row:
+          - cell: {}
+          # the time the turn takes
+          - cell:
+              colspan: 3
+              children:
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    name: "turnTime"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+      - row:
+          - cell: {}
+          - cell: {colspan: 3}
+      - row:
+          - cell: {}
+          # from where
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_on_surface_variant"
+                    halign: "left"
+                    name: "From"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+          - cell: {}
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_on_surface"
+                    halign: "right"
+                    name: "posFrom"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+      - row:
+          - cell: {}
+          # to where
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_on_surface_variant"
+                    halign: "left"
+                    name: "Goto"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+          - cell: {}
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_on_surface"
+                    halign: "right"
+                    name: "posGoto"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+      - row:
+          - cell: {}
+          # on which tuner
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_on_surface_variant"
+                    halign: "left"
+                    name: "Tuner"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+          - cell: {}
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_on_surface"
+                    halign: "right"
+                    name: "tunerName"
+                    noWrap: "1"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+      - row:
+          - cell: {}
+          - cell: {colspan: 3}
+      - row:
+          - cell: {}
+          # the speed of the turn
+          - cell:
+              colspan: 3
+              children:
+                - widget:
+                    font: "md_body_small"
+                    foregroundColor: "md_on_surface"
+                    halign: "center"
+                    name: "turnSpeed"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+      - row:
+          - cell: {}
+          - cell: {colspan: 3}
+      - row:
+          - cell: {}
+          # the signal of the tuner
+          - cell:
+              colspan: 3
+              children:
+                - eLabel:
+                    backgroundColor: "md_surface_container_highest"
+                    cornerRadius: "$radius_bar"
+                    zPosition: "1"
+                - widget:
+                    cornerRadius: "$radius_bar"
+                    foregroundColor: "md_primary"
+                    render: "Progress"
+                    source: "session.FrontendStatus"
+                    transparent: "1"
+                    zPosition: "2"
+                    children:
+                      - convert:
+                          type: "FrontendInfo"
+                          text: "SNR"
