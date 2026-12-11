@@ -38,13 +38,13 @@ skin.yml                      lists the screens (and families of screens)
   height) is placed by the `halign` / `valign` of the cell (`left`/`center`/`right`, `top`/`center`/`bottom`), not by a `position`.
   A part has no "template" kind: a part used by several screens (a window skeleton such as `screenpart_ConfigScreen`,
   the key bar `screenpart_ButtonsBar`) is named for what it is, and the content of one screen's frame is a *Body* (with `width`/`height`, see below).
-* **Every screen has the same structure**: the screen file (`screen_<name>.zmlinc`) only includes - the frame and the content
+* **Every screen has the same structure**: the screen file (`screen_<name>.yml`) only includes - the frame and the content
   - and the content is in a `screenpart_*Body*` part with a table, also if that has one row and one column. Elements a screen
   shows besides the body of its frame are in `screenpart_<name>OverlayBody`. Exceptions: the menus built by an applet
   (`screenpart_Menu`) and the screens without content (`PVRState`, `RadioInfoBar`, `SubtitleDisplay`) have no body.
-* **Every screen has a file of its own** (`screen_<name>.zmlinc`), also the ones that differ only in name, title and body: it
-  includes the shared frame and hands the body in as `content`. So `zml2svg` can draw each of them (a member of a `screenfamily`
-  in `skin.zml` has no file to draw).
+* **Every screen has a file of its own** (`screen_<name>.yml`), also the ones that differ only in name, title and body: it
+  includes the shared frame and hands the body in as `content`. So `yml2svg` can draw each of them (a member of a `screenfamily`
+  in `skin.yml` has no file to draw).
 * Positions that follow the screen size use `$screen_width`, `$screen_height` and
   `$screen_center`, not `e`, `c` or `center`.
 

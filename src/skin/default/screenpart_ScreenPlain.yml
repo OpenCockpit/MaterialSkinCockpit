@@ -1,4 +1,4 @@
-# The frame of a screen with a window without header and footer (the frame "plain", see globals.zmlinc) and its body: a
+# The frame of a screen with a window without header and footer (the frame "plain", see globals.yml) and its body: a
 # screen_* file hands the body in as content=, the name of the part (without extension) that is placed in the body
 # rectangle of the frame. Like the frames of
 # Common (screenpart_ScreenLarge, ...).
