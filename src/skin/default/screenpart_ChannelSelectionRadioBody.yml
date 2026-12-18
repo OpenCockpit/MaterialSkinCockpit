@@ -1,0 +1,84 @@
+# the radio channel selection: the list of the services left (with its pager), a vertical line, the selected service right
+# (the event now on it, the events after it, screenpart_ChannelSelectionBodyInfo) - the layout of the TV channel selection
+# (screenpart_ChannelSelectionBody)
+- param: {name: "size"}
+- table:
+    size: "$width,$height"
+    columns: [8, 1152, 23, 1, 31, "*"]
+    rows: ["*"]
+    body:
+      - row:
+          # the services, the pager under them
+          - cell:
+              colspan: 2
+              children:
+                - table:
+                    columns: [8, "*"]
+                    rows: [832, "*", 25]
+                    body:
+                      - row:
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "md_surface"
+                                    backgroundColorMarked: "md_surface_container_low"
+                                    backgroundColorMarkedSelected: "md_success"
+                                    colorEventProgressbar: "md_on_surface_variant"
+                                    colorEventProgressbarBorder: "md_outline"
+                                    colorEventProgressbarBorderSelected: "md_inverse_primary"
+                                    colorEventProgressbarSelected: "md_inverse_primary"
+                                    colorServiceDescription: "md_on_surface"
+                                    colorServiceDescriptionSelected: "md_inverse_on_surface"
+                                    enableWrapAround: "1"
+                                    foregroundColorEventRemaining: "md_secondary"
+                                    foregroundColorEventRemainingSelected: "md_inverse_primary"
+                                    foregroundColorMarkedSelected: "md_inverse_on_surface"
+                                    foregroundColorServiceNotAvail: "md_outline"
+                                    itemCornerRadius: "$radius_item"
+                                    itemHeight: "52"
+                                    itemHeightTwoLine: "84"
+                                    markerLine: "1"
+                                    markerLineColor: "md_outline_variant"
+                                    markerTextAlignment: "center"
+                                    name: "list"
+                                    nonplayableMargins: "0"
+                                    piconMargin: "2"
+                                    progressBarWidth: "60"
+                                    progressPercentWidth: "80"
+                                    progressbarHeight: "10"
+                                    serviceEventSeparator: " • "
+                                    serviceInfoFont: "md_body_small"
+                                    serviceNameFont: "md_body_large"
+                                    serviceNumberFont: "md_body_large"
+                                    serviceRemainingInfoFont: "md_body_small"
+                                    sidesMargin: "$list_indent"
+                                    textSeparator: "  •  "
+                      - row:
+                          - cell: {}
+                      - row:
+                          - cell:
+                              colspan: 2
+                              children:
+                                - include:
+                                    file: "screenpart_Pager"
+                                    position: "0,0"
+                                    size: "e,25"
+                                    connection: "list"
+                                    pager_max_pages: "15"
+          - cell: {}
+          # the vertical line
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_outline_variant"
+                    size: "e,870"
+                    zPosition: "-5"
+          - cell: {}
+          # the selected service: the same as in the TV channel selection
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_ChannelSelectionBodyInfo"
+                    position: "0,0"
+                    size: "e,e"

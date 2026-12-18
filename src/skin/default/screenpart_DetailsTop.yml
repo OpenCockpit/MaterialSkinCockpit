@@ -1,0 +1,73 @@
+# The top line of the programme details (the second infobar): the channel (picon, number and name), the icons of the service and the clock.
+- param: {name: "size"}
+- hbox:
+    size: "$size"
+    body:
+      - cell:
+          width: 88
+          valign: "center"
+          children:
+            - widget:
+                render: "Picon"
+                size: "88,52"
+                source: "session.CurrentService"
+                transparent: "1"
+                zPosition: "1"
+                children:
+                  - convert:
+                      type: "ServiceName"
+                      text: "Reference"
+      - space: 24
+      - widget:
+          backgroundColor: "md_surface"
+          font: "md_title_medium_emphasized"
+          foregroundColor: "md_on_surface_variant"
+          render: "Label"
+          source: "session.CurrentService"
+          transparent: "1"
+          valign: "center"
+          width: "*"
+          zPosition: "1"
+          children:
+            - convert:
+                nostrip: "1"
+                type: "ServiceName"
+                text: "  •  ,NUMBER,NAME"
+      - cell:
+          width: 720
+          valign: "center"
+          children:
+            - widget:
+                addon: "ServiceInfoBar"
+                alignment: "right"
+                autoresizeMode: "condensed"
+                backgroundColor: "md_surface"
+                connection: "session"
+                elements: "gamma,videoRes,separator,separator,txt,dolby,audiotrack,subtitletrack,subservices,stream,hbbtv,separator,catchup,separator,servicetype,separator,record,separator,tuners"
+                font: "md_title_small_emphasized"
+                foregroundColor: "md_success"
+                permanent: "videoRes"
+                pixmaps: "IS_HDR:icons/hdr_on.png,IS_HDR10:icons/hdr10_on.png,IS_HLG:icons/hlg_on.png,IS_HD:icons/HD_s_n.png,IS_4K:icons/4K_s_n.png,IS_SD:icons/SD_s_n.png,txt:icons/ico_txt_on.png,dolby:icons/dd_s.png,audiotrack:icons/ml_s_alt2.png,subtitletrack:icons/subs_s.png,hbbtv:icons/hbbtv_s.png,subservices:icons/ico_subs_on.png,stream:icons/streaming.png,record:icons/rec2.png,catchup:icons/ico_catchup.png,sat:icons/satdish.png,cable:icons/ico_dvb-c.png,terestrial:icons/ico_dvb-t.png,iptv:icons/ico_stream.png"
+                separatorLineColor: "md_surface_container_highest"
+                separatorLineThickness: "1"
+                spacing: "20"
+                textValign: "center"
+                transparent: "1"
+                zPosition: "1"
+                size: "e,44"
+      - space: 24
+      - widget:
+          backgroundColor: "md_surface"
+          font: "md_title_medium_emphasized"
+          foregroundColor: "md_on_surface"
+          halign: "right"
+          render: "Label"
+          source: "global.CurrentTime"
+          transparent: "1"
+          valign: "center"
+          width: 200
+          zPosition: "1"
+          children:
+            - convert:
+                type: "ClockToText"
+                text: "Default"

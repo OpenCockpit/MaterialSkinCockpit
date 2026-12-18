@@ -1,0 +1,8 @@
+screen:
+  name: "HdmiTestOptions"
+  children:
+    - include:
+        file: "screenpart_ScreenSmallConfig"
+        position: "0,0"
+        size: "$width,$height"
+        content: "screenpart_ConfigScreenBody"

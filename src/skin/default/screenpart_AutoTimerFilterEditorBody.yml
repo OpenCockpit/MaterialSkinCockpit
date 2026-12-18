@@ -1,0 +1,5 @@
+# the content of the screen AutoTimerFilterEditor
+- param: {name: "size"}
+- widget:
+    name: "HelpWindow"
+    size: "$width,$height"

@@ -1,0 +1,5 @@
+- param: {name: "size"}
+- widget:
+    font: "console_font"
+    name: "list"
+    size: "$width,$height"

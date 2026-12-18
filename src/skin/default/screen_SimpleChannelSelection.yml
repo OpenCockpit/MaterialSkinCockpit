@@ -1,0 +1,7 @@
+screen:
+  name: "SimpleChannelSelection"
+  title: "Channel Selection"
+  children:
+    - include:
+        file: "screen_ChannelSelection"
+        position: "0,0"

@@ -1,0 +1,113 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: MaterialSkinCockpit\n"
+"POT-Creation-Date: 2026-11-06 23:12+0100\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.5\n"
+"X-Poedit-Basepath: ../src\n"
+"X-Poedit-SearchPath-0: .\n"
+
+msgid "MENU"
+msgstr "MENU"
+
+msgid "Open the menu, the cockpit editor, the bouquet editor or the button editor"
+msgstr "Menü, Cockpit-Editor, Bouquet-Editor oder Tasten-Editor öffnen"
+
+msgid "Channel"
+msgstr "Sender"
+
+msgid "DVB Channels"
+msgstr "DVB-Sender"
+
+msgid "Configure DVB channel bouquets"
+msgstr "DVB-Sender-Bouquets Konfiguration"
+
+msgid "All Channels"
+msgstr "Alle Sender"
+
+msgid "Satellites"
+msgstr "Satelliten"
+
+msgid "Providers"
+msgstr "Provider"
+
+msgid "Provider"
+msgstr "Provider"
+
+msgid "Satellite"
+msgstr "Satellit"
+
+msgid "Transponder"
+msgstr "Transponder"
+
+msgid "Channel number"
+msgstr "Sendernummer"
+
+msgid "Encryption"
+msgstr "Verschlüsselung"
+
+msgid "Encrypted"
+msgstr "Verschlüsselt"
+
+msgid "Free to air"
+msgstr "Unverschlüsselt"
+
+msgid "LastScanned"
+msgstr "Zuletzt gescannt"
+
+msgid "There is no bouquet of the last scan."
+msgstr "Es gibt kein Bouquet des letzten Suchlaufs."
+
+msgid "Classic list"
+msgstr "Klassische Liste"
+
+msgid "Material skin setup"
+msgstr "Material-Skin-Einstellungen"
+
+msgid "Channel selection"
+msgstr "Senderauswahl"
+
+msgid "The channel selection: the classic list, or a row of cards over the picture. The cards need the skin of this plugin. A change applies after a restart of the GUI."
+msgstr "Die Senderauswahl: die klassische Liste oder eine Kartenreihe über dem Bild. Die Karten benötigen den Skin dieses Plugins. Eine Änderung gilt nach einem Neustart der Oberfläche."
+
+msgid "Log level"
+msgstr "Log-Stufe"
+
+msgid "Select the level for debug logging."
+msgstr "Auswahl der Debug-Log-Stufe"
+
+msgid "This skin is not the active skin: the setting applies when it is."
+msgstr "Dieser Skin ist nicht der aktive Skin: die Einstellung gilt, sobald er es ist."
+
+msgid "Restart the GUI now to apply the channel selection?"
+msgstr "Die GUI jetzt neu starten, um die Senderauswahl zu übernehmen?"
+
+msgid "The channel selection and the other settings of the skin"
+msgstr "Die Senderauswahl und die weiteren Einstellungen des Skins"
+
+msgid "Cards"
+msgstr "Karten"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "Select channel from all channels view"
+msgstr "Sender aus der Ansicht aller Sender auswählen"
+
+msgid "Select channel from satellites view"
+msgstr "Sender aus der Satellitenansicht auswählen"
+
+msgid "Select channel from providers view"
+msgstr "Sender aus der Provideransicht auswählen"
+
+msgid "Select channel from LastScanned view"
+msgstr "Sender aus den zuletzt gescannten Sendern auswählen"
+
+msgid "Channel List"
+msgstr ""

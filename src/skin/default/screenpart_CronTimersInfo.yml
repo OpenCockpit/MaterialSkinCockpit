@@ -1,0 +1,74 @@
+# the state of the autostart (disabled or active) and of the cron daemon (stopped or running), under them the footnote
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: [250, 12, 150]
+    rows: [42, 8, 42, 24, "*"]
+    body:
+      # the autostart: disabled or active
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    name: "lab1"
+                    valign: "center"
+          - cell: {}
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_key_red"
+                    foregroundColor: "md_on_primary"
+                    font: "md_body_medium"
+                    halign: "center"
+                    name: "labdisabled"
+                    valign: "center"
+                - widget:
+                    backgroundColor: "md_key_green"
+                    foregroundColor: "md_on_primary"
+                    font: "md_body_medium"
+                    halign: "center"
+                    name: "labactive"
+                    valign: "center"
+                    zPosition: "1"
+      - row:
+          - cell: {colspan: 3}
+      # the cron daemon: stopped or running
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    name: "lab2"
+                    valign: "center"
+          - cell: {}
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_key_red"
+                    foregroundColor: "md_on_primary"
+                    font: "md_body_medium"
+                    halign: "center"
+                    name: "labstop"
+                    valign: "center"
+                - widget:
+                    backgroundColor: "md_key_green"
+                    foregroundColor: "md_on_primary"
+                    font: "md_body_medium"
+                    halign: "center"
+                    name: "labrun"
+                    valign: "center"
+                    zPosition: "1"
+      - row:
+          - cell: {colspan: 3}
+      - row:
+          # the footnote
+          - cell:
+              colspan: 3
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_on_surface_variant"
+                    halign: "left"
+                    name: "footnote"
+                    valign: "top"

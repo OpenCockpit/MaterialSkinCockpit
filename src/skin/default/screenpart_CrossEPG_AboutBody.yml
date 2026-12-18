@@ -1,0 +1,6 @@
+- param: {name: "size"}
+- widget:
+    backgroundColor: "md_surface"
+    font: "md_body_medium"
+    name: "about"
+    size: "$width,$height"

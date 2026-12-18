@@ -1,0 +1,7 @@
+screen:
+  name: "AboutOE"
+  children:
+    - include:
+        file: "screen_About"
+        position: "0,0"
+        size: "$width,$height"

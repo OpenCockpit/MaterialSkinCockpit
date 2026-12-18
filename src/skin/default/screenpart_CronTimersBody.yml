@@ -1,0 +1,9 @@
+# the cron timers: the key help and the list of the timers at the left (two thirds), at the right (one third) the state of the autostart and of the cron
+# daemon (a label, red/green over each other: the one that applies is shown) and the footnote
+- param: {name: "size"}
+- include:
+    file: "screenpart_SplitBody"
+    position: "0,0"
+    size: "$size"
+    list_part: "screenpart_CronTimersList"
+    info_part: "screenpart_CronTimersInfo"

@@ -1,0 +1,16 @@
+- param: {name: "size"}
+- table:
+    size: "$width,$height"
+    columns: ["*"]
+    rows: ["*"]
+    padding: "319,0,178,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    halign: "center"
+                    name: "text"
+                    size: "490,297"
+                    valign: "center"

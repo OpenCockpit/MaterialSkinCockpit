@@ -1,0 +1,30 @@
+screen:
+  name: "VlcServerListScreen"
+  title: ""
+  children:
+    # the window (the screen's body has its lists); the help window of the virtual keyboard
+    - include:
+        file: "screenpart_ScreenLarge"
+        position: "0,0"
+        size: "$width,$height"
+        content: "screenpart_VlcServerListScreenBody"
+    - include:
+        file: "screenpart_HelpWindow"
+        position: "0,0"
+        size: "$width,$height"
+    # the OK key
+    - table:
+        size: "$width,$height"
+        columns: [45]
+        rows: [45]
+        padding: "1504,0,926,0"
+        body:
+          - row:
+              - cell:
+                  children:
+                    - ePixmap:
+                        alphatest: "blend"
+                        pixmap: "buttons/key_ok.png"
+                        size: "e,e"
+                        transparent: "1"
+                        zPosition: "10"

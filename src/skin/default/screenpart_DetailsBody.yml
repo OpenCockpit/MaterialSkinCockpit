@@ -1,0 +1,19 @@
+# The programme details (the second infobar) over the full picture, on a solid surface: the channel, the icons of the service and the clock at the top, then three cards one below the other: the current event (half of the height), the next event (30 %) and the channel (20 %). SecondInfoBarSimple is this. The margins are those of the card screens (card_globals.yml).
+- param: {name: "size"}
+- eLabel:
+    backgroundColor: "md_surface"
+    size: "$size"
+    zPosition: "-10"
+- vbox:
+    size: "$size"
+    padding: "$cards_margin,$cards_margin,$cards_top,$cards_bottom"
+    body:
+      - include: {file: "screenpart_DetailsTop", height: "$cards_topbar_height"}
+      - space: "$cards_topbar_gap"
+      - vbox:
+          height: "*"
+          spacing: "24"
+          body:
+            - include: {file: "screenpart_DetailsNow", height: "5*"}
+            - include: {file: "screenpart_DetailsNext", height: "3*"}
+            - include: {file: "screenpart_DetailsChannel", height: "2*"}

@@ -1,0 +1,10 @@
+screen:
+  name: "TimeshiftLive"
+  position: "105,105"
+  size: "450,45"
+  zPosition: "2"
+  children:
+    - include:
+        file: "screenpart_TimeshiftLiveBody"
+        position: "0,0"
+        size: "$width,$height"

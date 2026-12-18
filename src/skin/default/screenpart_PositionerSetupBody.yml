@@ -1,0 +1,8 @@
+# the positioner: its settings at the left (two thirds), the information at the right (one third); the status is the one of the screen
+- param: {name: "size"}
+- include:
+    file: "screenpart_SplitBody"
+    position: "0,0"
+    size: "$size"
+    list_part: "screenpart_PositionerSetupList"
+    info_part: "screenpart_PositionerSetupInfo"

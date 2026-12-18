@@ -1,0 +1,12 @@
+screen:
+  name: "IMDbSetup"
+  children:
+    - include:
+        file: "screenpart_ConfigScreen"
+        position: "0,0"
+        size: "$width,$height"
+        extra_height: "110"
+    - include:
+        file: "screenpart_IMDbSetupBody"
+        position: "$window_large_body_x+20,$window_large_body_y+$window_large_body_height-110"
+        size: "$window_large_body_width-20,110"

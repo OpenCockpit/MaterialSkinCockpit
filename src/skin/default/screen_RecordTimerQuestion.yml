@@ -1,0 +1,9 @@
+screen:
+  name: "RecordTimerQuestion"
+  title: ""
+  children:
+    - include:
+        file: "screenpart_ScreenSmall"
+        position: "0,0"
+        size: "$width,$height"
+        content: "screenpart_ChoiceBoxBody"

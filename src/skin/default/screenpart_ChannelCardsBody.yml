@@ -1,0 +1,149 @@
+# The body of the channel list as a row of cards: the path to the selected service, its event large with the description, the row of the
+# bouquets or of the genres (CardList.py shows one of them while it is used), and the cards. The body of the frame "transparent" (screenpart_ScreenTransparent).
+# A chip of the bouquets and of the genres is two entries of the template: its background (an empty text) and its text. With the background in the entry
+# of the text, enigma2 draws the rounded background and leaves the foreground color as the list has it, so color_sel (the blue of the selected chip) is not used.
+- param: {name: "size"}
+- local: {name: "card_pitch", value: "$cards_card_pitch"}
+- local: {name: "card_zoom_growth", value: "27"}
+- local: {name: "card_drop", value: "18"}
+- local: {name: "genre_pitch", value: "272"}
+- vbox:
+    size: "$size"
+    body:
+      - space: "*"
+      - widget:
+          backgroundColor: "md_surface"
+          font: "md_body_medium"
+          foregroundColor: "md_on_surface_variant"
+          size: "1200,48"
+          render: "Label"
+          source: "pathline"
+          transparent: "1"
+          valign: "center"
+          zPosition: "1"
+      - space: 4
+      - widget:
+          backgroundColor: "md_surface"
+          font: "md_display_large_emphasized"
+          foregroundColor: "md_on_surface"
+          height: 128
+          render: "Label"
+          source: "ServiceEvent"
+          transparent: "1"
+          valign: "center"
+          zPosition: "1"
+          children:
+            - convert:
+                type: "EventName"
+                text: "Name"
+      - space: 8
+      - widget:
+          backgroundColor: "md_surface"
+          font: "md_body_large"
+          foregroundColor: "md_on_surface_variant"
+          size: "1100,88"
+          render: "Label"
+          source: "ServiceEvent"
+          transparent: "1"
+          valign: "top"
+          zPosition: "1"
+          children:
+            - convert:
+                type: "EventName"
+                text: "FullDescription"
+      - space: 19
+      - cell:
+          height: 34
+          children:
+            - widget:
+                backgroundColor: "md_surface"
+                backgroundColorSelected: "md_inverse_surface"
+                foregroundColor: "md_on_surface_variant"
+                foregroundColorSelected: "md_inverse_on_surface"
+                conditional: "genres"
+                carousel: "1"
+                carouselFocus: "1"
+                carouselZoom: "100"
+                enableWrapAround: "1"
+                itemCornerRadiusSelected: "$radius_item"
+                itemSpacing: "12,0"
+                listOrientation: "orHorizontal"
+                render: "Listbox"
+                position: "-$genre_pitch,0"
+                scrollbarMode: "showNever"
+                selectionFrame: "none"
+                size: "8*$genre_pitch-12,34"
+                source: "genres"
+                transparent: "1"
+                zPosition: "1"
+                children:
+                  - convert:
+                      type: "TemplatedMultiContent"
+                      text: |
+                            {
+                                "template": [
+                                    MultiContentEntryText(pos = (0, 0), size = (260, 34), text = "", backcolor = "md_surface_container_high", backcolor_sel = "md_inverse_surface", cornerRadius = $radius_item),
+                                    MultiContentEntryText(pos = (0, 0), size = (260, 34), font = 0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER|RT_BLEND, text = 0, color = "md_on_surface_variant", color_sel = "md_inverse_on_surface"),
+                                ],
+                                "fonts": [parseFont("md_label_medium")],
+                                "itemHeight": 34,
+                                "itemWidth": 260,
+                                "orientation": "orHorizontal",
+                            }
+            - widget:
+                backgroundColor: "md_surface"
+                backgroundColorSelected: "md_inverse_surface"
+                foregroundColor: "md_on_surface_variant"
+                foregroundColorSelected: "md_inverse_on_surface"
+                conditional: "bouquets"
+                carousel: "1"
+                carouselFocus: "1"
+                carouselZoom: "100"
+                enableWrapAround: "1"
+                itemCornerRadiusSelected: "$radius_item"
+                itemSpacing: "12,0"
+                listOrientation: "orHorizontal"
+                render: "Listbox"
+                position: "-$genre_pitch,0"
+                scrollbarMode: "showNever"
+                selectionFrame: "none"
+                size: "8*$genre_pitch-12,34"
+                source: "bouquets"
+                transparent: "1"
+                zPosition: "1"
+                children:
+                  - convert:
+                      type: "TemplatedMultiContent"
+                      text: |
+                            {
+                                "template": [
+                                    MultiContentEntryText(pos = (0, 0), size = (260, 34), text = "", backcolor = "md_surface_container_high", backcolor_sel = "md_inverse_surface", cornerRadius = $radius_item),
+                                    MultiContentEntryText(pos = (0, 0), size = (260, 34), font = 0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER|RT_BLEND, text = 0, color = "md_on_surface_variant", color_sel = "md_inverse_on_surface"),
+                                ],
+                                "fonts": [parseFont("md_label_medium")],
+                                "itemHeight": 34,
+                                "itemWidth": 260,
+                                "orientation": "orHorizontal",
+                            }
+      - space: 19
+      - cell:
+          height: 308
+          children:
+            - widget:
+                backgroundColor: "md_surface"
+                backgroundColorMarked: "md_secondary_container"
+                backgroundColorMarkedSelected: "md_success"
+                backgroundColorSelected: "md_inverse_surface"
+                enableWrapAround: "1"
+                foregroundColor: "md_on_surface"
+                foregroundColorMarkedSelected: "md_inverse_on_surface"
+                foregroundColorSelected: "md_inverse_on_surface"
+                itemCornerRadius: "$radius_window"
+                name: "list"
+                position: "-($card_pitch-$card_zoom_growth),$card_drop"
+                serviceInfoFont: "md_label_medium"
+                serviceNameFont: "md_label_large"
+                serviceNumberFont: "md_label_medium"
+                size: "9*$card_pitch,308"
+                transparent: "1"
+                zPosition: "1"

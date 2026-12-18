@@ -1,0 +1,11 @@
+screen:
+  name: "MenuSort"
+  children:
+    - include:
+        file: "screenpart_Menu"
+        position: "0,0"
+        size: "$width,$height"
+    - include:
+        file: "screenpart_MenuSortBody"
+        position: "30,1031"
+        size: "104,38"

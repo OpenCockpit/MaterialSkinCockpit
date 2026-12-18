@@ -1,0 +1,15 @@
+# The body of the main menu (the body of the frame "transparent", screenpart_ScreenTransparent): the row of cards at the bottom of it, the selected entry and its description above them. The two parts fill the
+# same cell and place their widgets in it themselves, because of the order of the widgets: the cards (the Listbox) have to come before every
+# other widget of "menu": the first one connected to a source becomes its master (Components/Element.py), and the source asks it for the
+# selected entry. With a label first, OK does nothing.
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - include: {file: "screenpart_MainMenuCards", size: "e,e"}
+                - include: {file: "screenpart_MainMenuCardsLabels", size: "e,e"}

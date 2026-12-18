@@ -1,0 +1,7 @@
+screen:
+  name: "Menu"
+  children:
+    - include:
+        file: "screenpart_Menu"
+        position: "0,0"
+        size: "$width,$height"

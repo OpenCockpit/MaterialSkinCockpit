@@ -1,0 +1,35 @@
+# the setup of a network adapter: its settings at the left (two thirds), the information about the adapter at the right (one third), under both the description
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: ["*"]
+    rows: ["*", 72]
+    body:
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_SplitBody"
+                    position: "0,0"
+                    size: "e,e"
+                    list_part: "screenpart_AdapterSetupBodyList"
+                    info_part: "screenpart_AdapterSetupBodyInfo"
+      - row:
+          # the description
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    name: "description"
+                    objectTypes: "description,Button,Label"
+                    valign: "center"
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    objectTypes: "description,StaticText"
+                    render: "Label"
+                    source: "description"
+                    valign: "center"

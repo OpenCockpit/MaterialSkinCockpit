@@ -1,0 +1,14 @@
+- param: {name: "size"}
+- table:
+    size: "$width,$height"
+    columns: ["*"]
+    rows: ["*"]
+    padding: "49,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_NetworkAdapterTestPanel"
+                    position: "0,0"
+                    size: "2625,850"

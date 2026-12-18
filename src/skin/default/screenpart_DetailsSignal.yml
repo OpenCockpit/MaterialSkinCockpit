@@ -1,0 +1,87 @@
+# The technical details of the service, in two lines on the channel card of the programme details (screenpart_DetailsFullBody): how it is received
+# with the signal (SNR, AGC, bit errors) at the end of the first line; then the encryption in use or, for a stream, its address.
+- param: {name: "size"}
+- vbox:
+    size: "$size"
+    body:
+      - hbox:
+          height: 32
+          body:
+            - widget:
+                backgroundColor: "md_surface"
+                font: "md_label_medium"
+                foregroundColor: "md_outline"
+                render: "Label"
+                source: "session.CurrentService"
+                transparent: "1"
+                valign: "center"
+                width: "*"
+                zPosition: "1"
+                children:
+                  - convert:
+                      type: "PliExtraInfo"
+                      text: "ServiceInfo"
+            - space: 20
+            - widget:
+                backgroundColor: "md_surface"
+                font: "md_label_medium"
+                foregroundColor: "md_on_surface"
+                halign: "right"
+                noWrap: "1"
+                render: "Label"
+                source: "session.FrontendStatus"
+                transparent: "1"
+                valign: "center"
+                width: 600
+                zPosition: "1"
+                children:
+                  - convert:
+                      type: "COCSignalInfo"
+      - space: 4
+      - hbox:
+          height: 32
+          body:
+            - cell:
+                width: "*"
+                children:
+                  - widget:
+                      backgroundColor: "md_surface"
+                      font: "md_label_medium"
+                      foregroundColor: "md_outline"
+                      render: "Label"
+                      source: "session.CurrentService"
+                      transparent: "1"
+                      valign: "center"
+                      zPosition: "1"
+                      children:
+                        - convert:
+                            type: "CryptoInfo"
+                            text: "FullInfo"
+                  # a stream is not "Free-to-air" (what CryptoInfo says of a service that is not encrypted): while the service is a stream, a surface in
+                  # the color of the card hides that text, the address is over it
+                  - widget:
+                      backgroundColor: "md_surface_container"
+                      render: "FixedLabel"
+                      source: "session.CurrentService"
+                      zPosition: "2"
+                      children:
+                        - convert:
+                            type: "ServiceInfo"
+                            text: "IsStream"
+                        - convert:
+                            type: "ConditionalShowHide"
+                  - widget:
+                      backgroundColor: "md_surface"
+                      font: "md_label_medium"
+                      foregroundColor: "md_outline"
+                      render: "Label"
+                      source: "session.CurrentService"
+                      transparent: "1"
+                      valign: "center"
+                      zPosition: "3"
+                      children:
+                        - convert:
+                            type: "ServiceName"
+                            text: "StreamUrl"
+            # the letters of the encryption (screenpart_DetailsChannel)
+            - space: 516

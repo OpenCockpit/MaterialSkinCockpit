@@ -1,0 +1,194 @@
+# The TV guide, the body of the full window (screenpart_ScreenFull): the selected programme at the top (its times, the time it has left and its channel, its
+# title and its description), then the time scale, the grid (eight channels of 80 with their programmes as rounded cells) and the pager of the grid. The grid
+# has all the height that the programme leaves, no picture is behind it.
+# GraphicalEPG and GraphicalEPGPIG are both this: there is no small picture. The cells, the start time under their titles and the flat time scale are drawn
+# by the enigma2 of this fork (the attributes Entry... and TimelineFlat); another enigma2 ignores them and draws its usual grid here.
+- param: {name: "size"}
+- vbox:
+    size: "$size"
+    body:
+      # the selected programme: its times (one label so the dash sits right after the start time whatever the width of the digits: the converter Times
+      # gives (start, end), ClockToText joins them, without a separator, the second format brings the dash and its spaces), the time it has left, its channel
+      - hbox:
+          height: 44
+          body:
+            - widget:
+                backgroundColor: "md_surface"
+                font: "md_title_small_emphasized"
+                foregroundColor: "md_primary"
+                noWrap: "1"
+                render: "Label"
+                source: "Event"
+                transparent: "1"
+                valign: "center"
+                width: 220
+                zPosition: "1"
+                children:
+                  - convert:
+                      type: "EventTime"
+                      text: "Times"
+                  - convert:
+                      type: "ClockToText"
+                      text: "Format:%H:%M;Separator:;Format: – %H:%M"
+            - space: 12
+            - widget:
+                backgroundColor: "md_surface"
+                font: "md_title_small_emphasized"
+                foregroundColor: "md_primary"
+                noWrap: "1"
+                render: "Label"
+                source: "Event"
+                transparent: "1"
+                valign: "center"
+                width: 168
+                zPosition: "1"
+                children:
+                  - convert:
+                      type: "EventTime"
+                      text: "Remaining"
+                  - convert:
+                      type: "RemainingToText"
+                      text: "InMinutes"
+            - space: 24
+            - widget:
+                backgroundColor: "md_surface"
+                font: "md_title_small_emphasized"
+                foregroundColor: "md_on_surface_variant"
+                render: "Label"
+                source: "Service"
+                transparent: "1"
+                valign: "center"
+                width: "*"
+                zPosition: "1"
+                children:
+                  - convert:
+                      type: "ServiceName"
+                      text: "Name"
+      - space: 4
+      - widget:
+          backgroundColor: "md_surface"
+          font: "md_headline_small_emphasized"
+          foregroundColor: "md_on_surface"
+          height: 52
+          render: "Label"
+          source: "Event"
+          transparent: "1"
+          valign: "center"
+          zPosition: "1"
+          children:
+            - convert:
+                type: "EventName"
+                text: "Name"
+      - space: 4
+      - widget:
+          backgroundColor: "md_surface"
+          font: "md_body_large"
+          foregroundColor: "md_on_surface_variant"
+          height: 64
+          render: "Label"
+          source: "Event"
+          transparent: "1"
+          valign: "top"
+          zPosition: "1"
+          children:
+            - convert:
+                type: "EventName"
+                text: "FullDescription"
+      - space: "*"
+      # the time scale: the day over the channels, the times over the programmes
+      - widget:
+          TimelineFlat: "1"
+          TimelineFont: "md_label_large"
+          font: "md_body_medium"
+          foregroundColor: "md_on_surface_variant"
+          height: 40
+          itemHeight: "40"
+          name: "timeline_text"
+          transparent: "1"
+          zPosition: "1"
+      - space: 4
+      # the grid, with what is over it: the current time (a line along the grid, the enigma2 of this fork moves it sideways), the message
+      # while the programmes are read, the bouquets (TV key)
+      - cell:
+          height: "8*80"
+          children:
+            - widget:
+                alphatest: "blend"
+                name: "timeline_now"
+                pixmap: "window/card-timeline-now.png"
+                scale: "1"
+                size: "3,e"
+                zPosition: "3"
+            - widget:
+                EntryBackgroundColor: "md_surface_container_high"
+                EntryBackgroundColorNow: "md_secondary_container"
+                EntryBackgroundColorNowSelected: "md_inverse_surface"
+                EntryBackgroundColorPast: "md_surface_container"
+                EntryBackgroundColorSelected: "md_inverse_surface"
+                EntryCornerRadius: "$radius_item"
+                EntryFontGraphical: "md_body_small"
+                EntryForegroundColor: "md_on_surface"
+                EntryForegroundColorNow: "md_on_secondary_container"
+                EntryForegroundColorNowSelected: "md_inverse_on_surface"
+                EntryForegroundColorPast: "md_outline"
+                EntryForegroundColorSelected: "md_inverse_on_surface"
+                EntryGap: "8"
+                EntryTimeFontGraphical: "md_label_medium"
+                EntryTimeForegroundColor: "md_on_surface_variant"
+                EntryTimeForegroundColorSelected: "md_inverse_on_surface"
+                EventBorderWidth: "0"
+                EventNamePadding: "18"
+                EventTextSidesMargin: "0"
+                RecordBackgroundColor: "md_error_container"
+                RecordBackgroundColorSelected: "md_inverse_surface"
+                RecordForegroundColor: "md_on_error_container"
+                RecordForegroundColorSelected: "md_inverse_on_surface"
+                ServiceBackgroundColor: "md_transparent"
+                ServiceBackgroundColorNow: "md_transparent"
+                ServiceBorderWidth: "0"
+                ServiceFontGraphical: "md_title_small_emphasized"
+                ServiceForegroundColor: "md_on_surface"
+                ServiceForegroundColorNow: "md_primary"
+                ServiceNamePadding: "8"
+                ServiceNumberPadding: "8"
+                ZapBackgroundColor: "md_surface_container_highest"
+                ZapBackgroundColorSelected: "md_inverse_surface"
+                ZapForegroundColor: "md_on_surface"
+                ZapForegroundColorSelected: "md_inverse_on_surface"
+                enableWrapAround: "1"
+                itemHeight: "80"
+                name: "list"
+                scrollbarMode: "showNever"
+                transparent: "1"
+                zPosition: "1"
+            - widget:
+                backgroundColor: "md_surface"
+                font: "md_body_large"
+                foregroundColor: "md_on_surface_variant"
+                halign: "center"
+                name: "lab1"
+                position: "0,center"
+                size: "e,60"
+                transparent: "1"
+                valign: "center"
+                zPosition: "4"
+            - widget:
+                backgroundColor: "md_surface_container_high"
+                backgroundColorSelected: "md_inverse_surface"
+                borderWidth: "0"
+                font: "md_title_small_emphasized"
+                foregroundColor: "md_on_surface"
+                foregroundColorSelected: "md_inverse_on_surface"
+                itemCornerRadius: "$radius_item"
+                itemHeight: "66"
+                name: "bouquetlist"
+                scrollbarMode: "showNever"
+                transparent: "0"
+                size: "600,e"
+                zPosition: "100"
+      - space: 8
+      # the pager of the grid
+      - cell:
+          height: "$cards_pager_height"
+          children:
+            - include: {file: "screenpart_Pager", size: "240,$cards_pager_height", connection: "list"}

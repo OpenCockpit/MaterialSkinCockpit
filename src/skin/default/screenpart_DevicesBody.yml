@@ -1,0 +1,78 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "size"}
+- table:
+    size: "$width,$height"
+    columns: ["*"]
+    rows: [38, 2, 150, 8, 38, 1, 250, 38, 2, "*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_medium_emphasized"
+                    render: "Label"
+                    size: "$width,38"
+                    source: "TunerHeader"
+                    transparent: "0"
+                    zPosition: "1"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    noWrap: "1"
+                    render: "Label"
+                    size: "e,e"
+                    source: "nims"
+                    transparent: "0"
+                    zPosition: "1"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_medium_emphasized"
+                    render: "Label"
+                    size: "$width,38"
+                    source: "HDDHeader"
+                    transparent: "0"
+                    zPosition: "1"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    noWrap: "1"
+                    render: "Label"
+                    size: "e,e"
+                    source: "hdd"
+                    transparent: "0"
+                    zPosition: "1"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_medium_emphasized"
+                    render: "Label"
+                    size: "e,e"
+                    source: "MountsHeader"
+                    transparent: "0"
+                    zPosition: "1"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    noWrap: "1"
+                    render: "Label"
+                    size: "e,e"
+                    source: "mounts"
+                    transparent: "0"
+                    zPosition: "1"

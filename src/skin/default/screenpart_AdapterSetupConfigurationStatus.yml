@@ -1,0 +1,58 @@
+# the status of the adapter (its text, its picture) and the interface (its text, its name), one under the other
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: [260, 12, "*"]
+    rows: [48, 48]
+    body:
+      - row:
+          # the status
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    foregroundColor: "md_warning"
+                    halign: "left"
+                    noWrap: "1"
+                    render: "Label"
+                    source: "Statustext"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "10"
+          - cell: {}
+          # its picture
+          - cell:
+              children:
+                - widget:
+                    alphatest: "blend"
+                    name: "statuspic"
+                    pixmaps: "icons/status_on.png,icons/status_off.png"
+                    position: "0,center"
+                    size: "32,32"
+                    transparent: "1"
+                    zPosition: "10"
+      - row:
+          # the interface
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    halign: "left"
+                    noWrap: "1"
+                    render: "Label"
+                    source: "IFtext"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "10"
+          - cell: {}
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    halign: "left"
+                    noWrap: "1"
+                    render: "Label"
+                    source: "IF"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "10"

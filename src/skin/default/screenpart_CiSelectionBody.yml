@@ -1,0 +1,16 @@
+# the title, the entries over the rest of the body, the pager at the bottom
+- param: {name: "size"}
+- vbox:
+    size: "$width,$height"
+    body:
+      - widget:
+          font: "md_title_large"
+          name: "text"
+          height: 43
+      - widget:
+          font: "md_body_medium"
+          itemCornerRadius: "$radius_item"
+          itemHeight: "$list_item_height"
+          name: "entries"
+          height: "*"
+      - include: {file: "screenpart_Pager", size: "e,25", connection: "entries"}

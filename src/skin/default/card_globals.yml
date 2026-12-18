@@ -1,0 +1,46 @@
+# The sizes of the card screens (the card list of the channel selection and the main menu), see screenpart_WindowTransparent.
+- global: {name: "cards_margin", value: "96"}
+- global: {name: "cards_top", value: "36"}
+- global: {name: "cards_bottom", value: "40"}
+- global: {name: "cards_topbar_height", value: "64"}
+- global: {name: "cards_topbar_gap", value: "40"}
+- global: {name: "cards_body_gap", value: "24"}
+- global: {name: "cards_keys_height", value: "36"}
+# the column list of All, Satellites and Providers is in a window of the size "large" (the one of the menus and the lists of the settings, frames.yml),
+# centered like it: the list at the left of its body, the column of the selected entry and of the help at the right of it, both half of the body
+- global: {name: "cards_split_gap", value: "56"}
+- global: {name: "cards_info_width", value: "($window_large_body_width-$cards_split_gap)/2"}
+- global: {name: "cards_pager_height", value: "25"}
+# a row of the column list is the default height of the one-line list of the skin (itemHeight of screenpart_ChannelSelectionBodyList)
+- global: {name: "cards_row_height", value: "52"}
+- global: {name: "cards_list_rows", value: "14"}
+- global: {name: "cards_window_x", value: "($output_width-$window_large_width)/2"}
+- global: {name: "cards_window_y", value: "($output_height-$window_large_height)/2+10"}
+- global: {name: "cards_list_x", value: "$cards_window_x+$window_large_body_x"}
+- global: {name: "cards_list_y", value: "$cards_window_y+$window_large_body_y"}
+- global: {name: "cards_list_width", value: "$window_large_body_width-$cards_info_width-$cards_split_gap"}
+- global: {name: "cards_info_x", value: "$cards_list_x+$cards_list_width+$cards_split_gap"}
+# the header and the key bar where the large window has them (screenpart_WindowHeader, screenpart_WindowFooter)
+- global: {name: "cards_header_y", value: "$cards_window_y+2"}
+- global: {name: "cards_header_height", value: "60"}
+- global: {name: "cards_header_clock_width", value: "120"}
+- global: {name: "cards_keys_y", value: "$cards_window_y+$window_large_height-20-$window_footer_height+14"}
+# the row of cards of the main menu
+- global: {name: "cards_menu_height", value: "268"}
+
+# transparent: the frame of a screen over the picture (screenpart_ScreenTransparent), defined like the frames of Common (frames.yml): the size of the
+# screen, with no surface of its own; the header (the title and the clock) and the footer (the key bar) are drawn on the fades of the picture, at the
+# margins above, and the body rectangle that follows from all of them.
+- global: {name: "window_transparent_width", value: "$output_width"}
+- global: {name: "window_transparent_height", value: "$output_height"}
+- global: {name: "window_transparent_body_x", value: "$cards_margin"}
+- global: {name: "window_transparent_body_y", value: "$cards_top+$cards_topbar_height+$cards_topbar_gap"}
+- global: {name: "window_transparent_body_width", value: "$window_transparent_width-2*$cards_margin"}
+- global: {name: "window_transparent_body_height", value: "$window_transparent_height-$window_transparent_body_y-$cards_body_gap-$cards_keys_height-$cards_bottom"}
+
+# the cards of the channel list (the template "cards" of servicelisttemplates.yml): seven fill the width of the body of the frame "transparent"
+# (7 * 212 + 6 * 36 = 1700, the zoomed selected card, which grows 27 into the margin at the left, makes it 1727 of 1728)
+- global: {name: "cards_card_width", value: "212"}
+- global: {name: "cards_card_gap", value: "36"}
+- global: {name: "cards_card_pitch", value: "$cards_card_width+$cards_card_gap"}
+- global: {name: "cards_card_padding", value: "20"}

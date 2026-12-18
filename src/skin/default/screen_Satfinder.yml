@@ -1,0 +1,9 @@
+screen:
+  name: "Satfinder"
+  title: "Satfinder"
+  children:
+    - include:
+        file: "screenpart_ScreenFull"
+        position: "0,0"
+        size: "$width,$height"
+        content: "screenpart_SatfinderBody"

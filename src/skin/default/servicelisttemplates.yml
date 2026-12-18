@@ -1,0 +1,299 @@
+# The rows of the channel list, drawn by enigma2's templated service list (eListboxServiceTemplateContent, see enigma2
+# doc/SERVICELIST_TEMPLATES.md). Used instead of the classic list when the channel selection setting "Channel list design"
+# (config.usage.servicelist_template, setup level expert) is not "legacy"; a GUI restart is needed after changing it. "auto" picks
+# single, double or double_next by the "two lines" setting.
+# The widget "list" of the channel selection still gives what the templates do not set: the item height of single, the colours
+# of the name and the selection, the corner radius of the selected row.
+# Every row starts at list_indent, a service row ends at 2*list_indent (clear of the rounded corners of the selection): the classic list puts the progress bar much further from the right edge (see
+# listboxservice.cpp, the right margin counts every distance twice) and cannot be told otherwise by the skin.
+- servicelisttemplates:
+    children:
+      - styles:
+          children:
+            # the event (now): colorServiceDescription of the classic list
+            - style:
+                name: "event"
+                fg: "md_on_surface"
+                fgSelected: "md_inverse_on_surface"
+                fgNotAvail: "md_outline"
+            # the next event
+            - style:
+                name: "next"
+                fg: "md_on_surface_variant"
+                fgSelected: "md_inverse_on_surface"
+                fgNotAvail: "md_outline"
+            # the remaining time and the percentage: foregroundColorEventRemaining
+            - style:
+                name: "remaining"
+                fg: "md_secondary"
+                fgSelected: "md_inverse_primary"
+                fgNotAvail: "md_outline"
+            # the progress bar: fg is the elapsed part, border its frame (colorEventProgressbar, colorEventProgressbarBorder)
+            - style:
+                name: "progress"
+                fg: "md_on_surface_variant"
+                fgSelected: "md_inverse_primary"
+                border: "md_outline"
+                borderSelected: "md_inverse_primary"
+            # the lines left and right of a marker (markerLineColor)
+            - style:
+                name: "marker_line"
+                fg: "md_outline_variant"
+                fgSelected: "md_outline_variant"
+            # the template "cards": the card itself, then what is on it. fgMarked...: the edit mode (a style without them
+            # draws nothing of its own on a marked entry)
+            - style:
+                name: "card"
+                fg: "md_surface_container_high"
+                fgSelected: "md_inverse_surface"
+                fgMarked: "md_secondary_container"
+                fgMarkedSelected: "md_success"
+            - style:
+                name: "card_text"
+                fg: "md_on_surface"
+                fgSelected: "md_inverse_on_surface"
+                fgMarked: "md_on_surface"
+                fgMarkedSelected: "md_inverse_on_surface"
+                fgNotAvail: "md_outline"
+            - style:
+                name: "card_caption"
+                fg: "md_on_surface_variant"
+                fgSelected: "md_inverse_on_surface"
+                fgMarked: "md_on_surface_variant"
+                fgMarkedSelected: "md_inverse_on_surface"
+                fgNotAvail: "md_outline"
+            # fg is the elapsed part, border the rest
+            - style:
+                name: "card_progress"
+                fg: "md_on_surface"
+                fgSelected: "md_inverse_on_surface"
+                fgMarked: "md_on_surface"
+                fgMarkedSelected: "md_inverse_on_surface"
+                border: "md_outline_variant"
+                borderSelected: "md_outline"
+
+      # one line: number, picon, icons, name, event, progress
+      - template:
+          name: "single"
+          title: "Single line"
+          children:
+            - row:
+                id: "service"
+                for: "service"
+                gap: "8"
+                padding: "$list_indent,2*$list_indent"
+                children:
+                  - item: {type: "number", text: "{number}", width: "85", align: "right", font: "md_body_large", fontGroup: "number", visible: "cfg.numbers,hasnumber"}
+                  - item: {type: "progress", width: "60", style: "progress", visible: "cfg.barleft"}
+                  - item: {type: "text", text: "{percent}", width: "80", font: "md_body_small", fontGroup: "info", style: "remaining", visible: "cfg.percleft,event"}
+                  - item: {type: "picon", width: "auto", margin: "4", reserve: "1", visible: "cfg.picons"}
+                  - item: {type: "servicetype", visible: "cfg.typeLeft"}
+                  - item: {type: "crypto", visible: "cfg.cryptoLeft,crypted"}
+                  - item: {type: "record", visible: "cfg.recLeft,recorded"}
+                  - item: {type: "text", text: "{name}", width: "@column", font: "md_body_large", fontGroup: "name"}
+                  - item: {type: "servicetype", visible: "cfg.typeRight"}
+                  - item: {type: "crypto", visible: "cfg.cryptoRight,crypted"}
+                  - item: {type: "record", visible: "cfg.recRight,recorded"}
+                  - item: {type: "text", text: "•  {event}", width: "*", font: "md_body_small", fontGroup: "info", style: "event", visible: "event"}
+                  - item: {type: "spacer", width: "*", visible: "!event"}
+                  - item: {type: "progress", width: "60", style: "progress", visible: "cfg.barright"}
+                  - item: {type: "text", text: "{percent}", width: "80", align: "right", font: "md_body_small", fontGroup: "info", style: "remaining", visible: "cfg.percright,event"}
+            # a marker: its name in the middle, a line left and right of it
+            - row:
+                id: "marker"
+                for: "marker"
+                gap: "24"
+                padding: "$list_indent,$list_indent"
+                children:
+                  - item: {type: "line", width: "*", height: "1", style: "marker_line"}
+                  - item: {type: "text", text: "{name}", width: "auto", font: "md_body_large", fontGroup: "name"}
+                  - item: {type: "line", width: "*", height: "1", style: "marker_line"}
+            # a bouquet or a folder
+            - row:
+                id: "directory"
+                for: "directory"
+                gap: "8"
+                padding: "$list_indent,$list_indent"
+                children:
+                  - item: {type: "kind"}
+                  - item: {type: "text", text: "{name}", width: "*", font: "md_body_large", fontGroup: "name"}
+
+      # two lines: the picon over both, number, name, icons and progress on the first line, the event and its remaining time on the second
+      - template:
+          name: "double"
+          title: "Two lines"
+          base: "single"
+          itemHeight: "84"
+          children:
+            - row:
+                id: "service"
+                for: "service"
+                gap: "8"
+                padding: "$list_indent,2*$list_indent,6,0"
+                children:
+                  - item: {type: "picon", pos: "$list_indent,6,125,72", visible: "cfg.picons"}
+                  - item: {type: "spacer", width: "125", visible: "cfg.picons"}
+                  - item: {type: "number", text: "{number}", width: "auto", font: "md_body_large", fontGroup: "number", visible: "cfg.numbers,hasnumber"}
+                  - item: {type: "text", text: "{name}", width: "auto", font: "md_body_large", fontGroup: "name"}
+                  - item: {type: "servicetype", visible: "cfg.typeAny"}
+                  - item: {type: "crypto", visible: "cfg.cryptoAny,crypted"}
+                  - item: {type: "record", visible: "cfg.recLeft,recorded"}
+                  - item: {type: "record", visible: "cfg.recRight,recorded"}
+                  - item: {type: "spacer", width: "*"}
+                  - item: {type: "progress", width: "60", style: "progress", visible: "cfg.bar"}
+                  - item: {type: "text", text: "{percent}", width: "80", align: "right", font: "md_body_small", fontGroup: "info", style: "remaining", visible: "cfg.percent,event"}
+            - row:
+                id: "event"
+                for: "service"
+                visible: "event"
+                gap: "8"
+                padding: "$list_indent,2*$list_indent,0,6"
+                children:
+                  - item: {type: "spacer", width: "125", visible: "cfg.picons"}
+                  - item: {type: "text", text: "{event}", width: "*", font: "md_body_small", fontGroup: "info", style: "event"}
+                  - item: {type: "text", text: "{remaining}", width: "auto", align: "right", font: "md_body_small", fontGroup: "remaining", style: "remaining"}
+
+      # two lines as double, the second line with the event and the next event
+      - template:
+          name: "double_next"
+          title: "Two lines and next event"
+          base: "double"
+          children:
+            - row:
+                id: "event"
+                for: "service"
+                visible: "event"
+                gap: "8"
+                padding: "$list_indent,2*$list_indent,0,6"
+                children:
+                  - item: {type: "spacer", width: "125", visible: "cfg.picons"}
+                  - item: {type: "text", text: "{event}", width: "*", font: "md_body_small", fontGroup: "info", style: "event"}
+                  - item: {type: "text", text: "•  {next}", width: "*", font: "md_body_small", fontGroup: "next", style: "next", visible: "nextevent"}
+                  - item: {type: "text", text: "{remaining}", width: "auto", align: "right", font: "md_body_small", fontGroup: "remaining", style: "remaining"}
+
+      # the column list of All, Satellites and Providers (CardList.py picks it while the list is not a bouquet): the name of the channel only, no picon,
+      # in the default height of a row (cards_row_height), on the surface that the screen of the cards shows with that list. Marker and folder rows
+      # are those of "single".
+      - template:
+          name: "channels"
+          title: "Channels"
+          base: "single"
+          itemHeight: "$cards_row_height"
+          children:
+            - row:
+                id: "service"
+                for: "service"
+                padding: "$list_indent,2*$list_indent"
+                children:
+                  - item: {type: "text", text: "{name}", width: "*", font: "md_body_large", fontGroup: "name"}
+
+      # a row of cards, the selected one larger and second from the left: the channel name; the picon and the number; the event; its
+      # progress and the time left. It needs the screen ChannelSelectionCards and, for zapping, CardList.py of the plugin.
+      # The listbox is transparent, so the template draws the card: each row has its piece of it, a "rect" as wide as the
+      # card under the content (z -1), the first one with the top corners rounded, the last one with the bottom ones. The
+      # content of a row is in a "stack", which lies over the rect. The row without a height takes what the others leave.
+      # The card of the selection is the same card at 125 % (carouselZoom: sizes and fonts), 265 x 295. A zoomed card
+      # does not push the others aside, so the gap (36) is what it grows into: 27 at each side, which leaves 9. The size of the card is
+      # card_globals.yml: seven cards and the gaps between them fill the body of the frame "transparent", and a part of the card
+      # before and of the one after shows at the edges of the screen.
+      - template:
+          name: "cards"
+          title: "Cards"
+          layout: "horizontal"
+          itemWidth: "$cards_card_width"
+          itemHeight: "236"
+          itemSpacing: "$cards_card_gap"
+          carousel: "1"
+          carouselFocus: "1"
+          carouselZoom: "125"
+          children:
+            - row:
+                id: "name"
+                for: "service"
+                height: "38"
+                children:
+                  - item: {type: "rect", width: "*", radius: "$radius_window;top", style: "card", z: "-1"}
+                  - stack:
+                      layout: "horizontal"
+                      children:
+                        - item: {type: "spacer", width: "$cards_card_padding"}
+                        - item: {type: "text", text: "{name}", width: "*", font: "md_label_large", fontGroup: "name", style: "card_caption", lineHeight: "32", valign: "bottom"}
+                        - item: {type: "spacer", width: "$cards_card_padding"}
+            - row:
+                id: "top"
+                for: "service"
+                height: "84"
+                children:
+                  - item: {type: "rect", width: "*", style: "card", z: "-1"}
+                  # the picon, a logo with a transparent ground, on a rounded tile (pos counts from the top of the card: below the name row, 38)
+                  - item: {type: "rect", pos: "$cards_card_padding,46,112,68", color: "md_surface_container_lowest", radius: "$radius_panel", visible: "haspicon", z: "-1"}
+                  - item: {type: "picon", pos: "$cards_card_padding,46,112,68", align: "center", valign: "center", radius: "$radius_panel", visible: "haspicon"}
+                  - stack:
+                      layout: "horizontal"
+                      children:
+                        - item: {type: "spacer", width: "*"}
+                        - item: {type: "spacer", width: "12", visible: "hasnumber"}
+                        - item: {type: "number", text: "{number}", width: "auto", font: "md_label_medium", fontGroup: "number", style: "card_caption", lineHeight: "76", valign: "bottom", visible: "hasnumber"}
+                        - item: {type: "spacer", width: "$cards_card_padding"}
+            - row:
+                id: "event"
+                for: "service"
+                weight: "1"
+                children:
+                  - item: {type: "rect", width: "*", style: "card", z: "-1"}
+                  - stack:
+                      layout: "horizontal"
+                      children:
+                        - item: {type: "spacer", width: "$cards_card_padding"}
+                        - item: {type: "text", text: "{event}", width: "*", font: "md_label_large", fontGroup: "info", style: "card_text", visible: "event"}
+                        - item: {type: "spacer", width: "$cards_card_padding"}
+            - row:
+                id: "progress"
+                for: "service"
+                height: "14"
+                children:
+                  - item: {type: "rect", width: "*", style: "card", z: "-1"}
+                  - stack:
+                      layout: "horizontal"
+                      children:
+                        - item: {type: "spacer", width: "$cards_card_padding"}
+                        - item: {type: "progress", width: "*", height: "6", border: "0", style: "card_progress", visible: "event"}
+                        - item: {type: "spacer", width: "$cards_card_padding"}
+            - row:
+                id: "remaining"
+                for: "service"
+                height: "56"
+                children:
+                  - item: {type: "rect", width: "*", radius: "$radius_window;bottom", style: "card", z: "-1"}
+                  - stack:
+                      layout: "horizontal"
+                      children:
+                        - item: {type: "spacer", width: "$cards_card_padding"}
+                        - item: {type: "text", text: "{remaining}", width: "*", font: "md_label_medium", fontGroup: "remaining", style: "card_caption", lineHeight: "34", valign: "top", visible: "event"}
+                        - item: {type: "spacer", width: "$cards_card_padding"}
+            # a marker: a card with its name (without one its slot is a hole in the row, at an edge the card that shows there is more)
+            - row:
+                id: "marker"
+                for: "marker"
+                weight: "1"
+                children:
+                  - item: {type: "rect", width: "*", radius: "$radius_window", style: "card", z: "-1"}
+                  - stack:
+                      layout: "horizontal"
+                      children:
+                        - item: {type: "spacer", width: "$cards_card_padding"}
+                        - item: {type: "text", text: "{name}", width: "*", align: "center", font: "md_label_large", fontGroup: "name", style: "card_caption"}
+                        - item: {type: "spacer", width: "$cards_card_padding"}
+            # a bouquet or a folder
+            - row:
+                id: "directory"
+                for: "directory"
+                weight: "1"
+                children:
+                  - item: {type: "rect", width: "*", radius: "$radius_window", style: "card", z: "-1"}
+                  - stack:
+                      layout: "horizontal"
+                      children:
+                        - item: {type: "spacer", width: "$cards_card_padding"}
+                        - item: {type: "text", text: "{name}", width: "*", align: "center", font: "md_label_large", fontGroup: "name", style: "card_text"}
+                        - item: {type: "spacer", width: "$cards_card_padding"}

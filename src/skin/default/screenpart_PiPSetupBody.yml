@@ -1,0 +1,12 @@
+# the content of the screen PiPSetup
+- param: {name: "size"}
+- widget:
+    backgroundColor: "md_transparent"
+    borderColor: "md_shadow"
+    borderWidth: "3"
+    font: "md_title_large"
+    halign: "center"
+    name: "text"
+    size: "1200,287"
+    transparent: "1"
+    valign: "center"

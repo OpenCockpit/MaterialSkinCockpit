@@ -1,0 +1,8 @@
+screen:
+  name: "AutoMountEdit"
+  title: "MountEdit"
+  children:
+    - include:
+        file: "screenpart_ConfigScreen"
+        position: "0,0"
+        size: "$width,$height"

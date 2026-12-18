@@ -1,0 +1,9 @@
+screen:
+  name: "myChannelSelection"
+  title: "Select service to add..."
+  children:
+    - include:
+        file: "screenpart_ScreenSmall"
+        position: "0,0"
+        size: "$width,$height"
+        content: "screenpart_CAidSelectBody"

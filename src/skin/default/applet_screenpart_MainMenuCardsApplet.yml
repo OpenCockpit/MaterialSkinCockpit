@@ -1,0 +1,95 @@
+# What the main menu as a row of cards (screenpart_MainMenuCardsBody and screenpart_MainMenuCards) needs besides its widgets. Two things the entries of the menu do not
+# bring along:
+# The icon at the size of the cards: the menu hands them in at MenuIconSize, which is the size of the list. They are loaded from the same
+# menuicons. A cached SVG is found by its file name and its height (loadSVG, epng.cpp), not by its width: the list loads the same file with no
+# height, so it is loaded with the height as well to get a picture of its own (scaletoFit keeps the proportions). A PNG is loaded as it is.
+# What is inside a sub menu: the names of its entries, in the order and with the conditions of Screens/Menu.py, as its description. They are the
+# texts of menu.xml, so they are translated already. An entry with a description of its own (a plugin) keeps it.
+# The code runs by exec in a method of the screen: a function or a generator in it would not see its variables.
+- applet:
+    type: "onContentChanged"
+    text: |
+      from Components.config import config
+      from Components.PluginComponent import plugins
+      from Components.SystemInfo import SystemInfo
+      from Tools.Directories import resolveFilename, SCOPE_CURRENT_SKIN
+      from Tools.LoadPixmap import LoadPixmap
+      from skin import menuicons
+      import Screens.Menu
+      iconSize = 96
+      insideLength = 120  # how long the list of the entries of a sub menu may be: what the label that shows it holds
+      if not hasattr(self, "cardIcons"):
+          self.cardIcons = {}
+          self.cardInside = {}
+          for node in self.parentmenu:
+              if node.tag != "menu":
+                  continue
+              names = []
+              keys = []
+              for child in node:
+                  if child.tag not in ("item", "menu") or not child.get("text"):
+                      continue
+                  if int(child.get("level", 0)) > config.usage.setup_level.index:
+                      continue
+                  requires = child.get("requires")
+                  if requires:
+                      if requires[0] == "!":
+                          if SystemInfo.get(requires[1:], False):
+                              continue
+                      elif not SystemInfo.get(requires, False):
+                          continue
+                  conditional = child.get("conditional")
+                  if conditional:
+                      try:
+                          if not eval(conditional, vars(Screens.Menu)):
+                              continue
+                      except Exception as error:
+                          print("[MaterialSkin] menu: %s: %s" % (conditional, error))
+                          continue
+                  names.append((int(child.get("weight", 50)), len(names), _(child.get("text"))))
+                  keys.append(child.get("key"))
+              # what plugins add to this sub menu (AutoTimer to the timers); as in Screens/Menu.py one with the key of an
+              # entry above takes its place
+              try:
+                  added = plugins.getPluginsForMenu(node.get("key"))
+              except Exception as error:
+                  print("[MaterialSkin] menu: %s: %s" % (node.get("key"), error))
+                  added = []
+              for entry in added:
+                  if entry[2] in keys:
+                      index = keys.index(entry[2])
+                      del names[index]
+                      del keys[index]
+                  names.append((entry[3] or 50, len(names), entry[0]))
+                  keys.append(entry[2])
+              names.sort()
+              line = ""
+              for weight, position, name in names:
+                  longer = line + "  ·  " + name if line else name
+                  if len(longer) > insideLength:
+                      line += "  ·  …"
+                      break
+                  line = longer
+              self.cardInside[node.get("key")] = line
+      menuSource = self["menu"]
+      rows = []
+      changed = False
+      for item in menuSource.list:
+          row = tuple(item)
+          if len(row) > 2:
+              key = row[2]
+              icon = self.cardIcons.get(key)
+              if icon is None:
+                  path = menuicons.get(key, menuicons.get("default", ""))
+                  if path:
+                      icon = LoadPixmap(resolveFilename(SCOPE_CURRENT_SKIN, path), cached=True, width=iconSize, height=iconSize, scaletoFit=1)
+                      self.cardIcons[key] = icon
+              full = (row + (None,) * 6)[:max(6, len(row))]
+              description = full[4] or self.cardInside.get(key)
+              picture = full[5] if icon is None else icon
+              if len(row) < 6 or description is not full[4] or picture is not full[5]:
+                  row = full[:4] + (description, picture) + full[6:]
+                  changed = True
+          rows.append(row)
+      if changed:
+          menuSource.updateList(rows)

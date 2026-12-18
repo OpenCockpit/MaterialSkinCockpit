@@ -1,0 +1,9 @@
+screen:
+  name: "GraphMultiEPGList"
+  title: "Electronic Program Guide"
+  children:
+    - include:
+        file: "screenpart_ScreenFull"
+        position: "0,0"
+        size: "$width,$height"
+        content: "screenpart_GraphMultiEPGListBody"

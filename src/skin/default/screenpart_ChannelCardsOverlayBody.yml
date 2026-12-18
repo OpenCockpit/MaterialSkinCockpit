@@ -1,0 +1,95 @@
+# What the channel list as a row of cards shows besides the body of its frame (screenpart_ScreenTransparent), at the origin of the screen: only
+# the column list of All, Satellites and Providers needs it. CardList.py fills these sources and shows them with that list only; nothing of the
+# current event is shown.
+- param: {name: "size"}
+# the window of the column list, in place of the fades of the frame: the surface of the large frame (screenpart_WindowBase: the outer panel, which is
+# the ground of the header and of the key bar, and the inner surface of the body), the screen is a window of the skin like the
+# other lists, with the list at the left and the selected entry at the right (no fade: the list is not over the picture); shown while CardList.py shows
+# that list
+- widget:
+    backgroundColor: "md_surface_container_high"
+    cornerRadius: "$radius_window"
+    render: "FixedLabel"
+    position: "$cards_window_x,$cards_window_y"
+    size: "$window_large_width,$window_large_height-20"
+    source: "classicList"
+    zPosition: "-9"
+    children:
+      - convert:
+          type: "ConditionalShowHide"
+- widget:
+    backgroundColor: "md_surface"
+    cornerRadius: "$radius_window_inner"
+    render: "FixedLabel"
+    position: "$cards_window_x+$window_surface_x,$cards_window_y+$window_header_height"
+    size: "$window_large_width-2*$window_surface_x,$window_large_height-$window_surface_trim"
+    source: "classicList"
+    zPosition: "-8"
+    children:
+      - convert:
+          type: "ConditionalShowHide"
+# the header of the column list is the standard one of the windows (screenpart_WindowHeader of Common), where the large frame has it: the image, title and
+# path of the screen (the addon ScreenHeader) on their canvas and the clock (on the outer panel of the window, as in the frame), which CardList.py shows with that list only (the clock of the top bar of the
+# cards, screenpart_CardsTopBar, is hidden then; it is told by its width, CLASSIC_CLOCK_WIDTH)
+- widget:
+    backgroundColor: "md_surface_container_high"
+    render: "FixedLabel"
+    position: "$cards_list_x,$cards_header_y+1"
+    size: "$window_large_body_width-$cards_header_clock_width,$cards_header_height"
+    source: "classicList"
+    zPosition: "19"
+    children:
+      - convert:
+          type: "ConditionalShowHide"
+- widget:
+    addon: "ScreenHeader"
+    connection: "Image,Title,ScreenPath"
+    position: "$cards_list_x,$cards_header_y"
+    size: "$window_large_body_width-$cards_header_clock_width,$cards_header_height"
+- include:
+    file: "screenpart_Clock"
+    position: "$cards_list_x+$window_large_body_width-$cards_header_clock_width,$cards_header_y"
+    size: "$cards_header_clock_width,$cards_header_height"
+    clock_background: "md_surface_container_high"
+    clock_font: "$md_headline_small_emphasized"
+# around that column list: the selected entry large at the right of the list and, at the bottom of that column, what the view is for
+- widget:
+    backgroundColor: "md_surface"
+    valign: "top"
+    font: "md_headline_medium"
+    foregroundColor: "md_on_surface"
+    position: "$cards_info_x,$cards_list_y"
+    size: "$cards_info_width,120"
+    render: "Label"
+    source: "listChannel"
+    transparent: "1"
+    zPosition: "1"
+# under the name: its number, provider, satellite, transponder and encryption (serviceDetails of CardList.py)
+- widget:
+    backgroundColor: "md_surface"
+    valign: "top"
+    font: "md_body_large"
+    foregroundColor: "md_on_surface"
+    position: "$cards_info_x,$cards_list_y+140"
+    size: "$cards_info_width,200"
+    render: "Label"
+    source: "listDetails"
+    transparent: "1"
+    zPosition: "1"
+- widget:
+    backgroundColor: "md_surface"
+    valign: "bottom"
+    font: "md_body_large"
+    foregroundColor: "md_on_surface_variant"
+    position: "$cards_info_x,$cards_list_y+300"
+    size: "$cards_info_width,$window_large_body_height-300-$cards_pager_height-16"
+    render: "Label"
+    source: "listHelp"
+    transparent: "1"
+    zPosition: "1"
+# under that list the pager; CardList.py shows it with that list only (the cards have no pages)
+- include:
+    file: "screenpart_Pager"
+    position: "$cards_list_x,$cards_list_y+$window_large_body_height-$cards_pager_height"
+    size: "$cards_list_width,$cards_pager_height"
+    connection: "list"

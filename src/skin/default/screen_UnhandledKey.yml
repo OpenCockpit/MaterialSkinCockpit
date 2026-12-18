@@ -1,0 +1,13 @@
+screen:
+  alphaBlend: "1"
+  cornerRadius: "$radius_popup"
+  name: "UnhandledKey"
+  position: "1760,30"
+  size: "90,90"
+  title: "UnhandledKey"
+  zPosition: "100"
+  children:
+    - include:
+        file: "screenpart_UnhandledKeyBody"
+        position: "0,0"
+        size: "$width,$height"

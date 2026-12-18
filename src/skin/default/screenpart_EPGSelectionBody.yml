@@ -1,0 +1,37 @@
+# the EPG of a service: the list of its events left, a vertical line, the information of the selected event right
+- param: {name: "size"}
+- table:
+    size: "$width,$height"
+    columns: [900, 1, "*"]
+    rows: ["*"]
+    spacing: "14,0"
+    body:
+      - row:
+          # the events
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_EPGSelectionBodyList"
+                    position: "0,0"
+                    size: "e,e"
+          # the vertical line
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: ["*"]
+                    padding: "0,0,14,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - eLabel:
+                                    backgroundColor: "md_outline_variant"
+                                    zPosition: "-5"
+          # the selected event
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_EPGSelectionBodyInfo"
+                    position: "0,0"
+                    size: "e,e"

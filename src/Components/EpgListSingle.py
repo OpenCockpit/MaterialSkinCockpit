@@ -1,0 +1,267 @@
+# This file replaces Components/EpgListSingle.py of enigma2 while the Material skin is the primary skin (see PyReplace). It is the file of enigma2 with one
+# change: a skin that sets the parameter EPGSingleCombinedSpecs (width, gap to the title) gets one column for the weekday, the date and the times
+# ("Do, 17.12. - 20:15 - 21:45", with a dot and a dash) in place of the date and the times columns (recalcEntrySize, buildEntry). Take over what enigma2
+# changes in the file.
+# The messages below are about code that is taken over unchanged from enigma2 (keep it like that, so that the two files stay comparable).
+# pylint: disable=access-member-before-definition,use-set-for-membership,consider-using-enumerate,else-if-used
+from time import localtime, time, strftime
+
+from enigma import eEPGCache, eListboxPythonMultiContent, gFont, eRect, RT_HALIGN_LEFT, RT_HALIGN_RIGHT, RT_VALIGN_CENTER
+from skin import parameters, parseFont, parseScale, applySkinFactor
+
+from Components.config import config
+from Components.EpgListBase import EPGListBase
+from Components.Language import alphabeticSortKey
+from Components.MultiContent import MultiContentEntryPixmapAlphaBlend
+
+# Various value are in minutes, while others are in seconds.
+# Use this to remind us what is going on...
+SECS_IN_MIN = 60
+
+
+class EPGListSingle(EPGListBase):
+    buildEntryExtensionFunctions = []
+
+    def __init__(self, session, epgConfig, selChangedCB=None):
+        EPGListBase.__init__(self, session, selChangedCB)
+
+        self.epgConfig = epgConfig
+        self.eventFontName = "Regular"
+        self.eventFontSize = applySkinFactor(19)
+        self.sidesMargin = 0
+        self.combinedDateTime = False  # one column for the date and the times (see recalcEntrySize)
+        self.l.setBuildFunc(self.buildEntry)
+        # The list of a plugin that derives from this one (EPGSearch) builds its entries with a function of its own, which the plugin sets after this
+        # __init__ has run: the instance gets a wrapper of it first. While the skin has one column for the date and the times, the wrapper makes the
+        # weekday, the date and the times of the entry one text (combineDateTime).
+        pluginBuild = getattr(self, "buildEPGSearchEntry", None)
+        if pluginBuild is not None:
+            def buildEPGSearchEntry(service, eventId, beginTime, duration, eventName):
+                res = pluginBuild(service, eventId, beginTime, duration, eventName)
+                return self.combineDateTime(res, beginTime, duration) if self.combinedDateTime else res
+            self.buildEPGSearchEntry = buildEPGSearchEntry
+
+    def applySkin(self, desktop, screen):
+        if self.skinAttributes is not None:
+            attribs = []
+            for (attrib, value) in self.skinAttributes:
+                if attrib in ('EventFontSingle', 'EventFontMulti', 'EventFont'):
+                    font = parseFont(value, screen.scale)
+                    self.eventFontName = font.family
+                    self.eventFontSize = font.pointSize
+                elif attrib == "sidesMargin":
+                    self.sidesMargin = parseScale(value)
+                else:
+                    attribs.append((attrib, value))
+            self.skinAttributes = attribs
+        return EPGListBase.applySkin(self, desktop, screen)
+
+    def setItemsPerPage(self):
+        EPGListBase.setItemsPerPage(self, 32)
+
+    def setFontsize(self):
+        self.l.setFont(0, gFont(self.eventFontName, self.eventFontSize + self.epgConfig.eventfs.value))
+
+    def postWidgetCreate(self, instance):
+        instance.setWrapAround(False)
+        instance.selectionChanged.get().append(self.selectionChanged)
+        instance.setContent(self.l)
+
+    def preWidgetRemove(self, instance):
+        instance.selectionChanged.get().remove(self.selectionChanged)
+        instance.setContent(None)
+
+    def recalcEntrySize(self):
+        esize = self.l.getItemSize()
+        width = esize.width()
+        height = esize.height()
+        fontSize = self.eventFontSize + self.epgConfig.eventfs.value
+        dateScale, timesScale, wideScale = parameters.get("EPGSingleColumnScales", (5.7, 6.0, 1.5))
+        dateW = int(fontSize * dateScale)
+        timesW = int(fontSize * timesScale)
+        left, dateWidth, sepWidth, timesWidth, breakWidth = parameters.get("EPGSingleColumnSpecs", (0, dateW, 5, timesW, 20))
+        left += self.sidesMargin
+        if config.usage.time.wide.value:
+            timesWidth = int(timesWidth * wideScale)
+        start = left
+        self._weekdayRect = eRect(left, 0, dateWidth, height)
+        left += dateWidth + sepWidth
+        self._datetimeRect = eRect(left, 0, timesWidth, height)
+        left += timesWidth + breakWidth
+        self._descrRect = eRect(left, 0, width - left - self.sidesMargin, height)
+        self.showend = True  # This is not an unused variable. It is a flag used by EPGSearch plugin
+        # A skin that sets EPGSingleCombinedSpecs (width, gap to the title) has one column with the weekday, the date and the times
+        # (like "Thu, 17.12. - 20:15 - 21:45", with a dot and a dash) in place of the date and the times columns, in this list. The rects
+        # above stay as they are: the lists of plugins (EPGSearch) draw their entries with them.
+        combined = parameters.get("EPGSingleCombinedSpecs")
+        self.combinedDateTime = combined is not None
+        if self.combinedDateTime:
+            self._combinedRect = eRect(start, 0, combined[0], height)
+            descrLeft = start + combined[0] + combined[1]
+            self._combinedDescrRect = eRect(descrLeft, 0, width - descrLeft - self.sidesMargin, height)
+
+    def combineDateTime(self, res, beginTime, duration):
+        """The entry of a plugin: the text of the weekday and the date and the texts in the place of the times (the start and the end time, however the
+        plugin has split them) become one text in the place of both, "Thu, 17.12. - 20:15 - 21:45" (with a dot and a dash). An entry that does not
+        have this form (the message of a search that is running) is left as it is."""
+        r1 = self._weekdayRect
+        r2 = self._datetimeRect
+        timesLeft = r2.left()
+        timesRight = r2.left() + r2.width()
+
+        def isText(item):
+            return isinstance(item, tuple) and item[0] == eListboxPythonMultiContent.TYPE_TEXT
+
+        days = [i for i, item in enumerate(res) if isText(item) and tuple(item[1:5]) == (r1.left(), r1.top(), r1.width(), r1.height())]
+        times = [i for i, item in enumerate(res) if isText(item) and timesLeft <= item[1] < timesRight]
+        if len(days) != 1 or not times:
+            return res
+        timeFormat = config.usage.time.short.value
+        text = f"{strftime('%a, %d.%m.', localtime(beginTime))} \u2022 {strftime(timeFormat, localtime(beginTime))} \u2013 {strftime(timeFormat, localtime(beginTime + duration))}"
+        day = res[days[0]]
+        res[days[0]] = (day[0], r1.left(), r1.top(), timesRight - r1.left(), r1.height(), day[5], RT_HALIGN_LEFT | RT_VALIGN_CENTER, text) + tuple(day[8:])
+        for i in reversed(times):
+            del res[i]
+        return res
+
+    def buildEntry(self, service, eventId, beginTime, duration, eventName):
+        timer, matchType = self.session.nav.RecordTimer.isInTimer(service, beginTime, duration)
+        timerIcon, autoTimerIcon = self.getPixmapsForTimer(timer, matchType)
+        r1 = self._combinedRect if self.combinedDateTime else self._weekdayRect
+        r2 = self._datetimeRect
+        r3 = self._combinedDescrRect if self.combinedDateTime else self._descrRect
+        posX = r3.left() + r3.width()
+        split = int(r2.width() * 0.55)
+        t = localtime(beginTime)
+        et = localtime(beginTime + duration)
+        if self.combinedDateTime:
+            timeFormat = config.usage.time.short.value
+            res = [
+                None,  # No private data needed.
+                (eListboxPythonMultiContent.TYPE_TEXT, r1.left(), r1.top(), r1.width(), r1.height(), 0, RT_HALIGN_LEFT | RT_VALIGN_CENTER, f"{strftime('%a, %d.%m.', t)} \u2022 {strftime(timeFormat, t)} \u2013 {strftime(timeFormat, et)}")
+            ]
+        else:
+            res = [
+                None,  # No private data needed.
+                (eListboxPythonMultiContent.TYPE_TEXT, r1.left(), r1.top(), r1.width(), r1.height(), 0, RT_HALIGN_LEFT | RT_VALIGN_CENTER, strftime(config.usage.date.dayshort.value, t)),
+                (eListboxPythonMultiContent.TYPE_TEXT, r2.left(), r2.top(), split, r2.height(), 0, RT_HALIGN_RIGHT | RT_VALIGN_CENTER, strftime(config.usage.time.short.value + " -", t)),
+                (eListboxPythonMultiContent.TYPE_TEXT, r2.left() + split, r2.top(), r2.width() - split, r2.height(), 0, RT_HALIGN_RIGHT | RT_VALIGN_CENTER, strftime(config.usage.time.short.value, et))
+            ]
+        eventW = r3.width()
+        if timerIcon:
+            pix_size = timerIcon.size()
+            pix_width = pix_size.width()
+            pix_height = pix_size.height()
+            eventW -= pix_width
+            posX = r3.left() + r3.width() - pix_width
+            res.append((eListboxPythonMultiContent.TYPE_PIXMAP_ALPHABLEND, posX, (r3.height() - pix_height) // 2, pix_width, pix_height, timerIcon))
+            if autoTimerIcon:
+                pix_size = autoTimerIcon.size()
+                pix_width = pix_size.width()
+                pix_height = pix_size.height()
+                eventW -= pix_width + 6
+                posX -= pix_width + 6
+                res.append((eListboxPythonMultiContent.TYPE_PIXMAP_ALPHABLEND, posX, (r3.height() - pix_height) // 2, pix_width, pix_height, autoTimerIcon))
+        res.append((eListboxPythonMultiContent.TYPE_TEXT, r3.left(), r3.top(), eventW, r3.height(), 0, RT_HALIGN_LEFT | RT_VALIGN_CENTER, eventName))
+
+        if self.detectCatchupAvailable(beginTime, service) and self.catchUpIcon:
+            pix_size = self.catchUpIcon.size()
+            pix_width = pix_size.width()
+            pix_height = pix_size.height()
+            eventW -= pix_width + 10
+            posX -= pix_width + 10
+            res.append(MultiContentEntryPixmapAlphaBlend(
+                pos=(posX, (r3.height() - pix_height) // 2),
+                size=(pix_width, pix_height),
+                png=self.catchUpIcon,
+                flags=0))
+
+        for f in EPGListSingle.buildEntryExtensionFunctions:
+            f(res, self, service, eventId, beginTime, duration, eventName)
+
+        return res
+
+    def fillSimilarList(self, refstr, eventId):
+        # Search similar broadcastings.
+        if eventId is None:
+            return
+        self.list = self.epgcache.search(('RIBDN', 1024, eEPGCache.SIMILAR_BROADCASTINGS_SEARCH, refstr, eventId))
+        if self.list and len(self.list):
+            self.list.sort(key=lambda x: x[2])
+        self.l.setList(self.list)
+        self.recalcEntrySize()
+        self.selectionChanged()
+
+    def fillEPG(self, service):
+        now = int(time())
+        epgTime = now - int(config.epg.histminutes.value) * SECS_IN_MIN
+        test = ['RIBDT', (service.toString(), 0, epgTime, -1)]
+        self.list = self.queryEPG(test)
+
+        odds = chr(0xc2) + chr(0x86)
+        odde = chr(0xc2) + chr(0x87)
+        # Assume that events *might* have leading 0xC2+0x86 chars and
+        # trailing 0xC2+0x87 ones, which need to be removed...(probably from
+        # now and next?).
+        # Just step through the list until we don't modify one whose start
+        # time is after "now".
+        # NOTE: that the list is a list of tuples, so we can't modify just the
+        #       Title, but have to replace it with a modified tuple.
+        for i in range(0, len(self.list)):
+            if self.list[i][4][:2] == odds and self.list[i][4][-2:] == odde:
+                tlist = list(self.list[i])
+                tlist[4] = tlist[4][2:-2]
+                self.list[i] = tuple(tlist)
+            else:
+                if self.list[i][2] > now:
+                    break
+        # Add explicit gaps if data isn't available.
+        for i in range(len(self.list) - 1, 0, -1):
+            thisBeg = self.list[i][2]
+            prevEnd = self.list[i - 1][2] + self.list[i - 1][3]
+            if prevEnd + 5 * SECS_IN_MIN < thisBeg:
+                self.list.insert(i, (self.list[i][0], None, prevEnd, thisBeg - prevEnd, None))
+        self.__sortList()
+        self.l.setList(self.list)
+        self.recalcEntrySize()
+
+    def __sortList(self):
+        sortType = int(config.epgselection.sort.value)
+        if sortType == 1:
+            self.list.sort(key=lambda x: (alphabeticSortKey(x[4]), x[2]))
+        else:
+            assert (sortType == 0)
+            self.list.sort(key=lambda x: x[2])
+
+    def sortEPG(self):
+        if self.list:
+            eventId = self.getSelectedEventId()
+            self.__sortList()
+            self.l.invalidate()
+            self.moveToEventId(eventId)
+
+    def getSelectedEventStartTime(self):
+        x = self.l.getCurrentSelection()
+        return x and x[2]
+
+    def getSelectedEventId(self):
+        x = self.l.getCurrentSelection()
+        return x and x[1]
+
+    def moveToEventId(self, eventId):
+        if not eventId:
+            return
+        index = 0
+        for x in self.list:
+            if x[1] == eventId:
+                self.instance.moveSelectionTo(index)
+                break
+            index += 1
+
+    def selectEventAtTime(self, selectTime):
+        index = 0
+        for x in self.list:
+            if x[2] <= selectTime < x[2] + x[3]:
+                self.instance.moveSelectionTo(index)
+                break
+            index += 1

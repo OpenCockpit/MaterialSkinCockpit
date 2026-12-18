@@ -1,0 +1,9 @@
+screen:
+  name: "PinInput"
+  title: "Change pin code"
+  children:
+    - include:
+        file: "screenpart_ScreenMedium"
+        position: "0,0"
+        size: "$width,$height"
+        content: "screenpart_PinInputBody"

@@ -1,0 +1,9 @@
+screen:
+  name: "setPicon"
+  title: "SetPicon"
+  children:
+    - include:
+        file: "screenpart_ScreenMedium"
+        position: "0,0"
+        size: "$width,$height"
+        content: "screenpart_setPiconBody"

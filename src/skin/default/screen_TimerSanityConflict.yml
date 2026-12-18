@@ -1,0 +1,9 @@
+screen:
+  name: "TimerSanityConflict"
+  title: "Timer sanity error"
+  children:
+    - include:
+        file: "screenpart_ScreenMedium"
+        position: "0,0"
+        size: "$width,$height"
+        content: "screenpart_TimerSanityConflictBody"
