@@ -208,7 +208,7 @@
                     zPosition: "4"
                 - widget:
                     cornerRadius: "$radius_bar_thick"
-                    foregroundColor: "md_primary"
+                    foregroundColor: "FdLcdBlue"
                     render: "Progress"
                     size: "e,8"
                     source: "session.Event_Now"

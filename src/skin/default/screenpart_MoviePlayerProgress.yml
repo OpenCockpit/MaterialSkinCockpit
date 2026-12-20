@@ -23,7 +23,7 @@
                 - widget:
                     backgroundColor: "md_surface"
                     cornerRadius: "$radius_bar_thick"
-                    foregroundColor: "md_on_surface_variant"
+                    foregroundColor: "FdLcdBlue"
                     render: "Progress"
                     size: "$width,12"
                     source: "session.CurrentService"

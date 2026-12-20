@@ -38,14 +38,16 @@
                                     cornerRadius: $radius_bar_thick*3
                                     backgroundColor: "md_surface_container"
                                     borderWidth: "2"
-                                    foregroundColor: "md_primary"
+                                    foregroundColor: "FdLcdBlue"
                                     render: "Progress"
                                     size: "e,54"
                                     transparent: "0"
                                     source: "job_progress"
                                 - widget:
+                                    borderColor: "md_shadow"
+                                    borderWidth: "2"
                                     font: "md_headline_medium"
-                                    foregroundColor: "md_primary_container"
+                                    foregroundColor: "md_on_surface"
                                     halign: "center"
                                     render: "Label"
                                     size: "e,54"

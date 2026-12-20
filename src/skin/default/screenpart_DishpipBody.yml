@@ -159,7 +159,7 @@
                     zPosition: "1"
                 - widget:
                     cornerRadius: "$radius_bar"
-                    foregroundColor: "md_primary"
+                    foregroundColor: "FdLcdBlue"
                     render: "Progress"
                     source: "Frontend"
                     transparent: "1"

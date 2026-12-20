@@ -93,7 +93,7 @@
                                     borderColor: "md_outline"
                                     borderWidth: "1"
                                     cornerRadius: "$radius_bar"
-                                    foregroundColor: "md_on_surface_variant"
+                                    foregroundColor: "FdLcdBlue"
                                     render: "Progress"
                                     size: "e,8"
                                     source: "ServiceEvent"

@@ -81,6 +81,14 @@
 		<color name="md_transparent" value="#ff000000"/>
 	</colors>
 	<colors>
+		<color name="FdLcdRed" value="#00ff3b30"/>
+		<color name="FdLcdBlue" value="#004a90ff"/>
+		<color name="FdLcdGrey" value="#00707070"/>
+		<color name="FdLcdBlack" value="#00000000"/>
+		<color name="FdLcdAmber" value="#fcc800"/>
+		<color name="FdLcdWhite" value="#ffffff"/>
+	</colors>
+	<colors>
 		<color name="md_fade_0" value="#FF121212"/>
 		<color name="md_fade_1" value="#4D121212"/>
 		<color name="md_fade_2" value="#0A121212"/>
@@ -940,7 +948,7 @@
 			}
 			</convert>
 		</widget>
-		<widget backgroundColor="md_surface" borderColor="md_outline" borderWidth="0" cornerRadius="4" foregroundColor="md_on_surface_variant" position="122,837" render="Progress" size="1676,6" source="progress" zPosition="1"/>
+		<widget backgroundColor="md_surface" borderColor="md_outline" borderWidth="0" cornerRadius="4" foregroundColor="FdLcdBlue" position="122,837" render="Progress" size="1676,6" source="progress" zPosition="1"/>
 		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" objectTypes="description,StaticText" position="122,843" render="Label" size="1676,72" source="description" valign="center"/>
 		<widget addon="Pager" backgroundColor="md_surface" bubbletextFont="md_label_small_emphasized" conditional="list" connection="list" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
 	</screen>
@@ -2302,8 +2310,8 @@ if getattr(label, "pageHeight", 0):
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="396,911" size="1128,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget font="md_title_large" position="396,249" render="Label" size="1128,52" source="job_name"/>
 		<widget font="md_title_large" position="396,359" render="Label" size="1128,45" source="job_task"/>
-		<widget backgroundColor="md_surface_container" borderWidth="2" cornerRadius="18" foregroundColor="md_primary" position="396,462" render="Progress" size="1128,54" source="job_progress" transparent="0"/>
-		<widget font="md_headline_medium" foregroundColor="md_primary_container" halign="center" position="396,462" render="Label" size="1128,54" source="job_progress" transparent="1" valign="center" zPosition="2">
+		<widget backgroundColor="md_surface_container" borderWidth="2" cornerRadius="18" foregroundColor="FdLcdBlue" position="396,462" render="Progress" size="1128,54" source="job_progress" transparent="0"/>
+		<widget borderColor="md_shadow" borderWidth="2" font="md_headline_medium" foregroundColor="md_on_surface" halign="center" position="396,462" render="Label" size="1128,54" source="job_progress" transparent="1" valign="center" zPosition="2">
 			<convert type="ProgressToText"/>
 		</widget>
 		<widget font="md_title_large" position="396,574" render="Label" size="1128,43" source="job_status"/>
@@ -2746,7 +2754,7 @@ if getattr(label, "pageHeight", 0):
 		<widget backgroundColor="md_surface_container_low" font="md_title_large" foregroundColor="md_primary" halign="left" noWrap="1" position="1241,130" render="Label" size="653,43" source="ServiceEvent" transparent="1">
 			<convert type="EventName">Name</convert>
 		</widget>
-		<widget backgroundColor="md_surface" borderColor="md_outline" borderWidth="1" cornerRadius="4" foregroundColor="md_on_surface_variant" position="1241,186" render="Progress" size="653,8" source="ServiceEvent" zPosition="6">
+		<widget backgroundColor="md_surface" borderColor="md_outline" borderWidth="1" cornerRadius="4" foregroundColor="FdLcdBlue" position="1241,186" render="Progress" size="653,8" source="ServiceEvent" zPosition="6">
 			<convert type="EventTime">Progress</convert>
 		</widget>
 		<widget backgroundColor="md_surface_container_low" font="md_body_medium" halign="left" options="movetype=swimming,direction=top,startdelay=4000,pause=3000,steptime=50,pagelength=0,wrap,repeat=1" position="1241,207" render="COCRunningText" size="653,300" source="ServiceEvent" transparent="1" valign="top">
@@ -2835,14 +2843,14 @@ if getattr(label, "pageHeight", 0):
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="26,1032" size="1868,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget name="introduction" position="26,86" size="0,0"/>
-		<widget borderColor="md_outline" borderWidth="1" cornerRadius="12" pixmap="infobar/bar_big.png" position="26,86" render="Progress" size="1868,75" source="Frontend">
+		<widget backgroundColor="md_surface_container" borderColor="md_outline" borderWidth="1" cornerRadius="12" foregroundColor="FdLcdBlue" position="26,86" render="Progress" size="1868,75" source="Frontend" transparent="0">
 			<convert type="FrontendInfo">SNR</convert>
 		</widget>
 		<eLabel borderColor="md_shadow" borderWidth="2" font="md_display_small" halign="left" position="46,86" size="300,75" text="SNR:" transparent="1" valign="center" zPosition="1"/>
 		<widget borderColor="md_shadow" borderWidth="2" font="md_display_small" halign="right" position="1544,86" render="Label" size="330,75" source="Frontend" transparent="1" valign="center" zPosition="1">
 			<convert type="FrontendInfo">SNR</convert>
 		</widget>
-		<widget borderColor="md_outline" borderWidth="1" cornerRadius="12" pixmap="infobar/bar_big.png" position="26,181" render="Progress" size="1868,75" source="Frontend">
+		<widget backgroundColor="md_surface_container" borderColor="md_outline" borderWidth="1" cornerRadius="12" foregroundColor="FdLcdBlue" position="26,181" render="Progress" size="1868,75" source="Frontend" transparent="0">
 			<convert type="FrontendInfo">AGC</convert>
 		</widget>
 		<eLabel borderColor="md_shadow" borderWidth="2" font="md_display_small" halign="left" position="46,181" size="300,75" text="AGC:" transparent="1" valign="center" zPosition="1"/>
@@ -3221,7 +3229,7 @@ if getattr(label, "pageHeight", 0):
 			<convert type="COCServicePosition">EndTime,ShowNoSeconds</convert>
 		</widget>
 		<eLabel backgroundColor="md_surface_container" position="390,978" size="1222,4" transparent="0" zPosition="4"/>
-		<widget cornerRadius="6" foregroundColor="md_primary" position="390,976" render="Progress" size="1222,8" source="session.Event_Now" transparent="1" zPosition="5">
+		<widget cornerRadius="6" foregroundColor="FdLcdBlue" position="390,976" render="Progress" size="1222,8" source="session.Event_Now" transparent="1" zPosition="5">
 			<convert type="EventTime">Progress</convert>
 		</widget>
 		<widget backgroundColor="md_shadow" font="md_title_medium_emphasized" halign="left" noWrap="1" position="390,993" render="Label" size="80,38" source="session.Event_Next" transparent="1" valign="center">
@@ -3268,7 +3276,7 @@ if getattr(label, "pageHeight", 0):
 			<convert type="EventName">Name</convert>
 		</widget>
 		<eLabel backgroundColor="md_surface_container_highest" cornerRadius="6" position="136,324" size="1648,8" zPosition="1"/>
-		<widget cornerRadius="6" foregroundColor="md_primary" position="136,324" render="Progress" size="1648,8" source="session.Event_Now" transparent="1" zPosition="2">
+		<widget cornerRadius="6" foregroundColor="FdLcdBlue" position="136,324" render="Progress" size="1648,8" source="session.Event_Now" transparent="1" zPosition="2">
 			<convert type="EventTime">Progress</convert>
 		</widget>
 		<widget backgroundColor="md_surface" font="md_body_large" foregroundColor="md_on_surface_variant" options="movetype=swimming,direction=top,startdelay=4000,pause=3000,steptime=50,pagelength=0,wrap,repeat=1" position="136,348" render="COCRunningText" size="1648,189" source="session.Event_Now" transparent="1" valign="top" zPosition="1">
@@ -3323,7 +3331,7 @@ if getattr(label, "pageHeight", 0):
 			<convert type="EventName">Name</convert>
 		</widget>
 		<eLabel backgroundColor="md_surface_container_highest" cornerRadius="6" position="136,324" size="1648,8" zPosition="1"/>
-		<widget cornerRadius="6" foregroundColor="md_primary" position="136,324" render="Progress" size="1648,8" source="session.Event_Now" transparent="1" zPosition="2">
+		<widget cornerRadius="6" foregroundColor="FdLcdBlue" position="136,324" render="Progress" size="1648,8" source="session.Event_Now" transparent="1" zPosition="2">
 			<convert type="EventTime">Progress</convert>
 		</widget>
 		<widget backgroundColor="md_surface" font="md_body_large" foregroundColor="md_on_surface_variant" options="movetype=swimming,direction=top,startdelay=4000,pause=3000,steptime=50,pagelength=0,wrap,repeat=1" position="136,348" render="COCRunningText" size="1648,189" source="session.Event_Now" transparent="1" valign="top" zPosition="1">
@@ -3416,7 +3424,7 @@ if getattr(label, "pageHeight", 0):
 		<widget cornerRadius="6" position="400,1005" render="PositionGauge" size="1170,12" source="session.CurrentService" transparent="1" zPosition="3">
 			<convert type="ServicePosition">Gauge</convert>
 		</widget>
-		<widget backgroundColor="md_surface" cornerRadius="6" foregroundColor="md_on_surface_variant" position="400,1005" render="Progress" size="1170,12" source="session.CurrentService" transparent="1" zPosition="2">
+		<widget backgroundColor="md_surface" cornerRadius="6" foregroundColor="FdLcdBlue" position="400,1005" render="Progress" size="1170,12" source="session.CurrentService" transparent="1" zPosition="2">
 			<convert type="ServicePosition">Position</convert>
 		</widget>
 		<eLabel backgroundColor="md_outline_variant" position="400,1010" size="1170,4" transparent="0" zPosition="1"/>
@@ -3475,7 +3483,7 @@ if getattr(label, "pageHeight", 0):
 		<widget cornerRadius="6" position="400,1005" render="PositionGauge" size="1170,12" source="session.CurrentService" transparent="1" zPosition="3">
 			<convert type="ServicePosition">Gauge</convert>
 		</widget>
-		<widget backgroundColor="md_surface" cornerRadius="6" foregroundColor="md_on_surface_variant" position="400,1005" render="Progress" size="1170,12" source="session.CurrentService" transparent="1" zPosition="2">
+		<widget backgroundColor="md_surface" cornerRadius="6" foregroundColor="FdLcdBlue" position="400,1005" render="Progress" size="1170,12" source="session.CurrentService" transparent="1" zPosition="2">
 			<convert type="ServicePosition">Position</convert>
 		</widget>
 		<eLabel backgroundColor="md_outline_variant" position="400,1010" size="1170,4" transparent="0" zPosition="1"/>
@@ -3519,7 +3527,7 @@ if getattr(label, "pageHeight", 0):
 		<widget backgroundColor="md_surface_container_low" font="md_title_large" foregroundColor="md_primary" halign="left" noWrap="1" position="1241,130" render="Label" size="653,43" source="ServiceEvent" transparent="1">
 			<convert type="EventName">Name</convert>
 		</widget>
-		<widget backgroundColor="md_surface" borderColor="md_outline" borderWidth="1" cornerRadius="4" foregroundColor="md_on_surface_variant" position="1241,186" render="Progress" size="653,8" source="ServiceEvent" zPosition="6">
+		<widget backgroundColor="md_surface" borderColor="md_outline" borderWidth="1" cornerRadius="4" foregroundColor="FdLcdBlue" position="1241,186" render="Progress" size="653,8" source="ServiceEvent" zPosition="6">
 			<convert type="EventTime">Progress</convert>
 		</widget>
 		<widget backgroundColor="md_surface_container_low" font="md_body_medium" halign="left" options="movetype=swimming,direction=top,startdelay=4000,pause=3000,steptime=50,pagelength=0,wrap,repeat=1" position="1241,207" render="COCRunningText" size="653,300" source="ServiceEvent" transparent="1" valign="top">
@@ -3615,7 +3623,7 @@ if getattr(label, "pageHeight", 0):
 		<widget backgroundColor="md_surface_container_low" font="md_title_large" foregroundColor="md_primary" halign="left" noWrap="1" position="1241,130" render="Label" size="653,43" source="ServiceEvent" transparent="1">
 			<convert type="EventName">Name</convert>
 		</widget>
-		<widget backgroundColor="md_surface" borderColor="md_outline" borderWidth="1" cornerRadius="4" foregroundColor="md_on_surface_variant" position="1241,186" render="Progress" size="653,8" source="ServiceEvent" zPosition="6">
+		<widget backgroundColor="md_surface" borderColor="md_outline" borderWidth="1" cornerRadius="4" foregroundColor="FdLcdBlue" position="1241,186" render="Progress" size="653,8" source="ServiceEvent" zPosition="6">
 			<convert type="EventTime">Progress</convert>
 		</widget>
 		<widget backgroundColor="md_surface_container_low" font="md_body_medium" halign="left" options="movetype=swimming,direction=top,startdelay=4000,pause=3000,steptime=50,pagelength=0,wrap,repeat=1" position="1241,207" render="COCRunningText" size="653,300" source="ServiceEvent" transparent="1" valign="top">
@@ -5914,7 +5922,11 @@ self["list"].resize(bodyWidth, rows * itemHeight)</applet>
 		<widget backgroundColor="md_surface" borderColor="md_outline_variant" borderWidth="2" font="md_title_large" foregroundColor="md_on_surface" halign="left" position="120,6" render="Label" size="135,50" source="session.CurrentService" valign="center" zPosition="4">
 			<convert type="ServicePosition">Position,ShowHours</convert>
 		</widget>
-		<widget pointer="dvr/position_pointer1100.png:1100,4" position="265,22" render="PositionGauge" size="1100,18" source="session.CurrentService" transparent="1" zPosition="4">
+		<eLabel backgroundColor="md_outline_variant" cornerRadius="6" position="265,22" size="1100,18" transparent="0" zPosition="3"/>
+		<widget cornerRadius="6" foregroundColor="FdLcdBlue" position="265,22" render="Progress" size="1100,18" source="session.CurrentService" transparent="1" zPosition="4">
+			<convert type="ServicePosition">Position</convert>
+		</widget>
+		<widget position="265,22" render="PositionGauge" size="1100,18" source="session.CurrentService" transparent="1" zPosition="5">
 			<convert type="ServicePosition">Gauge</convert>
 		</widget>
 		<widget backgroundColor="md_surface" borderColor="md_outline_variant" borderWidth="2" font="md_title_large" foregroundColor="md_on_surface" halign="right" position="1395,6" render="Label" size="175,50" source="session.CurrentService" valign="center" zPosition="4">
@@ -6268,7 +6280,7 @@ self["tlayer"].setZPosition(-6)</applet>
 		<widget name="params" position="122,146" rowsincolumn="26" size="1676,794"/>
 		<widget backgroundColor="md_surface_overlay_soft" font="md_label_medium" halign="right" name="pfree" position="876,350" size="88,30" transparent="1" zPosition="1"/>
 		<widget backgroundColor="md_surface_overlay_soft" font="md_label_medium" halign="right" name="pused" position="876,684" size="88,30" transparent="1" zPosition="1"/>
-		<widget borderWidth="1" cornerRadius="4" name="slide" orientation="orBottomToTop" position="968,146" render="Progress" size="20,794" zPosition="1"/>
+		<widget borderWidth="1" cornerRadius="4" foregroundColor="FdLcdBlue" name="slide" orientation="orBottomToTop" position="968,146" render="Progress" size="20,794" zPosition="1"/>
 		<widget backgroundColor="md_surface_overlay_soft" font="md_body_large" halign="left" name="rmemtext" position="998,146" size="800,794" transparent="1" zPosition="1"/>
 		<widget backgroundColor="md_surface_overlay_soft" font="md_body_large" halign="right" name="rmemvalue" position="998,146" size="800,794" transparent="1" zPosition="2"/>
 	</screen>
@@ -6551,8 +6563,11 @@ if getattr(label, "pageHeight", 0):
 		<widget backgroundColor="md_surface" font="md_body_large" halign="right" position="287,959" render="Label" size="150,45" source="session.CurrentService" transparent="1" valign="center" zPosition="2">
 			<convert type="ServicePosition">Position</convert>
 		</widget>
-		<ePixmap alphatest="blend" backgroundColor="md_surface" pixmap="dvr/mpslider.png" position="457,969" size="900,24" zPosition="13"/>
-		<widget name="PositionGauge" pointer="dvr/pointer.png:20,5" position="489,971" size="836,21" transparent="0" zPosition="12"/>
+		<eLabel backgroundColor="md_outline_variant" cornerRadius="6" position="457,975" size="900,12" transparent="0" zPosition="11"/>
+		<widget cornerRadius="6" foregroundColor="FdLcdBlue" position="489,975" render="Progress" size="836,12" source="session.CurrentService" transparent="1" zPosition="12">
+			<convert type="ServicePosition">Position</convert>
+		</widget>
+		<widget name="PositionGauge" position="489,975" size="836,12" transparent="1" zPosition="13"/>
 		<widget backgroundColor="md_surface" font="md_body_large" halign="left" position="1377,959" render="Label" size="150,45" source="session.CurrentService" transparent="1" valign="center" zPosition="2">
 			<convert type="ServicePosition">Remaining</convert>
 		</widget>
@@ -7182,7 +7197,7 @@ if getattr(label, "pageHeight", 0):
 		<widget font="md_body_small" foregroundColor="md_on_surface" halign="right" name="tunerName" noWrap="1" position="116,268" size="168,36" transparent="1" valign="center" zPosition="1"/>
 		<widget font="md_body_small" foregroundColor="md_on_surface" halign="center" name="turnSpeed" position="16,312" size="268,36" transparent="1" valign="center" zPosition="1"/>
 		<eLabel backgroundColor="md_surface_container_highest" cornerRadius="4" position="16,356" size="268,12" zPosition="1"/>
-		<widget cornerRadius="4" foregroundColor="md_primary" position="16,356" render="Progress" size="268,12" source="session.FrontendStatus" transparent="1" zPosition="2">
+		<widget cornerRadius="4" foregroundColor="FdLcdBlue" position="16,356" render="Progress" size="268,12" source="session.FrontendStatus" transparent="1" zPosition="2">
 			<convert type="FrontendInfo">SNR</convert>
 		</widget>
 	</screen>
@@ -7200,7 +7215,7 @@ if getattr(label, "pageHeight", 0):
 		<widget font="md_body_small" foregroundColor="md_on_surface" halign="right" name="tunerName" noWrap="1" position="116,268" size="168,36" transparent="1" valign="center" zPosition="1"/>
 		<widget font="md_body_small" foregroundColor="md_on_surface" halign="center" name="turnSpeed" position="16,312" size="268,36" transparent="1" valign="center" zPosition="1"/>
 		<eLabel backgroundColor="md_surface_container_highest" cornerRadius="4" position="16,356" size="268,12" zPosition="1"/>
-		<widget cornerRadius="4" foregroundColor="md_primary" position="16,356" render="Progress" size="268,12" source="Frontend" transparent="1" zPosition="2">
+		<widget cornerRadius="4" foregroundColor="FdLcdBlue" position="16,356" render="Progress" size="268,12" source="Frontend" transparent="1" zPosition="2">
 			<convert type="FrontendInfo">SNR</convert>
 		</widget>
 	</screen>
@@ -7387,7 +7402,7 @@ if getattr(label, "pageHeight", 0):
 		<widget backgroundColor="md_surface" font="md_title_medium_emphasized" foregroundColor="md_on_surface" halign="center" position="1632,990" render="Label" size="243,40" source="global.CurrentTime" transparent="1" valign="center" zPosition="20">
 			<convert type="ClockToText">Format: %d %B</convert>
 		</widget>
-		<widget backgroundColor="md_surface" cornerRadius="6" foregroundColor="md_on_surface_variant" position="400,1005" render="Progress" size="1170,12" source="progress" transparent="1" zPosition="2"/>
+		<widget backgroundColor="md_surface" cornerRadius="6" foregroundColor="FdLcdBlue" position="400,1005" render="Progress" size="1170,12" source="progress" transparent="1" zPosition="2"/>
 		<eLabel backgroundColor="md_surface_container" position="400,1009" size="1170,4" transparent="0" zPosition="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="PlutoTV" position="fill" resolution="1920,1080">

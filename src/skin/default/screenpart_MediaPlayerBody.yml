@@ -274,12 +274,13 @@
                                           - cell:
                                               valign: "center"
                                               children:
-                                                - ePixmap:
-                                                    alphatest: "blend"
-                                                    backgroundColor: "md_surface"
-                                                    pixmap: "dvr/mpslider.png"
-                                                    size: "e,24"
-                                                    zPosition: "13"
+                                                # the track of the slider (the bar and the cut marks are on it, in the table below)
+                                                - eLabel:
+                                                    backgroundColor: "md_outline_variant"
+                                                    cornerRadius: "$radius_bar_thick"
+                                                    size: "e,12"
+                                                    transparent: "0"
+                                                    zPosition: "11"
                                 - table:
                                     columns: [836]
                                     rows: ["*"]
@@ -289,12 +290,24 @@
                                           - cell:
                                               valign: "center"
                                               children:
+                                                # the bar on the track (the color of the bars of the display), the cut marks over it
+                                                - widget:
+                                                    cornerRadius: "$radius_bar_thick"
+                                                    foregroundColor: "FdLcdBlue"
+                                                    render: "Progress"
+                                                    size: "e,12"
+                                                    source: "session.CurrentService"
+                                                    transparent: "1"
+                                                    zPosition: "12"
+                                                    children:
+                                                      - convert:
+                                                          type: "ServicePosition"
+                                                          text: "Position"
                                                 - widget:
                                                     name: "PositionGauge"
-                                                    pointer: "dvr/pointer.png:20,5"
-                                                    size: "e,21"
-                                                    transparent: "0"
-                                                    zPosition: "12"
+                                                    size: "e,12"
+                                                    transparent: "1"
+                                                    zPosition: "13"
                           - cell: {}
                           # the remaining time
                           - cell:

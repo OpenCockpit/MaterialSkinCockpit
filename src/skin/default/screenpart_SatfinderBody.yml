@@ -17,13 +17,15 @@
           - cell:
               children:
                 - widget:
+                    backgroundColor: "md_surface_container"
                     borderColor: "md_outline"
                     borderWidth: "1"
                     cornerRadius: "$radius_item"
-                    pixmap: "infobar/bar_big.png"
+                    foregroundColor: "FdLcdBlue"
                     render: "Progress"
                     size: "e,e"
                     source: "Frontend"
+                    transparent: "0"
                     children:
                       - convert:
                           type: "FrontendInfo"
@@ -69,13 +71,15 @@
           - cell:
               children:
                 - widget:
+                    backgroundColor: "md_surface_container"
                     borderColor: "md_outline"
                     borderWidth: "1"
                     cornerRadius: "$radius_item"
-                    pixmap: "infobar/bar_big.png"
+                    foregroundColor: "FdLcdBlue"
                     render: "Progress"
                     size: "e,e"
                     source: "Frontend"
+                    transparent: "0"
                     children:
                       - convert:
                           type: "FrontendInfo"

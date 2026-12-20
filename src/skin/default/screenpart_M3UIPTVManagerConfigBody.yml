@@ -37,7 +37,7 @@
                     borderColor: "md_outline"
                     borderWidth: "0"
                     cornerRadius: "$radius_bar"
-                    foregroundColor: "md_on_surface_variant"
+                    foregroundColor: "FdLcdBlue"
                     render: "Progress"
                     source: "progress"
                     zPosition: "1"

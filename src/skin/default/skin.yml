@@ -16,6 +16,9 @@ skin:
         file: "card_globals"
     - include:
         file: "colors"
+    # FdLcdBlue ...: the colors of the bars of the display, which the progress bar of the stock player has as well (screenpart_MoviePlayerProgress)
+    - include:
+        file: "display_colors"
     - include:
         file: "card_colors"
     - include:

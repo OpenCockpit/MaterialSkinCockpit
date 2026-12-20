@@ -67,6 +67,7 @@
                     cornerRadius: "$radius_bar"
                     name: "slide"
                     orientation: "orBottomToTop"
+                    foregroundColor: "FdLcdBlue"
                     render: "Progress"
                     zPosition: "1"
           # the free space between the bar and the right panel
