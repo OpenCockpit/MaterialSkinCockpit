@@ -111,3 +111,45 @@ msgstr "Sender aus den zuletzt gescannten Sendern auswählen"
 
 msgid "Channel List"
 msgstr ""
+
+msgid "Main menu color buttons"
+msgstr "Farbtasten des Hauptmenüs"
+
+msgid "Red button"
+msgstr "Rote Taste"
+
+msgid "Green button"
+msgstr "Grüne Taste"
+
+msgid "Yellow button"
+msgstr "Gelbe Taste"
+
+msgid "Blue button"
+msgstr "Blaue Taste"
+
+msgid "Nothing"
+msgstr "Nichts"
+
+msgid "Plugins"
+msgstr "Plugins"
+
+msgid "%s (not available)"
+msgstr "%s (nicht verfügbar)"
+
+msgid "What this key of the main menu opens. OK shows the list."
+msgstr "Was diese Taste im Hauptmenü öffnet. OK zeigt die Liste."
+
+msgid "The blue key edits the menu while the menu sort mode is \"user\": this is not used until it is changed."
+msgstr "Die blaue Taste bearbeitet das Menü, solange die Menüsortierung \"Benutzer\" ist: diese Zuweisung wird erst nach einer Änderung verwendet."
+
+msgid "Open what is assigned to this key"
+msgstr "Die dieser Taste zugewiesene Funktion öffnen"
+
+msgid "\"%s\" could not be opened."
+msgstr "\"%s\" konnte nicht geöffnet werden."
+
+msgid "Color buttons"
+msgstr "Farbtasten"
+
+msgid "Assign the color buttons"
+msgstr "Farbtasten belegen"

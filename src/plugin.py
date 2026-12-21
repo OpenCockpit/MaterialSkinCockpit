@@ -147,6 +147,11 @@ def Plugins(**__):
         installPopup()
     except Exception:  # pylint: disable=broad-except
         logger.exception("Popup not installed")
+    try:  # the colour keys of the main menu (see ColorButtons)
+        from .ColorButtons import install as installColorButtons  # pylint: disable=import-outside-toplevel
+        installColorButtons()
+    except Exception:  # pylint: disable=broad-except
+        logger.exception("ColorButtons not installed")
     # the skin selector writes the setting before it reloads the skin or restarts the GUI
     config.skin.primary_skin.addNotifier(onSkinSelected, initial_call=False)
     from .SkinMenu import entries  # pylint: disable=import-outside-toplevel

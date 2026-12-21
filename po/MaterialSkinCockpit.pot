@@ -115,3 +115,47 @@ msgstr ""
 
 msgid "Channel List"
 msgstr ""
+
+msgid "Main menu color buttons"
+msgstr ""
+
+msgid "Red button"
+msgstr ""
+
+msgid "Green button"
+msgstr ""
+
+msgid "Yellow button"
+msgstr ""
+
+msgid "Blue button"
+msgstr ""
+
+msgid "Nothing"
+msgstr ""
+
+msgid "Plugins"
+msgstr ""
+
+msgid "%s (not available)"
+msgstr ""
+
+msgid "What this key of the main menu opens. OK shows the list."
+msgstr ""
+
+msgid ""
+"The blue key edits the menu while the menu sort mode is \"user\": this is "
+"not used until it is changed."
+msgstr ""
+
+msgid "Open what is assigned to this key"
+msgstr ""
+
+msgid "\"%s\" could not be opened."
+msgstr ""
+
+msgid "Color buttons"
+msgstr ""
+
+msgid "Assign the color buttons"
+msgstr ""
