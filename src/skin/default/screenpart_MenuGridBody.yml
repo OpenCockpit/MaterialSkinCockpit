@@ -4,14 +4,15 @@
 # uses menu_<id> and Menu, the list (screenpart_Menu), as before. The setting is only offered when the skin has a
 # MenuHorizontal screen.
 #
-# 3 rows of 7 tiles (238 x 190, the size of the tiles of the plugin list), the description of the selected entry under them, then the pager.
+# 3 rows of 7 tiles (238 x 190, the size of the tiles of the plugin list); the description of the selected entry and the pager are at the
+# bottom, where the config screens have them (screenpart_ConfigScreenBody: the description 72, an empty row of the footnote 34, the pager 25).
 # The selected tile is the inverse pill of the lists, with the filled icon in the dark blue of the pill (<name>_selected.svg next
 # to the outlined icon, like the list): the applet below swaps it in for the selected tile.
 - param: {name: "size"}
 - table:
     size: "$width,$height"
     columns: ["*"]
-    rows: ["3*190", 76, "*", 25]
+    rows: ["3*190", "*", 72, 34, 25]
     body:
       # the grid of the tiles
       - row:
@@ -39,6 +40,8 @@
                                         "itemWidth": 238,
                                         "orientation": "orGrid",
                                     }
+      - row:
+          - cell: {}
       # the description of the selected entry
       - row:
           - cell:
@@ -52,6 +55,7 @@
                     size: "e,e"
                     source: "description"
                     valign: "center"
+      # (where the footnote is in the config screens)
       - row:
           - cell: {}
       # the pager

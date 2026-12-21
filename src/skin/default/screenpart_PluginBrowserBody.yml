@@ -1,3 +1,5 @@
+# The plugins as a list of two columns (a grid of rows, as wide as half the list): the name, the description under it. Entries are
+# (plugin, name, description, icon); the icon is not shown. It was a grid of tiles (238 x 190).
 # laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
 - param: {name: "size"}
 - table:
@@ -12,7 +14,7 @@
                     itemCornerRadius: "$radius_item"
                     listOrientation: "orGrid"
                     render: "COCGridListbox"
-                    size: "$width,4*190"
+                    size: "$width,8*95"
                     source: "list"
                     children:
                       - convert:
@@ -20,12 +22,12 @@
                           text: |
                                     {
                                         "template": [
-                                            MultiContentEntryPixmapAlphaBlend(pos = (24, 8), size = (190, 96), png = 3, cornerRadius=$radius_icon, flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER),
-                                            MultiContentEntryText(pos = (5, 120), size = (228, 64), font = 0, flags = RT_HALIGN_CENTER|RT_VALIGN_TOP|RT_WRAP, text = 1),
+                                            MultiContentEntryText(pos = ($list_indent, 12), size = ($width//2-2*$list_indent, 36), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = 1),
+                                            MultiContentEntryText(pos = ($list_indent, 48), size = ($width//2-2*$list_indent, 32), font = 1, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = 2),
                                         ],
-                                        "fonts": [parseFont("md_body_small")],
-                                        "itemHeight": 190,
-                                        "itemWidth": 238,
+                                        "fonts": [parseFont("md_body_large"), parseFont("md_body_small")],
+                                        "itemHeight": 95,
+                                        "itemWidth": $width//2,
                                         "orientation": "orGrid",
                                     }
       - row:

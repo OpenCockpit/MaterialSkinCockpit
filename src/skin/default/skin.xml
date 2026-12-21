@@ -1004,7 +1004,7 @@
 			}
 			</convert>
 		</widget>
-		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" objectTypes="description,StaticText" position="122,716" render="Label" size="1676,76" source="description" valign="center"/>
+		<widget font="md_body_medium" foregroundColor="md_primary" halign="center" objectTypes="description,StaticText" position="122,809" render="Label" size="1676,72" source="description" valign="center"/>
 		<widget addon="Pager" backgroundColor="md_surface" bubbletextFont="md_label_small_emphasized" conditional="menu" connection="menu" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
 		<applet type="onContentChanged">from Tools.Directories import resolveFilename, fileExists, SCOPE_CURRENT_SKIN
 from Tools.LoadPixmap import LoadPixmap
@@ -1279,12 +1279,12 @@ if gridList is not None:
 			<convert type="TemplatedMultiContent">
 			{
 				"template": [
-					MultiContentEntryPixmapAlphaBlend(pos=(24,8), size=(190,96), png=3, cornerRadius=8, flags=BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER),
-					MultiContentEntryText(pos=(5,120), size=(228,64), font=0, flags=RT_HALIGN_CENTER|RT_VALIGN_TOP|RT_WRAP, text=1),
+					MultiContentEntryText(pos=(10,12), size=(1676//2-2*10,36), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=1),
+					MultiContentEntryText(pos=(10,48), size=(1676//2-2*10,32), font=1, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=2),
 				],
-				"fonts": [parseFont("md_body_small")],
-				"itemHeight": 190,
-				"itemWidth": 238,
+				"fonts": [parseFont("md_body_large"), parseFont("md_body_small")],
+				"itemHeight": 95,
+				"itemWidth": 1676//2,
 				"orientation": "orGrid",
 			}
 			</convert>
