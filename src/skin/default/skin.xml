@@ -3383,7 +3383,7 @@ if getattr(label, "pageHeight", 0):
 		<widget backgroundColor="md_surface" font="md_title_small_emphasized" foregroundColor="md_on_surface" halign="left" noWrap="1" position="400,864" render="Label" size="440,51" source="session.CurrentService" transparent="1" valign="center">
 			<convert type="COCServicePosition">Times</convert>
 		</widget>
-		<widget alphatest="blend" path="icons/audioicon" position="1605,864" render="AudioIcon" size="85,50" source="session.CurrentService" zPosition="10">
+		<widget alphatest="blend" path="icons/audioicon" position="1605,864" render="AudioIcon" scaleFlags="scaleCenter" size="85,50" source="session.CurrentService" zPosition="10">
 			<convert type="VAudioInfo">AudioIcon</convert>
 		</widget>
 		<widget alphatest="blend" pixmap="icons/videoicon/mpeg2.png" position="1700,869" render="Pixmap" size="80,40" source="session.CurrentService" zPosition="2">
@@ -3442,7 +3442,7 @@ if getattr(label, "pageHeight", 0):
 		<widget backgroundColor="md_surface" font="md_title_small_emphasized" foregroundColor="md_on_surface" halign="left" noWrap="1" position="400,864" render="Label" size="440,51" source="session.CurrentService" transparent="1" valign="center">
 			<convert type="COCServicePosition">Times</convert>
 		</widget>
-		<widget alphatest="blend" path="icons/audioicon" position="1605,864" render="AudioIcon" size="85,50" source="session.CurrentService" zPosition="10">
+		<widget alphatest="blend" path="icons/audioicon" position="1605,864" render="AudioIcon" scaleFlags="scaleCenter" size="85,50" source="session.CurrentService" zPosition="10">
 			<convert type="VAudioInfo">AudioIcon</convert>
 		</widget>
 		<widget alphatest="blend" pixmap="icons/videoicon/mpeg2.png" position="1700,869" render="Pixmap" size="80,40" source="session.CurrentService" zPosition="2">
@@ -3744,21 +3744,37 @@ if getattr(label, "pageHeight", 0):
 		</widget>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="GraphicalInfoBarEPG" position="fill" resolution="1920,1080" title="Electronic Program Guide">
-		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="0,667" size="1920,413" zPosition="-11"/>
-		<eLabel backgroundColor="md_surface" cornerRadius="14" position="2,729" size="1916,289" zPosition="-10"/>
-		<eLabel backgroundColor="md_surface_container_high" position="26,670" size="1748,60" zPosition="19"/>
-		<widget addon="ScreenHeader" backgroundColor="md_surface_container_high" connection="Image,Title,ScreenPath" pathFont="md_label_small_emphasized" pathForegroundColor="md_primary" position="26,669" size="1748,60" titleFont="md_title_small_emphasized" titleForegroundColor="md_primary" titleSingleFont="md_headline_large_emphasized" transparent="1" zPosition="20"/>
-		<widget backgroundColor="md_surface_container_low" font="md_headline_small_emphasized" foregroundColor="md_on_surface" halign="right" position="1774,669" render="Label" size="120,60" source="global.CurrentTime" transparent="1" valign="center" zPosition="20">
+		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="0,453" size="1920,627" zPosition="-11"/>
+		<eLabel backgroundColor="md_surface" cornerRadius="14" position="2,515" size="1916,503" zPosition="-10"/>
+		<eLabel backgroundColor="md_surface_container_high" position="26,456" size="1748,60" zPosition="19"/>
+		<widget addon="ScreenHeader" backgroundColor="md_surface_container_high" connection="Image,Title,ScreenPath" pathFont="md_label_small_emphasized" pathForegroundColor="md_primary" position="26,455" size="1748,60" titleFont="md_title_small_emphasized" titleForegroundColor="md_primary" titleSingleFont="md_headline_large_emphasized" transparent="1" zPosition="20"/>
+		<widget backgroundColor="md_surface_container_low" font="md_headline_small_emphasized" foregroundColor="md_on_surface" halign="right" position="1774,455" render="Label" size="120,60" source="global.CurrentTime" transparent="1" valign="center" zPosition="20">
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="26,1032" size="1868,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<eLabel backgroundColor="md_surface" cornerRadius="6" position="46,753" size="1848,251" widgetBorderColor="md_outline_variant" widgetBorderWidth="1" zPosition="-2"/>
-		<eLabel backgroundColor="md_outline_variant" position="46,759" size="1,239" zPosition="3"/>
-		<widget backgroundColor="md_surface" cornerRadius="6;top" foregroundColor="md_on_surface" itemCornerRadius="6;top" name="timeline_text" position="48,756" scrollbarMode="showNever" size="1846,29" textOffset="10,0" valign="center" zPosition="2"/>
-		<widget alphatest="blend" name="timeline_now" pixmap="window/timeline-now.png" position="26,788" scale="1" size="28,216" zPosition="2"/>
-		<widget EntryActiveBackgroundColor="md_error_container" EntryActiveBackgroundColorSelected="md_inverse_surface" EntryBackgroundColor="md_surface" EntryBackgroundColorSelected="md_inverse_surface" EntryBorderColor="md_outline_variant" EntryFont="md_body_medium" EntryForegroundColor="md_on_surface" EntryForegroundColorNowSelected="md_inverse_on_surface" EntryForegroundColorSelected="md_inverse_on_surface" EventBorderWidth="1" EventNamePadding="6" EventTextSidesMargin="10" IconXPadding="6" IconYPadding="4" RecIconSize="32" ServiceBorderWidth="1" ServiceFont="md_body_medium" ServiceForegroundColorNow="md_primary" ServiceNameBackgroundColor="md_surface_container_high" ServiceNameBackgroundColorSelected="md_primary_container" ServiceNameForegroundColor="md_on_surface" ServiceNamePadding="6" backgroundColor="md_surface" enableWrapAround="1" itemCornerRadius="12" itemHeight="72" name="list" position="46,788" scrollbarMode="showNever" size="1848,216" textOffset="10,0" valign="center"/>
-		<widget backgroundColor="md_surface" font="md_body_large" foregroundColor="md_on_surface" halign="center" name="lab1" position="46,788" size="1848,216" valign="center" zPosition="20"/>
-		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="bouquetlist" position="1510,788" scrollbarMode="showNever" size="384,216" textOffset="10,0" transparent="0" valign="center" zPosition="100"/>
+		<widget backgroundColor="md_surface" font="md_title_small_emphasized" foregroundColor="md_primary" noWrap="1" position="26,539" render="Label" size="220,44" source="Event" transparent="1" valign="center" zPosition="1">
+			<convert type="EventTime">Times</convert>
+			<convert type="ClockToText">Format:%H:%M;Separator:;Format: – %H:%M</convert>
+		</widget>
+		<widget backgroundColor="md_surface" font="md_title_small_emphasized" foregroundColor="md_primary" noWrap="1" position="258,539" render="Label" size="168,44" source="Event" transparent="1" valign="center" zPosition="1">
+			<convert type="EventTime">Remaining</convert>
+			<convert type="RemainingToText">InMinutes</convert>
+		</widget>
+		<widget backgroundColor="md_surface" font="md_title_small_emphasized" foregroundColor="md_on_surface_variant" position="450,539" render="Label" size="1444,44" source="Service" transparent="1" valign="center" zPosition="1">
+			<convert type="ServiceName">Name</convert>
+		</widget>
+		<widget backgroundColor="md_surface" font="md_headline_small_emphasized" foregroundColor="md_on_surface" position="26,587" render="Label" size="1868,52" source="Event" transparent="1" valign="center" zPosition="1">
+			<convert type="EventName">Name</convert>
+		</widget>
+		<widget backgroundColor="md_surface" font="md_body_large" foregroundColor="md_on_surface_variant" noWrap="1" position="26,643" render="Label" size="1868,36" source="Event" transparent="1" valign="top" zPosition="1">
+			<convert type="EventName">FullDescription</convert>
+		</widget>
+		<widget TimelineFlat="1" TimelineFont="md_label_large" font="md_body_medium" foregroundColor="md_on_surface_variant" itemHeight="40" name="timeline_text" position="26,687" size="1868,40" transparent="1" zPosition="1"/>
+		<widget alphatest="blend" name="timeline_now" pixmap="window/card-timeline-now.png" position="26,731" scale="1" size="3,240" zPosition="3"/>
+		<widget EntryBackgroundColor="md_surface_container_high" EntryBackgroundColorNow="md_secondary_container" EntryBackgroundColorNowSelected="md_inverse_surface" EntryBackgroundColorPast="md_surface_container" EntryBackgroundColorSelected="md_inverse_surface" EntryCornerRadius="12" EntryFontInfobar="md_body_small" EntryForegroundColor="md_on_surface" EntryForegroundColorNow="md_on_secondary_container" EntryForegroundColorNowSelected="md_inverse_on_surface" EntryForegroundColorPast="md_outline" EntryForegroundColorSelected="md_inverse_on_surface" EntryGap="8" EntryTimeFontInfobar="md_label_medium" EntryTimeForegroundColor="md_on_surface_variant" EntryTimeForegroundColorSelected="md_inverse_on_surface" EventBorderWidth="0" EventNamePadding="18" EventTextSidesMargin="0" RecordBackgroundColor="md_error_container" RecordBackgroundColorSelected="md_inverse_surface" RecordForegroundColor="md_on_error_container" RecordForegroundColorSelected="md_inverse_on_surface" ServiceBackgroundColor="md_transparent" ServiceBackgroundColorNow="md_transparent" ServiceBorderWidth="0" ServiceFontInfobar="md_title_small_emphasized" ServiceForegroundColor="md_on_surface" ServiceForegroundColorNow="md_primary" ServiceNamePadding="8" ServiceNumberPadding="8" ZapBackgroundColor="md_surface_container_highest" ZapBackgroundColorSelected="md_inverse_surface" ZapForegroundColor="md_on_surface" ZapForegroundColorSelected="md_inverse_on_surface" enableWrapAround="1" itemHeight="80" name="list" position="26,731" scrollbarMode="showNever" size="1868,240" transparent="1" zPosition="1"/>
+		<widget backgroundColor="md_surface" font="md_body_large" foregroundColor="md_on_surface_variant" halign="center" name="lab1" position="26,821" size="1868,60" transparent="1" valign="center" zPosition="4"/>
+		<widget backgroundColor="md_surface_container_high" backgroundColorSelected="md_inverse_surface" borderWidth="0" font="md_title_small_emphasized" foregroundColor="md_on_surface" foregroundColorSelected="md_inverse_on_surface" itemCornerRadius="12" itemHeight="80" name="bouquetlist" position="26,731" scrollbarMode="showNever" size="600,240" textOffset="10,0" transparent="0" valign="center" zPosition="100"/>
+		<widget addon="Pager" backgroundColor="md_surface" bubbletextFont="md_label_small_emphasized" conditional="list" connection="list" maxPages="20" position="26,979" size="240,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="GraphMultiEpgSetup" position="fill" resolution="1920,1080" title="Electronic Program Guide Setup">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -7356,7 +7372,7 @@ if getattr(label, "pageHeight", 0):
 		<widget alphatest="blend" pixmap="icons/rec2.png" position="1290,878" render="Pixmap" size="49,22" source="session.RecordState" zPosition="2">
 			<convert type="ConditionalShowHide">Blink,4000,1000</convert>
 		</widget>
-		<widget alphatest="blend" path="icons/audioicon" position="1605,864" render="AudioIcon" size="85,50" source="session.CurrentService" zPosition="10">
+		<widget alphatest="blend" path="icons/audioicon" position="1605,864" render="AudioIcon" scaleFlags="scaleCenter" size="85,50" source="session.CurrentService" zPosition="10">
 			<convert type="VAudioInfo">AudioIcon</convert>
 		</widget>
 		<widget alphatest="blend" pixmap="icons/videoicon/mpeg2.png" position="1700,869" render="Pixmap" size="80,40" source="session.CurrentService" zPosition="2">

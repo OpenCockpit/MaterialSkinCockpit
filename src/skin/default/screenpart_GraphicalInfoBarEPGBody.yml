@@ -1,112 +1,194 @@
-# the graphical EPG of the infobar: the time line over three rows of the grid of the events, the marker of the current time along
-# the grid, in a frame; the bouquet list opens over the grid, the message while the events are gathered (lab1) is shown over it
+# The graphical EPG of the infobar, the body of its window at the bottom of the screen (screen_GraphicalInfoBarEPG): the look of the TV guide
+# (screenpart_GraphicalEPGBody), compact: the selected programme (its times, the time it has left and its channel, its title, one line of its
+# description), the time scale, three channels of 80 with their programmes as rounded cells and the pager of the grid. The height of the body is
+# the one the screen gives it (465 with these rows). The fonts of the cells have attributes of their own here (...Infobar).
 - param: {name: "size"}
-- table:
-    size: "$width,$height"
-    columns: [20, "*"]
-    rows: [35, "*"]
+- vbox:
+    size: "$size"
     body:
-      - row:
-          - cell: {}
-          # the frame (over all of the body), the line at the left of the grid; the time line
-          - cell:
-              children:
-                - eLabel:
-                    backgroundColor: "md_surface"
-                    cornerRadius: "$radius_panel"
-                    size: "e,$height"
-                    widgetBorderColor: "md_outline_variant"
-                    widgetBorderWidth: "1"
-                    zPosition: "-2"
-                # the line at the left of the grid, between the round corners of the frame
-                - table:
-                    size: "1,$height"
-                    columns: [1]
-                    rows: ["*"]
-                    padding: "0,0,$radius_panel,$radius_panel"
-                    body:
-                      - row:
-                          - cell:
-                              children:
-                                - eLabel:
-                                    backgroundColor: "md_outline_variant"
-                                    zPosition: "3"
-                # the time line, in the frame
-                - table:
-                    columns: ["*"]
-                    rows: ["*"]
-                    padding: "2,0"
-                    body:
-                      - row:
-                          - cell:
-                              valign: "center"
-                              children:
-                                - widget:
-                                    backgroundColor: "md_surface"
-                                    cornerRadius: "$radius_panel;top"
-                                    foregroundColor: "md_on_surface"
-                                    itemCornerRadius: "$radius_panel;top"
-                                    name: "timeline_text"
-                                    size: "e,29"
-                                    zPosition: "2"
-      - row:
-          # the marker of the current time, along the grid
-          - cell:
-              children:
-                - widget:
-                    alphatest: "blend"
-                    name: "timeline_now"
-                    pixmap: "window/timeline-now.png"
-                    scale: "1"
-                    size: "28,e"
-                    zPosition: "2"
-          # the grid of the events, over it the message and the bouquet list
-          - cell:
-              halign: "right"
-              children:
-                - widget:
-                    EntryActiveBackgroundColor: "md_error_container"
-                    EntryActiveBackgroundColorSelected: "md_inverse_surface"
-                    EntryBackgroundColor: "md_surface"
-                    EntryBackgroundColorSelected: "md_inverse_surface"
-                    EntryBorderColor: "md_outline_variant"
-                    EntryFont: "md_body_medium"
-                    EntryForegroundColor: "md_on_surface"
-                    EntryForegroundColorNowSelected: "md_inverse_on_surface"
-                    EntryForegroundColorSelected: "md_inverse_on_surface"
-                    EventBorderWidth: "1"
-                    EventNamePadding: "6"
-                    EventTextSidesMargin: "10"
-                    IconXPadding: "6"
-                    IconYPadding: "4"
-                    itemCornerRadius: "$radius_item"
-                    RecIconSize: "32"
-                    ServiceBorderWidth: "1"
-                    ServiceFont: "md_body_medium"
-                    ServiceForegroundColorNow: "md_primary"
-                    ServiceNameBackgroundColor: "md_surface_container_high"
-                    ServiceNameBackgroundColorSelected: "md_primary_container"
-                    ServiceNameForegroundColor: "md_on_surface"
-                    ServiceNamePadding: "6"
-                    backgroundColor: "md_surface"
-                    enableWrapAround: "1"
-                    itemHeight: "72"
-                    name: "list"
-                    size: "e,e"
-                - widget:
-                    backgroundColor: "md_surface"
-                    font: "md_body_large"
-                    foregroundColor: "md_on_surface"
-                    halign: "center"
-                    name: "lab1"
-                    size: "e,e"
-                    valign: "center"
-                    zPosition: "20"
-                - widget:
-                    font: "md_body_medium"
-                    itemCornerRadius: "$radius_item"
-                    itemHeight: "$list_item_height"
-                    name: "bouquetlist"
-                    size: "384,e"
-                    transparent: "0"
-                    zPosition: "100"
+      # the selected programme: its times (one label so the dash sits right after the start time whatever the width of the digits: the converter Times
+      # gives (start, end), ClockToText joins them, without a separator, the second format brings the dash and its spaces), the time it has left, its channel
+      - hbox:
+          height: 44
+          body:
+            - widget:
+                backgroundColor: "md_surface"
+                font: "md_title_small_emphasized"
+                foregroundColor: "md_primary"
+                noWrap: "1"
+                render: "Label"
+                source: "Event"
+                transparent: "1"
+                valign: "center"
+                width: 220
+                zPosition: "1"
+                children:
+                  - convert:
+                      type: "EventTime"
+                      text: "Times"
+                  - convert:
+                      type: "ClockToText"
+                      text: "Format:%H:%M;Separator:;Format: – %H:%M"
+            - space: 12
+            - widget:
+                backgroundColor: "md_surface"
+                font: "md_title_small_emphasized"
+                foregroundColor: "md_primary"
+                noWrap: "1"
+                render: "Label"
+                source: "Event"
+                transparent: "1"
+                valign: "center"
+                width: 168
+                zPosition: "1"
+                children:
+                  - convert:
+                      type: "EventTime"
+                      text: "Remaining"
+                  - convert:
+                      type: "RemainingToText"
+                      text: "InMinutes"
+            - space: 24
+            - widget:
+                backgroundColor: "md_surface"
+                font: "md_title_small_emphasized"
+                foregroundColor: "md_on_surface_variant"
+                render: "Label"
+                source: "Service"
+                transparent: "1"
+                valign: "center"
+                width: "*"
+                zPosition: "1"
+                children:
+                  - convert:
+                      type: "ServiceName"
+                      text: "Name"
+      - space: 4
+      - widget:
+          backgroundColor: "md_surface"
+          font: "md_headline_small_emphasized"
+          foregroundColor: "md_on_surface"
+          height: 52
+          render: "Label"
+          source: "Event"
+          transparent: "1"
+          valign: "center"
+          zPosition: "1"
+          children:
+            - convert:
+                type: "EventName"
+                text: "Name"
+      - space: 4
+      - widget:
+          backgroundColor: "md_surface"
+          font: "md_body_large"
+          foregroundColor: "md_on_surface_variant"
+          height: 36
+          noWrap: "1"
+          render: "Label"
+          source: "Event"
+          transparent: "1"
+          valign: "top"
+          zPosition: "1"
+          children:
+            - convert:
+                type: "EventName"
+                text: "FullDescription"
+      - space: "*"
+      # the time scale: the day over the channels, the times over the programmes
+      - widget:
+          TimelineFlat: "1"
+          TimelineFont: "md_label_large"
+          font: "md_body_medium"
+          foregroundColor: "md_on_surface_variant"
+          height: 40
+          itemHeight: "40"
+          name: "timeline_text"
+          transparent: "1"
+          zPosition: "1"
+      - space: 4
+      # the grid, with what is over it: the current time (a line along the grid, the enigma2 of this fork moves it sideways), the message
+      # while the programmes are read, the bouquets (TV key)
+      - cell:
+          height: "3*80"
+          children:
+            - widget:
+                alphatest: "blend"
+                name: "timeline_now"
+                pixmap: "window/card-timeline-now.png"
+                scale: "1"
+                size: "3,e"
+                zPosition: "3"
+            - widget:
+                EntryBackgroundColor: "md_surface_container_high"
+                EntryBackgroundColorNow: "md_secondary_container"
+                EntryBackgroundColorNowSelected: "md_inverse_surface"
+                EntryBackgroundColorPast: "md_surface_container"
+                EntryBackgroundColorSelected: "md_inverse_surface"
+                EntryCornerRadius: "$radius_item"
+                EntryFontInfobar: "md_body_small"
+                EntryForegroundColor: "md_on_surface"
+                EntryForegroundColorNow: "md_on_secondary_container"
+                EntryForegroundColorNowSelected: "md_inverse_on_surface"
+                EntryForegroundColorPast: "md_outline"
+                EntryForegroundColorSelected: "md_inverse_on_surface"
+                EntryGap: "8"
+                EntryTimeFontInfobar: "md_label_medium"
+                EntryTimeForegroundColor: "md_on_surface_variant"
+                EntryTimeForegroundColorSelected: "md_inverse_on_surface"
+                EventBorderWidth: "0"
+                EventNamePadding: "18"
+                EventTextSidesMargin: "0"
+                RecordBackgroundColor: "md_error_container"
+                RecordBackgroundColorSelected: "md_inverse_surface"
+                RecordForegroundColor: "md_on_error_container"
+                RecordForegroundColorSelected: "md_inverse_on_surface"
+                ServiceBackgroundColor: "md_transparent"
+                ServiceBackgroundColorNow: "md_transparent"
+                ServiceBorderWidth: "0"
+                ServiceFontInfobar: "md_title_small_emphasized"
+                ServiceForegroundColor: "md_on_surface"
+                ServiceForegroundColorNow: "md_primary"
+                ServiceNamePadding: "8"
+                ServiceNumberPadding: "8"
+                ZapBackgroundColor: "md_surface_container_highest"
+                ZapBackgroundColorSelected: "md_inverse_surface"
+                ZapForegroundColor: "md_on_surface"
+                ZapForegroundColorSelected: "md_inverse_on_surface"
+                enableWrapAround: "1"
+                itemHeight: "80"
+                name: "list"
+                scrollbarMode: "showNever"
+                transparent: "1"
+                zPosition: "1"
+            - widget:
+                backgroundColor: "md_surface"
+                font: "md_body_large"
+                foregroundColor: "md_on_surface_variant"
+                halign: "center"
+                name: "lab1"
+                position: "0,center"
+                size: "e,60"
+                transparent: "1"
+                valign: "center"
+                zPosition: "4"
+            - widget:
+                backgroundColor: "md_surface_container_high"
+                backgroundColorSelected: "md_inverse_surface"
+                borderWidth: "0"
+                font: "md_title_small_emphasized"
+                foregroundColor: "md_on_surface"
+                foregroundColorSelected: "md_inverse_on_surface"
+                itemCornerRadius: "$radius_item"
+                itemHeight: "80"
+                name: "bouquetlist"
+                scrollbarMode: "showNever"
+                transparent: "0"
+                size: "600,e"
+                zPosition: "100"
+      - space: 8
+      # the pager of the grid
+      - cell:
+          height: "$cards_pager_height"
+          children:
+            - include: {file: "screenpart_Pager", size: "240,$cards_pager_height", connection: "list"}
