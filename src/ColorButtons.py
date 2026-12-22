@@ -14,12 +14,12 @@ from inspect import signature
 from os.path import basename, dirname, normpath
 from xml.etree.ElementTree import Element
 
+from Plugins.Plugin import PluginDescriptor
 from Components.ActionMap import HelpableActionMap
 from Components.PluginComponent import plugins
 from Components.Sources.StaticText import StaticText
 from Components.SystemInfo import SystemInfo
 from Components.config import config, ConfigText
-from Plugins.Plugin import PluginDescriptor
 from Screens.MessageBox import MessageBox
 import Screens.Menu
 
@@ -39,8 +39,8 @@ DEFAULTS = {
 }
 
 settings = getattr(config.plugins, PLUGIN.lower())  # made by Debug.py
-for color in COLORS:
-    setattr(settings, f"button_{color}", ConfigText(default=DEFAULTS[color], fixed_size=False))
+for button in COLORS:
+    setattr(settings, f"button_{button}", ConfigText(default=DEFAULTS[button], fixed_size=False))
 
 # name: the label of the key; label: the name with the menus above it, for the list of the editor; run(menu): open it from the main menu
 Function = namedtuple("Function", "id name label run")
@@ -102,7 +102,7 @@ def menuFunctions(node, path=()):
     """The entries of the menu node, with those that plugins add to it, and of the menus below it: {key: Function}, in the order of the menus."""
     entries = []  # (weight, key, name, run, child menu)
     for child in node:
-        if child.tag in ("item", "menu") and child.get("key") and child.get("text") and isShown(child):
+        if child.tag in {"item", "menu"} and child.get("key") and child.get("text") and isShown(child):
             entries.append((int(child.get("weight", 50)), child.get("key"), enigmaText(child.get("text")), runEntry(child), child if child.tag == "menu" else None))
     try:
         for hook in plugins.getPluginsForMenu(node.get("key")):
