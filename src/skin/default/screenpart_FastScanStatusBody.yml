@@ -43,10 +43,10 @@
               children:
                 - eLabel:
                     backgroundColor: "md_surface_container_highest"
-                    cornerRadius: "11"
+                    cornerRadius: "$radius_bar_scan"
                     zPosition: "1"
                 - widget:
-                    cornerRadius: "11"
+                    cornerRadius: "$radius_bar_scan"
                     foregroundColor: "md_primary"
                     name: "scan_progress"
                     transparent: "1"
