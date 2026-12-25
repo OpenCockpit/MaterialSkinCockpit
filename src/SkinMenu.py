@@ -78,11 +78,11 @@ def channelList(show):
         menu = getattr(close, "__self__", None)  # the menu that called us: it is the one that gets the focus when the channel list is closed
         if menu is not None:
             def afterList():
-                menu.onExecBegin.remove(afterList)
+                menu.onShown.remove(afterList)
                 restoreRoots(servicelist, roots)
                 if session.nav.getCurrentlyPlayingServiceOrGroup() != playing:
                     close(True)
-            menu.onExecBegin.append(afterList)
+            menu.onShown.append(afterList)  # not onExecBegin: the menu is not execing there yet, its close would only be kept for the next time
     return open_
 
 

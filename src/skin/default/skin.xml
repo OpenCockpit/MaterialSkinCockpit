@@ -576,9 +576,9 @@
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="config" position="122,146" scrollbarMode="showNever" size="1676,630" textOffset="10,0" valign="center"/>
 		<widget font="md_body_large" itemCornerRadius="12" itemHeight="45" name="description" position="122,146" scrollbarMode="showNever" size="0,0" textOffset="10,0" valign="top"/>
-		<widget font="md_body_large" foregroundColor="md_warning" halign="center" name="status" position="122,805" size="1676,72"/>
-		<widget font="md_body_large" foregroundColor="md_warning" halign="center" name="statusbar" position="122,877" size="1676,38"/>
-		<widget backgroundColor="md_surface" connection="config" pagerBackground="md_surface" pagerForeground="md_on_surface" position="122,915" render="Pager" size="1676,25" transparent="1"/>
+		<widget conditional="status" font="md_body_large" foregroundColor="md_warning" halign="center" name="status" position="122,805" size="1676,72"/>
+		<widget conditional="statusbar" font="md_body_large" foregroundColor="md_warning" halign="center" name="statusbar" position="122,877" size="1676,38"/>
+		<widget addon="Pager" backgroundColor="md_surface" bubbletextFont="md_label_small_emphasized" conditional="config" connection="config" maxPages="20" position="122,915" size="1676,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="EventView" position="fill" resolution="1920,1080" title="Eventview">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -2269,7 +2269,7 @@ if getattr(label, "pageHeight", 0):
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="396,911" size="1128,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="list" position="396,213" scrollbarMode="showNever" size="1128,630" textOffset="10,0" valign="center"/>
-		<widget backgroundColor="md_surface" connection="list" pagerBackground="md_surface" pagerForeground="md_on_surface" position="396,848" render="Pager" size="1128,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" bubbletextFont="md_label_small_emphasized" conditional="list" connection="list" maxPages="20" position="396,848" size="1128,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="EPGSearchHistory" position="fill" resolution="1920,1080" title="EPGSearch - History">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="370,121" size="1180,838" zPosition="-11"/>
@@ -2919,7 +2919,7 @@ if getattr(label, "pageHeight", 0):
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
 		<widget font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="list" position="122,146" scrollbarMode="showNever" size="1676,540" textOffset="10,0" valign="center"/>
-		<widget backgroundColor="md_surface" connection="list" pagerBackground="md_surface" pagerForeground="md_on_surface" position="132,915" render="Pager" size="1630,25" transparent="1"/>
+		<widget addon="Pager" backgroundColor="md_surface" bubbletextFont="md_label_small_emphasized" conditional="list" connection="list" maxPages="20" position="132,915" size="1630,25" transparent="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="LCDdisplayConfig" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
@@ -7285,57 +7285,6 @@ if getattr(label, "pageHeight", 0):
 		<widget backgroundColor="md_surface" font="md_body_medium" foregroundColor="md_on_surface" itemCornerRadius="12" itemHeight="45" name="filelist" position="396,213" scrollbarMode="showNever" size="1128,630" textOffset="10,0" transparent="1" valign="center"/>
 		<widget addon="Pager" backgroundColor="md_surface" bubbletextFont="md_label_small_emphasized" conditional="filelist" connection="filelist" maxPages="20" position="396,845" size="1128,25" transparent="1"/>
 		<ePixmap alphatest="blend" pixmap="buttons/key_menu.png" position="1388,914" size="36,26" zPosition="2"/>
-	</screen>
-	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="VlcMediaListScreen" position="fill" resolution="1920,1080" title="">
-		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
-		<eLabel backgroundColor="md_surface" cornerRadius="14" position="98,116" size="1724,848" zPosition="-10"/>
-		<eLabel backgroundColor="md_surface_container_high" position="122,57" size="1556,60" zPosition="19"/>
-		<widget addon="ScreenHeader" backgroundColor="md_surface_container_high" connection="Image,Title,ScreenPath" pathFont="md_label_small_emphasized" pathForegroundColor="md_primary" position="122,56" size="1556,60" titleFont="md_title_small_emphasized" titleForegroundColor="md_primary" titleSingleFont="md_headline_large_emphasized" transparent="1" zPosition="20"/>
-		<widget backgroundColor="md_surface_container_low" font="md_headline_small_emphasized" foregroundColor="md_on_surface" halign="right" position="1678,56" render="Label" size="120,60" source="global.CurrentTime" transparent="1" valign="center" zPosition="20">
-			<convert type="ClockToText">Default</convert>
-		</widget>
-		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<ePixmap alphatest="blend" pixmap="border/epg_off.png" position="122,146" size="225,50" zPosition="2"/>
-		<widget alphatest="blend" name="filelist_button_sel" pixmap="border/epg_now_on.png" position="122,146" size="225,50" zPosition="3"/>
-		<widget font="md_body_small" halign="center" name="filelist_text" position="122,146" size="225,50" transparent="1" valign="center" zPosition="4"/>
-		<ePixmap alphatest="blend" pixmap="border/epg_off.png" position="367,146" size="225,50" zPosition="2"/>
-		<widget alphatest="blend" name="playlist_button_sel" pixmap="border/epg_now_on.png" position="367,146" size="225,50" zPosition="3"/>
-		<widget font="md_body_small" halign="center" name="playlist_text" position="367,146" size="225,50" transparent="1" valign="center" zPosition="4"/>
-		<widget enableWrapAround="1" font="md_body_medium" itemCornerRadius="12" name="filelist" position="122,212" scrollbarMode="showNever" size="1676,728" textOffset="10,0" transparent="1" valign="center" zPosition="3"/>
-		<widget enableWrapAround="1" font="md_body_medium" itemCornerRadius="12" name="playlist" position="122,212" scrollbarMode="showNever" size="1676,728" textOffset="10,0" transparent="1" valign="center" zPosition="3"/>
-		<widget alphatest="blend" conditional="HelpWindow" name="HelpWindow" pixmap="icons/vkey_icon.png" position="1920,150" size="1,1" transparent="1" zPosition="1"/>
-	</screen>
-	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="VlcServerListScreen" position="fill" resolution="1920,1080" title="">
-		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
-		<eLabel backgroundColor="md_surface" cornerRadius="14" position="98,116" size="1724,848" zPosition="-10"/>
-		<eLabel backgroundColor="md_surface_container_high" position="122,57" size="1556,60" zPosition="19"/>
-		<widget addon="ScreenHeader" backgroundColor="md_surface_container_high" connection="Image,Title,ScreenPath" pathFont="md_label_small_emphasized" pathForegroundColor="md_primary" position="122,56" size="1556,60" titleFont="md_title_small_emphasized" titleForegroundColor="md_primary" titleSingleFont="md_headline_large_emphasized" transparent="1" zPosition="20"/>
-		<widget backgroundColor="md_surface_container_low" font="md_headline_small_emphasized" foregroundColor="md_on_surface" halign="right" position="1678,56" render="Label" size="120,60" source="global.CurrentTime" transparent="1" valign="center" zPosition="20">
-			<convert type="ClockToText">Default</convert>
-		</widget>
-		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget font="md_body_large" name="serverlabel" position="122,146" size="1080,38" transparent="1"/>
-		<eLabel backgroundColor="md_surface_container_high" position="122,211" size="1080,696" zPosition="1"/>
-		<eLabel backgroundColor="md_surface" position="125,214" size="1074,690" zPosition="2"/>
-		<widget enableWrapAround="1" itemCornerRadius="12" name="serverlist" position="137,229" scrollbarMode="showNever" size="1050,656" textOffset="10,0" transparent="1" valign="center" zPosition="3"/>
-		<eLabel backgroundColor="md_surface" font="md_headline_medium" halign="center" position="1183,175" size="615,50" text="Select a VLC-Server Profile" transparent="1"/>
-		<ePixmap alphatest="blend" pixmap="MaterialSkinCockpit/icons/db.png" position="1198,841" size="600,99" transparent="1" zPosition="2"/>
-		<widget alphatest="blend" conditional="HelpWindow" name="HelpWindow" pixmap="icons/vkey_icon.png" position="1920,150" size="1,1" transparent="1" zPosition="1"/>
-		<ePixmap alphatest="blend" pixmap="buttons/key_ok.png" position="1600,980" size="45,45" transparent="1" zPosition="10"/>
-	</screen>
-	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="VlcServerConfigScreen" position="fill" resolution="1920,1080" title="VLC Video Player">
-		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
-		<eLabel backgroundColor="md_surface" cornerRadius="14" position="98,116" size="1724,848" zPosition="-10"/>
-		<eLabel backgroundColor="md_surface_container_high" position="122,57" size="1556,60" zPosition="19"/>
-		<widget addon="ScreenHeader" backgroundColor="md_surface_container_high" connection="Image,Title,ScreenPath" pathFont="md_label_small_emphasized" pathForegroundColor="md_primary" position="122,56" size="1556,60" titleFont="md_title_small_emphasized" titleForegroundColor="md_primary" titleSingleFont="md_headline_large_emphasized" transparent="1" zPosition="20"/>
-		<widget backgroundColor="md_surface_container_low" font="md_headline_small_emphasized" foregroundColor="md_on_surface" halign="right" position="1678,56" render="Label" size="120,60" source="global.CurrentTime" transparent="1" valign="center" zPosition="20">
-			<convert type="ClockToText">Default</convert>
-		</widget>
-		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="md_body_small" layoutStyle="fluid" pixmaps="key_red:buttons/key_red.png,key_green:buttons/key_green.png,key_yellow:buttons/key_yellow.png,key_blue:buttons/key_blue.png,key_play:buttons/key_play.png,key_info:buttons/key_info.png,key_help:buttons/key_help.png,key_pvr:buttons/key_pvr.png,key_menu:buttons/key_menu.png,key_text:buttons/key_text.png,VKeyIcon:buttons/key_text.png,key_previous:buttons/key_prev.png,key_next:buttons/key_next.png,key_left:buttons/key_left.png,key_right:buttons/key_right.png,key_0:buttons/key_0.png" position="122,978" size="1676,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget enableWrapAround="1" font="md_body_medium" itemCornerRadius="12" itemHeight="45" name="config" position="122,146" scrollbarMode="showNever" size="1056,720" textOffset="10,0" transparent="1" valign="center"/>
-		<eLabel backgroundColor="md_surface" font="md_headline_medium" halign="center" position="1198,146" size="600,50" text="Edit VLC Server" transparent="1"/>
-		<ePixmap alphatest="blend" pixmap="MaterialSkinCockpit/icons/db.png" position="1198,807" size="600,99" transparent="1" zPosition="2"/>
-		<widget alphatest="blend" conditional="HelpWindow" name="HelpWindow" pixmap="icons/vkey_icon.png" position="1920,150" size="1,1" transparent="1" zPosition="1"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="YouTubeMain" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="370,121" size="1180,838" zPosition="-11"/>

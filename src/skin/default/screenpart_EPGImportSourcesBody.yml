@@ -17,11 +17,8 @@
       - row:
           - cell:
               children:
-                - widget:
-                    backgroundColor: "md_surface"
-                    connection: "list"
-                    pagerBackground: "md_surface"
-                    pagerForeground: "md_on_surface"
-                    render: "Pager"
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
                     size: "$width,25"
-                    transparent: "1"
+                    connection: "list"

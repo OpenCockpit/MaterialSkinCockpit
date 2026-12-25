@@ -622,12 +622,6 @@ skin:
     - include:
         file: "screen_DreamExplorerII"
     - include:
-        file: "screen_VlcMediaListScreen"
-    - include:
-        file: "screen_VlcServerListScreen"
-    - include:
-        file: "screen_VlcServerConfigScreen"
-    - include:
         file: "screen_YouTubeMain"
     - include:
         file: "screen_CatchupPlayer"

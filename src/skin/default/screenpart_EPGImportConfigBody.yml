@@ -29,6 +29,7 @@
                     font: "md_body_large"
                     foregroundColor: "md_warning"
                     halign: "center"
+                    conditional: "status"
                     name: "status"
 
       - row:
@@ -39,17 +40,15 @@
                     font: "md_body_large"
                     foregroundColor: "md_warning"
                     halign: "center"
+                    conditional: "statusbar"
                     name: "statusbar"
 
       - row:
           # the pager
           - cell:
               children:
-                - widget:
-                    backgroundColor: "md_surface"
-                    connection: "config"
-                    pagerBackground: "md_surface"
-                    pagerForeground: "md_on_surface"
-                    render: "Pager"
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
                     size: "e,25"
-                    transparent: "1"
+                    connection: "config"
