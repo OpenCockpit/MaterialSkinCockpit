@@ -1,0 +1,46 @@
+# The entries of the main menu: a row of cards at the bottom of the body, in a cell of 344 x 268 each, with a card of 296 x 220 in it. The
+# selected card is 121 % of that (358 x 266) and is painted by the list itself (itemCornerRadiusSelected; there is no itemCornerRadius, which
+# would paint the cells behind the other cards too). The other cards are empty texts of the template with a background, which is blended over
+# the fade; on the selected entry it is md_card_none, which can't be seen (it can't be left out for one state). On the light selected card the
+# icon has a dark tile behind it, so that the icons of the menu can be seen. Not MultiContentEntryRectangle: TemplatedMultiContent does not
+# know it, and the whole menu fails to load. The cards do not move aside for the selected one, so the margin in the cell (31 left, 17 right) is
+# what it grows into. Five cards fit, a sixth runs off the right edge (the list is cards_margin wider than the body, to the edge of the screen)
+# and so says that there are more. LEFT and RIGHT move by one card, UP and DOWN by a screenful, the number keys open an entry as before.
+- param: {name: "size"}
+- vbox:
+    size: "$size"
+    body:
+      - cell: {height: "*"}
+      - widget:
+          backgroundColor: "md_surface"
+          backgroundColorSelected: "md_inverse_surface"
+          enableWrapAround: "1"
+          foregroundColor: "md_on_surface"
+          foregroundColorSelected: "md_inverse_on_surface"
+          itemCornerRadiusSelected: "$radius_window"
+          listOrientation: "orHorizontal"
+          render: "Listbox"
+          scrollbarMode: "showNever"
+          scrollType: "item"
+          selectionFrame: "none"
+          selectionZoom: "121"
+          size: "$width+$cards_margin,$cards_menu_height"
+          source: "menu"
+          transparent: "1"
+          zPosition: "1"
+          children:
+            - convert:
+                type: "TemplatedMultiContent"
+                text: |
+                      {
+                          "template": [
+                              MultiContentEntryText(pos = (31, 24), size = (296, 220), text = "", backcolor = "md_card", backcolor_sel = "md_card_none", cornerRadius = $radius_window),
+                              MultiContentEntryText(pos = (51, 44), size = (88, 88), text = "", backcolor = "md_card_none", backcolor_sel = "md_primary_container", cornerRadius = $radius_item),
+                              MultiContentEntryPixmapAlphaBlend(pos = (57, 50), size = (76, 76), png = 5, flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER),
+                              MultiContentEntryText(pos = (59, 134), size = (240, 92), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_BOTTOM|RT_WRAP|RT_BLEND, text = 0),
+                          ],
+                          "fonts": [parseFont("md_title_medium_emphasized")],
+                          "itemHeight": 268,
+                          "itemWidth": 344,
+                          "orientation": "orHorizontal",
+                      }

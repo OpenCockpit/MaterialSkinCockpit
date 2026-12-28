@@ -1,0 +1,7 @@
+- param: {name: "size"}
+- widget:
+    font: "md_body_medium"
+    foregroundColor: "md_primary"
+    render: "Label"
+    size: "1630,100"
+    source: "help"

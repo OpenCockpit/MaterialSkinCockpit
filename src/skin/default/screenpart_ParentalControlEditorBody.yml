@@ -1,0 +1,10 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "size"}
+- widget:
+    size: "$width,$height"
+    pager: {gap: 0}
+    enableWrapAround: "1"
+    itemCornerRadius: "$radius_item"
+    itemHeight: "$list_item_height"
+    name: "servicelist"
+    transparent: "1"

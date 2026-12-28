@@ -1,0 +1,23 @@
+# The programme details with the signal (SecondInfoBar): the cards of screenpart_DetailsBody, with the two lines of the signal (screenpart_DetailsSignal) on the card of the channel. The margins are those of the card screens (card_globals.yml).
+- param: {name: "size"}
+- eLabel:
+    backgroundColor: "md_surface"
+    size: "$size"
+    zPosition: "-10"
+- vbox:
+    size: "$size"
+    padding: "$cards_margin,$cards_margin,$cards_top,$cards_bottom"
+    body:
+      - include: {file: "screenpart_DetailsTop", height: "$cards_topbar_height"}
+      - space: "$cards_topbar_gap"
+      - vbox:
+          height: "*"
+          spacing: "24"
+          body:
+            - include: {file: "screenpart_DetailsNow", height: "5*"}
+            - include: {file: "screenpart_DetailsNext", height: "3*"}
+            - cell:
+                height: "2*"
+                children:
+                  - include: {file: "screenpart_DetailsChannel", position: "0,0", size: "e,e"}
+                  - include: {file: "screenpart_DetailsSignal", position: "40,68", size: "e-80,68"}

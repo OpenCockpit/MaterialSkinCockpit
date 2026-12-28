@@ -1,0 +1,22 @@
+# The colors of the card screens (the card list of the channel selection and the main menu), on top of the ones of Common (colors.yml):
+# what lies over the picture and so needs a transparency of its own. The first byte of a color is its transparency.
+colors:
+  children:
+    # the fade over the picture at the top and the bottom: from nothing to the surface color
+    - color:
+        name: "md_fade_0"
+        value: "#FF121212"
+    - color:
+        name: "md_fade_1"
+        value: "#4D121212"
+    - color:
+        name: "md_fade_2"
+        value: "#0A121212"
+    # a card of the main menu that is not selected
+    - color:
+        name: "md_card"
+        value: "#202C2C2C"
+    # as good as invisible. A color #FF...... in a list template means a column of the entry, so md_transparent can't be used there
+    - color:
+        name: "md_card_none"
+        value: "#FE000000"

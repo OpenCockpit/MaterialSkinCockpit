@@ -1,0 +1,161 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: MaterialSkinCockpit\n"
+"POT-Creation-Date: 2026-11-06 23:12+0100\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.5\n"
+"X-Poedit-Basepath: ../src\n"
+"X-Poedit-SearchPath-0: .\n"
+
+msgid "MENU"
+msgstr ""
+
+msgid ""
+"Open the menu, the cockpit editor, the bouquet editor or the button editor"
+msgstr ""
+
+msgid "Channel"
+msgstr ""
+
+msgid "DVB Channels"
+msgstr ""
+
+msgid "Configure DVB channel bouquets"
+msgstr ""
+
+msgid "All Channels"
+msgstr ""
+
+msgid "Satellites"
+msgstr ""
+
+msgid "Providers"
+msgstr ""
+
+msgid "Provider"
+msgstr ""
+
+msgid "Satellite"
+msgstr ""
+
+msgid "Transponder"
+msgstr ""
+
+msgid "Channel number"
+msgstr ""
+
+msgid "Encryption"
+msgstr ""
+
+msgid "Encrypted"
+msgstr ""
+
+msgid "Free to air"
+msgstr ""
+
+msgid "LastScanned"
+msgstr ""
+
+msgid "There is no bouquet of the last scan."
+msgstr ""
+
+msgid "Classic list"
+msgstr ""
+
+msgid "Material skin setup"
+msgstr ""
+
+msgid "Channel selection"
+msgstr ""
+
+msgid ""
+"The channel selection: the classic list, or a row of cards over the picture. "
+"The cards need the skin of this plugin. A change applies after a restart of "
+"the GUI."
+msgstr ""
+
+msgid "Log level"
+msgstr ""
+
+msgid "Select the level for debug logging."
+msgstr ""
+
+msgid "This skin is not the active skin: the setting applies when it is."
+msgstr ""
+
+msgid "Restart the GUI now to apply the channel selection?"
+msgstr ""
+
+msgid "The channel selection and the other settings of the skin"
+msgstr ""
+
+msgid "Cards"
+msgstr ""
+
+msgid "All"
+msgstr ""
+
+msgid "Select channel from all channels view"
+msgstr ""
+
+msgid "Select channel from satellites view"
+msgstr ""
+
+msgid "Select channel from providers view"
+msgstr ""
+
+msgid "Select channel from LastScanned view"
+msgstr ""
+
+msgid "Channel List"
+msgstr ""
+
+msgid "Main menu color buttons"
+msgstr ""
+
+msgid "Red button"
+msgstr ""
+
+msgid "Green button"
+msgstr ""
+
+msgid "Yellow button"
+msgstr ""
+
+msgid "Blue button"
+msgstr ""
+
+msgid "Nothing"
+msgstr ""
+
+msgid "Plugins"
+msgstr ""
+
+msgid "%s (not available)"
+msgstr ""
+
+msgid "What this key of the main menu opens. OK shows the list."
+msgstr ""
+
+msgid ""
+"The blue key edits the menu while the menu sort mode is \"user\": this is "
+"not used until it is changed."
+msgstr ""
+
+msgid "Open what is assigned to this key"
+msgstr ""
+
+msgid "\"%s\" could not be opened."
+msgstr ""
+
+msgid "Color buttons"
+msgstr ""
+
+msgid "Assign the color buttons"
+msgstr ""

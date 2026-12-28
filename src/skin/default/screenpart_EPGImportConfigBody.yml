@@ -1,0 +1,54 @@
+# the setup of EPGImport: the settings, the status, the status bar, the pager (the description is not shown: size 0)
+- param: {name: "size"}
+- table:
+    size: "$width,$height"
+    columns: ["*"]
+    rows: ["*", 72, 38, 25]
+    body:
+      - row:
+          # the settings
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+                - widget:
+                    font: "md_body_large"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "description"
+                    size: "0,0*$list_item_height"
+                    valign: "top"
+      - row:
+          # the status
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    foregroundColor: "md_warning"
+                    halign: "center"
+                    conditional: "status"
+                    name: "status"
+
+      - row:
+          # the status bar
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    foregroundColor: "md_warning"
+                    halign: "center"
+                    conditional: "statusbar"
+                    name: "statusbar"
+
+      - row:
+          # the pager
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,0"
+                    size: "e,25"
+                    connection: "config"

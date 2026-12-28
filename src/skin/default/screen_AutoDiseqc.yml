@@ -1,0 +1,13 @@
+screen:
+  name: "AutoDiseqc"
+  title: "Auto DiseqC"
+  children:
+    - include:
+        file: "screenpart_ConfigScreen"
+        position: "0,0"
+        size: "$width,$height"
+        extra_height: "140"
+    - include:
+        file: "screenpart_AutoDiseqcBody"
+        position: "$window_large_body_x+20,$window_large_body_y+$window_large_body_height-140"
+        size: "$window_large_body_width-20,140"

@@ -1,0 +1,34 @@
+# the key help, the list of the cron timers
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: ["*"]
+    rows: [38, 7, "*"]
+    body:
+      - row:
+          # the key help
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    halign: "left"
+                    name: "key"
+                    transparent: "1"
+                    valign: "center"
+      - row:
+          - cell: {}
+      - row:
+          # the timers
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface"
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    render: "Listbox"
+                    selectionDisabled: "0"
+                    source: "list"
+                    children:
+                      - convert:
+                          type: "StringList"

@@ -1,0 +1,14 @@
+# The main menu as a row of cards, over the full picture. Screens/Menu.py asks for MenuHorizontal_<id> before MenuHorizontal while "Menu
+# style" is "Horizontal", so only the main menu gets this screen; the other menus keep the grid of screen_MenuHorizontal. A screen of the frame
+# "transparent": the fades, the header and the footer are the frame's, the selected entry and the row of cards are the body.
+screen:
+  name: "MenuHorizontal_mainmenu"
+  title: "Main Menu"
+  children:
+    - include:
+        file: "screenpart_ScreenTransparent"
+        position: "0,0"
+        size: "$width,$height"
+        content: "screenpart_MainMenuCardsBody"
+    - include:
+        file: "applet_screenpart_MainMenuCardsApplet"

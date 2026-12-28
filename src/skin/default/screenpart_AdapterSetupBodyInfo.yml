@@ -1,0 +1,176 @@
+# the information about a network adapter, one column: an introduction, the addresses (IP, mask, gateway, the name servers, the adapter: a name, its value),
+# at the bottom a second introduction
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: [190, "*"]
+    rows: [36, 14, 40, 40, 40, 40, 40, 40, "*", 80]
+    body:
+      - row:
+          # the introduction
+          - cell:
+              colspan: 2
+              children:
+                - widget:
+                    font: "md_title_medium_emphasized"
+                    foregroundColor: "md_primary"
+                    halign: "left"
+                    noWrap: "1"
+                    render: "Label"
+                    source: "introduction"
+                    transparent: "1"
+      - row:
+          - cell: {colspan: 2}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_on_surface_variant"
+                    halign: "left"
+                    noWrap: "1"
+                    render: "Label"
+                    source: "IPtext"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    halign: "left"
+                    render: "Label"
+                    source: "IP"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_on_surface_variant"
+                    halign: "left"
+                    noWrap: "1"
+                    render: "Label"
+                    source: "Netmasktext"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    halign: "left"
+                    render: "Label"
+                    source: "Mask"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_on_surface_variant"
+                    halign: "left"
+                    noWrap: "1"
+                    render: "Label"
+                    source: "Gatewaytext"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    halign: "left"
+                    render: "Label"
+                    source: "Gateway"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_on_surface_variant"
+                    halign: "left"
+                    noWrap: "1"
+                    render: "Label"
+                    source: "DNS1text"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    halign: "left"
+                    render: "Label"
+                    source: "DNS1"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_on_surface_variant"
+                    halign: "left"
+                    noWrap: "1"
+                    render: "Label"
+                    source: "DNS2text"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    halign: "left"
+                    render: "Label"
+                    source: "DNS2"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_on_surface_variant"
+                    halign: "left"
+                    noWrap: "1"
+                    render: "Label"
+                    source: "Adaptertext"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    halign: "left"
+                    render: "Label"
+                    source: "Adapter"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+      - row:
+          - cell: {colspan: 2}
+      - row:
+          # the second introduction
+          - cell:
+              colspan: 2
+              children:
+                - widget:
+                    font: "md_body_large"
+                    foregroundColor: "md_primary"
+                    halign: "left"
+                    render: "Label"
+                    source: "introduction2"
+                    transparent: "1"
+                    valign: "bottom"

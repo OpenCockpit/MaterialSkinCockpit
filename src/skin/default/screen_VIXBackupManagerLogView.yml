@@ -1,0 +1,7 @@
+screen:
+  name: "VIXBackupManagerLogView"
+  children:
+    - include:
+        file: "screenpart_VixList"
+        position: "0,0"
+        size: "$width,$height"

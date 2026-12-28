@@ -1,0 +1,8 @@
+screen:
+  name: "EventViewContextMenu"
+  children:
+    - include:
+        file: "screenpart_ScreenSmall"
+        position: "0,0"
+        size: "$width,$height"
+        content: "screenpart_EventViewContextMenuBody"

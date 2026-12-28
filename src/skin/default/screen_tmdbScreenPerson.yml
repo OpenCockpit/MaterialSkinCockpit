@@ -1,0 +1,12 @@
+screen:
+  name: "tmdbScreenPerson"
+  title: "TMDb - The Movie Database - Actor"
+  children:
+    - include:
+        file: "screenpart_tmdb1"
+        position: "0,0"
+        size: "$width,$height"
+    - include:
+        file: "screenpart_tmdbScreenPersonBody"
+        position: "54,169"
+        size: "1690,902"

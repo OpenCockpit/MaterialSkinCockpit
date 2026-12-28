@@ -1,0 +1,6 @@
+screen:
+  name: "LogManagerFb"
+  children:
+    - include:
+        file: "screen_LogManagerViewLog"
+        position: "0,0"

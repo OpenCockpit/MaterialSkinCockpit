@@ -1,0 +1,7 @@
+screen:
+  name: "ButtonSetup"
+  title: ""
+  children:
+    - include:
+        file: "screen_HotkeySetup"
+        position: "0,0"

@@ -1,0 +1,40 @@
+# A body of a config screen with a list and information about it: the list at the left, two thirds of the body, the information at the right, one
+# third of it, behind a thin line. The screen hands in the part of the list (list_part=) and the one of the information (info_part=), which get
+# the size of their place: the list is 24 px short of the line, the information starts 24 px after it.
+- param: {name: "size"}
+- param: {name: "list_part"}
+- param: {name: "info_part"}
+- table:
+    size: "$size"
+    columns: ["2*", "*"]
+    rows: ["*"]
+    body:
+      - row:
+          # the list
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: ["*"]
+                    padding: "0,24,0,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - include: {file: "$list_part", size: "e,e"}
+          # the line and the information
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_outline_variant"
+                    size: "1,e"
+                    zPosition: "-5"
+                - table:
+                    columns: ["*"]
+                    rows: ["*"]
+                    padding: "25,0,0,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - include: {file: "$info_part", size: "e,e"}

@@ -1,0 +1,8 @@
+- param: {name: "size"}
+- widget:
+    font: "md_body_large"
+    halign: "center"
+    name: "text"
+    size: "$width,630"
+    valign: "center"
+    zPosition: "1"

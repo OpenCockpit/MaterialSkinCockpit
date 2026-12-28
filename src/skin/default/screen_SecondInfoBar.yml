@@ -1,0 +1,9 @@
+# The programme details over the full picture: the cards of screenpart_DetailsFullBody on a solid surface.
+screen:
+  name: "SecondInfoBar"
+  title: "Second InfoBar"
+  children:
+    - include:
+        file: "screenpart_DetailsFullBody"
+        position: "0,0"
+        size: "$width,$height"

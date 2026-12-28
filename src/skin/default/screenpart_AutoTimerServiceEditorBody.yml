@@ -1,0 +1,10 @@
+# the services (or bouquets) of an AutoTimer: their list, the pager under it
+- param: {name: "size"}
+- widget:
+    size: "$width,$height"
+    pager: {gap: 0}
+    conditional: "config"
+    font: "md_body_medium"
+    itemCornerRadius: "$radius_item"
+    itemHeight: "$list_item_height"
+    name: "config"

@@ -1,0 +1,16 @@
+# The frame of a screen with a window with no surface (the frame "transparent", see card_globals.yml) and its body: a screen_* file hands the body
+# in as content=, the name of the part (without extension) that is placed in the body rectangle of the frame. Like the frames of Common
+# (screenpart_ScreenFull, ...), but the header and the footer are over the picture, on fades.
+screen:
+  name: "ScreenTransparent"
+  children:
+    - param: {name: "content"}
+    - param: {name: "size"}
+    - include:
+        file: "screenpart_WindowTransparent"
+        position: "0,0"
+        size: "$window_transparent_width,$window_transparent_height"
+    - include:
+        file: "$content"
+        position: "$window_transparent_body_x,$window_transparent_body_y"
+        size: "$window_transparent_body_width,$window_transparent_body_height"

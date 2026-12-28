@@ -1,0 +1,14 @@
+- param: {name: "size"}
+- table:
+    size: "$width,$height"
+    columns: ["*"]
+    rows: ["*"]
+    padding: "0,0,22,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_small"
+                    name: "infotext"
+                    size: "e,e"

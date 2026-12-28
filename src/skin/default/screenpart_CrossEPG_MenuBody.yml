@@ -1,0 +1,17 @@
+# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+- param: {name: "size"}
+- widget:
+    size: "$width,$height"
+    pager: {gap: 0}
+    itemCornerRadius: "$radius_item"
+    itemHeight: "$list_item_height_icon"
+    render: "Listbox"
+    source: "list"
+    transparent: "0"
+    children:
+      - include:
+          file: "screenpart_RowIconText"
+          position: "0,0"
+          size: "$width,$height"
+          row_icon: "0"
+          row_text: "1"

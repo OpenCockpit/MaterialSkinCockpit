@@ -1,0 +1,8 @@
+screen:
+  name: "CrossEPG_Extra"
+  children:
+    - include:
+        file: "screenpart_ScreenMedium"
+        position: "0,0"
+        size: "$width,$height"
+        content: "screenpart_CrossEPG_ExtraBody"

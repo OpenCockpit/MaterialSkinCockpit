@@ -1,0 +1,9 @@
+# the timers to choose from, the pager under them
+- param: {name: "size"}
+- widget:
+    size: "$width,$height"
+    pager: {gap: 0}
+    itemHeight: "$list_item_height_double"
+    itemCornerRadius: "$radius_item"
+    name: "timerlist"
+    satPosLeft: "250"

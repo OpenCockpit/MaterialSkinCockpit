@@ -1,0 +1,11 @@
+screen:
+  name: "PictureInPictureZapping"
+  position: "870,45"
+  size: "180,43"
+  title: "PiPZap"
+  zPosition: "2"
+  children:
+    - include:
+        file: "screenpart_PictureInPictureZappingBody"
+        position: "0,0"
+        size: "$width,$height"

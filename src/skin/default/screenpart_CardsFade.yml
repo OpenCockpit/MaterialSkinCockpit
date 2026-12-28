@@ -1,0 +1,12 @@
+# The fades of a card screen over the full picture: at the top, and at the bottom from the picture to the surface color, so that text on it is
+# readable on any picture. No alphaBlend: the color and its transparency go into the OSD as they are, over the video.
+- param: {name: "size"}
+- eLabel:
+    backgroundGradient: "md_fade_1,md_fade_0,vertical,0"
+    size: "$width,240"
+    zPosition: "-10"
+- eLabel:
+    backgroundGradient: "md_fade_0,md_fade_1,md_fade_2,vertical,0"
+    position: "0,240"
+    size: "$width,$height-240"
+    zPosition: "-10"

@@ -1,0 +1,9 @@
+screen:
+  name: "TextBoxSplit"
+  title: "Message"
+  children:
+    - include:
+        file: "screenpart_ScreenLarge"
+        position: "0,0"
+        size: "$width,$height"
+        content: "screenpart_TextBoxSplitBody"

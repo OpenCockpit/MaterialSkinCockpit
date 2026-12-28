@@ -1,0 +1,11 @@
+<keymap>
+	<!-- The keys of the genres: NEXT / PREVIOUS (and FORWARD / BACK) go to the next and the previous genre of the card list (CardList.py, patchMarkerKeys).
+	     The keymap of enigma2 has them as "make" only: this adds the key repeat, so a held key goes on through the genres. CardList.syncRepeatKeys loads
+	     this file while the skin is the primary skin and takes it away when another one is. -->
+	<map context="ChannelSelectBaseActions">
+		<key id="KEY_NEXT" mapto="nextMarker" flags="r" />
+		<key id="KEY_BACK" mapto="prevMarker" flags="r" />
+		<key id="KEY_PREVIOUS" mapto="prevMarker" flags="r" />
+		<key id="KEY_FORWARD" mapto="nextMarker" flags="r" />
+	</map>
+</keymap>

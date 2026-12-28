@@ -1,0 +1,9 @@
+screen:
+  name: "setPiconCfg"
+  title: "SetPicon Setup"
+  children:
+    - include:
+        file: "screenpart_ScreenLargeConfig"
+        position: "0,0"
+        size: "$width,$height"
+        content: "screenpart_ListStatusBody"

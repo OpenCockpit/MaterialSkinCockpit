@@ -1,0 +1,8 @@
+screen:
+  name: "AutoBouquetsMaker_Menu"
+  children:
+    - include:
+        file: "screenpart_ScreenMedium"
+        position: "0,0"
+        size: "$width,$height"
+        content: "screenpart_AutoBouquetsMaker_MenuBody"

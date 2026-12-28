@@ -1,0 +1,9 @@
+# the menu of the configuration of a network adapter
+- param: {name: "size"}
+- widget:
+    font: "md_body_medium"
+    itemCornerRadius: "$radius_item"
+    itemHeight: "$list_item_height"
+    name: "menulist"
+    size: "$size"
+    zPosition: "10"

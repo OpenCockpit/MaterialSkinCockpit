@@ -1,0 +1,7 @@
+screen:
+  name: "AutoTimer"
+  title: "Auto Timer"
+  children:
+    - include:
+        file: "screen_AutoTimerServiceEditor"
+        position: "0,0"

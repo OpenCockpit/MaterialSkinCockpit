@@ -1,0 +1,10 @@
+# the settings of the positioner
+- param: {name: "size"}
+- widget:
+    backgroundColor: "md_surface_overlay_soft"
+    font: "md_body_medium"
+    itemCornerRadius: "$radius_item"
+    itemHeight: "$list_item_height"
+    name: "list"
+    size: "$size"
+    transparent: "1"

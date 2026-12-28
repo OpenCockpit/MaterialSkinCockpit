@@ -1,0 +1,7 @@
+screen:
+  name: "PinInputPopup"
+  title: "Change pin code"
+  children:
+    - include:
+        file: "screen_PinInput"
+        position: "0,0"

@@ -1,0 +1,11 @@
+# The TV guide: a screen of the full window (the title with the clock, the keys), the guide itself is the body (screenpart_GraphicalEPGBody). Enigma2 asks for
+# the skin name GraphicalEPG, with the picture in picture for GraphicalEPGPIG: both are this one design, there is no picture.
+screen:
+  name: "GraphicalEPG"
+  title: "Electronic Program Guide"
+  children:
+    - include:
+        file: "screenpart_ScreenFull"
+        position: "0,0"
+        size: "$width,$height"
+        content: "screenpart_GraphicalEPGBody"

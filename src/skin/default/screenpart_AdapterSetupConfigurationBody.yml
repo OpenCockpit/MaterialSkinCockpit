@@ -1,0 +1,26 @@
+# the configuration of a network adapter: its menu at the left (two thirds), the status and the interface at the right (one third), the information strip at the bottom
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: ["*"]
+    rows: ["*", 72]
+    body:
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_SplitBody"
+                    position: "0,0"
+                    size: "e,e"
+                    list_part: "screenpart_AdapterSetupConfigurationMenu"
+                    info_part: "screenpart_AdapterSetupConfigurationStatus"
+      - row:
+          # the information strip
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_InfoStrip"
+                    position: "0,0"
+                    size: "e,72"
+                    strip_font: "md_body_medium"
+                    strip_source: "description"

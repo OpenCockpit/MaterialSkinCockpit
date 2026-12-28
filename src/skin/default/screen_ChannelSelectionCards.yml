@@ -1,0 +1,18 @@
+# The channel list as a row of cards, over the full picture: the screen of the setting "Channel selection" = "Cards". CardList.py of the plugin
+# gives this screen to the channel lists (TV, radio, picture in picture, the channel pickers) while enigma2's "Channel list design" is a
+# sideways one; with the other designs they have "ChannelSelection" and so on. A screen of the frame "transparent": the fades, the header and the
+# footer are the frame's, the selected service and the row of cards are the body, and the column list of All, Satellites and Providers has the
+# overlay.
+screen:
+  name: "ChannelSelectionCards"
+  title: "Channel Selection"
+  children:
+    - include:
+        file: "screenpart_ScreenTransparent"
+        position: "0,0"
+        size: "$width,$height"
+        content: "screenpart_ChannelCardsBody"
+    - include:
+        file: "screenpart_ChannelCardsOverlayBody"
+        position: "0,0"
+        size: "$width,$height"

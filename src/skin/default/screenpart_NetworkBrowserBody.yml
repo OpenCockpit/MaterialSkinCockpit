@@ -1,0 +1,12 @@
+- param: {name: "size"}
+- include:
+    file: "screenpart_ListPagerInfo"
+    position: "0,0"
+    size: "$width,$height"
+    info_source: "infotext"
+    list_gap: "0"
+    list_source: "list"
+    list_template: "screenpart_NetworkBrowserList"
+    row_height: "2*$list_item_height"
+    strip_font: "md_body_medium"
+    strip_height: "72"

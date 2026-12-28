@@ -1,0 +1,33 @@
+# The selected entry of the main menu, large, with what is inside it, over the row of cards (screenpart_MainMenuCards): the cell of the cards
+# is left free at the bottom. The description is the one the applet fills for a sub menu (applet_screenpart_MainMenuCardsApplet).
+- param: {name: "size"}
+- vbox:
+    size: "$size"
+    body:
+      - cell: {height: "*"}
+      - widget:
+          backgroundColor: "md_surface"
+          font: "md_display_medium_emphasized"
+          foregroundColor: "md_on_surface"
+          height: 100
+          render: "Label"
+          source: "menu"
+          transparent: "1"
+          valign: "center"
+          zPosition: "1"
+          children:
+            - convert:
+                type: "StringListSelection"
+      - space: 4
+      - widget:
+          backgroundColor: "md_surface"
+          font: "md_body_large"
+          foregroundColor: "md_on_surface_variant"
+          height: 48
+          objectTypes: "description,StaticText"
+          render: "Label"
+          source: "description"
+          transparent: "1"
+          valign: "center"
+          zPosition: "1"
+      - space: "80+$cards_menu_height"
