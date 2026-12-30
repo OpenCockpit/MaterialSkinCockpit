@@ -94,7 +94,7 @@
                               - cell:
                                   rowspan: 2
                                   children:
-                                    - icon: {position: "0,10", size: "e,e-20", flags: BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_ALIGN_CENTER, value: 8}
+                                    - icon: {position: "0,10", size: "100%,100%-20", flags: BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_ALIGN_CENTER, value: 8}
                               - cell: {}
                               # the first line
                               - cell:
@@ -159,15 +159,14 @@
                               children:
                                 - include:
                                     file: "screenpart_Pager"
-                                    position: "0,0"
-                                    size: "e,25"
+                                    size: "100%,25"
                                     connection: "timerlist"
           # the vertical line
           - cell:
               children:
                 - eLabel:
                     backgroundColor: "md_outline_variant"
-                    size: "e,$height"
+                    size: "100%,$height"
                     zPosition: "-5"
           # the description of the selected timer
           - cell:
@@ -185,6 +184,5 @@
                                     font: "md_body_large"
                                     halign: "block"
                                     name: "description"
-                                    size: "e,e"
                                     transparent: "1"
                                     valign: "center"

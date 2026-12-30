@@ -14,7 +14,7 @@
                     itemCornerRadius: "$radius_item"
                     itemHeight: "$list_item_height"
                     name: "loglist"
-                    size: "e,11*$list_item_height"
+                    size: "100%,11*$list_item_height"
       - row:
           # a line
           - cell:
@@ -48,6 +48,5 @@
               children:
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
-                    size: "e,25"
+                    size: "100%,25"
                     connection: "loglist"

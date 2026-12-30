@@ -28,7 +28,7 @@
                 - widget:
                     name: "params"
                     rowsincolumn: "26"
-                    size: "$width,e"
+                    size: "$width,100%"
           # the percentages free / used, beside the first and the last line of the panel
           - cell:
               children:
@@ -46,7 +46,6 @@
                                     font: "md_label_medium"
                                     halign: "right"
                                     name: "pfree"
-                                    size: "e,e"
                                     transparent: "1"
                                     zPosition: "1"
                       - row:
@@ -57,7 +56,6 @@
                                     font: "md_label_medium"
                                     halign: "right"
                                     name: "pused"
-                                    size: "e,e"
                                     transparent: "1"
                                     zPosition: "1"
           - cell:

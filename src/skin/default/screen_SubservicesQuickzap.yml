@@ -7,5 +7,3 @@ screen:
   children:
     - include:
         file: "screenpart_SubservicesQuickzapBody"
-        position: "0,0"
-        size: "$width,$height"

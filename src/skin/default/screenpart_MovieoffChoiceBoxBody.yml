@@ -13,7 +13,7 @@
                 - ePixmap:
                     alphatest: "blend"
                     pixmap: "icons/ask.png"
-                    size: "52,e"
+                    size: "52,100%"
                     transparent: "1"
                     zPosition: "2"
       - row:
@@ -22,7 +22,7 @@
                 - ePixmap:
                     alphatest: "blend"
                     pixmap: "icons/movielist.png"
-                    size: "52,e"
+                    size: "52,100%"
                     transparent: "1"
                     zPosition: "2"
       - row:
@@ -31,7 +31,7 @@
                 - ePixmap:
                     alphatest: "blend"
                     pixmap: "icons/quit.png"
-                    size: "52,e"
+                    size: "52,100%"
                     transparent: "1"
                     zPosition: "2"
       - row:
@@ -40,7 +40,7 @@
                 - ePixmap:
                     alphatest: "blend"
                     pixmap: "icons/pause.png"
-                    size: "52,e"
+                    size: "52,100%"
                     transparent: "1"
                     zPosition: "2"
       - row:
@@ -49,7 +49,7 @@
                 - ePixmap:
                     alphatest: "blend"
                     pixmap: "icons/playlist.png"
-                    size: "52,e"
+                    size: "52,100%"
                     transparent: "1"
                     zPosition: "2"
       - row:
@@ -58,7 +58,7 @@
                 - ePixmap:
                     alphatest: "blend"
                     pixmap: "icons/playlistquit.png"
-                    size: "52,e"
+                    size: "52,100%"
                     transparent: "1"
                     zPosition: "2"
       - row:
@@ -67,7 +67,7 @@
                 - ePixmap:
                     alphatest: "blend"
                     pixmap: "icons/loop.png"
-                    size: "52,e"
+                    size: "52,100%"
                     transparent: "1"
                     zPosition: "2"
       - row:
@@ -76,6 +76,6 @@
                 - ePixmap:
                     alphatest: "blend"
                     pixmap: "icons/rep.png"
-                    size: "52,e"
+                    size: "52,100%"
                     transparent: "1"
                     zPosition: "2"

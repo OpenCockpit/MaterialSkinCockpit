@@ -13,7 +13,7 @@
                 - widget:
                     font: "md_body_large"
                     name: "autostart"
-                    size: "e,49"
+                    size: "100%,49"
                     transparent: "0"
                     valign: "center"
           - cell:
@@ -73,7 +73,7 @@
                 - widget:
                     font: "md_body_large"
                     name: "username"
-                    size: "225,e"
+                    size: "225,100%"
                     transparent: "1"
                     valign: "center"
           - cell:
@@ -83,7 +83,7 @@
                     backgroundColor: "md_surface"
                     font: "md_body_large"
                     name: "labuser"
-                    size: "465,e"
+                    size: "465,100%"
                     valign: "center"
       - row:
           - cell:
@@ -92,7 +92,7 @@
                 - widget:
                     font: "md_body_large"
                     name: "iface"
-                    size: "225,e"
+                    size: "225,100%"
                     transparent: "1"
                     valign: "center"
           - cell:
@@ -102,7 +102,7 @@
                     backgroundColor: "md_surface"
                     font: "md_body_large"
                     name: "labiface"
-                    size: "465,e"
+                    size: "465,100%"
                     valign: "center"
       - row:
           - cell:
@@ -111,7 +111,7 @@
                 - widget:
                     font: "md_body_large"
                     name: "port"
-                    size: "225,e"
+                    size: "225,100%"
                     transparent: "1"
                     valign: "center"
           - cell:
@@ -121,7 +121,7 @@
                     backgroundColor: "md_surface"
                     font: "md_body_large"
                     name: "labport"
-                    size: "465,e"
+                    size: "465,100%"
                     valign: "center"
       - row:
           - cell:
@@ -130,7 +130,7 @@
                 - widget:
                     font: "md_body_large"
                     name: "serialno"
-                    size: "225,e"
+                    size: "225,100%"
                     transparent: "1"
                     valign: "center"
           - cell:
@@ -140,7 +140,7 @@
                     backgroundColor: "md_surface"
                     font: "md_body_large"
                     name: "labserialno"
-                    size: "465,e"
+                    size: "465,100%"
                     valign: "center"
       - row:
           - cell:
@@ -159,7 +159,7 @@
                     backgroundColor: "md_surface"
                     font: "md_body_large"
                     name: "labsharedir"
-                    size: "e,123"
+                    size: "100%,123"
                     valign: "top"
       - row:
           - cell:
@@ -168,7 +168,7 @@
                 - widget:
                     font: "md_body_large"
                     name: "inotify"
-                    size: "270,e"
+                    size: "270,100%"
                     transparent: "1"
                     valign: "center"
           - cell:
@@ -194,7 +194,7 @@
                 - widget:
                     font: "md_body_large"
                     name: "tivo"
-                    size: "270,e"
+                    size: "270,100%"
                     transparent: "1"
                     valign: "center"
           - cell:
@@ -220,7 +220,7 @@
                 - widget:
                     font: "md_body_large"
                     name: "dlna"
-                    size: "300,e"
+                    size: "300,100%"
                     transparent: "1"
                     valign: "center"
           - cell:

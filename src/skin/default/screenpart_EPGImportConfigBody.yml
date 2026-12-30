@@ -49,6 +49,5 @@
               children:
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
-                    size: "e,25"
+                    size: "100%,25"
                     connection: "config"

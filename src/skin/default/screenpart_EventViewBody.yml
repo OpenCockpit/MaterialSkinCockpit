@@ -22,7 +22,7 @@
                                     foregroundColor: "md_on_surface"
                                     halign: "left"
                                     name: "channel"
-                                    size: "e,50"
+                                    size: "100%,50"
                                     transparent: "1"
                           - cell: {}
                           - cell:
@@ -36,7 +36,6 @@
                                     font: "md_display_medium_emphasized"
                                     halign: "center"
                                     render: "RatingIconLabel"
-                                    size: "e,e"
                                     source: "Event"
                                     valign: "center"
                                     widgetBorderColor: "md_outline_variant"
@@ -57,14 +56,12 @@
                     halign: "block"
                     name: "FullDescription"
                     scrollbarMode: "showNever"
-                    size: "e,e"
       - row:
           - cell:
               children:
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
-                    size: "e,25"
+                    size: "100%,25"
                     connection: "FullDescription"
       - row:
           - cell: {}
@@ -82,7 +79,6 @@
                                 - widget:
                                     backgroundColor: "md_surface"
                                     render: "Picon"
-                                    size: "e,e"
                                     source: "Service"
                                     transparent: "1"
                                     zPosition: "1"
@@ -104,7 +100,6 @@
                                     foregroundColor: "md_tertiary"
                                     halign: "left"
                                     render: "Label"
-                                    size: "e,e"
                                     source: "Event"
                                     zPosition: "1"
                                     children:
@@ -124,7 +119,6 @@
                                     font: "md_title_small_emphasized"
                                     halign: "left"
                                     name: "datetime"
-                                    size: "e,e"
                                     transparent: "1"
                           - cell:
                               children:
@@ -134,5 +128,4 @@
                                     foregroundColor: "md_secondary"
                                     halign: "left"
                                     name: "duration"
-                                    size: "e,e"
                                     transparent: "1"

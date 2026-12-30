@@ -7,4 +7,3 @@ screen:
     - include:
         file: "screenpart_InfoBar"
         position: "38,862"
-        size: "$width,$height"

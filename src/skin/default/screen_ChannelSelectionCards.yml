@@ -9,10 +9,6 @@ screen:
   children:
     - include:
         file: "screenpart_ScreenTransparent"
-        position: "0,0"
-        size: "$width,$height"
         content: "screenpart_ChannelCardsBody"
     - include:
         file: "screenpart_ChannelCardsOverlayBody"
-        position: "0,0"
-        size: "$width,$height"

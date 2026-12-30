@@ -29,7 +29,7 @@
                                                     enableWrapAround: "1"
                                                     itemCornerRadius: "$radius_item"
                                                     render: "Listbox"
-                                                    size: "e,e"
+                                                    size: "100%,100%"
                                                     source: "cutlist"
                                                     zPosition: "1"
                                                     children:
@@ -50,7 +50,6 @@
                                                 - widget:
                                                     backgroundColor: "md_transparent"
                                                     name: "Video"
-                                                    size: "e,e"
                                                     zPosition: "1"
                                       - row:
                                           - cell: {}
@@ -62,7 +61,6 @@
                                                     font: "md_title_large"
                                                     halign: "center"
                                                     render: "Label"
-                                                    size: "e,e"
                                                     source: "session.CurrentService"
                                                     valign: "center"
                                                     children:
@@ -77,7 +75,6 @@
                                                     font: "md_body_large"
                                                     halign: "center"
                                                     render: "Label"
-                                                    size: "e,e"
                                                     source: "session.CurrentService"
                                                     valign: "center"
                                                     zPosition: "1"
@@ -93,7 +90,6 @@
                                                     font: "md_body_large"
                                                     halign: "center"
                                                     name: "SeekState"
-                                                    size: "e,e"
                                                     valign: "center"
                                                     zPosition: "1"
                       - row:

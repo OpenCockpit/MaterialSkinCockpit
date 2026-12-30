@@ -3,10 +3,6 @@ screen:
   children:
     - include:
         file: "screenpart_ScreenLarge"
-        position: "0,0"
-        size: "$width,$height"
         content: "screenpart_AdapterSetupBody"
     - include:
         file: "screenpart_HelpWindow"
-        position: "0,0"
-        size: "$width,$height"

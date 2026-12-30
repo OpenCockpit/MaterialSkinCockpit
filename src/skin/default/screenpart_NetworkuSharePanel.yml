@@ -168,7 +168,7 @@
                 - widget:
                     font: "md_body_large"
                     name: "web"
-                    size: "270,e"
+                    size: "270,100%"
                     transparent: "1"
                     valign: "center"
           - cell:
@@ -194,7 +194,7 @@
                 - widget:
                     font: "md_body_large"
                     name: "telnet"
-                    size: "270,e"
+                    size: "270,100%"
                     transparent: "1"
                     valign: "center"
           - cell:
@@ -220,7 +220,7 @@
                 - widget:
                     font: "md_body_large"
                     name: "xbox"
-                    size: "300,e"
+                    size: "300,100%"
                     transparent: "1"
                     valign: "center"
           - cell:
@@ -246,7 +246,7 @@
                 - widget:
                     font: "md_body_large"
                     name: "dlna"
-                    size: "300,e"
+                    size: "300,100%"
                     transparent: "1"
                     valign: "center"
           - cell:

@@ -25,7 +25,6 @@
                                     foregroundColor: "md_primary"
                                     halign: "left"
                                     name: "name"
-                                    size: "e,e"
                                     transparent: "1"
                                     valign: "center"
                           - cell: {}
@@ -36,7 +35,6 @@
                                     foregroundColor: "md_primary"
                                     halign: "left"
                                     name: "ip"
-                                    size: "e,e"
                                     transparent: "1"
                                     valign: "center"
                           - cell: {}
@@ -47,7 +45,6 @@
                                     foregroundColor: "md_primary"
                                     halign: "left"
                                     name: "port"
-                                    size: "e,e"
                                     transparent: "1"
                                     valign: "center"
                           - cell: {}
@@ -58,7 +55,6 @@
                                     foregroundColor: "md_primary"
                                     halign: "left"
                                     name: "type"
-                                    size: "e,e"
                                     transparent: "1"
                                     valign: "center"
       - row:

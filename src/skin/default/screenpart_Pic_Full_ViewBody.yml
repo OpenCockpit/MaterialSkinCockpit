@@ -20,7 +20,7 @@
                     alphatest: "blend"
                     name: "point"
                     pixmap: "icons/dotfull.png"
-                    size: "e,25"
+                    size: "100%,25"
                     zPosition: "3"
           - cell: {}
           - cell:
@@ -30,7 +30,7 @@
                     alphatest: "blend"
                     name: "play_icon"
                     pixmap: "buttons/key_play.png"
-                    size: "e,26"
+                    size: "100%,26"
                     zPosition: "3"
           - cell: {}
           - cell:
@@ -44,7 +44,7 @@
                     halign: "left"
                     noWrap: "1"
                     render: "Label"
-                    size: "e,38"
+                    size: "100%,38"
                     source: "file"
                     transparent: "1"
                     valign: "center"

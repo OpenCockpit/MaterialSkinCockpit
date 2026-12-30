@@ -7,4 +7,3 @@ screen:
     - include:
         file: "screenpart_DownloadBarBody"
         position: "10,5"
-        size: "$width,$height"

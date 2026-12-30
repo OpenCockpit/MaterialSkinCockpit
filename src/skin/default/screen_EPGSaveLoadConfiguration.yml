@@ -3,8 +3,6 @@ screen:
   children:
     - include:
         file: "screenpart_ConfigScreen"
-        position: "0,0"
-        size: "$width,$height"
         extra_height: "110"
     - include:
         file: "screenpart_EPGSaveLoadConfigurationBody"

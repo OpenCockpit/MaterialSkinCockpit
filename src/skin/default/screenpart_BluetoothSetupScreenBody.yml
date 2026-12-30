@@ -13,7 +13,7 @@
                     itemCornerRadius: "$radius_item"
                     itemHeight: "$list_item_height"
                     render: "Listbox"
-                    size: "e,13*$list_item_height"
+                    size: "100%,13*$list_item_height"
                     source: "deviceList"
                     children:
                       - convert:
@@ -35,6 +35,5 @@
               children:
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
-                    size: "e,25"
+                    size: "100%,25"
                     connection: "deviceList"

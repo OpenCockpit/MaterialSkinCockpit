@@ -17,14 +17,11 @@
                     children:
                       - include:
                           file: "screenpart_RowText"
-                          position: "0,0"
-                          size: "$width,$height"
                           row_text: "0"
       - row:
           - cell:
               children:
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
                     size: "$width,25"
                     connection: "list"

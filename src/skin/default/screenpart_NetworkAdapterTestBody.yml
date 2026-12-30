@@ -10,5 +10,4 @@
               children:
                 - include:
                     file: "screenpart_NetworkAdapterTestPanel"
-                    position: "0,0"
                     size: "2625,850"

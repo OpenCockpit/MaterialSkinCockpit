@@ -29,7 +29,7 @@
               children:
                 - eLabel:
                     backgroundColor: "md_surface_container_highest"
-                    size: "e,2"
+                    size: "100%,2"
                     zPosition: "-5"
       - row:
           # the transponders found
@@ -66,6 +66,4 @@
               children:
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
-                    size: "e,e"
                     connection: "config"

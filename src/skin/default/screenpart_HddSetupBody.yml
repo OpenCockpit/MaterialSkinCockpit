@@ -15,7 +15,7 @@
                     foregroundColor: "md_on_surface"
                     itemCornerRadius: "$radius_item"
                     render: "Listbox"
-                    size: "e,($height-25)/75*75"
+                    size: "100%,($height-25)/75*75"
                     source: "menu"
                     transparent: "1"
                     children:
@@ -46,7 +46,6 @@
                                     foregroundColor: "md_primary"
                                     halign: "center"
                                     name: "lab1"
-                                    size: "e,e"
                                     transparent: "1"
                                     zPosition: "2"
       - row:
@@ -55,6 +54,5 @@
               children:
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
-                    size: "e,25"
+                    size: "100%,25"
                     connection: "menu"

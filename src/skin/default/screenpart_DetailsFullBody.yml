@@ -19,5 +19,5 @@
             - cell:
                 height: "2*"
                 children:
-                  - include: {file: "screenpart_DetailsChannel", position: "0,0", size: "e,e"}
-                  - include: {file: "screenpart_DetailsSignal", position: "40,68", size: "e-80,68"}
+                  - include: {file: "screenpart_DetailsChannel"}
+                  - include: {file: "screenpart_DetailsSignal", position: "40,68", size: "100%-80,68"}

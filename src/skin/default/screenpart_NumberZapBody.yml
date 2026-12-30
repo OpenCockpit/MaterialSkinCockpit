@@ -31,7 +31,7 @@
                     font: "md_headline_medium"
                     halign: "left"
                     name: "channel"
-                    size: "e,60"
+                    size: "100%,60"
                     transparent: "1"
                     valign: "center"
           - cell:
@@ -45,7 +45,7 @@
                     font: "md_headline_medium"
                     halign: "left"
                     name: "number"
-                    size: "e,60"
+                    size: "100%,60"
                     transparent: "1"
                     valign: "center"
       - row:
@@ -61,6 +61,6 @@
                     font: "md_title_large"
                     halign: "left"
                     name: "servicename"
-                    size: "651,e"
+                    size: "651,100%"
                     transparent: "1"
                     valign: "center"

@@ -3,7 +3,5 @@
 - param: {name: "size"}
 - include:
     file: "screenpart_SplitBody"
-    position: "0,0"
-    size: "$size"
     list_part: "screenpart_CronTimersList"
     info_part: "screenpart_CronTimersInfo"

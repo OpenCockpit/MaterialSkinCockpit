@@ -16,7 +16,7 @@
                     itemCornerRadius: "$radius_item"
                     itemHeight: "$list_item_height"
                     name: "LCDfile"
-                    size: "e,12*$list_item_height"
+                    size: "100%,12*$list_item_height"
       - row:
           - cell:
               children:
@@ -25,7 +25,7 @@
                     foregroundColor: "md_secondary"
                     halign: "center"
                     render: "Label"
-                    size: "e,45"
+                    size: "100%,45"
                     source: "File"
                     valign: "center"
       - row:
@@ -33,6 +33,5 @@
               children:
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
-                    size: "e,25"
+                    size: "100%,25"
                     connection: "LCDfile"

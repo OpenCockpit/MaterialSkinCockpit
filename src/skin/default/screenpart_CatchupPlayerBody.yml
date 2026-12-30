@@ -271,7 +271,7 @@
                                               children:
                                                 - eLabel:
                                                     backgroundColor: "md_surface_container_highest"
-                                                    size: "e,100"
+                                                    size: "100%,100"
                                                     zPosition: "-9"
                                           - cell:
                                               rowspan: 3
@@ -334,7 +334,7 @@
                                                     zPosition: "2"
                                                 - eLabel:
                                                     backgroundColor: "md_surface_container"
-                                                    size: "e,4"
+                                                    size: "100%,4"
                                                     transparent: "0"
                                                     zPosition: "1"
                                           - cell: {}

@@ -34,7 +34,7 @@
                     serviceNumberFont: "md_body_large"
                     serviceRemainingInfoFont: "md_body_small"
                     sidesMargin: "$list_indent"
-                    size: "e,e"
+                    size: "100%,100%"
       - row:
           - cell:
               children:
@@ -48,7 +48,6 @@
                               children:
                                 - include:
                                     file: "screenpart_Pager"
-                                    position: "0,0"
-                                    size: "e,25"
+                                    size: "100%,25"
                                     connection: "list"
                                     pager_max_pages: "15"

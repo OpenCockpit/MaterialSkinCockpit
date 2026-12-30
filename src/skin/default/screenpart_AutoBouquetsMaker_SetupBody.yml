@@ -18,7 +18,7 @@
                     font: "md_body_medium"
                     halign: "center"
                     name: "pleasewait"
-                    size: "e,($height-97)/$list_item_height*$list_item_height"
+                    size: "100%,($height-97)/$list_item_height*$list_item_height"
                     transparent: "0"
                     valign: "center"
                     zPosition: "5"
@@ -38,6 +38,5 @@
               children:
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
-                    size: "e,25"
+                    size: "100%,25"
                     connection: "config"

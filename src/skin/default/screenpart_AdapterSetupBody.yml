@@ -10,8 +10,6 @@
               children:
                 - include:
                     file: "screenpart_SplitBody"
-                    position: "0,0"
-                    size: "e,e"
                     list_part: "screenpart_AdapterSetupBodyList"
                     info_part: "screenpart_AdapterSetupBodyInfo"
       - row:

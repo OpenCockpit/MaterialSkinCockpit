@@ -23,13 +23,11 @@
               children:
                 - eLabel:
                     backgroundColor: "md_on_surface_variant"
-                    size: "e,e"
       - row:
           - cell:
               children:
                 - eLabel:
                     backgroundColor: "md_shadow"
-                    size: "e,e"
       - row:
           - cell: {}
       - row:
@@ -62,7 +60,6 @@
               children:
                 - eLabel:
                     backgroundColor: "md_on_surface_variant"
-                    size: "e,e"
       - row:
           # the services: as many rows as fit; their information over them
           - cell:
@@ -88,6 +85,4 @@
               children:
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
-                    size: "e,e"
                     connection: "ServiceList"

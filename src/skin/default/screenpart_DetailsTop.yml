@@ -54,7 +54,7 @@
                 textValign: "center"
                 transparent: "1"
                 zPosition: "1"
-                size: "e,44"
+                size: "100%,44"
       - space: 24
       - widget:
           backgroundColor: "md_surface"

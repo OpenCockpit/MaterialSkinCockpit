@@ -25,7 +25,7 @@
                     backgroundColor: "md_surface_overlay_soft"
                     font: "md_title_large"
                     foregroundColor: "md_secondary"
-                    size: "e,43"
+                    size: "100%,43"
                     text: "Seek"
                     transparent: "1"
           - cell:
@@ -35,6 +35,6 @@
                     font: "md_title_large"
                     halign: "right"
                     name: "minutes"
-                    size: "e,43"
+                    size: "100%,43"
                     transparent: "1"
                     zPosition: "1"

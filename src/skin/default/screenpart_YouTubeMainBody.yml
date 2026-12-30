@@ -12,7 +12,7 @@
                 - widget:
                     itemCornerRadius: "$radius_item"
                     render: "Listbox"
-                    size: "e,($height-15)/108*108"
+                    size: "100%,($height-15)/108*108"
                     source: "list"
                     transparent: "0"
                     children:
@@ -33,7 +33,6 @@
                     font: "md_body_large"
                     halign: "center"
                     name: "text"
-                    size: "e,e"
                     valign: "center"
                     zPosition: "1"
                 - table:
@@ -46,4 +45,3 @@
                               children:
                                 - widget:
                                     name: "thumbnail"
-                                    size: "e,e"

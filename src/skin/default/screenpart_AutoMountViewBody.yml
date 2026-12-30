@@ -83,7 +83,7 @@
                                 rowspan: 2
                                 valign: "center"
                                 children:
-                                  - icon: {size: "e,e", flags: BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_ALIGN_CENTER, value: 0}
+                                  - icon: {flags: BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_ALIGN_CENTER, value: 0}
                             # the share name
                             - cell:
                                 rowspan: 2
@@ -98,13 +98,13 @@
                                 rowspan: 2
                                 valign: "center"
                                 children:
-                                  - icon: {size: "e,e", flags: BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_ALIGN_CENTER, value: 4}
+                                  - icon: {flags: BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_ALIGN_CENTER, value: 4}
                             # the mount type
                             - cell:
                                 rowspan: 2
                                 valign: "center"
                                 children:
-                                  - icon: {size: "e,e", flags: BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_ALIGN_CENTER, value: 5}
+                                  - icon: {flags: BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_ALIGN_CENTER, value: 5}
                         - row:
                             # the directory
                             - cell:
@@ -116,7 +116,5 @@
               children:
                 - include:
                     file: "screenpart_InfoStrip"
-                    position: "0,0"
-                    size: "e,e"
                     strip_font: "md_body_medium"
                     strip_source: "introduction"

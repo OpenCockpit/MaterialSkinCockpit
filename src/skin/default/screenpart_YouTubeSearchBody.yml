@@ -33,8 +33,6 @@
                               children:
                                 - include:
                                     file: "screenpart_HelpWindow"
-                                    position: "0,0"
-                                    size: "e,e"
       - row:
           # the searches
           - cell:
@@ -42,12 +40,11 @@
                 - widget:
                     itemCornerRadius: "$radius_item"
                     render: "Listbox"
-                    size: "e,($height-15-65)/$list_item_height*$list_item_height"
+                    size: "100%,($height-15-65)/$list_item_height*$list_item_height"
                     source: "list"
                     transparent: "0"
                     children:
                       - include:
                           file: "screenpart_RowText"
-                          position: "0,0"
                           size: "$width,$height-15"
                           row_text: "0"

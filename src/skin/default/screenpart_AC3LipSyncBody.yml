@@ -135,7 +135,7 @@
                                                                                     alphatest: "blend"
                                                                                     pixmap: "buttons/key_red.png"
                                                                                     scale: "1"
-                                                                                    size: "e,16"
+                                                                                    size: "100%,16"
                                                                                     zPosition: "2"
                                                                           - cell:
                                                                               children:
@@ -144,7 +144,6 @@
                                                                                     foregroundColor: "md_on_surface"
                                                                                     name: "key_red"
                                                                                     noWrap: "1"
-                                                                                    size: "e,e"
                                                                                     transparent: "1"
                                                                                     valign: "center"
                                                                                     zPosition: "2"
@@ -163,7 +162,7 @@
                                                                                     alphatest: "blend"
                                                                                     pixmap: "buttons/key_green.png"
                                                                                     scale: "1"
-                                                                                    size: "e,16"
+                                                                                    size: "100%,16"
                                                                                     zPosition: "2"
                                                                           - cell:
                                                                               children:
@@ -172,7 +171,6 @@
                                                                                     foregroundColor: "md_on_surface"
                                                                                     name: "key_green"
                                                                                     noWrap: "1"
-                                                                                    size: "e,e"
                                                                                     transparent: "1"
                                                                                     valign: "center"
                                                                                     zPosition: "2"
@@ -191,7 +189,7 @@
                                                                                     alphatest: "blend"
                                                                                     pixmap: "buttons/key_blue.png"
                                                                                     scale: "1"
-                                                                                    size: "e,16"
+                                                                                    size: "100%,16"
                                                                                     zPosition: "2"
                                                                           - cell:
                                                                               children:
@@ -200,7 +198,6 @@
                                                                                     foregroundColor: "md_on_surface"
                                                                                     name: "key_blue"
                                                                                     noWrap: "1"
-                                                                                    size: "e,e"
                                                                                     transparent: "1"
                                                                                     valign: "center"
                                                                                     zPosition: "2"
@@ -220,14 +217,14 @@
                               children:
                                 - eLabel:
                                     backgroundColor: "md_surface_container_highest"
-                                    size: "4,e"
+                                    size: "4,100%"
                                     zPosition: "2"
                                 - widget:
                                     cornerRadius: "$radius_bar_thick"
                                     foregroundColor: "md_primary"
                                     name: "AudioSliderBar"
                                     orientation: "orBottomToTop"
-                                    size: "12,e"
+                                    size: "12,100%"
                                     transparent: "1"
                                     zPosition: "3"
                       # its value
@@ -239,7 +236,6 @@
                                     foregroundColor: "md_on_surface"
                                     halign: "center"
                                     name: "AudioSlider"
-                                    size: "e,e"
                                     transparent: "1"
                                     valign: "center"
                                     zPosition: "4"

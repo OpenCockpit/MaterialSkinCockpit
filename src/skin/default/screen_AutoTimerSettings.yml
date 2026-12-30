@@ -4,7 +4,6 @@ screen:
   children:
     - include:
         file: "screen_AutoTimerEditor"
-        position: "0,0"
     - include:
         file: "screenpart_AutoTimerSettingsBody"
         position: "1824,596"

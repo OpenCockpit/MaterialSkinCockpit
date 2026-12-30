@@ -15,7 +15,7 @@
                     font: "md_title_large"
                     halign: "center"
                     name: "waitingtext"
-                    size: "e,860"
+                    size: "100%,860"
                     valign: "center"
                     zPosition: "1"
                 - widget:
@@ -39,7 +39,7 @@
                     pbarHeight: "20"
                     pbarLargeWidth: "72"
                     pbarShift: "17"
-                    size: "e,825"
+                    size: "100%,825"
                     spaceIconeText: "6"
                     spaceLeft: "25"
                     spaceRight: "25"
@@ -57,8 +57,7 @@
                               children:
                                 - include:
                                     file: "screenpart_Pager"
-                                    position: "0,0"
-                                    size: "e,25"
+                                    size: "100%,25"
                                     connection: "list"
                                     pager_max_pages: "15"
           - cell: {}
@@ -75,7 +74,6 @@
                               children:
                                 - eLabel:
                                     backgroundColor: "md_outline_variant"
-                                    size: "e,e"
                                     zPosition: "-5"
           - cell: {}
           # the selected recording
@@ -99,7 +97,7 @@
                                               children:
                                                 - widget:
                                                     render: "Picon"
-                                                    size: "e,120"
+                                                    size: "100%,120"
                                                     source: "Service"
                                                     zPosition: "12"
                                                     children:
@@ -111,7 +109,6 @@
                                               children:
                                                 - include:
                                                     file: "screenpart_Pig"
-                                                    position: "0,0"
                                                     size: "435,248"
                       - row:
                           # the service of the recording
@@ -123,7 +120,7 @@
                                     foregroundColor: "md_on_surface"
                                     halign: "left"
                                     render: "Label"
-                                    size: "610,e"
+                                    size: "610,100%"
                                     source: "Service"
                                     valign: "center"
                                     children:
@@ -142,7 +139,7 @@
                                     foregroundColor: "md_primary"
                                     halign: "left"
                                     render: "Label"
-                                    size: "610,e"
+                                    size: "610,100%"
                                     source: "Service"
                                     transparent: "1"
                                     valign: "center"
@@ -216,7 +213,7 @@
                                                     alphatest: "blend"
                                                     pixmap: "icons/hddfree.png"
                                                     scale: "1"
-                                                    size: "e,32"
+                                                    size: "100%,32"
                                                     zPosition: "1"
                                           - cell:
                                               children:
@@ -225,4 +222,3 @@
                                                     font: "md_body_large"
                                                     halign: "left"
                                                     name: "freeDiskSpace"
-                                                    size: "e,e"

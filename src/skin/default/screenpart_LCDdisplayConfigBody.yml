@@ -33,7 +33,6 @@
                                     halign: "center"
                                     noWrap: "1"
                                     render: "Label"
-                                    size: "e,e"
                                     source: "introduction"
                                     valign: "center"
                                     zPosition: "2"
@@ -42,8 +41,6 @@
                               children:
                                 - include:
                                     file: "screenpart_Pager"
-                                    position: "0,0"
-                                    size: "e,e"
                                     connection: "config"
                                     pager_max_pages: "12"
           - cell: {}
@@ -78,7 +75,6 @@
                                 - widget:
                                     alphatest: "on"
                                     name: "LCD1"
-                                    size: "e,e"
                                     transparent: "1"
                                     zPosition: "3"
                                 - widget:
@@ -99,7 +95,7 @@
                                     alphatest: "on"
                                     name: "LCD2"
                                     scale: "1"
-                                    size: "400,e"
+                                    size: "400,100%"
                                     transparent: "1"
                                     zPosition: "3"
                                 - table:
@@ -114,7 +110,6 @@
                                                     alphatest: "on"
                                                     name: "LCD3"
                                                     scale: "1"
-                                                    size: "e,e"
                                                     transparent: "1"
                                                     zPosition: "3"
                                 - table:
@@ -130,7 +125,6 @@
                                                     foregroundColor: "md_secondary"
                                                     halign: "center"
                                                     render: "Label"
-                                                    size: "e,e"
                                                     source: "LCD2text"
                                                     zPosition: "2"
                                           - cell: {}
@@ -141,7 +135,6 @@
                                                     foregroundColor: "md_secondary"
                                                     halign: "center"
                                                     render: "Label"
-                                                    size: "e,e"
                                                     source: "LCD3text"
                                                     zPosition: "2"
                       - row:
@@ -162,7 +155,6 @@
                                                     foregroundColor: "md_on_surface_variant"
                                                     halign: "left"
                                                     render: "Label"
-                                                    size: "e,e"
                                                     source: "Version"
                                                     zPosition: "2"
                                           - cell:
@@ -172,7 +164,6 @@
                                                     foregroundColor: "md_error"
                                                     halign: "center"
                                                     render: "Label"
-                                                    size: "e,e"
                                                     source: "LibUSB"
                                                     zPosition: "2"
                                           - cell:
@@ -182,6 +173,5 @@
                                                     foregroundColor: "md_on_surface_variant"
                                                     halign: "right"
                                                     render: "Label"
-                                                    size: "e,e"
                                                     source: "About"
                                                     zPosition: "2"

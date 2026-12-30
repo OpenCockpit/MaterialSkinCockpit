@@ -8,8 +8,6 @@ screen:
     - param: {name: "size"}
     - include:
         file: "screenpart_CardsFade"
-        position: "0,0"
-        size: "$width,$height"
     - include:
         file: "screenpart_CardsTopBar"
         position: "$cards_margin,$cards_top"

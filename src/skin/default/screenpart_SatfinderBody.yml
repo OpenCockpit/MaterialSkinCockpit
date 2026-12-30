@@ -23,7 +23,6 @@
                     cornerRadius: "$radius_item"
                     foregroundColor: "FdLcdBlue"
                     render: "Progress"
-                    size: "e,e"
                     source: "Frontend"
                     transparent: "0"
                     children:
@@ -77,7 +76,6 @@
                     cornerRadius: "$radius_item"
                     foregroundColor: "FdLcdBlue"
                     render: "Progress"
-                    size: "e,e"
                     source: "Frontend"
                     transparent: "0"
                     children:

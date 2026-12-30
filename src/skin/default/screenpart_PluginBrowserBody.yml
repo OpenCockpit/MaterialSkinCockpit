@@ -35,6 +35,5 @@
               children:
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
                     size: "$width,25"
                     connection: "list"

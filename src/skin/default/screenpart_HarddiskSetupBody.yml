@@ -13,7 +13,7 @@
                 - widget:
                     font: "md_title_large"
                     name: "model"
-                    size: "e-16,e"
+                    size: "100%-16,100%"
       - row:
           - cell: {}
       - row:

@@ -32,13 +32,9 @@
               children:
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
-                    size: "e,e"
                     connection: "config"
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
-                    size: "e,e"
                     connection: "list"
       - row:
           - cell: {}

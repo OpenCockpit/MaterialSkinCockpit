@@ -22,7 +22,7 @@
                                     itemCornerRadius: "$radius_item"
                                     itemHeight: "$list_item_height"
                                     name: "devicelist"
-                                    size: "e,e"
+                                    size: "100%,100%"
                                     transparent: "1"
                       - row:
                           - cell: {}
@@ -31,8 +31,7 @@
                               children:
                                 - include:
                                     file: "screenpart_Pager"
-                                    position: "0,0"
-                                    size: "e,25"
+                                    size: "100%,25"
                                     connection: "devicelist"
                       - row:
                           - cell:
@@ -43,7 +42,6 @@
                                     foregroundColor: "md_primary"
                                     halign: "center"
                                     name: "ConnStatus"
-                                    size: "e,e"
                                     transparent: "1"
                                     valign: "center"
                                     zPosition: "1"

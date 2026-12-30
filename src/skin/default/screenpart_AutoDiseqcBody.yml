@@ -12,7 +12,6 @@
                 - ePixmap:
                     alphatest: "blend"
                     pixmap: "icons/scan-s.png"
-                    size: "e,e"
                     zPosition: "2"
           - cell: {}
           - cell:

@@ -11,5 +11,5 @@
       - row:
           - cell:
               children:
-                - include: {file: "screenpart_MainMenuCards", size: "e,e"}
-                - include: {file: "screenpart_MainMenuCardsLabels", size: "e,e"}
+                - include: {file: "screenpart_MainMenuCards"}
+                - include: {file: "screenpart_MainMenuCardsLabels"}

@@ -14,7 +14,7 @@
                     itemCornerRadius: "$radius_item"
                     itemHeight: "$list_item_height"
                     name: "list"
-                    size: "e,e"
+                    size: "100%,100%"
       - row:
           - cell: {}
       # the text
@@ -26,7 +26,6 @@
                     foregroundColor: "md_primary"
                     halign: "center"
                     name: "text"
-                    size: "e,e"
                     valign: "center"
                     zPosition: "2"
       # the pager
@@ -35,7 +34,6 @@
               children:
                 - include:
                     file: "screenpart_Pager"
-                    size: "e,e"
                     connection: "list"
 # the message about the feed, right under the list
 - table:
@@ -53,6 +51,5 @@
                     foregroundColor: "md_primary"
                     halign: "center"
                     name: "feedStatusMSG"
-                    size: "e,e"
                     valign: "center"
                     zPosition: "1000"

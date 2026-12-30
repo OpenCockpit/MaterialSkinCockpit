@@ -11,10 +11,8 @@
                 - ePixmap:
                     alphatest: "blend"
                     pixmap: "buttons/key_prev.png"
-                    size: "e,e"
           - cell:
               children:
                 - ePixmap:
                     alphatest: "blend"
                     pixmap: "buttons/key_next.png"
-                    size: "e,e"

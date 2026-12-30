@@ -26,7 +26,7 @@
                     font: "md_title_large"
                     foregroundColor: "md_secondary"
                     name: "chapter"
-                    size: "e,43"
+                    size: "100%,43"
                     transparent: "1"
           - cell:
               valign: "center"
@@ -35,6 +35,6 @@
                     font: "md_title_large"
                     halign: "right"
                     name: "number"
-                    size: "e,43"
+                    size: "100%,43"
                     transparent: "1"
                     zPosition: "1"

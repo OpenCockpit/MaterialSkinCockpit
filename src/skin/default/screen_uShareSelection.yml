@@ -3,4 +3,3 @@ screen:
   children:
     - include:
         file: "screen_BackupSelection"
-        position: "0,0"

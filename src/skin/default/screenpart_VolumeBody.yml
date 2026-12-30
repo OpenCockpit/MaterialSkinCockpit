@@ -51,7 +51,6 @@
                     foregroundColor: "md_on_surface"
                     halign: "center"
                     render: "VolumeText"
-                    size: "e,e"
                     source: "global.CurrentTime"
                     transparent: "1"
                     valign: "center"

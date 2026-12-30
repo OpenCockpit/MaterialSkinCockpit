@@ -80,14 +80,12 @@
                     foregroundColor: "md_primary"
                     halign: "center"
                     name: "long_key"
-                    size: "e,e"
                 - widget:
                     conditional: "longshift_key1"
                     font: "md_body_small"
                     foregroundColor: "md_primary"
                     halign: "center"
                     name: "longshift_key0"
-                    size: "e,e"
       - row:
           - cell: {}
           - cell:
@@ -98,7 +96,6 @@
                     foregroundColor: "md_primary"
                     halign: "center"
                     name: "longshift_key1"
-                    size: "e,e"
 - include:
     file: "screenpart_RcPanel"
     position: "1425,125"

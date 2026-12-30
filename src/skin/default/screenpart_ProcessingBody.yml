@@ -18,7 +18,7 @@
                     foregroundColor: "md_primary"
                     halign: "left"
                     render: "Label"
-                    size: "e,40"
+                    size: "100%,40"
                     source: "Title"
                     valign: "center"
                     zPosition: "2"
@@ -32,7 +32,6 @@
                     font: "md_body_medium"
                     halign: "center"
                     name: "description"
-                    size: "e,e"
                     valign: "top"
       - row:
       # the progress bar
@@ -44,5 +43,4 @@
                     cornerRadius: "$radius_bar_thick"
                     foregroundColor: "md_primary"
                     name: "progress"
-                    size: "e,e"
                     transparent: "0"

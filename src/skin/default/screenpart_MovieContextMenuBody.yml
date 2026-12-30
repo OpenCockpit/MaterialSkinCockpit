@@ -14,24 +14,22 @@
                     itemCornerRadius: "$radius_item"
                     itemHeight: "$list_item_height"
                     name: "config"
-                    size: "e,13*$list_item_height"
+                    size: "100%,13*$list_item_height"
                 - widget:
                     conditional: "menu"
                     itemCornerRadius: "$radius_item"
                     itemHeight: "$list_item_height"
                     name: "menu"
-                    size: "e,13*$list_item_height"
+                    size: "100%,13*$list_item_height"
       - row:
           # their pagers
           - cell:
               children:
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
-                    size: "e,25"
+                    size: "100%,25"
                     connection: "config"
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
-                    size: "e,25"
+                    size: "100%,25"
                     connection: "menu"

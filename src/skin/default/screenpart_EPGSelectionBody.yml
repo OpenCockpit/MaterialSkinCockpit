@@ -12,8 +12,6 @@
               children:
                 - include:
                     file: "screenpart_EPGSelectionBodyList"
-                    position: "0,0"
-                    size: "e,e"
           # the vertical line
           - cell:
               children:
@@ -33,5 +31,3 @@
               children:
                 - include:
                     file: "screenpart_EPGSelectionBodyInfo"
-                    position: "0,0"
-                    size: "e,e"

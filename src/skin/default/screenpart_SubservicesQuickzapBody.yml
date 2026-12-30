@@ -15,7 +15,7 @@
                     alphatest: "on"
                     pixmap: "icons/record.png"
                     render: "Pixmap"
-                    size: "e,21"
+                    size: "100%,21"
                     source: "session.RecordState"
                     zPosition: "2"
                     children:
@@ -34,7 +34,6 @@
                 - eLabel:
                     backgroundColor: "md_surface_container_lowest"
                     font: "md_label_medium"
-                    size: "e,e"
                     text: "Subservices"
       - row:
           - cell:
@@ -43,14 +42,12 @@
                     backgroundColor: "md_surface_container_lowest"
                     font: "md_title_large"
                     name: "CurrentSubserviceNumber"
-                    size: "e,e"
           - cell:
               children:
                 - widget:
                     backgroundColor: "md_surface_container_lowest"
                     font: "md_title_large"
                     render: "Label"
-                    size: "e,e"
                     source: "session.CurrentService"
                     children:
                       - convert:

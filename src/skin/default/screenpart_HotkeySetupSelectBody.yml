@@ -27,8 +27,7 @@
               children:
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
-                    size: "e,23"
+                    size: "100%,23"
                     connection: "choosen"
       - row:
           # the description

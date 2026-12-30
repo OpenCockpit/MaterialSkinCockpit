@@ -23,7 +23,6 @@
                                     font: "md_title_large"
                                     foregroundColor: "md_secondary"
                                     name: "headertext"
-                                    size: "e,e"
                                     transparent: "1"
                                     zPosition: "1"
                       - row:
@@ -34,7 +33,6 @@
                                     foregroundColor: "md_on_surface_variant"
                                     itemCornerRadius: "$radius_item"
                                     name: "list"
-                                    size: "e,e"
                                     zPosition: "2"
                 - table:
                     columns: ["*"]
@@ -48,7 +46,6 @@
                                     font: "md_body_large"
                                     halign: "center"
                                     name: "statustext"
-                                    size: "e,e"
                                     transparent: "0"
                                     valign: "center"
                                     zPosition: "1"
@@ -58,7 +55,6 @@
               children:
                 - eLabel:
                     backgroundColor: "md_outline_variant"
-                    size: "e,e"
                     zPosition: "-5"
           - cell: {}
           # the cover at the end; under it the title, the station and the console text
@@ -76,7 +72,6 @@
                                     alphatest: "on"
                                     halign: "left"
                                     name: "cover"
-                                    size: "e,e"
                                     valign: "center"
                                     zPosition: "2"
                 - table:
@@ -92,7 +87,7 @@
                                     foregroundColor: "md_primary"
                                     halign: "center"
                                     name: "titel"
-                                    size: "e,93"
+                                    size: "100%,93"
                                     transparent: "1"
                                     zPosition: "1"
                       - row:
@@ -103,7 +98,7 @@
                                     foregroundColor: "md_secondary"
                                     halign: "center"
                                     name: "station"
-                                    size: "e,62"
+                                    size: "100%,62"
                                     transparent: "1"
                                     zPosition: "1"
                       - row:
@@ -113,7 +108,6 @@
                                     font: "md_body_small"
                                     foregroundColor: "md_error"
                                     name: "console"
-                                    size: "e,e"
                                     transparent: "1"
                                     zPosition: "1"
       - row:
@@ -124,7 +118,5 @@
               children:
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
-                    size: "e,e"
                     connection: "list"
                     pager_max_pages: "15"

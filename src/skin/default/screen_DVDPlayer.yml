@@ -5,8 +5,5 @@ screen:
     - include:
         file: "screenpart_Player"
         position: "38,860"
-        size: "$width,$height"
     - include:
         file: "screenpart_DVDPlayerBody"
-        position: "0,0"
-        size: "$width,$height"

@@ -24,7 +24,6 @@
                                     alphatest: "blend"
                                     backgroundColor: "md_transparent"
                                     name: "poster"
-                                    size: "e,e"
                                     transparent: "1"
                       - row:
                           - cell:
@@ -33,7 +32,6 @@
                                     font: "md_body_small"
                                     halign: "center"
                                     name: "statusbar"
-                                    size: "e,e"
                                     valign: "top"
           # the title, the rating; the details, the extra information, the menu, the cast (the one that is shown) and their pagers
           - cell:
@@ -52,7 +50,6 @@
                                     foregroundColor: "md_secondary"
                                     halign: "left"
                                     name: "titellabel"
-                                    size: "e,e"
                       - row:
                           - cell: {}
                       - row:
@@ -63,12 +60,12 @@
                                     alphatest: "blend"
                                     name: "starsbg"
                                     pixmap: "/usr/lib/enigma2/python/Plugins/Extensions/IMDb/starsbar_empty.png"
-                                    size: "e,31"
+                                    size: "100%,31"
                                     zPosition: "2"
                                 - widget:
                                     name: "stars"
                                     pixmap: "/usr/lib/enigma2/python/Plugins/Extensions/IMDb/starsbar_filled.png"
-                                    size: "e,31"
+                                    size: "100%,31"
                                     transparent: "1"
                                     zPosition: "3"
                           - cell: {}
@@ -79,7 +76,6 @@
                                     foregroundColor: "md_on_surface_variant"
                                     halign: "left"
                                     name: "ratinglabel"
-                                    size: "e,e"
                                     valign: "center"
                 # the details
                 - table:
@@ -94,7 +90,6 @@
                                     font: "md_body_large"
                                     halign: "left"
                                     name: "detailslabel"
-                                    size: "e,e"
                 # the menu
                 - table:
                     columns: ["*"]
@@ -110,7 +105,7 @@
                                     itemCornerRadius: "$radius_item"
                                     itemHeight: "$list_item_height"
                                     name: "menu"
-                                    size: "e,e"
+                                    size: "100%,100%"
                                     zPosition: "3"
                 # the extra information
                 - table:
@@ -126,7 +121,6 @@
                                     foregroundColor: "md_on_surface_variant"
                                     name: "extralabel"
                                     scrollbarMode: "showNever"
-                                    size: "e,e"
                 # the cast
                 - table:
                     columns: ["*"]
@@ -141,7 +135,6 @@
                                     foregroundColor: "md_on_surface_variant"
                                     name: "castlabel"
                                     scrollbarMode: "showNever"
-                                    size: "e,e"
                 # the pagers (the one of the list that is shown), at the end
                 - table:
                     columns: ["*"]
@@ -154,16 +147,10 @@
                               children:
                                 - include:
                                     file: "screenpart_Pager"
-                                    position: "0,0"
-                                    size: "e,e"
                                     connection: "extralabel"
                                 - include:
                                     file: "screenpart_Pager"
-                                    position: "0,0"
-                                    size: "e,e"
                                     connection: "menu"
                                 - include:
                                     file: "screenpart_Pager"
-                                    position: "0,0"
-                                    size: "e,e"
                                     connection: "castlabel"

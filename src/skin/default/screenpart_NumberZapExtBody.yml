@@ -33,5 +33,5 @@
                     font: "md_headline_medium"
                     halign: "left"
                     name: "chNumName"
-                    size: "e,55"
+                    size: "100%,55"
                     valign: "center"

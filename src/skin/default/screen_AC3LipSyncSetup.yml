@@ -3,9 +3,5 @@ screen:
   children:
     - include:
         file: "screenpart_ConfigScreen"
-        position: "0,0"
-        size: "$width,$height"
     - include:
         file: "screenpart_AC3LipSyncSetupBody"
-        position: "0,0"
-        size: "$width,$height"

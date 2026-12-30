@@ -25,7 +25,6 @@
                                     foregroundColor: "md_primary"
                                     halign: "left"
                                     render: "Label"
-                                    size: "e,e"
                                     source: "Event"
                                     transparent: "1"
                                     valign: "center"
@@ -41,7 +40,7 @@
                                 - ePixmap:
                                     alphatest: "blend"
                                     pixmap: "icons/clock_22.png"
-                                    size: "e,22"
+                                    size: "100%,22"
                                     zPosition: "2"
                           - cell: {}
                           - cell:
@@ -52,7 +51,7 @@
                                     font: "md_body_small"
                                     halign: "left"
                                     render: "Label"
-                                    size: "e,34"
+                                    size: "100%,34"
                                     source: "Event"
                                     transparent: "1"
                                     valign: "center"
@@ -68,7 +67,6 @@
                               children:
                                 - include:
                                     file: "screenpart_Pig"
-                                    position: "0,0"
                                     size: "435,248"
                       - row:
                           - cell: {}
@@ -82,7 +80,6 @@
                                     font: "md_body_large"
                                     options: "movetype=swimming,direction=top,startdelay=4000,pause=3000,steptime=50,pagelength=0,wrap,repeat=1"
                                     render: "COCRunningText"
-                                    size: "e,e"
                                     source: "Event"
                                     transparent: "1"
                                     valign: "top"
@@ -110,7 +107,7 @@
                                     name: "timeline_now"
                                     pixmap: "window/timeline-now.png"
                                     scale: "1"
-                                    size: "28,e"
+                                    size: "28,100%"
                                     zPosition: "2"
           # the frame of the time line, the grid and the pager (over all three rows); in it the time line, the grid under a line
           # and the line with the rating, the pager and the genre
@@ -147,7 +144,7 @@
                                                     foregroundColor: "md_on_surface"
                                                     fullBorder: "0"
                                                     name: "timeline_text"
-                                                    size: "e,31"
+                                                    size: "100%,31"
                                                     zPosition: "2"
                       # the grid of the events, under a line
                       - row:
@@ -155,7 +152,7 @@
                               children:
                                 - eLabel:
                                     backgroundColor: "md_outline_variant"
-                                    size: "e,1"
+                                    size: "100%,1"
                                     zPosition: "10"
                                 - widget:
                                     EntryActiveBackgroundColor: "md_error_container"
@@ -193,7 +190,7 @@
                                     enableWrapAround: "1"
                                     itemHeight: "64"
                                     name: "list"
-                                    size: "e,e"
+                                    size: "100%,100%"
                       # a line; under it the rating, the pager and the genre of the event
                       - row:
                           - cell:
@@ -231,7 +228,7 @@
                                                                     font: "md_title_small_emphasized"
                                                                     halign: "center"
                                                                     render: "RatingIconLabel"
-                                                                    size: "e,32"
+                                                                    size: "100%,32"
                                                                     source: "Event"
                                                                     valign: "center"
                                                                     widgetBorderColor: "md_outline_variant"
@@ -255,8 +252,7 @@
                                                               children:
                                                                 - include:
                                                                     file: "screenpart_Pager"
-                                                                    position: "0,0"
-                                                                    size: "e,25"
+                                                                    size: "100%,25"
                                                                     connection: "list"
                                                                     pager_max_pages: "20"
                                                       - row:
@@ -272,7 +268,7 @@
                                                     halign: "right"
                                                     noWrap: "1"
                                                     render: "Label"
-                                                    size: "e,34"
+                                                    size: "100%,34"
                                                     source: "Event"
                                                     valign: "center"
                                                     zPosition: "1"

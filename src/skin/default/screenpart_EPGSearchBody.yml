@@ -25,7 +25,7 @@
                     setPiconDistance: "0"
                     setPiconSize: "50,30"
                     sidesMargin: "$list_indent"
-                    size: "e,17*$list_item_height"
+                    size: "100%,17*$list_item_height"
                     transparent: "1"
                 - table:
                     columns: ["*"]
@@ -38,15 +38,13 @@
                               children:
                                 - include:
                                     file: "screenpart_Pager"
-                                    position: "0,0"
-                                    size: "e,25"
+                                    size: "100%,25"
                                     connection: "list"
           # the vertical line
           - cell:
               children:
                 - eLabel:
                     backgroundColor: "md_outline_variant"
-                    size: "e,e"
                     zPosition: "-5"
           # the selected event
           - cell:
@@ -71,7 +69,6 @@
                                                     foregroundColor: "md_on_surface"
                                                     halign: "left"
                                                     render: "Label"
-                                                    size: "e,e"
                                                     source: "Service"
                                                     transparent: "1"
                                                     valign: "center"
@@ -87,7 +84,6 @@
                                                     foregroundColor: "md_secondary"
                                                     halign: "right"
                                                     render: "Label"
-                                                    size: "e,e"
                                                     source: "Service"
                                                     transparent: "1"
                                                     valign: "center"
@@ -106,7 +102,6 @@
                                     halign: "block"
                                     options: "movetype=swimming,direction=top,startdelay=4000,pause=3000,steptime=50,pagelength=0,wrap,repeat=1"
                                     render: "COCRunningText"
-                                    size: "e,e"
                                     source: "Event"
                                     transparent: "1"
                                     valign: "top"

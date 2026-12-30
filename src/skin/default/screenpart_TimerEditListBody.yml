@@ -26,15 +26,14 @@
                               children:
                                 - include:
                                     file: "screenpart_Pager"
-                                    position: "0,0"
-                                    size: "e,25"
+                                    size: "100%,25"
                                     connection: "timerlist"
           # the vertical line
           - cell:
               children:
                 - eLabel:
                     backgroundColor: "md_outline_variant"
-                    size: "e,$height"
+                    size: "100%,$height"
                     zPosition: "-5"
           # the description of the selected timer
           - cell:
@@ -52,6 +51,5 @@
                                     font: "md_body_large"
                                     halign: "block"
                                     name: "description"
-                                    size: "e,e"
                                     transparent: "1"
                                     valign: "center"

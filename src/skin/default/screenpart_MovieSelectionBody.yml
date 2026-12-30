@@ -41,7 +41,6 @@
                                     foregroundColor: "md_primary"
                                     halign: "left"
                                     render: "Label"
-                                    size: "e,e"
                                     source: "Service"
                                     transparent: "1"
                                     valign: "center"
@@ -56,7 +55,6 @@
                               children:
                                 - include:
                                     file: "screenpart_Pig"
-                                    position: "0,0"
                                     size: "435,248"
                       - row:
                           - cell: {}
@@ -70,7 +68,6 @@
                                     halign: "left"
                                     options: "movetype=swimming,direction=top,startdelay=4000,pause=3000,steptime=50,pagelength=0,wrap,repeat=1"
                                     render: "COCRunningText"
-                                    size: "e,e"
                                     source: "Service"
                                     transparent: "1"
                                     valign: "top"
@@ -98,7 +95,7 @@
                                     alphatest: "blend"
                                     name: "movie_sort"
                                     pixmaps: "icons/az.png,icons/newtop.png,icons/shuffle.png,icons/za.png,icons/oldtop.png,icons/faz.png,icons/fza.png,icons/default.png,icons/azold.png,icons/za.png,icons/longest.png,icons/shortest.png,icons/dtsrt.png,icons/dtsdt.png"
-                                    size: "e,30"
+                                    size: "100%,30"
                                     zPosition: "1"
                           - cell: {}
                           - cell:
@@ -108,7 +105,7 @@
                                     alphatest: "blend"
                                     name: "movie_off"
                                     pixmaps: "icons/ask.png,icons/movielist.png,icons/quit.png,icons/pause.png,icons/playlist.png,icons/playlistquit.png,icons/loop.png,icons/rep.png"
-                                    size: "e,30"
+                                    size: "100%,30"
                                     zPosition: "1"
                           - cell: {}
                           - cell:
@@ -119,7 +116,6 @@
                                     foregroundColor: "md_primary"
                                     halign: "left"
                                     render: "Label"
-                                    size: "e,e"
                                     source: "Service"
                                     valign: "center"
                                     children:
@@ -136,7 +132,7 @@
                                     font: "md_body_small"
                                     halign: "right"
                                     name: "freeDiskSpace"
-                                    size: "e,34"
+                                    size: "100%,34"
                                     valign: "center"
                                     zPosition: "1"
                           - cell: {}
@@ -147,7 +143,7 @@
                                     alphatest: "blend"
                                     pixmap: "icons/hddfree.png"
                                     scale: "1"
-                                    size: "e,24"
+                                    size: "100%,24"
                                     zPosition: "1"
       - row:
           # a line
@@ -175,7 +171,6 @@
                                     font: "md_title_large"
                                     halign: "center"
                                     name: "waitingtext"
-                                    size: "e,e"
                                     valign: "center"
                                     zPosition: "1"
                                 - widget:
@@ -199,7 +194,7 @@
                                     pbarHeight: "20"
                                     pbarLargeWidth: "72"
                                     pbarShift: "17"
-                                    size: "e,e"
+                                    size: "100%,100%"
                                     spaceIconeText: "6"
                                     spaceLeft: "10"
                                     spaceRight: "25"
@@ -223,6 +218,5 @@
               children:
                 - include:
                     file: "screenpart_Pager"
-                    size: "e,e"
                     connection: "list"
                     pager_max_pages: "15"

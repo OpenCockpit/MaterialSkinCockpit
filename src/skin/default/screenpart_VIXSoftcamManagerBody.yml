@@ -21,7 +21,6 @@
                                     foregroundColor: "md_on_surface"
                                     halign: "left"
                                     name: "lab2"
-                                    size: "e,e"
                                     zPosition: "2"
                           - cell: {}
                           - cell:
@@ -33,7 +32,6 @@
                                     halign: "left"
                                     name: "activecam"
                                     noWrap: "1"
-                                    size: "e,e"
                                     zPosition: "2"
       - row:
           - cell:
@@ -51,7 +49,7 @@
                                     foregroundColor: "md_on_surface"
                                     halign: "left"
                                     name: "lab1"
-                                    size: "e,40"
+                                    size: "100%,40"
                                     zPosition: "2"
                           - cell:
                               children:
@@ -62,4 +60,4 @@
                                     itemCornerRadius: "$radius_item"
                                     itemHeight: "$list_item_height"
                                     name: "list"
-                                    size: "e,e"
+                                    size: "100%,100%"

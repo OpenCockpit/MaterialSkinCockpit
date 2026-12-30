@@ -10,5 +10,4 @@
               children:
                 - include:
                     file: "screenpart_FilebrowserScreenPanel"
-                    position: "0,0"
                     size: "1690,902"

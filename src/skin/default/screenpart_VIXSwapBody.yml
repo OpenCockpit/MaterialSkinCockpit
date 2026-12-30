@@ -22,13 +22,13 @@
                                     alphatest: "blend"
                                     name: "autostart_off"
                                     pixmap: "icons/status_off.png"
-                                    size: "e,48"
+                                    size: "100%,48"
                                     zPosition: "1"
                                 - widget:
                                     alphatest: "blend"
                                     name: "autostart_on"
                                     pixmap: "icons/status_on.png"
-                                    size: "e,48"
+                                    size: "100%,48"
                                     zPosition: "2"
                           - cell:
                               children:

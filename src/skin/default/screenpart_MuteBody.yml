@@ -13,7 +13,6 @@
                 - eLabel:
                     backgroundColor: "md_surface"
                     cornerRadius: "$radius_panel"
-                    size: "e,e"
                     widgetBorderColor: "md_surface_container_high"
                     widgetBorderWidth: "2"
                     zPosition: "-11"

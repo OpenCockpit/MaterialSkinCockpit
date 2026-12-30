@@ -16,7 +16,7 @@
                     itemCornerRadius: "$radius_item"
                     itemHeight: "35"
                     name: "filelist"
-                    size: "e,560"
+                    size: "100%,560"
                     zPosition: "1"
       - row:
           - cell: {}
@@ -27,13 +27,12 @@
                     font: "md_body_small"
                     foregroundColor: "md_secondary"
                     name: "target"
-                    size: "e,35"
+                    size: "100%,35"
                     valign: "center"
       - row:
           - cell:
               children:
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
-                    size: "e,25"
+                    size: "100%,25"
                     connection: "filelist"

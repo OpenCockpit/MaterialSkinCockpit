@@ -51,12 +51,11 @@
                                 - widget:
                                     font: "md_title_large"
                                     name: "bottom"
-                                    size: "900,e"
+                                    size: "900,100%"
       - row:
           - cell:
               children:
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
                     size: "$width,25"
                     connection: "entries"

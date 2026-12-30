@@ -14,7 +14,6 @@
                     font: "md_title_large"
                     foregroundColor: "md_primary"
                     render: "Label"
-                    size: "e,e"
                     source: "Event"
                     transparent: "1"
                     children:
@@ -32,7 +31,6 @@
                     halign: "block"
                     options: "movetype=swimming,direction=top,startdelay=4000,pause=3000,steptime=50,pagelength=0,wrap,repeat=1"
                     render: "COCRunningText"
-                    size: "e,e"
                     source: "Event"
                     transparent: "1"
                     valign: "top"
@@ -61,7 +59,6 @@
                                     foregroundColor: "md_secondary"
                                     noWrap: "1"
                                     render: "Label"
-                                    size: "e,e"
                                     source: "Event"
                                     transparent: "1"
                                     children:
@@ -82,7 +79,6 @@
                                     foregroundColor: "md_secondary"
                                     halign: "left"
                                     render: "Label"
-                                    size: "e,e"
                                     source: "Event"
                                     transparent: "1"
                                     children:
@@ -106,7 +102,6 @@
                                     foregroundColor: "md_secondary"
                                     halign: "right"
                                     render: "Label"
-                                    size: "e,e"
                                     source: "Event"
                                     transparent: "1"
                                     children:

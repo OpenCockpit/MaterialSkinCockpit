@@ -10,5 +10,3 @@ screen:
   children:
     - include:
         file: "screenpart_DishpipBody"
-        position: "0,0"
-        size: "$width,$height"

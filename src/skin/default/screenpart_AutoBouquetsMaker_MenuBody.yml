@@ -11,7 +11,5 @@
     children:
       - include:
           file: "screenpart_RowIconText"
-          position: "0,0"
-          size: "$width,$height"
           row_icon: "0"
           row_text: "1"

@@ -4,8 +4,6 @@ screen:
   children:
     - include:
         file: "screenpart_ScreenLarge"
-        position: "0,0"
-        size: "$width,$height"
         content: "screenpart_NetworkAdapterTestBody"
     # the key and the text of "edit settings" next to each other
     - table:
@@ -24,7 +22,7 @@ screen:
                         backgroundColor: "md_surface_container_high"
                         name: "EditSettingsButton"
                         pixmaps: "buttons/key_grey.png,buttons/key_blue.png"
-                        size: "e,20"
+                        size: "100%,20"
                         zPosition: "20"
               - cell:
                   children:
@@ -34,6 +32,5 @@ screen:
                         foregroundColors: "md_on_surface,md_outline,md_success"
                         halign: "left"
                         name: "EditSettings_Text"
-                        size: "e,e"
                         valign: "center"
                         zPosition: "21"

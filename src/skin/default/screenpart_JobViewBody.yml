@@ -21,7 +21,7 @@
                                 - widget:
                                     font: "md_title_large"
                                     render: "Label"
-                                    size: "e,52"
+                                    size: "100%,52"
                                     source: "job_name"
                       - row:
                           - cell:
@@ -29,7 +29,7 @@
                                 - widget:
                                     font: "md_title_large"
                                     render: "Label"
-                                    size: "e,45"
+                                    size: "100%,45"
                                     source: "job_task"
                       - row:
                           - cell:
@@ -40,7 +40,7 @@
                                     borderWidth: "2"
                                     foregroundColor: "FdLcdBlue"
                                     render: "Progress"
-                                    size: "e,54"
+                                    size: "100%,54"
                                     transparent: "0"
                                     source: "job_progress"
                                 - widget:
@@ -50,7 +50,7 @@
                                     foregroundColor: "md_on_surface"
                                     halign: "center"
                                     render: "Label"
-                                    size: "e,54"
+                                    size: "100%,54"
                                     source: "job_progress"
                                     transparent: "1"
                                     valign: "center"
@@ -64,7 +64,7 @@
                                 - widget:
                                     font: "md_title_large"
                                     render: "Label"
-                                    size: "e,43"
+                                    size: "100%,43"
                                     source: "job_status"
                       - row:
                           - cell:
@@ -74,4 +74,4 @@
                                     itemCornerRadius: "$radius_item"
                                     itemHeight: "$list_item_height"
                                     name: "config"
-                                    size: "e,1*$list_item_height"
+                                    size: "100%,1*$list_item_height"

@@ -4,8 +4,6 @@ screen:
   children:
     - include:
         file: "screenpart_ScreenMedium"
-        position: "0,0"
-        size: "$width,$height"
         content: "screenpart_DevicesMountPanelBody"
     # the menu key
     - table:
@@ -20,5 +18,4 @@ screen:
                     - ePixmap:
                         alphatest: "blend"
                         pixmap: "buttons/key_menu.png"
-                        size: "e,e"
                         zPosition: "2"

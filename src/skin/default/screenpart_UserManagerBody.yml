@@ -1,8 +1,6 @@
 - param: {name: "size"}
 - include:
     file: "screenpart_ListPagerInfo"
-    position: "0,0"
-    size: "$width,$height"
     info_source: "introduction"
     list_gap: "10"
     list_source: "config"

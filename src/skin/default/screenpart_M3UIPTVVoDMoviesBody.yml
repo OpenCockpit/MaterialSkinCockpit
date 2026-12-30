@@ -24,13 +24,12 @@
                                     name: "overlay"
                                     shadowColor: "md_shadow"
                                     shadowOffset: "-1,-1"
-                                    size: "e,e"
                                     valign: "center"
                                     zPosition: "12"
                                 - widget:
                                     itemCornerRadius: "$radius_item"
                                     render: "Listbox"
-                                    size: "e,e"
+                                    size: "100%,100%"
                                     source: "list"
                                     children:
                                       - convert:
@@ -49,8 +48,6 @@
                               children:
                                 - include:
                                     file: "screenpart_Pager"
-                                    position: "0,0"
-                                    size: "e,e"
                                     connection: "list"
           - cell: {}
           # the vertical line
@@ -94,7 +91,6 @@
                                                 - widget:
                                                     cornerRadius: "$radius_poster"
                                                     name: "poster"
-                                                    size: "e,e"
                                                     zPosition: "12"
       - row:
           # a line

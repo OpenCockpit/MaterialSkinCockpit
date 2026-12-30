@@ -19,5 +19,3 @@ screen:
         size: "$window_large_body_width,$window_large_body_height"
     - include:
         file: "screenpart_HelpWindow"
-        position: "0,0"
-        size: "$width,$height"

@@ -4,4 +4,3 @@ screen:
   children:
     - include:
         file: "screen_AutoTimerServiceEditor"
-        position: "0,0"

@@ -16,7 +16,7 @@
                     alphatest: "on"
                     backgroundColor: "md_key_red"
                     render: "FixedLabel"
-                    size: "e,35"
+                    size: "100%,35"
                     source: "key_red"
                     zPosition: "2"
                     children:
@@ -34,7 +34,7 @@
                     itemCornerRadius: "$radius_item"
                     itemHeight: "$list_item_height"
                     name: "config"
-                    size: "e,e"
+                    size: "100%,100%"
                     transparent: "1"
       - row:
           - cell: {}
@@ -46,7 +46,7 @@
                     alphatest: "on"
                     backgroundColor: "md_key_green"
                     render: "FixedLabel"
-                    size: "e,35"
+                    size: "100%,35"
                     source: "key_green"
                     zPosition: "2"
                     children:
@@ -63,7 +63,7 @@
                     alphatest: "on"
                     backgroundColor: "md_key_yellow"
                     render: "FixedLabel"
-                    size: "e,35"
+                    size: "100%,35"
                     source: "key_yellow"
                     zPosition: "2"
                     children:
@@ -80,7 +80,7 @@
                     alphatest: "on"
                     backgroundColor: "md_key_blue"
                     render: "FixedLabel"
-                    size: "e,35"
+                    size: "100%,35"
                     source: "key_blue"
                     zPosition: "2"
                     children:
@@ -96,7 +96,6 @@
               children:
                 - include:
                     file: "screenpart_Pager"
-                    size: "e,e"
                     connection: "config"
       - row:
           - cell: {}
@@ -119,7 +118,7 @@
                 - list:
                     enableWrapAround: "1"
                     itemCornerRadius: "$radius_item"
-                    size: "e,e"
+                    size: "100%,100%"
                     source: "streams"
                     transparent: "1"
                     zPosition: "3"
@@ -137,17 +136,17 @@
                               - cell:
                                   valign: "center"
                                   children:
-                                    - text: {size: "e-5,40", font: "md_body_medium", flags: RT_HALIGN_RIGHT|RT_VALIGN_CENTER, value: 2}
+                                    - text: {size: "100%-5,40", font: "md_body_medium", flags: RT_HALIGN_RIGHT|RT_VALIGN_CENTER, value: 2}
                               # description
                               - cell:
                                   valign: "center"
                                   children:
-                                    - text: {size: "e-20,40", font: "md_body_medium", flags: RT_HALIGN_CENTER|RT_VALIGN_CENTER, value: 3}
+                                    - text: {size: "100%-20,40", font: "md_body_medium", flags: RT_HALIGN_CENTER|RT_VALIGN_CENTER, value: 3}
                               # language
                               - cell:
                                   valign: "center"
                                   children:
-                                    - text: {size: "e-20,40", font: "md_body_medium", flags: RT_HALIGN_LEFT|RT_VALIGN_CENTER, value: 4}
+                                    - text: {size: "100%-20,40", font: "md_body_medium", flags: RT_HALIGN_LEFT|RT_VALIGN_CENTER, value: 4}
                               # selection
                               - cell:
                                   valign: "center"
@@ -165,5 +164,4 @@
               children:
                 - include:
                     file: "screenpart_Pager"
-                    size: "e,e"
                     connection: "streams"

@@ -13,5 +13,3 @@ screen:
   children:
     - include:
         file: "screenpart_AC3LipSyncBody"
-        position: "0,0"
-        size: "$width,$height"

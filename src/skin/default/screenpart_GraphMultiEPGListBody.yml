@@ -14,7 +14,7 @@
                 - eLabel:
                     backgroundColor: "md_surface"
                     cornerRadius: "$radius_panel"
-                    size: "e,$height"
+                    size: "100%,$height"
                     widgetBorderColor: "md_outline_variant"
                     widgetBorderWidth: "1"
                     zPosition: "-2"
@@ -47,7 +47,7 @@
                                     foregroundColor: "md_on_surface"
                                     itemCornerRadius: "$radius_panel;top"
                                     name: "timeline_text"
-                                    size: "e,29"
+                                    size: "100%,29"
                                     zPosition: "2"
       - row:
           # the marker of the current time, along the grid
@@ -91,7 +91,7 @@
                     enableWrapAround: "1"
                     itemHeight: "72"
                     name: "list"
-                    size: "e,792"
+                    size: "100%,792"
       - row:
           - cell: {}
           # a line; under it the rating, the pager and the genre of the event
@@ -130,7 +130,7 @@
                                                     font: "md_title_small_emphasized"
                                                     halign: "center"
                                                     render: "RatingIconLabel"
-                                                    size: "e,32"
+                                                    size: "100%,32"
                                                     source: "Event"
                                                     valign: "center"
                                                     widgetBorderColor: "md_outline_variant"
@@ -154,8 +154,7 @@
                                               children:
                                                 - include:
                                                     file: "screenpart_Pager"
-                                                    position: "0,0"
-                                                    size: "e,25"
+                                                    size: "100%,25"
                                                     connection: "list"
                                                     pager_max_pages: "20"
                                       - row:
@@ -171,7 +170,7 @@
                                     halign: "right"
                                     noWrap: "1"
                                     render: "Label"
-                                    size: "e,34"
+                                    size: "100%,34"
                                     source: "Event"
                                     valign: "center"
                                     zPosition: "1"

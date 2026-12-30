@@ -106,7 +106,7 @@
                     borderWidth: "1"
                     cornerRadius: "$radius_bar"
                     name: "snr_bar"
-                    size: "e,26"
+                    size: "100%,26"
                     transparent: "1"
           - cell: {}
           - cell:
@@ -132,7 +132,7 @@
                     borderWidth: "1"
                     cornerRadius: "$radius_bar"
                     name: "ber_bar"
-                    size: "e,26"
+                    size: "100%,26"
                     transparent: "1"
           - cell: {}
           - cell:
@@ -173,4 +173,3 @@
                     foregroundColor: "md_primary"
                     halign: "center"
                     name: "status_bar"
-                    size: "e,e"

@@ -31,10 +31,10 @@ skin.yml                      lists the screens (and families of screens)
   screen file none to hand in. A body whose content is not meant to fill the rectangle (a margin, a block that floats in the window)
   is a table of one row and one column with the `position` and the size it needs (`position: "16,121"`, `width: "$width-16"`,
   `height: "$height-121"`), or a table with that `position` and size that holds the layout itself. `$width`/`$height` are the whole
-  rectangle also inside such a table; the elements in its cells take the size of their cell (`e`, `e-77`).
+  rectangle also inside such a table; the elements in its cells take the size of their cell (`100%`, `100%-77`).
   A body is designed so that no small adjustment is needed: a text is vertically centred (`valign: "center"`) in a row as high as
   the line it needs, so the space between two lines is the height of a row (or the `spacing` of the table), never an offset of a few
-  pixels (a single digit `position`, an `e-4`) on the element. An element that is smaller than its cell (an icon, a label of a fixed
+  pixels (a single digit `position`, a `100%-4`) on the element. An element that is smaller than its cell (an icon, a label of a fixed
   height) is placed by the `halign` / `valign` of the cell (`left`/`center`/`right`, `top`/`center`/`bottom`), not by a `position`.
   A part has no "template" kind: a part used by several screens (a window skeleton such as `screenpart_ConfigScreen`,
   the key bar `screenpart_ButtonsBar`) is named for what it is, and the content of one screen's frame is a *Body* (with `width`/`height`, see below).

@@ -62,8 +62,7 @@
                               children:
                                 - include:
                                     file: "screenpart_Pager"
-                                    position: "0,0"
-                                    size: "e,25"
+                                    size: "100%,25"
                                     connection: "list"
                                     pager_max_pages: "15"
           - cell: {}
@@ -72,7 +71,7 @@
               children:
                 - eLabel:
                     backgroundColor: "md_outline_variant"
-                    size: "e,870"
+                    size: "100%,870"
                     zPosition: "-5"
           - cell: {}
           # the selected service: the same as in the TV channel selection
@@ -80,5 +79,3 @@
               children:
                 - include:
                     file: "screenpart_ChannelSelectionBodyInfo"
-                    position: "0,0"
-                    size: "e,e"

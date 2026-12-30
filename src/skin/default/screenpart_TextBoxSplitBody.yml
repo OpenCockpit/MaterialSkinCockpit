@@ -24,7 +24,6 @@
               children:
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
                     size: "$width,25"
                     connection: "text"
 # A ScrollLabel is a sixth of a line higher than its whole lines. The console font has no space above its letters, so the tops of

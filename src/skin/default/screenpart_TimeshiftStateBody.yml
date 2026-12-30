@@ -41,7 +41,7 @@
                                                     alphatest: "blend"
                                                     name: "statusicon"
                                                     pixmaps: "icons/pvr/play.svg,icons/pvr/pause.svg,icons/pvr/stop.svg,icons/pvr/ff.svg,icons/pvr/rew.svg,icons/pvr/slow.svg"
-                                                    size: "e,35"
+                                                    size: "100%,35"
                                                     zPosition: "3"
                                           - cell: {}
                                           - cell:
@@ -53,7 +53,7 @@
                                                     foregroundColor: "md_on_surface"
                                                     halign: "left"
                                                     name: "speed"
-                                                    size: "e,40"
+                                                    size: "100%,40"
                                                     valign: "center"
                                           - cell: {}
                                           - cell:
@@ -67,7 +67,7 @@
                                                     foregroundColor: "md_on_surface"
                                                     halign: "left"
                                                     render: "Label"
-                                                    size: "e,50"
+                                                    size: "100%,50"
                                                     source: "session.CurrentService"
                                                     valign: "center"
                                                     zPosition: "4"
@@ -83,14 +83,14 @@
                                                 - eLabel:
                                                     backgroundColor: "md_outline_variant"
                                                     cornerRadius: "$radius_bar_thick"
-                                                    size: "e,18"
+                                                    size: "100%,18"
                                                     transparent: "0"
                                                     zPosition: "3"
                                                 - widget:
                                                     cornerRadius: "$radius_bar_thick"
                                                     foregroundColor: "FdLcdBlue"
                                                     render: "Progress"
-                                                    size: "e,18"
+                                                    size: "100%,18"
                                                     source: "session.CurrentService"
                                                     transparent: "1"
                                                     zPosition: "4"
@@ -100,7 +100,7 @@
                                                           text: "Position"
                                                 - widget:
                                                     render: "PositionGauge"
-                                                    size: "e,18"
+                                                    size: "100%,18"
                                                     source: "session.CurrentService"
                                                     transparent: "1"
                                                     zPosition: "5"
@@ -120,7 +120,7 @@
                                                     foregroundColor: "md_on_surface"
                                                     halign: "right"
                                                     render: "Label"
-                                                    size: "e,50"
+                                                    size: "100%,50"
                                                     source: "session.CurrentService"
                                                     valign: "center"
                                                     zPosition: "4"

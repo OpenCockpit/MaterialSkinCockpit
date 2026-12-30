@@ -10,8 +10,6 @@
               children:
                 - include:
                     file: "screenpart_SplitBody"
-                    position: "0,0"
-                    size: "e,e"
                     list_part: "screenpart_AdapterSetupConfigurationMenu"
                     info_part: "screenpart_AdapterSetupConfigurationStatus"
       - row:
@@ -20,7 +18,6 @@
               children:
                 - include:
                     file: "screenpart_InfoStrip"
-                    position: "0,0"
-                    size: "e,72"
+                    size: "100%,72"
                     strip_font: "md_body_medium"
                     strip_source: "description"

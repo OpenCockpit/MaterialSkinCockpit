@@ -4,4 +4,3 @@ screen:
   children:
     - include:
         file: "screen_ChannelSelection"
-        position: "0,0"

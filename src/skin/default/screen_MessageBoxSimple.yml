@@ -7,8 +7,6 @@ screen:
   children:
     - include:
         file: "screenpart_MessageBoxSimpleBody"
-        position: "0,0"
-        size: "$width,$height"
     - applet:
         type: "onLayoutFinish"
         text: |
@@ -75,6 +73,4 @@ screen:
           self.instance.move(ePoint(orgpos.x() + (orgwidth - newwidth) // 2, orgpos.y() + (orgheight - wsizey) // 2))
     - include:
         file: "screenpart_PopupLayers"
-        position: "0,0"
-        size: "$width,$height"
         popup_bottom: "20"

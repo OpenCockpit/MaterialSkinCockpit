@@ -11,4 +11,3 @@
                 - widget:
                     font: "md_body_small"
                     name: "infotext"
-                    size: "e,e"

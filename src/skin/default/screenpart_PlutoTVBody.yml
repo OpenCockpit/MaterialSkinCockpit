@@ -25,14 +25,13 @@
                                 - ePixmap:
                                     alphatest: "blend"
                                     pixmap: "extensions/transblack.png"
-                                    size: "e,e"
                                     transparent: "1"
                                     zPosition: "1"
                                 - widget:
                                     enableWrapAround: "1"
                                     itemCornerRadius: "$radius_item"
                                     name: "feedlist"
-                                    size: "e,728"
+                                    size: "100%,728"
                                     transparent: "1"
                                     zPosition: "5"
                           # the panel of the title: on its backdrop the title, under it the poster and its info
@@ -41,7 +40,6 @@
                                 - widget:
                                     pixmap: "extensions/transblack.png"
                                     render: "Pixmap"
-                                    size: "e,e"
                                     source: "vtitle"
                                     transparent: "1"
                                     zPosition: "0"
@@ -67,7 +65,6 @@
                                                     font: "md_title_large"
                                                     foregroundColor: "md_warning"
                                                     render: "Label"
-                                                    size: "e,e"
                                                     source: "vtitle"
                                                     transparent: "1"
                                                     zPosition: "5"
@@ -88,7 +85,6 @@
                                                     font: "Regular;0"
                                                     foregroundColor: "md_shadow"
                                                     name: "posterBG"
-                                                    size: "e,e"
                                                     widgetBorderColor: "md_primary"
                                                     widgetBorderWidth: "2"
                                                     zPosition: "3"
@@ -105,7 +101,6 @@
                                                 - widget:
                                                     font: "md_body_small"
                                                     name: "info"
-                                                    size: "e,e"
                                                     transparent: "1"
                                                     zPosition: "5"
                                           - cell: {}
@@ -129,7 +124,6 @@
                                     font: "md_display_small"
                                     halign: "center"
                                     name: "loading"
-                                    size: "e,e"
                                     transparent: "0"
                                     valign: "center"
                                     zPosition: "10"
@@ -138,7 +132,6 @@
               children:
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
                     size: "615,25"
                     connection: "feedlist"
           - cell: {}

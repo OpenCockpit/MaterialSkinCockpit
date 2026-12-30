@@ -24,7 +24,7 @@
                     itemCornerRadius: "$radius_item"
                     listOrientation: "orGrid"
                     render: "COCGridListbox"
-                    size: "e,e"
+                    size: "100%,100%"
                     source: "menu"
                     children:
                       - convert:
@@ -52,7 +52,6 @@
                     halign: "center"
                     objectTypes: "description,StaticText"
                     render: "Label"
-                    size: "e,e"
                     source: "description"
                     valign: "center"
       # (where the footnote is in the config screens)
@@ -64,7 +63,6 @@
               children:
                 - include:
                     file: "screenpart_Pager"
-                    size: "e,e"
                     connection: "menu"
 # The menu hands in its icons at MenuIconSize (48): too small for a tile, and a bigger MenuIconSize would change the list.
 # The tiles get their own, from the same menuicons, at the size of the tile (the entries are the same but for the icon;

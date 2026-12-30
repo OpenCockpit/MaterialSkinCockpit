@@ -21,6 +21,6 @@
                     font: "md_body_medium"
                     halign: "center"
                     name: "info"
-                    size: "e,38"
+                    size: "100%,38"
                     transparent: "1"
                     zPosition: "2"

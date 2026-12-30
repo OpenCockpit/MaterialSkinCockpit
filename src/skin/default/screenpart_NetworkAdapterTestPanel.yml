@@ -30,7 +30,7 @@
                     foregroundColors: "md_outline,md_success"
                     halign: "left"
                     name: "Adaptertext"
-                    size: "300,e"
+                    size: "300,100%"
                     valign: "center"
                     zPosition: "1"
           - cell:
@@ -41,7 +41,7 @@
                     foregroundColors: "md_outline,md_error,md_success"
                     halign: "center"
                     name: "Adapter"
-                    size: "300,e"
+                    size: "300,100%"
                     valign: "center"
                     zPosition: "2"
           - cell:
@@ -63,7 +63,7 @@
                     halign: "center"
                     name: "AdapterInfo_Text"
                     position: "0,center"
-                    size: "e,38"
+                    size: "100%,38"
                     valign: "center"
                     zPosition: "2"
                 - widget:
@@ -71,7 +71,7 @@
                     name: "AdapterInfo"
                     pixmaps: "icons/info_button_off.svg,icons/info_button_on.svg"
                     position: "0,center"
-                    size: "e,38"
+                    size: "100%,38"
                     zPosition: "3"
       - row:
           - cell:
@@ -82,7 +82,7 @@
                     foregroundColors: "md_outline,md_success"
                     halign: "left"
                     name: "Networktext"
-                    size: "375,e"
+                    size: "375,100%"
                     valign: "center"
                     zPosition: "1"
           - cell:
@@ -93,7 +93,7 @@
                     foregroundColors: "md_outline,md_error,md_success"
                     halign: "center"
                     name: "Network"
-                    size: "300,e"
+                    size: "300,100%"
                     valign: "center"
                     zPosition: "2"
           - cell:
@@ -115,7 +115,7 @@
                     halign: "center"
                     name: "NetworkInfo_Text"
                     position: "0,center"
-                    size: "e,38"
+                    size: "100%,38"
                     valign: "center"
                     zPosition: "2"
                 - widget:
@@ -123,7 +123,7 @@
                     name: "NetworkInfo"
                     pixmaps: "icons/info_button_off.svg,icons/info_button_on.svg"
                     position: "0,center"
-                    size: "e,38"
+                    size: "100%,38"
                     zPosition: "3"
       - row:
           - cell:
@@ -134,7 +134,7 @@
                     foregroundColors: "md_outline,md_success"
                     halign: "left"
                     name: "Dhcptext"
-                    size: "375,e"
+                    size: "375,100%"
                     valign: "center"
                     zPosition: "1"
           - cell:
@@ -145,7 +145,7 @@
                     foregroundColors: "md_outline,md_error,md_success"
                     halign: "center"
                     name: "Dhcp"
-                    size: "300,e"
+                    size: "300,100%"
                     valign: "center"
                     zPosition: "2"
           - cell:
@@ -167,7 +167,7 @@
                     halign: "center"
                     name: "DhcpInfo_Text"
                     position: "0,center"
-                    size: "e,38"
+                    size: "100%,38"
                     valign: "center"
                     zPosition: "2"
                 - widget:
@@ -175,7 +175,7 @@
                     name: "DhcpInfo"
                     pixmaps: "icons/info_button_off.svg,icons/info_button_on.svg"
                     position: "0,center"
-                    size: "e,38"
+                    size: "100%,38"
                     zPosition: "3"
       - row:
           - cell:
@@ -186,7 +186,7 @@
                     foregroundColors: "md_outline,md_success"
                     halign: "left"
                     name: "IPtext"
-                    size: "375,e"
+                    size: "375,100%"
                     valign: "center"
                     zPosition: "1"
           - cell:
@@ -197,7 +197,7 @@
                     foregroundColors: "md_outline,md_error,md_success"
                     halign: "center"
                     name: "IP"
-                    size: "300,e"
+                    size: "300,100%"
                     valign: "center"
                     zPosition: "2"
           - cell:
@@ -219,7 +219,7 @@
                     halign: "center"
                     name: "IPInfo_Text"
                     position: "0,center"
-                    size: "e,38"
+                    size: "100%,38"
                     valign: "center"
                     zPosition: "2"
                 - widget:
@@ -227,7 +227,7 @@
                     name: "IPInfo"
                     pixmaps: "icons/info_button_off.svg,icons/info_button_on.svg"
                     position: "0,center"
-                    size: "e,38"
+                    size: "100%,38"
                     zPosition: "3"
       - row:
           - cell:
@@ -238,7 +238,7 @@
                     foregroundColors: "md_outline,md_success"
                     halign: "left"
                     name: "DNStext"
-                    size: "375,e"
+                    size: "375,100%"
                     valign: "center"
                     zPosition: "1"
           - cell:
@@ -249,7 +249,7 @@
                     foregroundColors: "md_outline,md_error,md_success"
                     halign: "center"
                     name: "DNS"
-                    size: "300,e"
+                    size: "300,100%"
                     valign: "center"
                     zPosition: "2"
           - cell:
@@ -271,7 +271,7 @@
                     halign: "center"
                     name: "DNSInfo_Text"
                     position: "0,center"
-                    size: "e,38"
+                    size: "100%,38"
                     valign: "center"
                     zPosition: "2"
                 - widget:
@@ -279,5 +279,5 @@
                     name: "DNSInfo"
                     pixmaps: "icons/info_button_off.svg,icons/info_button_on.svg"
                     position: "0,center"
-                    size: "e,38"
+                    size: "100%,38"
                     zPosition: "3"

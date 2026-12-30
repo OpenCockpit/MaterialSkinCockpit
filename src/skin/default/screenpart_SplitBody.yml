@@ -21,13 +21,13 @@
                       - row:
                           - cell:
                               children:
-                                - include: {file: "$list_part", size: "e,e"}
+                                - include: {file: "$list_part"}
           # the line and the information
           - cell:
               children:
                 - eLabel:
                     backgroundColor: "md_outline_variant"
-                    size: "1,e"
+                    size: "1,100%"
                     zPosition: "-5"
                 - table:
                     columns: ["*"]
@@ -37,4 +37,4 @@
                       - row:
                           - cell:
                               children:
-                                - include: {file: "$info_part", size: "e,e"}
+                                - include: {file: "$info_part"}

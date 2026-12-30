@@ -14,7 +14,6 @@
                     backgroundColor: "md_surface_overlay"
                     font: "md_title_large"
                     name: "action"
-                    size: "e,e"
           - cell: {}
           - cell:
               children:
@@ -23,7 +22,6 @@
                     font: "md_title_large"
                     halign: "center"
                     name: "status"
-                    size: "e,e"
           - cell: {}
           # the tuner: the lock (on / off, one of them shown), its number, the signal
           - cell:
@@ -62,7 +60,6 @@
                     font: "md_title_large"
                     halign: "center"
                     name: "tuner_text"
-                    size: "e,e"
           - cell:
               children:
                 - widget:
@@ -71,7 +68,6 @@
                     font: "md_title_large"
                     halign: "left"
                     render: "Label"
-                    size: "e,e"
                     source: "Frontend"
                     children:
                       - convert:
@@ -86,7 +82,6 @@
                     font: "md_title_large"
                     halign: "right"
                     render: "Label"
-                    size: "e,e"
                     source: "progress_text"
                     children:
                       - convert:
@@ -100,7 +95,6 @@
                     font: "md_title_large"
                     halign: "left"
                     render: "Label"
-                    size: "e,e"
                     source: "progress_text"
                     children:
                       - convert:

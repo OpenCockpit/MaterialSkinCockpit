@@ -4,8 +4,6 @@ screen:
   children:
     - include:
         file: "screenpart_ScreenLarge"
-        position: "0,0"
-        size: "$width,$height"
         content: "screenpart_PositionerSetupBody"
     # the status bar in the middle of the window
     - table:
@@ -22,4 +20,3 @@ screen:
                         foregroundColor: "md_primary"
                         halign: "center"
                         name: "status_bar"
-                        size: "e,e"

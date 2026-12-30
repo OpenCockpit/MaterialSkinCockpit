@@ -12,15 +12,13 @@
               children:
                 - include:
                     file: "screenpart_ChannelSelectionBodyList"
-                    position: "0,0"
-                    size: "e,e"
           - cell: {}
           # the vertical line
           - cell:
               children:
                 - eLabel:
                     backgroundColor: "md_outline_variant"
-                    size: "e,$height-39"
+                    size: "100%,$height-39"
                     zPosition: "-5"
           - cell: {}
           # the selected service
@@ -28,5 +26,3 @@
               children:
                 - include:
                     file: "screenpart_ChannelSelectionBodyInfo"
-                    position: "0,0"
-                    size: "e,e"

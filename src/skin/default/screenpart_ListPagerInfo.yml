@@ -37,16 +37,13 @@
                     children:
                       - include:
                           file: "$list_template"
-                          position: "0,0"
-                          size: "$width,$height"
       - row:
           # the info strip
           - cell:
               children:
                 - include:
                     file: "screenpart_InfoStrip"
-                    position: "0,0"
-                    size: "e,$strip_height"
+                    size: "100%,$strip_height"
                     strip_font: "$strip_font"
                     strip_source: "$info_source"
       - row:
@@ -55,6 +52,5 @@
               children:
                 - include:
                     file: "screenpart_Pager"
-                    position: "0,0"
-                    size: "e,25"
+                    size: "100%,25"
                     connection: "$list_source"

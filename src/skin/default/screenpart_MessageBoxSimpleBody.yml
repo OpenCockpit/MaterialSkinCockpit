@@ -17,7 +17,6 @@
                     foregroundColor: "md_primary"
                     halign: "left"
                     render: "Label"
-                    size: "e,e"
                     source: "Title"
                     valign: "center"
                     zPosition: "2"
@@ -38,31 +37,26 @@
                     conditional: "icon"
                     name: "icon"
                     pixmaps: "icons/input_question.png,icons/input_info.png,icons/input_warning.png,icons/input_error.png,icons/input_message.svg"
-                    size: "e,e"
                 - widget:
                     alphatest: "blend"
                     conditional: "ErrorPixmap"
                     name: "ErrorPixmap"
                     pixmap: "icons/input_error.png"
-                    size: "e,e"
                 - widget:
                     alphatest: "blend"
                     conditional: "QuestionPixmap"
                     name: "QuestionPixmap"
                     pixmap: "icons/input_question.png"
-                    size: "e,e"
                 - widget:
                     alphatest: "blend"
                     conditional: "InfoPixmap"
                     name: "InfoPixmap"
                     pixmap: "icons/input_info.png"
-                    size: "e,e"
                 - widget:
                     alphatest: "blend"
                     conditional: "WarningPixmap"
                     name: "WarningPixmap"
                     pixmap: "icons/input_warning.png"
-                    size: "e,e"
           - cell: {}
           - cell:
               colspan: 3
@@ -71,7 +65,7 @@
                     backgroundColor: "md_surface"
                     font: "md_title_large"
                     name: "text"
-                    size: "e,0"
+                    size: "100%,0"
       - row:
           - cell: {}
       - row:
@@ -84,7 +78,7 @@
                     itemCornerRadius: "$radius_item"
                     itemHeight: "$list_item_height"
                     name: "list"
-                    size: "e,12*$list_item_height"
+                    size: "100%,12*$list_item_height"
                     transparent: "1"
                     zPosition: "2"
 - widget:

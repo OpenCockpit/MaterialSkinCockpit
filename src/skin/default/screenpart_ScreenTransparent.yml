@@ -8,7 +8,6 @@ screen:
     - param: {name: "size"}
     - include:
         file: "screenpart_WindowTransparent"
-        position: "0,0"
         size: "$window_transparent_width,$window_transparent_height"
     - include:
         file: "$content"

@@ -21,7 +21,6 @@
               children:
                 - include:
                     file: "screenpart_InfoStrip"
-                    position: "0,0"
-                    size: "e,72"
+                    size: "100%,72"
                     strip_font: "md_body_medium"
                     strip_source: "introduction"
