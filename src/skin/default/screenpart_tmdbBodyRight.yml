@@ -1,0 +1,15 @@
+# TMDb: the cover in its frame, 2 px of the frame around it
+- param: {name: "size"}
+- eLabel:
+    backgroundColor: "$panel_color"
+    cornerRadius: "$radius_panel"
+    size: "324,484"
+    widgetBorderColor: "md_outline_variant"
+    widgetBorderWidth: "1"
+- widget:
+    alphatest: "blend"
+    cornerRadius: "$radius_panel"
+    name: "cover"
+    position: "2,2"
+    size: "320,480"
+    zPosition: "100"

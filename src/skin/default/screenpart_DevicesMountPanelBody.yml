@@ -27,16 +27,29 @@
                         - cell:
                             rowspan: 2
                             children:
-                              - icon: {flags: BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_ALIGN_CENTER, value: 2}
+                              - icon:
+                                  halign: "center"
+                                  valign: "center"
+                                  flags: BT_SCALE|BT_KEEP_ASPECT_RATIO
+                                  value: 2
                         # its name
                         - cell:
                             children:
-                              - text: {font: "md_title_large", flags: RT_HALIGN_LEFT|RT_VALIGN_CENTER, value: 0}
+                              - text:
+                                  font: "md_title_large"
+                                  halign: "left"
+                                  valign: "center"
+                                  value: 0
                     - row:
                         # its description
                         - cell:
                             children:
-                              - text: {font: "md_body_small", flags: RT_HALIGN_LEFT|RT_VALIGN_TOP|RT_WRAP, value: 1}
+                              - text:
+                                  font: "md_body_small"
+                                  halign: "left"
+                                  valign: "top"
+                                  flags: RT_WRAP
+                                  value: 1
             - widget:
                 font: "md_body_large"
                 foregroundColor: "md_primary"

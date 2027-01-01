@@ -1,0 +1,206 @@
+# the timers, the pager under them
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                # the timers (the list source "timerlist" of TimerEditList, Screens/TimerEdit.py), two lines a timer in the font of the timer
+                # lists; the style "picons" (config.usage.timerlist_showpicons) has the picon of the service in front of them
+                - list:
+                    backgroundColor: "$panel_color"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height_double"
+                    source: "timerlist"
+                    converter: "TemplatedMultiContent"
+                    fonts: ["$timer_list_font"]
+                    items:
+                      default:
+                        height: "$list_item_height_double"
+                        padding: "$list_indent,$list_indent"
+                        columns: ["*"]
+                        rows: ["$list_item_height", "$list_item_height"]
+                        body:
+                          - row:
+                              # the first line: the state icon, the name, the service at the end
+                              - cell:
+                                  children:
+                                    - table:
+                                        columns: [$list_icon_small, 12, "$width*6//10-$list_indent-$list_icon_small-12", "*"]
+                                        rows: ["*"]
+                                        body:
+                                          - row:
+                                              # the state icon
+                                              - cell:
+                                                  valign: "center"
+                                                  children:
+                                                    - icon: {size: "$list_icon_small,$list_icon_small", flags: BT_SCALE|BT_KEEP_ASPECT_RATIO, value: 1}
+                                              - cell: {}
+                                              # the name
+                                              - cell:
+                                                  children:
+                                                    - text:
+                                                        font: "$timer_list_font"
+                                                        halign: "left"
+                                                        valign: "center"
+                                                        value: 2
+                                              # the service
+                                              - cell:
+                                                  children:
+                                                    - text:
+                                                        font: "$timer_list_font"
+                                                        halign: "right"
+                                                        valign: "center"
+                                                        value: 3
+                          - row:
+                              # the second line: the repeat icon, the state, the orbital position, the days and times at the end
+                              - cell:
+                                  children:
+                                    - table:
+                                        columns: [$list_icon_small, 12, 260, 10, 150, 10, "*"]
+                                        rows: ["*"]
+                                        body:
+                                          - row:
+                                              # the icon of a repeated timer
+                                              - cell:
+                                                  valign: "center"
+                                                  children:
+                                                    - icon: {size: "$list_icon_small,$list_icon_small", flags: BT_SCALE|BT_KEEP_ASPECT_RATIO, value: 7}
+                                              - cell: {}
+                                              # the state
+                                              - cell:
+                                                  children:
+                                                    - text:
+                                                        font: "$timer_list_font"
+                                                        halign: "left"
+                                                        valign: "center"
+                                                        value: 4
+                                              - cell: {}
+                                              # the orbital position
+                                              - cell:
+                                                  children:
+                                                    - text:
+                                                        font: "$timer_list_font"
+                                                        halign: "left"
+                                                        valign: "center"
+                                                        value: 5
+                                              - cell: {}
+                                              # the days and the times
+                                              - cell:
+                                                  children:
+                                                    - text:
+                                                        font: "$timer_list_font"
+                                                        halign: "right"
+                                                        valign: "center"
+                                                        value: 6
+                      picons:
+                        height: "$list_item_height_double"
+                        padding: "$list_indent,$list_indent"
+                        # the picon column: a box of the proportions of a picon (5:3) as high as the row less 10 px above and
+                        # below, 117x70
+                        columns: [117, 12, "*"]
+                        rows: ["$list_item_height", "$list_item_height"]
+                        body:
+                          - row:
+                              # the picon of the service over both lines, 10 px from the top and the bottom of the row, in a box of
+                              # the proportions of a picon (5:3, like 400x240): a picon of other proportions (a square stream
+                              # picon) is fitted into it, not made higher than the others
+                              - cell:
+                                  rowspan: 2
+                                  children:
+                                    - icon:
+                                        position: "0,10"
+                                        size: "100%,100%-20"
+                                        halign: "center"
+                                        valign: "center"
+                                        flags: BT_SCALE|BT_KEEP_ASPECT_RATIO
+                                        value: 8
+                              - cell: {}
+                              # the first line
+                              - cell:
+                                  children:
+                                    - table:
+                                        columns: [$list_icon_small, 12, "$width*6//10-$list_indent-$list_icon_small-12-145", "*"]
+                                        rows: ["*"]
+                                        body:
+                                          - row:
+                                              # the state icon
+                                              - cell:
+                                                  valign: "center"
+                                                  children:
+                                                    - icon: {size: "$list_icon_small,$list_icon_small", flags: BT_SCALE|BT_KEEP_ASPECT_RATIO, value: 1}
+                                              - cell: {}
+                                              # the name
+                                              - cell:
+                                                  children:
+                                                    - text:
+                                                        font: "$timer_list_font"
+                                                        halign: "left"
+                                                        valign: "center"
+                                                        value: 2
+                                              # the service
+                                              - cell:
+                                                  children:
+                                                    - text:
+                                                        font: "$timer_list_font"
+                                                        halign: "right"
+                                                        valign: "center"
+                                                        value: 3
+                          - row:
+                              - cell: {}
+                              # the second line
+                              - cell:
+                                  children:
+                                    - table:
+                                        columns: [$list_icon_small, 12, 260, 10, 150, 10, "*"]
+                                        rows: ["*"]
+                                        body:
+                                          - row:
+                                              # the icon of a repeated timer
+                                              - cell:
+                                                  valign: "center"
+                                                  children:
+                                                    - icon: {size: "$list_icon_small,$list_icon_small", flags: BT_SCALE|BT_KEEP_ASPECT_RATIO, value: 7}
+                                              - cell: {}
+                                              # the state
+                                              - cell:
+                                                  children:
+                                                    - text:
+                                                        font: "$timer_list_font"
+                                                        halign: "left"
+                                                        valign: "center"
+                                                        value: 4
+                                              - cell: {}
+                                              # the orbital position
+                                              - cell:
+                                                  children:
+                                                    - text:
+                                                        font: "$timer_list_font"
+                                                        halign: "left"
+                                                        valign: "center"
+                                                        value: 5
+                                              - cell: {}
+                                              # the days and the times
+                                              - cell:
+                                                  children:
+                                                    - text:
+                                                        font: "$timer_list_font"
+                                                        halign: "right"
+                                                        valign: "center"
+                                                        value: 6
+                - table:
+                    columns: ["*"]
+                    rows: ["*", 25]
+                    body:
+                      - row:
+                          - cell: {}
+                      - row:
+                          - cell:
+                              children:
+                                - include:
+                                    file: "screenpart_Pager"
+                                    size: "100%,25"
+                                    connection: "timerlist"

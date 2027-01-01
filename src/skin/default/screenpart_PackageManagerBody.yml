@@ -1,22 +1,41 @@
 # laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
 - param: {name: "size"}
-- widget:
+- list:
     size: "$width,$height"
     pager: {gap: 0}
     itemCornerRadius: "$radius_item"
     itemHeight: "54"
-    render: "Listbox"
     source: "list"
-    children:
-      - convert:
-          type: "TemplatedMultiContent"
-          text: |
-                    {
-                        "template": [
-                            MultiContentEntryText(pos = ($list_indent, 2), size = ($width-61+5-$list_indent, 28), font=0, flags = RT_HALIGN_LEFT, text = 0), # index 0 is the name
-                                                                                                    MultiContentEntryText(pos = ($list_indent, 28), size = ($width-61+5-$list_indent, 20), font=1, flags = RT_HALIGN_LEFT, text = 2), # index 2 is the description
-                                                                                                    MultiContentEntryPixmapAlphaBlend(pos = ($width-50, 3), size = ($list_icon_medium, $list_icon_medium), png = 4, flags=BT_SCALE), # index 4 is the status pixmap
-                        ],
-                        "fonts": [parseFont("md_body_small"), parseFont("md_label_medium")],
-                        "itemHeight": 54
-                    }
+    item:
+      height: 54
+      fonts: ["md_body_small", "md_label_medium"]
+      padding: "$list_indent,0"
+      columns: ["*", 6, 50]
+      rows: [28, 26]
+      body:
+        - row:
+            # the name
+            - cell:
+                children:
+                  - text:
+                      position: "0,2"
+                      size: "100%,28"
+                      font: "md_body_small"
+                      halign: "left"
+                      value: 0
+            - cell: {}
+            # the status
+            - cell:
+                rowspan: 2
+                valign: "center"
+                children:
+                  - icon: {size: "$list_icon_medium,$list_icon_medium", flags: BT_SCALE, value: 4}
+        - row:
+            # the description
+            - cell:
+                children:
+                  - text:
+                      size: "100%,20"
+                      font: "md_label_medium"
+                      halign: "left"
+                      value: 2

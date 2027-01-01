@@ -1,0 +1,61 @@
+# the stations (the header over them, the status text over their middle), the pager under them
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: ["*"]
+    rows: [876, "*", 25]
+    body:
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: ["*"]
+                    rows: [43, 726]
+                    padding: "0,0,19,0"
+                    spacing: "0,38"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_title_large"
+                                    foregroundColor: "md_secondary"
+                                    name: "headertext"
+                                    transparent: "1"
+                                    zPosition: "1"
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "$panel_color"
+                                    enableWrapAround: "1"
+                                    foregroundColor: "md_on_surface_variant"
+                                    itemCornerRadius: "$radius_item"
+                                    name: "list"
+                                    zPosition: "2"
+                - table:
+                    columns: ["*"]
+                    rows: [135]
+                    padding: "0,0,400,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "$panel_color"
+                                    font: "md_body_large"
+                                    halign: "center"
+                                    name: "statustext"
+                                    transparent: "0"
+                                    valign: "center"
+                                    zPosition: "1"
+      - row:
+          - cell: {}
+      # the pager of the list
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    connection: "list"
+                    pager_max_pages: "15"

@@ -1,0 +1,62 @@
+# the step of the video wizard: its text; under it the picture of the port and beside it the choices with their page indicator; the language at the bottom
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: [150, 20, "*"]
+    rows: [320, 12, "6*$list_item_height", 2, 25, "*", 50]
+    body:
+      - row:
+          # the text of the step
+          - cell:
+              colspan: 3
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "text"
+                    transparent: "1"
+                    valign: "center"
+      - row:
+          - cell: {colspan: 3}
+      - row:
+          # the picture of the port (the wizard loads icons/<port>.png)
+          - cell:
+              children:
+                - widget:
+                    alphatest: "blend"
+                    name: "portpic"
+                    scale: "1"
+                    size: "100%,150"
+                    transparent: "1"
+          - cell: {}
+          # the choices
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "$panel_color"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    render: "Listbox"
+                    source: "list"
+                    children:
+                      - include:
+                          file: "screenpart_RowText"
+                          row_text: "0"
+      - row:
+          - cell: {colspan: 3}
+      - row:
+          - cell: {colspan: 2}
+          # their page indicator
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    connection: "list"
+      - row:
+          - cell: {colspan: 3}
+      - row:
+          # the language
+          - cell:
+              colspan: 3
+              children:
+                - include:
+                    file: "screenpart_WizardLanguage"

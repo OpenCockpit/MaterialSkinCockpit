@@ -1,0 +1,23 @@
+# the language of a wizard: the red key switches to the next language (WizardLanguage.red in enigma2), `languagetext` names the active one
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: [40, 12, "*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              valign: "center"
+              children:
+                - eLabel:
+                    backgroundColor: "md_key_red"
+                    cornerRadius: "$radius_bar"
+                    size: "100%,20"
+          - cell: {}
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "languagetext"
+                    transparent: "1"
+                    valign: "center"

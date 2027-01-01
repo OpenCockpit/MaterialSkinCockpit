@@ -1,0 +1,12 @@
+# Cuts the window of a ScrollLabel to its whole lines. A ScrollLabel is a sixth of a line higher than them. A font without space above its
+# letters (the console font) would show the tops of the letters of the next line in that strip. Include it next to the widget. Parameters of
+# the include:
+#   label    the name of the ScrollLabel
+- param: {name: "label"}
+- applet:
+    type: "onLayoutFinish"
+    text: |
+      from enigma import eSize
+      label = self["$label"]
+      if getattr(label, "pageHeight", 0):
+          label.instance.resize(eSize(label.instance.size().width(), label.pageHeight))

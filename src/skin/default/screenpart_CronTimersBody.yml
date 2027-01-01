@@ -3,5 +3,5 @@
 - param: {name: "size"}
 - include:
     file: "screenpart_SplitBody"
-    list_part: "screenpart_CronTimersList"
-    info_part: "screenpart_CronTimersInfo"
+    left_part: "screenpart_CronTimersBodyLeft"
+    right_part: "screenpart_CronTimersBodyRight"

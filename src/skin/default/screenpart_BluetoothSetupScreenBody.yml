@@ -9,26 +9,51 @@
           # the devices
           - cell:
               children:
-                - widget:
+                - list:
                     itemCornerRadius: "$radius_item"
                     itemHeight: "$list_item_height"
-                    render: "Listbox"
                     size: "100%,13*$list_item_height"
                     source: "deviceList"
-                    children:
-                      - convert:
-                          type: "TemplatedMultiContent"
-                          text: |
-                                    {
-                                        "template": [
-                                            MultiContentEntryText(pos = ($list_indent+70, 0), size = (1000, 40), font=0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = 0), # index 0 is Name
-                                                                                                                MultiContentEntryText(pos = ($list_indent+70, 40), size = (250, 20), font=1, flags = RT_HALIGN_LEFT|RT_VALIGN_TOP, text = 1), # index 1 is type
-                                                                                                                MultiContentEntryText(pos = ($list_indent+340, 40), size = (400, 20), font=1, flags = RT_HALIGN_LEFT|RT_VALIGN_TOP, text = 2), # index 2 is status
-                                                                                                                MultiContentEntryPixmapAlphaTest(pos = ($list_indent, 10), size = ($list_icon_medium, $list_icon_medium), png = 3), # index 3 is bt_icon
-                                        ],
-                                        "fonts": [parseFont("md_body_medium") , parseFont("md_body_small")],
-                                        "itemHeight": 70
-                                    }
+                    item:
+                      height: 70
+                      fonts: ["md_body_medium", "md_body_small"]
+                      padding: "$list_indent,0"
+                      columns: [70, 250, 20, 400, 330]
+                      rows: [40, 20, 10]
+                      body:
+                        - row:
+                            # the icon
+                            - cell:
+                                rowspan: 3
+                                children:
+                                  - icon: {position: "0,10", size: "$list_icon_medium,$list_icon_medium", variant: "AlphaTest", value: 3}
+                            # the name
+                            - cell:
+                                colspan: 4
+                                children:
+                                  - text:
+                                      font: "md_body_medium"
+                                      halign: "left"
+                                      valign: "center"
+                                      value: 0
+                        - row:
+                            # its type
+                            - cell:
+                                children:
+                                  - text:
+                                      font: "md_body_small"
+                                      halign: "left"
+                                      valign: "top"
+                                      value: 1
+                            - cell: {}
+                            # its status
+                            - cell:
+                                children:
+                                  - text:
+                                      font: "md_body_small"
+                                      halign: "left"
+                                      valign: "top"
+                                      value: 2
       - row:
           # the pager
           - cell:

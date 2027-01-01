@@ -1,0 +1,45 @@
+# TMDb: the search, the list of what was found and its pager (the backdrop and the data are not shown: size 0)
+- param: {name: "size"}
+- widget:
+    alphatest: "blend"
+    conditional: "backdrop"
+    name: "backdrop"
+    size: "0,0"
+    zPosition: "-5"
+- widget:
+    conditional: "data"
+    font: "md_label_medium"
+    name: "data"
+    size: "0,0"
+- table:
+    columns: ["*"]
+    size: "$size"
+    rows: [42, 20, "15*$list_item_height", "*", 25]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "$panel_color"
+                    font: "md_title_large"
+                    foregroundColor: "md_primary"
+                    name: "searchinfo"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    conditional: "list"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "list"
+                    transparent: "1"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    connection: "list"

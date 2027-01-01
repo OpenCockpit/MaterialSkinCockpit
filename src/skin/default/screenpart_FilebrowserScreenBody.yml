@@ -1,13 +1,7 @@
+# the file browser: two lists of files next to each other
 - param: {name: "size"}
-- table:
-    size: "$width,$height"
-    columns: ["*"]
-    rows: ["*"]
-    padding: "$width-1664,0,$height-786,0"
-    body:
-      - row:
-          - cell:
-              children:
-                - include:
-                    file: "screenpart_FilebrowserScreenPanel"
-                    size: "1690,902"
+- include:
+    file: "screenpart_SplitBody"
+    left_part: "screenpart_FilebrowserScreenBodyLeft"
+    right_part: "screenpart_FilebrowserScreenBodyRight"
+    left_width: "$width//2-18"

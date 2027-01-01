@@ -3,4 +3,5 @@ screen:
   title: "TMDb - The Movie Database - Cast"
   children:
     - include:
-        file: "screenpart_tmdb2"
+        file: "screenpart_ScreenLarge"
+        content: "screenpart_tmdbBody"

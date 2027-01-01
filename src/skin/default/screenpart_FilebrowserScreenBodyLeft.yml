@@ -1,0 +1,23 @@
+# the left list of the files, its pager
+- param: {name: "size"}
+- table:
+    columns: ["*"]
+    size: "$size"
+    rows: ["*", 2, 25]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "$panel_color"
+                    itemCornerRadius: "$radius_item"
+                    name: "list_left"
+                    size: "100%,100%"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    connection: "list_left"

@@ -1,0 +1,14 @@
+# its description
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "epg_description"
+                    transparent: "1"

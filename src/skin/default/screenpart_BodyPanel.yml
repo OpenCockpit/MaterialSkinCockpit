@@ -1,0 +1,19 @@
+# What is over or under the two parts of a screenpart_SplitBody in the same body (a line of text over the whole width): a surface like theirs,
+# up to the edges of the window, with the gap to them. Under it: gap_top, over it: gap_bottom; panel_top and panel_bottom are how far the surface
+# reaches over its place, to the header or the footer.
+- param: {name: "size"}
+- param: {name: "gap_top", default: "0"}
+- param: {name: "gap_bottom", default: "0"}
+- param: {name: "panel_top", default: "0"}
+- param: {name: "panel_bottom", default: "0"}
+- eLabel:
+    backgroundColor: "$panel_gap_color"
+    position: "-$window_padding_x,-($panel_top+$gap_top)"
+    size: "$width+2*$window_padding_x,$height+$panel_top+$panel_bottom+$gap_top+$gap_bottom"
+    zPosition: "-9"
+- eLabel:
+    backgroundColor: "$panel_color"
+    cornerRadius: "$radius_window_inner"
+    position: "-$window_padding_x,-($panel_top)"
+    size: "$width+2*$window_padding_x,$height+$panel_top+$panel_bottom"
+    zPosition: "-8"

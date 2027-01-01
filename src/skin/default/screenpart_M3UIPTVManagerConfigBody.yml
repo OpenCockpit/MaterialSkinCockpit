@@ -9,25 +9,46 @@
           # the list
           - cell:
               children:
-                - widget:
+                - list:
                     itemCornerRadius: "$radius_item"
-                    render: "Listbox"
                     size: "100%,($height-111)/$list_item_height*$list_item_height"
                     source: "list"
-                    children:
-                      - convert:
-                          type: "TemplatedMultiContent"
-                          text: |
-                                    {
-                                        "template": [
-                                            MultiContentEntryText(pos = ($list_indent, 5), size = (950, 35), flags = RT_HALIGN_LEFT, text = 1), # index 0 is the MenuText,
-                                            MultiContentEntryText(pos = ($list_indent+960, 10), size = (500, 35), font=1, flags = RT_HALIGN_RIGHT, text = 4),
-                                            MultiContentEntryPixmapAlphaBlend(pos = ($list_indent+1510, 1), size = (42, 42), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO, png = 3),
-                                            MultiContentEntryPixmapAlphaBlend(pos = ($list_indent+1562, 12), size = (88, 20), flags = BT_SCALE|BT_KEEP_ASPECT_RATIO, png = 2),
-                                        ],
-                                        "fonts": [parseFont("md_body_medium"), parseFont("md_label_medium")],
-                                        "itemHeight": $list_item_height
-                                    }
+                    item:
+                      height: "$list_item_height"
+                      fonts: ["md_body_medium", "md_label_medium"]
+                      padding: "$list_indent,0"
+                      columns: [950, 10, 500, 50, 42, 10, 88]
+                      body:
+                        - row:
+                            # the text of the entry
+                            - cell:
+                                children:
+                                  - text:
+                                      position: "0,5"
+                                      size: "100%,35"
+                                      font: "md_body_medium"
+                                      halign: "left"
+                                      value: 1
+                            - cell: {}
+                            # its value
+                            - cell:
+                                children:
+                                  - text:
+                                      position: "0,10"
+                                      size: "100%,35"
+                                      font: "md_label_medium"
+                                      halign: "right"
+                                      value: 4
+                            - cell: {}
+                            # its icon
+                            - cell:
+                                children:
+                                  - icon: {position: "0,1", size: "42,42", flags: BT_SCALE|BT_KEEP_ASPECT_RATIO, value: 3}
+                            - cell: {}
+                            # the switch
+                            - cell:
+                                children:
+                                  - icon: {position: "0,12", size: "88,20", flags: BT_SCALE|BT_KEEP_ASPECT_RATIO, value: 2}
       - row:
           # the progress
           - cell:

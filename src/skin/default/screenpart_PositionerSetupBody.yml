@@ -2,5 +2,5 @@
 - param: {name: "size"}
 - include:
     file: "screenpart_SplitBody"
-    list_part: "screenpart_PositionerSetupList"
-    info_part: "screenpart_PositionerSetupInfo"
+    left_part: "screenpart_PositionerSetupBodyLeft"
+    right_part: "screenpart_PositionerSetupBodyRight"

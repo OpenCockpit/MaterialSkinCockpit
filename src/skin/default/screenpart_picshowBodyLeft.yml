@@ -1,0 +1,27 @@
+# the thumbnail of the selected picture (thn: the player decodes it to the size of the widget, keeping its aspect) and its information
+# under it (label: the size, the date, ...)
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: ["*"]
+    # thumbnail (4:3), information
+    rows: [420, "*"]
+    spacing: "0,20"
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    alphatest: "blend"
+                    name: "thn"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_on_surface"
+                    halign: "left"
+                    render: "Label"
+                    source: "label"
+                    transparent: "1"
+                    valign: "top"

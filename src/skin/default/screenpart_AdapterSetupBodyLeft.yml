@@ -1,0 +1,9 @@
+# The settings of the adapter: as many rows as fit in the height of the part.
+- param: {name: "size"}
+- widget:
+    backgroundColor: "$panel_color"
+    size: "$width,$height//$list_item_height*$list_item_height"
+    font: "md_body_medium"
+    itemCornerRadius: "$radius_item"
+    itemHeight: "$list_item_height"
+    name: "config"

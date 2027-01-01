@@ -1,0 +1,40 @@
+# TMDb, a person: the search, the description and its pager
+- param: {name: "size"}
+- widget:
+    alphatest: "blend"
+    conditional: "backdrop"
+    name: "backdrop"
+    size: "0,0"
+    zPosition: "-5"
+- table:
+    columns: ["*"]
+    size: "$size"
+    rows: [42, 35, 656, "*", 25]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "$panel_color"
+                    font: "md_title_large"
+                    foregroundColor: "md_primary"
+                    name: "searchinfo"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "fulldescription"
+                    scrollbarMode: "showNever"
+                    size: "100%,656"
+                    transparent: "1"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    connection: "fulldescription"

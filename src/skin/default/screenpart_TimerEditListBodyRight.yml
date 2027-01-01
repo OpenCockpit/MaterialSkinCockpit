@@ -1,0 +1,18 @@
+# the description of the selected timer
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: ["*"]
+    rows: ["*"]
+    padding: "0,0,20,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_container_low"
+                    font: "md_body_large"
+                    halign: "block"
+                    name: "description"
+                    transparent: "1"
+                    valign: "center"

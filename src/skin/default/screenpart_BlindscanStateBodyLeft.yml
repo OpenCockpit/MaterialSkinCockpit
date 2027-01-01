@@ -1,0 +1,23 @@
+# the transponders found, their pager
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: ["*"]
+    rows: ["*", 25]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "$panel_color"
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+                    separatorLineColor: "md_outline_variant"
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    connection: "config"

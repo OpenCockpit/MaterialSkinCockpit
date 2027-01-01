@@ -1,0 +1,10 @@
+# the screen has only this text (statusbar): no remote control, a part with it would be a skin error
+- param: {name: "size"}
+- widget:
+    font: "md_title_large"
+    halign: "center"
+    render: "Label"
+    size: "$size"
+    source: "statusbar"
+    transparent: "1"
+    valign: "center"

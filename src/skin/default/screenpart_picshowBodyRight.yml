@@ -1,0 +1,25 @@
+# the files and folders (as many rows as fit), their pager
+- param: {name: "size"}
+- table:
+    columns: ["*"]
+    size: "$size"
+    rows: ["*", 8, 25]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "$panel_color"
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "filelist"
+                    zPosition: "3"
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    connection: "filelist"

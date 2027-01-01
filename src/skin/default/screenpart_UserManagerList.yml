@@ -1,12 +1,27 @@
 - param: {name: "size"}
 - convert:
     type: "TemplatedMultiContent"
-    text: |
-              {
-                  "template": [
-                      MultiContentEntryText(pos = ($list_indent+75, 24), size = ($width-258+15-$list_indent, 42), font=0, flags = RT_HALIGN_LEFT, text = 0),
-                      MultiContentEntryPixmapAlphaBlend(pos = ($list_indent, 15), size = ($list_icon_large, $list_icon_large), png = 3),
-                  ],
-                  "fonts": [parseFont("md_title_large"), parseFont("md_body_small")],
-                  "itemHeight": 90
-              }
+    cell:
+      itemHeight: 90
+      fonts: ["md_title_large", "md_body_small"]
+      fields:
+        - table:
+            size: "$width,90"
+            padding: "$list_indent,168"
+            columns: [75, "*"]
+            rows: ["*"]
+            body:
+              - row:
+                  # the icon
+                  - cell:
+                      children:
+                        - icon: {position: "0,15", size: "$list_icon_large,$list_icon_large", value: 3}
+                  # the user
+                  - cell:
+                      valign: "center"
+                      children:
+                        - text:
+                            size: "100%,42"
+                            font: "md_title_large"
+                            halign: "left"
+                            value: 0

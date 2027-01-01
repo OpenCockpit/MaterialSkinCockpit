@@ -1,0 +1,61 @@
+# the recordings (the waiting text over them while they are read), the pager under them
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "$panel_color"
+                    conditional: "waitingtext"
+                    font: "md_title_large"
+                    halign: "center"
+                    name: "waitingtext"
+                    size: "100%,860"
+                    valign: "center"
+                    zPosition: "1"
+                - widget:
+                    columnsCompactDescription: "280,240,200"
+                    columnsOriginal: "270,300"
+                    compactColumn: "400"
+                    dateWidth: "260"
+                    dirShift: "10"
+                    font: "md_body_large"
+                    fontSizesCompact: "36,28"
+                    fontSizesMinimal: "34,30"
+                    fontSizesOriginal: "36,26,24"
+                    iconsWidth: "33"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "55"
+                    itemHeights: "107,78,50"
+                    name: "list"
+                    partIconeShiftCompact: "8"
+                    partIconeShiftMinimal: "12"
+                    partIconeShiftOriginal: "12"
+                    pbarHeight: "20"
+                    pbarLargeWidth: "72"
+                    pbarShift: "17"
+                    size: "100%,825"
+                    spaceIconeText: "6"
+                    spaceLeft: "25"
+                    spaceRight: "25"
+                    transparent: "1"
+                    trashShift: "10"
+                    treeDescription: "250"
+                - table:
+                    columns: ["*"]
+                    rows: ["*", 25]
+                    body:
+                      - row:
+                          - cell: {}
+                      - row:
+                          - cell:
+                              children:
+                                - include:
+                                    file: "screenpart_Pager"
+                                    size: "100%,25"
+                                    connection: "list"
+                                    pager_max_pages: "15"

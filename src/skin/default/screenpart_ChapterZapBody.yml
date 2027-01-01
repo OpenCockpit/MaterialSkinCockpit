@@ -1,14 +1,16 @@
 # the content of the screen ChapterZap
 - param: {name: "size"}
-- ePixmap:
-    alphatest: "blend"
-    pixmap: "chzap_bg.png"
-    size: "364,86"
+# the panel: a surface in a border of 2
+- eLabel:
+    backgroundColor: "md_surface_container_high"
+    cornerRadius: "$radius_dialog"
+    size: "$size"
     zPosition: "-9"
-- ePixmap:
-    alphatest: "blend"
-    pixmap: "chzap_overlay.png"
-    size: "360,82"
+- eLabel:
+    backgroundColor: "md_surface"
+    cornerRadius: "$radius_panel"
+    position: "2,2"
+    size: "$width-4,$height-4"
     zPosition: "-8"
 # the chapter and its number, vertically centred in the panel
 - table:

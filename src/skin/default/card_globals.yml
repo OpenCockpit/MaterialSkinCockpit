@@ -11,7 +11,7 @@
 - global: {name: "cards_split_gap", value: "56"}
 - global: {name: "cards_info_width", value: "($window_large_body_width-$cards_split_gap)/2"}
 - global: {name: "cards_pager_height", value: "25"}
-# a row of the column list is the default height of the one-line list of the skin (itemHeight of screenpart_ChannelSelectionBodyList)
+# a row of the column list is the default height of the one-line list of the skin (itemHeight of screenpart_ChannelSelectionBodyLeft)
 - global: {name: "cards_row_height", value: "52"}
 - global: {name: "cards_list_rows", value: "14"}
 - global: {name: "cards_window_x", value: "($output_width-$window_large_width)/2"}

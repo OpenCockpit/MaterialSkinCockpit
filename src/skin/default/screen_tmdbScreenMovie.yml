@@ -3,8 +3,5 @@ screen:
   title: "TMDb - The Movie Database - Details"
   children:
     - include:
-        file: "screenpart_tmdb1"
-    - include:
-        file: "screenpart_tmdbScreenMovieBody"
-        position: "54,109"
-        size: "1690,902"
+        file: "screenpart_ScreenLarge"
+        content: "screenpart_tmdbScreenMovieBody"

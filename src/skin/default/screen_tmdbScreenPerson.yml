@@ -3,8 +3,5 @@ screen:
   title: "TMDb - The Movie Database - Actor"
   children:
     - include:
-        file: "screenpart_tmdb1"
-    - include:
-        file: "screenpart_tmdbScreenPersonBody"
-        position: "54,169"
-        size: "1690,902"
+        file: "screenpart_ScreenLarge"
+        content: "screenpart_tmdbScreenPersonBody"

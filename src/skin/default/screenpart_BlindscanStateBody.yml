@@ -1,19 +1,21 @@
-# The state of a blind scan (BlindscanState, SystemPlugins/Blindscan: a ConfigListScreen): the progress of the scan at the top,
-# a line under it; the transponders found (config: scan / don't scan each) with their pager left, what to do next (post_action)
-# in a column right, a line between them.
+# The state of a blind scan (BlindscanState, SystemPlugins/Blindscan: a ConfigListScreen): the progress of the scan at the top; under it
+# the transponders found (config: scan / don't scan each) with their pager left, what to do next (post_action) in a column right.
 - param: {name: "size"}
 - table:
     size: "$width,$height"
-    # the transponders | the line | what to do next
-    columns: ["*", 24, 2, 24, 480]
-    # progress, line, transponders, pager
-    rows: [80, 16, "*", 25]
+    columns: ["*"]
+    # the progress; the two parts, panel_gap under it
+    rows: [68, 24, "*"]
     body:
       - row:
           # the progress of the scan
           - cell:
-              colspan: 5
               children:
+                # its surface
+                - include:
+                    file: "screenpart_BodyPanel"
+                    gap_bottom: "$panel_gap"
+                    panel_top: "$window_large_padding_top"
                 - widget:
                     font: "md_body_large"
                     foregroundColor: "md_primary"
@@ -22,48 +24,13 @@
                     transparent: "1"
                     valign: "center"
       - row:
-          # the line under it
-          - cell:
-              colspan: 5
-              valign: "center"
-              children:
-                - eLabel:
-                    backgroundColor: "md_surface_container_highest"
-                    size: "100%,2"
-                    zPosition: "-5"
-      - row:
-          # the transponders found
-          - cell:
-              children:
-                - widget:
-                    font: "md_body_medium"
-                    itemCornerRadius: "$radius_item"
-                    itemHeight: "$list_item_height"
-                    name: "config"
-                    separatorLineColor: "md_outline_variant"
           - cell: {}
-          # the line between the transponders and what to do next (over their pager too)
-          - cell:
-              rowspan: 2
-              children:
-                - eLabel:
-                    backgroundColor: "md_surface_container_highest"
-                    zPosition: "-5"
-          - cell: {}
-          # what to do next
-          - cell:
-              children:
-                - widget:
-                    font: "md_body_medium"
-                    foregroundColor: "md_on_surface"
-                    halign: "center"
-                    name: "post_action"
-                    transparent: "1"
-                    valign: "top"
       - row:
-          # the pager of the transponders
           - cell:
               children:
                 - include:
-                    file: "screenpart_Pager"
-                    connection: "config"
+                    file: "screenpart_SplitBody"
+                    left_part: "screenpart_BlindscanStateBodyLeft"
+                    right_part: "screenpart_BlindscanStateBodyRight"
+                    left_width: "$width-516"
+                    panel_top: "$panel_padding"

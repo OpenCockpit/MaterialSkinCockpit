@@ -55,7 +55,7 @@
       - cell:
           height: 34
           children:
-            - widget:
+            - list:
                 backgroundColor: "md_surface"
                 backgroundColorSelected: "md_inverse_surface"
                 foregroundColor: "md_on_surface_variant"
@@ -68,7 +68,6 @@
                 itemCornerRadiusSelected: "$radius_item"
                 itemSpacing: "12,0"
                 listOrientation: "orHorizontal"
-                render: "Listbox"
                 position: "-$genre_pitch,0"
                 scrollbarMode: "showNever"
                 selectionFrame: "none"
@@ -76,21 +75,27 @@
                 source: "genres"
                 transparent: "1"
                 zPosition: "1"
-                children:
-                  - convert:
-                      type: "TemplatedMultiContent"
-                      text: |
-                            {
-                                "template": [
-                                    MultiContentEntryText(pos = (0, 0), size = (260, 34), text = "", backcolor = "md_surface_container_high", backcolor_sel = "md_inverse_surface", cornerRadius = $radius_item),
-                                    MultiContentEntryText(pos = (0, 0), size = (260, 34), font = 0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER|RT_BLEND, text = 0, color = "md_on_surface_variant", color_sel = "md_inverse_on_surface"),
-                                ],
-                                "fonts": [parseFont("md_label_medium")],
-                                "itemHeight": 34,
-                                "itemWidth": 260,
-                                "orientation": "orHorizontal",
-                            }
-            - widget:
+                item:
+                  height: 34
+                  fonts: ["md_label_medium"]
+                  width: 260
+                  itemWidth: 260
+                  orientation: "orHorizontal"
+                  columns: [260]
+                  body:
+                    - row:
+                        - cell:
+                            children:
+                              - rect: {backgroundColor: "md_surface_container_high", backgroundColorSelected: "md_inverse_surface", cornerRadius: "$radius_item"}
+                              - text:
+                                  font: "md_label_medium"
+                                  halign: "center"
+                                  valign: "center"
+                                  flags: RT_BLEND
+                                  value: 0
+                                  color: "md_on_surface_variant"
+                                  color_sel: "md_inverse_on_surface"
+            - list:
                 backgroundColor: "md_surface"
                 backgroundColorSelected: "md_inverse_surface"
                 foregroundColor: "md_on_surface_variant"
@@ -103,7 +108,6 @@
                 itemCornerRadiusSelected: "$radius_item"
                 itemSpacing: "12,0"
                 listOrientation: "orHorizontal"
-                render: "Listbox"
                 position: "-$genre_pitch,0"
                 scrollbarMode: "showNever"
                 selectionFrame: "none"
@@ -111,20 +115,26 @@
                 source: "bouquets"
                 transparent: "1"
                 zPosition: "1"
-                children:
-                  - convert:
-                      type: "TemplatedMultiContent"
-                      text: |
-                            {
-                                "template": [
-                                    MultiContentEntryText(pos = (0, 0), size = (260, 34), text = "", backcolor = "md_surface_container_high", backcolor_sel = "md_inverse_surface", cornerRadius = $radius_item),
-                                    MultiContentEntryText(pos = (0, 0), size = (260, 34), font = 0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER|RT_BLEND, text = 0, color = "md_on_surface_variant", color_sel = "md_inverse_on_surface"),
-                                ],
-                                "fonts": [parseFont("md_label_medium")],
-                                "itemHeight": 34,
-                                "itemWidth": 260,
-                                "orientation": "orHorizontal",
-                            }
+                item:
+                  height: 34
+                  fonts: ["md_label_medium"]
+                  width: 260
+                  itemWidth: 260
+                  orientation: "orHorizontal"
+                  columns: [260]
+                  body:
+                    - row:
+                        - cell:
+                            children:
+                              - rect: {backgroundColor: "md_surface_container_high", backgroundColorSelected: "md_inverse_surface", cornerRadius: "$radius_item"}
+                              - text:
+                                  font: "md_label_medium"
+                                  halign: "center"
+                                  valign: "center"
+                                  flags: RT_BLEND
+                                  value: 0
+                                  color: "md_on_surface_variant"
+                                  color_sel: "md_inverse_on_surface"
       - space: 19
       - cell:
           height: 308

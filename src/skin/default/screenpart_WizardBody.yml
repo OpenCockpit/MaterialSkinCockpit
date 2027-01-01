@@ -1,0 +1,8 @@
+# the wizards (StartWizard, NetworkWizard): the step at the left, the remote control at the right
+- param: {name: "size"}
+- include:
+    file: "screenpart_SplitBody"
+    left_part: "screenpart_WizardBodyLeft"
+    right_part: "screenpart_WizardBodyRight"
+    # the right part is as wide as the picture of the remote control
+    left_width: "$width-154-2*$panel_padding-$panel_gap"

@@ -3,19 +3,27 @@
 - table:
     size: "$size"
     columns: ["*"]
-    rows: ["*", 72]
+    rows: ["*", "$panel_padding+$panel_gap", 72]
     body:
       - row:
           - cell:
               children:
                 - include:
                     file: "screenpart_SplitBody"
-                    list_part: "screenpart_AdapterSetupBodyList"
-                    info_part: "screenpart_AdapterSetupBodyInfo"
+                    left_part: "screenpart_AdapterSetupBodyLeft"
+                    right_part: "screenpart_AdapterSetupBodyRight"
+                    panel_bottom: "$panel_padding"
+      - row:
+          - cell: {}
       - row:
           # the description
           - cell:
               children:
+                # its surface
+                - include:
+                    file: "screenpart_BodyPanel"
+                    gap_top: "$panel_gap"
+                    panel_bottom: "$window_large_padding_bottom"
                 - widget:
                     font: "md_body_medium"
                     foregroundColor: "md_primary"

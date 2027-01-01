@@ -540,6 +540,16 @@ skin:
     - include:
         file: "screen_Standby"
     - include:
+        file: "screen_StartWizard"
+    - include:
+        file: "screen_NetworkWizard"
+    - include:
+        file: "screen_VideoWizard"
+    - include:
+        file: "screen_LanguageWizard"
+    - include:
+        file: "screen_InstallWizardIpkgUpdater"
+    - include:
         file: "screen_AdapterSetup"
     - include:
         file: "screen_NetworkAdapterTest"

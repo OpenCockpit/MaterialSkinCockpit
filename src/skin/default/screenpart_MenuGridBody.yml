@@ -18,7 +18,7 @@
       - row:
           - cell:
               children:
-                - widget:
+                - list:
                     backgroundColorSelected: "md_inverse_surface"
                     foregroundColorSelected: "md_inverse_on_surface"
                     itemCornerRadius: "$radius_item"
@@ -26,20 +26,38 @@
                     render: "COCGridListbox"
                     size: "100%,100%"
                     source: "menu"
-                    children:
-                      - convert:
-                          type: "TemplatedMultiContent"
-                          text: |
-                                    {
-                                        "template": [
-                                            MultiContentEntryPixmapAlphaBlend(pos = (71, 14), size = (96, 96), png = 5, flags = BT_SCALE|BT_KEEP_ASPECT_RATIO|BT_HALIGN_CENTER|BT_VALIGN_CENTER),
-                                            MultiContentEntryText(pos = (6, 118), size = (226, 68), font = 0, flags = RT_HALIGN_CENTER|RT_VALIGN_TOP|RT_WRAP, text = 0),
-                                        ],
-                                        "fonts": [parseFont("md_body_medium")],
-                                        "itemHeight": 190,
-                                        "itemWidth": 238,
-                                        "orientation": "orGrid",
-                                    }
+                    item:
+                      height: 190
+                      fonts: ["md_body_medium"]
+                      width: 238
+                      itemWidth: 238
+                      orientation: "orGrid"
+                      padding: "6,6,14,4"
+                      columns: [226]
+                      rows: [96, 68]
+                      spacing: "0,8"
+                      body:
+                        - row:
+                            # the icon
+                            - cell:
+                                halign: "center"
+                                children:
+                                  - icon:
+                                      size: "96,96"
+                                      halign: "center"
+                                      valign: "center"
+                                      flags: BT_SCALE|BT_KEEP_ASPECT_RATIO
+                                      value: 5
+                        - row:
+                            # the name of the entry
+                            - cell:
+                                children:
+                                  - text:
+                                      font: "md_body_medium"
+                                      halign: "center"
+                                      valign: "top"
+                                      flags: RT_WRAP
+                                      value: 0
       - row:
           - cell: {}
       # the description of the selected entry

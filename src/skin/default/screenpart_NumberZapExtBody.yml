@@ -1,14 +1,16 @@
 # the content of the screen NumberZapExt
 - param: {name: "size"}
-- ePixmap:
-    alphatest: "blend"
-    pixmap: "extzap_bg.png"
-    size: "860,155"
+# the panel: a surface in a border of 2
+- eLabel:
+    backgroundColor: "md_surface_container_high"
+    cornerRadius: "$radius_dialog"
+    size: "$size"
     zPosition: "-12"
-- ePixmap:
-    alphatest: "blend"
-    pixmap: "extzap_overlay.png"
-    size: "856,151"
+- eLabel:
+    backgroundColor: "md_surface"
+    cornerRadius: "$radius_panel"
+    position: "2,2"
+    size: "$width-4,$height-4"
     zPosition: "-11"
 # the picon of the channel, its number and name next to it
 - table:

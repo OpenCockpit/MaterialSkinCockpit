@@ -1,0 +1,89 @@
+# the selected event of the EPG of a bouquet: picon, picture of the service, time, name, description
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: ["*"]
+    rows: [252, 49, 61, 490]
+    body:
+      - row:
+          # the picon, the picture of the service
+          - cell:
+              children:
+                - table:
+                    columns: [220, "*", 354]
+                    rows: [200]
+                    padding: "25,0,26,0"
+                    body:
+                      - row:
+                          - cell:
+                              valign: "center"
+                              children:
+                                - widget:
+                                    render: "Picon"
+                                    size: "100%,132"
+                                    source: "Service"
+                                    zPosition: "12"
+                                    children:
+                                      - convert:
+                                          type: "ServiceName"
+                                          text: "Reference"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - include:
+                                    file: "screenpart_Pig"
+                                    size: "354,200"
+      - row:
+          # the time of the event
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_container_low"
+                    font: "md_title_small_emphasized"
+                    render: "Label"
+                    size: "160,100%"
+                    source: "Event"
+                    transparent: "1"
+                    valign: "center"
+                    children:
+                      - convert:
+                          nostrip: "1"
+                          type: "EventName"
+                          text: "  •  ,TIMERANGE"
+      - row:
+          # its name
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_container_low"
+                    font: "md_title_large"
+                    foregroundColor: "md_primary"
+                    halign: "left"
+                    noWrap: "1"
+                    render: "Label"
+                    size: "645,100%"
+                    source: "Event"
+                    transparent: "1"
+                    valign: "center"
+                    children:
+                      - convert:
+                          type: "EventName"
+                          text: "Name"
+      - row:
+          # its description
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_container_low"
+                    font: "md_body_large"
+                    halign: "left"
+                    options: "movetype=swimming,direction=top,startdelay=4000,pause=3000,steptime=50,pagelength=0,wrap,repeat=1"
+                    render: "COCRunningText"
+                    size: "645,100%"
+                    source: "Event"
+                    transparent: "1"
+                    valign: "top"
+                    children:
+                      - convert:
+                          type: "EventName"
+                          text: "FullDescription"

@@ -1,0 +1,53 @@
+# the movies, the overlay over them, the pager
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: ["*"]
+    rows: ["($height-25)//$list_item_height*$list_item_height", "*", 25]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "$panel_color"
+                    font: "md_body_medium"
+                    halign: "center"
+                    name: "overlay"
+                    shadowColor: "md_shadow"
+                    shadowOffset: "-1,-1"
+                    valign: "center"
+                    zPosition: "12"
+                - list:
+                    backgroundColor: "$panel_color"
+                    itemCornerRadius: "$radius_item"
+                    size: "100%,100%"
+                    source: "list"
+                    item:
+                      height: "$list_item_height"
+                      fonts: ["md_body_large"]
+                      padding: "$list_indent,0"
+                      columns: [30, 10, 1250]
+                      body:
+                        - row:
+                            # the icon
+                            - cell:
+                                children:
+                                  - icon: {position: "0,8", size: "30,30", flags: BT_SCALE|BT_KEEP_ASPECT_RATIO, value: 2}
+                            - cell: {}
+                            # the film
+                            - cell:
+                                children:
+                                  - text:
+                                      size: "100%,45"
+                                      font: "md_body_large"
+                                      halign: "left"
+                                      valign: "center"
+                                      value: 1
+      - row:
+          - cell: {}
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    connection: "list"

@@ -1,0 +1,28 @@
+# the poster in its frame, at the end
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: ["*", 302]
+    rows: [447]
+    body:
+      - row:
+          - cell: {}
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "$panel_color"
+                    cornerRadius: "$radius_poster_frame"
+                    widgetBorderColor: "md_outline_variant"
+                    widgetBorderWidth: "1"
+                - table:
+                    columns: [300]
+                    rows: [445]
+                    padding: "1"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    cornerRadius: "$radius_poster"
+                                    name: "poster"
+                                    zPosition: "12"

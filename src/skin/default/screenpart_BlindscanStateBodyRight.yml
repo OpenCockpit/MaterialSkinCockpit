@@ -1,0 +1,17 @@
+# what to do next
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_medium"
+                    foregroundColor: "md_on_surface"
+                    halign: "center"
+                    name: "post_action"
+                    transparent: "1"
+                    valign: "top"

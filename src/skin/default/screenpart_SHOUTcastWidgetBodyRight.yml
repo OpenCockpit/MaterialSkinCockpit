@@ -1,0 +1,60 @@
+# the cover; under it the title, the station and the console text
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: ["*", 750]
+                    rows: [580]
+                    body:
+                      - row:
+                          - cell: {}
+                          - cell:
+                              children:
+                                - widget:
+                                    alphatest: "on"
+                                    halign: "left"
+                                    name: "cover"
+                                    valign: "center"
+                                    zPosition: "2"
+                - table:
+                    columns: [720]
+                    rows: [100, 68, 62]
+                    padding: "0,0,615,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_small"
+                                    foregroundColor: "md_primary"
+                                    halign: "center"
+                                    name: "titel"
+                                    size: "100%,93"
+                                    transparent: "1"
+                                    zPosition: "1"
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_small"
+                                    foregroundColor: "md_secondary"
+                                    halign: "center"
+                                    name: "station"
+                                    size: "100%,62"
+                                    transparent: "1"
+                                    zPosition: "1"
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    font: "md_body_small"
+                                    foregroundColor: "md_error"
+                                    name: "console"
+                                    transparent: "1"
+                                    zPosition: "1"

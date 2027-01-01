@@ -1,0 +1,39 @@
+# the settings of the display, their introduction, the pager
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: ["*"]
+    rows: ["*", 40, 25]
+    padding: "0,0,0,24"
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "$panel_color"
+                    enableWrapAround: "1"
+                    font: "md_body_medium"
+                    foregroundColor: "md_on_surface_variant"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "$panel_color"
+                    font: "md_body_small"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    noWrap: "1"
+                    render: "Label"
+                    source: "introduction"
+                    valign: "center"
+                    zPosition: "2"
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    connection: "config"
+                    pager_max_pages: "12"

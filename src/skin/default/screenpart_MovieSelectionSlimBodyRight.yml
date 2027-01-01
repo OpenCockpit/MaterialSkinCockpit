@@ -1,0 +1,147 @@
+# the selected recording: picon and picture of the service, the service, the name, time/length/size, the description; under a line the
+# free disk space
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: ["*"]
+    rows: [305, 40, 9, 43, 8, 40, 30, 280, 55, 2, 26, 38]
+    body:
+      - row:
+          # the picon, the picture of the service
+          - cell:
+              children:
+                - table:
+                    columns: [200, "*", 435]
+                    rows: [248]
+                    body:
+                      - row:
+                          - cell:
+                              valign: "center"
+                              children:
+                                - widget:
+                                    render: "Picon"
+                                    size: "100%,120"
+                                    source: "Service"
+                                    zPosition: "12"
+                                    children:
+                                      - convert:
+                                          type: "ServiceName"
+                                          text: "Reference"
+                          - cell: {}
+                          - cell:
+                              children:
+                                - include:
+                                    file: "screenpart_Pig"
+                                    size: "435,248"
+      - row:
+          # the service of the recording
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "$panel_color"
+                    font: "md_headline_small_emphasized"
+                    foregroundColor: "md_on_surface"
+                    halign: "left"
+                    render: "Label"
+                    size: "610,100%"
+                    source: "Service"
+                    valign: "center"
+                    children:
+                      - convert:
+                          type: "MovieInfo"
+                          text: "RecordServiceName"
+      - row:
+          - cell: {}
+      - row:
+          # its name
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "$panel_color"
+                    font: "md_title_large"
+                    foregroundColor: "md_primary"
+                    halign: "left"
+                    render: "Label"
+                    size: "610,100%"
+                    source: "Service"
+                    transparent: "1"
+                    valign: "center"
+                    children:
+                      - convert:
+                          type: "EventName"
+                          text: "Name"
+      - row:
+          - cell: {}
+      - row:
+          # its time, length and size
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "$panel_color"
+                    font: "md_body_medium"
+                    foregroundColor: "md_primary"
+                    halign: "left"
+                    render: "Label"
+                    source: "Service"
+                    valign: "center"
+                    children:
+                      - convert:
+                          nostrip: "1"
+                          type: "MovieInfo"
+                          text: "  •  ,TIMECREATED,DURATION,FILESIZE"
+      - row:
+          - cell: {}
+      - row:
+          # its description
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_container_low"
+                    font: "md_body_large"
+                    halign: "left"
+                    options: "movetype=swimming,direction=top,startdelay=4000,pause=3000,steptime=50,pagelength=0,wrap,repeat=1"
+                    render: "COCRunningText"
+                    source: "Service"
+                    transparent: "1"
+                    valign: "top"
+                    children:
+                      - convert:
+                          type: "EventName"
+                          text: "ExtendedDescription"
+      - row:
+          - cell: {}
+      - row:
+          # a line
+          - cell:
+              children:
+                - eLabel:
+                    backgroundColor: "md_outline_variant"
+                    text: ""
+      - row:
+          - cell: {}
+      - row:
+          # the free disk space
+          - cell:
+              children:
+                - table:
+                    columns: [32, 555]
+                    rows: ["*"]
+                    spacing: "23,0"
+                    body:
+                      - row:
+                          - cell:
+                              valign: "center"
+                              children:
+                                - ePixmap:
+                                    alphatest: "blend"
+                                    pixmap: "icons/hddfree.png"
+                                    scale: "1"
+                                    size: "100%,32"
+                                    zPosition: "1"
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "$panel_color"
+                                    font: "md_body_large"
+                                    halign: "left"
+                                    name: "freeDiskSpace"

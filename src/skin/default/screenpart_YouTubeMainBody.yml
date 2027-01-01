@@ -9,26 +9,55 @@
       - row:
           - cell:
               children:
-                - widget:
+                - list:
                     itemCornerRadius: "$radius_item"
-                    render: "Listbox"
                     size: "100%,($height-15)/108*108"
                     source: "list"
                     transparent: "0"
-                    children:
-                      - convert:
-                          type: "TemplatedMultiContent"
-                          text: |
-                                    {
-                                        "template": [
-                                            MultiContentEntryPixmapAlphaTest(pos=($list_indent,0), flags=BT_SCALE, size=(150,108), png=2), # Thumbnail
-                                                                                                                    MultiContentEntryText(pos=($list_indent+165,1), size=(862,78), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER|RT_WRAP, text=3), # Title
-                                                                                                                    MultiContentEntryText(pos=($list_indent+180,75), size=(300,33), font=1, flags=RT_HALIGN_LEFT, text=4), # Views
-                                                                                                                    MultiContentEntryText(pos=($list_indent+540,75), size=(300,33), font=1, flags=RT_HALIGN_LEFT, text=5), # Duration
-                                        ],
-                                        "fonts": [parseFont("md_body_large"), parseFont("md_body_small")],
-                                        "itemHeight": 108
-                                    }
+                    item:
+                      height: 108
+                      fonts: ["md_body_large", "md_body_small"]
+                      padding: "$list_indent,0"
+                      columns: [150, 15, 15, 300, 60, 300, 187]
+                      rows: [75, 33]
+                      body:
+                        - row:
+                            # the thumbnail
+                            - cell:
+                                rowspan: 2
+                                children:
+                                  - icon: {size: "150,108", flags: BT_SCALE, variant: "AlphaTest", value: 2}
+                            - cell: {}
+                            # the title
+                            - cell:
+                                colspan: 5
+                                children:
+                                  - text:
+                                      position: "0,1"
+                                      size: "100%,78"
+                                      font: "md_body_large"
+                                      halign: "left"
+                                      valign: "center"
+                                      flags: RT_WRAP
+                                      value: 3
+                        - row:
+                            - cell: {}
+                            - cell: {}
+                            # the views
+                            - cell:
+                                children:
+                                  - text:
+                                      font: "md_body_small"
+                                      halign: "left"
+                                      value: 4
+                            - cell: {}
+                            # the duration
+                            - cell:
+                                children:
+                                  - text:
+                                      font: "md_body_small"
+                                      halign: "left"
+                                      value: 5
                 - widget:
                     font: "md_body_large"
                     halign: "center"

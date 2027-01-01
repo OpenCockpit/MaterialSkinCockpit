@@ -1,0 +1,7 @@
+screen:
+  name: "NetworkWizard"
+  title: "Network wizard"
+  children:
+    - include:
+        file: "screenpart_ScreenWizard"
+        content: "screenpart_WizardBody"

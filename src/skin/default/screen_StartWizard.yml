@@ -1,0 +1,7 @@
+# also the skin of VuWizard, RestoreWizard and UserInterfacePositionerWizard (skinName in enigma2)
+screen:
+  name: "StartWizard"
+  children:
+    - include:
+        file: "screenpart_ScreenWizard"
+        content: "screenpart_WizardBody"

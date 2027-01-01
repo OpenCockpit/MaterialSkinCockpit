@@ -1,0 +1,25 @@
+# the poster, the status
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: ["*"]
+    rows: [470, 300]
+    spacing: "0,20"
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    alphatest: "blend"
+                    backgroundColor: "md_transparent"
+                    name: "poster"
+                    transparent: "1"
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "$panel_color"
+                    font: "md_body_small"
+                    halign: "center"
+                    name: "statusbar"
+                    valign: "top"

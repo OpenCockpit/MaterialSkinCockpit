@@ -1,0 +1,59 @@
+# the language wizard: the text and the list of the languages with its page indicator
+- param: {name: "size"}
+- table:
+    size: "$size"
+    columns: ["*"]
+    rows: [200, 12, "10*$list_item_height", 2, 25, "*"]
+    body:
+      - row:
+          # the text
+          - cell:
+              children:
+                - widget:
+                    font: "md_title_large"
+                    name: "text"
+                    transparent: "1"
+                    valign: "center"
+      - row:
+          - cell: {}
+      - row:
+          # the languages: the flag and the name
+          - cell:
+              children:
+                - list:
+                    backgroundColor: "$panel_color"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    source: "languages"
+                    item:
+                      height: "$list_item_height"
+                      fonts: ["md_body_medium"]
+                      padding: "$list_indent,0"
+                      columns: [60, 40, 500]
+                      body:
+                        - row:
+                            # the flag
+                            - cell:
+                                valign: "center"
+                                children:
+                                  - icon: {size: "60,40", variant: "NoAlpha", value: 2}
+                            - cell: {}
+                            # the language
+                            - cell:
+                                children:
+                                  - text:
+                                      font: "md_body_medium"
+                                      halign: "left"
+                                      valign: "center"
+                                      value: 1
+      - row:
+          - cell: {}
+      - row:
+          # their page indicator
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    connection: "languages"
+      - row:
+          - cell: {}

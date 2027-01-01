@@ -10,26 +10,40 @@
       - row:
           - cell:
               children:
-                - widget:
+                - list:
                     itemCornerRadius: "$radius_item"
                     listOrientation: "orGrid"
                     render: "COCGridListbox"
                     size: "$width,8*95"
                     source: "list"
-                    children:
-                      - convert:
-                          type: "TemplatedMultiContent"
-                          text: |
-                                    {
-                                        "template": [
-                                            MultiContentEntryText(pos = ($list_indent, 12), size = ($width//2-2*$list_indent, 36), font = 0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = 1),
-                                            MultiContentEntryText(pos = ($list_indent, 48), size = ($width//2-2*$list_indent, 32), font = 1, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = 2),
-                                        ],
-                                        "fonts": [parseFont("md_body_large"), parseFont("md_body_small")],
-                                        "itemHeight": 95,
-                                        "itemWidth": $width//2,
-                                        "orientation": "orGrid",
-                                    }
+                    item:
+                      height: 95
+                      fonts: ["md_body_large", "md_body_small"]
+                      width: "$width//2"
+                      itemWidth: "$width//2"
+                      orientation: "orGrid"
+                      padding: "$list_indent,$list_indent,12,15"
+                      columns: ["*"]
+                      rows: [36, 32]
+                      body:
+                        - row:
+                            # the name of the plugin
+                            - cell:
+                                children:
+                                  - text:
+                                      font: "md_body_large"
+                                      halign: "left"
+                                      valign: "center"
+                                      value: 1
+                        - row:
+                            # its description
+                            - cell:
+                                children:
+                                  - text:
+                                      font: "md_body_small"
+                                      halign: "left"
+                                      valign: "center"
+                                      value: 2
       - row:
           - cell:
               children:
