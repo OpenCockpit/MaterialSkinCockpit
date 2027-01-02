@@ -3,4 +3,4 @@ screen:
   children:
     - include:
         file: "screenpart_ScreenLarge"
-        content: "screenpart_NetworkInadynLogBody"
+        content: "screenpart_NetworkLogBody"

@@ -1,8 +1,11 @@
 # the information about a network adapter, one column: an introduction, the addresses (IP, mask, gateway, the name servers, the adapter: a name, its value),
 # at the bottom a second introduction
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
     size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
     columns: [190, "*"]
     rows: [36, 14, 40, 40, 40, 40, 40, 40, "*", 80]
     body:

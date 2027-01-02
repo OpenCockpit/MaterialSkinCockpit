@@ -2,7 +2,6 @@
 - include:
     file: "screenpart_ListPagerInfo"
     info_source: "introduction"
-    list_gap: "10"
     list_source: "config"
     list_template: "screenpart_UserManagerList"
     row_height: "$list_item_height_double"

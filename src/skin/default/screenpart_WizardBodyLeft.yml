@@ -1,8 +1,11 @@
 # the step of a wizard: its text; under it the choices (a list, or the settings of the step over it: the wizard fills one of them) with their page
 # indicator; the language at the bottom
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
     size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
     columns: ["*"]
     rows: [320, 12, "6*$list_item_height", 2, 25, "*", 50]
     body:
@@ -30,6 +33,7 @@
                     children:
                       - include:
                           file: "screenpart_RowText"
+                          size: "$width-2*$window_padding_x,$list_item_height"
                           row_text: "0"
                 - widget:
                     font: "md_body_medium"

@@ -3,8 +3,8 @@ screen:
   title: "Edit AutoTimer Filters"
   children:
     - include:
-        file: "screen_AutoTimerServiceEditor"
+        file: "screenpart_ScreenLarge"
+        content: "screenpart_AutoTimerServiceEditorBody"
     - include:
-        file: "screenpart_AutoTimerFilterEditorBody"
-        position: "1824,396"
-        size: "80,0"
+        file: "screenpart_HelpWindow"
+        position: "0,300"

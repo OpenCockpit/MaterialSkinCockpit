@@ -5,4 +5,4 @@
     left_part: "screenpart_VideoWizardBodyLeft"
     right_part: "screenpart_WizardBodyRight"
     # the right part is as wide as the picture of the remote control
-    left_width: "$width-154-2*$panel_padding-$panel_gap"
+    left_width: "$width-154-2*$window_padding_x-$panel_gap"

@@ -1,9 +1,12 @@
 # the three displays, with their names; the version, the library and the about at the bottom
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
     size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
     columns: ["*"]
-    rows: ["$width*540/922", 20, 215, "*", 34]
+    rows: ["($width-2*$window_padding_x)*540//922", 20, 215, "*", 34]
     body:
       # the first display, its name over it
       - row:

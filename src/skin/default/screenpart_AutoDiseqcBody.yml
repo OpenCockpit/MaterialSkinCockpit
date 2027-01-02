@@ -10,7 +10,6 @@
               rowspan: 2
               children:
                 - ePixmap:
-                    alphatest: "blend"
                     pixmap: "icons/scan-s.png"
                     zPosition: "2"
           - cell: {}

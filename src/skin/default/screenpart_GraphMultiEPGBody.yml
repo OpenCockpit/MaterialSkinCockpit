@@ -38,7 +38,6 @@
                               valign: "center"
                               children:
                                 - ePixmap:
-                                    alphatest: "blend"
                                     pixmap: "icons/clock_22.png"
                                     size: "100%,22"
                                     zPosition: "2"
@@ -103,7 +102,6 @@
                           - cell:
                               children:
                                 - widget:
-                                    alphatest: "blend"
                                     name: "timeline_now"
                                     pixmap: "window/timeline-now.png"
                                     scale: "1"

@@ -9,10 +9,8 @@
           - cell:
               children:
                 - ePixmap:
-                    alphatest: "blend"
                     pixmap: "buttons/key_prev.png"
           - cell:
               children:
                 - ePixmap:
-                    alphatest: "blend"
                     pixmap: "buttons/key_next.png"

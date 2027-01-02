@@ -5,4 +5,4 @@ screen:
   title: "Message"
   children:
     - include:
-        file: "screen_MessageBoxSimple"
+        file: "screenpart_MessageBoxPopup"

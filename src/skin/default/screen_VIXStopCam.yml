@@ -2,4 +2,5 @@ screen:
   name: "VIXStopCam"
   children:
     - include:
-        file: "screenpart_SoftcamSpinner"
+        file: "screenpart_ScreenMedium"
+        content: "screenpart_SoftcamSpinnerBody"

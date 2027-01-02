@@ -1,6 +1,18 @@
 # the remote control of the wizards: the keys of the step are marked on it
 - param: {name: "size"}
-- include:
-    file: "screenpart_RcPanel"
-    position: "($width-154)//2,($height-500)//2"
-    size: "154,500"
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
+- table:
+    size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              halign: "center"
+              valign: "center"
+              children:
+                - include:
+                    file: "screenpart_RcPanel"
+                    size: "154,500"

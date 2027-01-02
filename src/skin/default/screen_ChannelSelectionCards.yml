@@ -10,5 +10,6 @@ screen:
     - include:
         file: "screenpart_ScreenTransparent"
         content: "screenpart_ChannelCardsBody"
+        topbar: "screenpart_CardsTopBarClock"
     - include:
         file: "screenpart_ChannelCardsOverlayBody"

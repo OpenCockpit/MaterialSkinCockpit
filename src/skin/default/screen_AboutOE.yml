@@ -2,4 +2,5 @@ screen:
   name: "AboutOE"
   children:
     - include:
-        file: "screen_About"
+        file: "screenpart_ScreenLarge"
+        content: "screenpart_AboutBody"

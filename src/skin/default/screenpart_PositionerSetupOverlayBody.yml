@@ -1,0 +1,16 @@
+# the status in the middle of the header
+- param: {name: "size"}
+- table:
+    size: "$width,$height"
+    columns: [330]
+    rows: [37]
+    padding: "($window_large_width-330)/2,0,22,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "md_body_large"
+                    foregroundColor: "md_primary"
+                    halign: "center"
+                    name: "status_bar"

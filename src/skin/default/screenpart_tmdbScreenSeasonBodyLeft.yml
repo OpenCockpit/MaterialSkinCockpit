@@ -1,7 +1,10 @@
 # TMDb, a season: the search, its episodes and their pager, the data and its pager
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
     size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
     columns: ["*"]
     rows: [42, 20, "7*$list_item_height", 15, 25, 62, 246, 24, 25]
     body:

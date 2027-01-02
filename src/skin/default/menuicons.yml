@@ -532,6 +532,12 @@ menuicons:
         image: "menu/iptv.svg"
         key: "iptv_main"
     - menuicon:
+        image: "menu/iptv.svg"
+        key: "iptvmenu"
+    - menuicon:
+        image: "menu/tvshow.svg"
+        key: "freestreamtv"
+    - menuicon:
         image: "menu/multiboot.svg"
         key: "multiboot_slots"
     # MENU > System > Material skin setup (plugin.py)

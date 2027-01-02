@@ -1,0 +1,14 @@
+# the menu key in the key bar
+- param: {name: "size"}
+- table:
+    size: "$width,$height"
+    columns: [36]
+    rows: [26]
+    padding: "1018,0,793,0"
+    body:
+      - row:
+          - cell:
+              children:
+                - ePixmap:
+                    pixmap: "buttons/key_menu.png"
+                    zPosition: "2"

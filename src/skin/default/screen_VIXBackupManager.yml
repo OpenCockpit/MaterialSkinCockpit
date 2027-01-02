@@ -2,4 +2,5 @@ screen:
   name: "VIXBackupManager"
   children:
     - include:
-        file: "screenpart_VixList"
+        file: "screenpart_ScreenLarge"
+        content: "screenpart_VixListBody"

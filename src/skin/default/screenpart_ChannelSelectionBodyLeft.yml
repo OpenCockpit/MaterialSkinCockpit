@@ -1,8 +1,11 @@
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
-    size: "$width,$height"
+    size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
     columns: ["*"]
-    rows: ["$height-77", 77]
+    rows: ["*", 77]
     body:
       - row:
           - cell:

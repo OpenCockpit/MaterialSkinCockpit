@@ -1,13 +1,15 @@
 # The frame of a screen with a window with no surface (the frame "transparent", see card_globals.yml) and its body: a screen_* file hands the body
 # in as content=, the name of the part (without extension) that is placed in the body rectangle of the frame. Like the frames of Common
-# (screenpart_ScreenFull, ...), but the header and the footer are over the picture, on fades.
+# (screenpart_ScreenFull, ...), but the header and the footer are over the picture, on fades. topbar: the part of the header (the title and the clock).
 screen:
   name: "ScreenTransparent"
   children:
     - param: {name: "content"}
     - param: {name: "size"}
+    - param: {name: "topbar", default: "screenpart_CardsTopBar"}
     - include:
         file: "screenpart_WindowTransparent"
+        topbar: "$topbar"
         size: "$window_transparent_width,$window_transparent_height"
     - include:
         file: "$content"

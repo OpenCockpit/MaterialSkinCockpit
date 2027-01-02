@@ -47,7 +47,6 @@
           - cell:
               children:
                 - widget:
-                    alphatest: "blend"
                     name: "AdapterInfo_OK"
                     pixmap: "icons/status_on.png"
                     position: "0,center"
@@ -67,7 +66,6 @@
                     valign: "center"
                     zPosition: "2"
                 - widget:
-                    alphatest: "blend"
                     name: "AdapterInfo"
                     pixmaps: "icons/info_button_off.svg,icons/info_button_on.svg"
                     position: "0,center"
@@ -99,7 +97,6 @@
           - cell:
               children:
                 - widget:
-                    alphatest: "blend"
                     name: "NetworkInfo_Check"
                     pixmaps: "icons/status_on.png,icons/lock_error.png"
                     position: "0,center"
@@ -119,7 +116,6 @@
                     valign: "center"
                     zPosition: "2"
                 - widget:
-                    alphatest: "blend"
                     name: "NetworkInfo"
                     pixmaps: "icons/info_button_off.svg,icons/info_button_on.svg"
                     position: "0,center"
@@ -151,7 +147,6 @@
           - cell:
               children:
                 - widget:
-                    alphatest: "blend"
                     name: "DhcpInfo_Check"
                     pixmaps: "icons/status_on.png,icons/lock_error.png"
                     position: "0,center"
@@ -171,7 +166,6 @@
                     valign: "center"
                     zPosition: "2"
                 - widget:
-                    alphatest: "blend"
                     name: "DhcpInfo"
                     pixmaps: "icons/info_button_off.svg,icons/info_button_on.svg"
                     position: "0,center"
@@ -203,7 +197,6 @@
           - cell:
               children:
                 - widget:
-                    alphatest: "blend"
                     name: "IPInfo_Check"
                     pixmaps: "icons/status_on.png,icons/lock_error.png"
                     position: "0,center"
@@ -223,7 +216,6 @@
                     valign: "center"
                     zPosition: "2"
                 - widget:
-                    alphatest: "blend"
                     name: "IPInfo"
                     pixmaps: "icons/info_button_off.svg,icons/info_button_on.svg"
                     position: "0,center"
@@ -255,7 +247,6 @@
           - cell:
               children:
                 - widget:
-                    alphatest: "blend"
                     name: "DNSInfo_Check"
                     pixmaps: "icons/status_on.png,icons/lock_error.png"
                     position: "0,center"
@@ -275,7 +266,6 @@
                     valign: "center"
                     zPosition: "2"
                 - widget:
-                    alphatest: "blend"
                     name: "DNSInfo"
                     pixmaps: "icons/info_button_off.svg,icons/info_button_on.svg"
                     position: "0,center"

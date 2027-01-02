@@ -1,5 +1,0 @@
-screen:
-  name: "menu_setup"
-  children:
-    - include:
-        file: "screenpart_Menu"

@@ -1,15 +1,16 @@
 # A window with no surface (the frame "transparent", see card_globals.yml): the fades over the picture, the header (the title and the clock) and
 # the footer (the key bar) on them, at the margins of the card screens. The frame is as large as the screen; width x height is its size. A frame
-# (like screenpart_Window): what the screen places after it is relative to the window.
+# (like screenpart_Window): what the screen places after it is relative to the window. topbar: the part with the title and the clock.
 screen:
   frame: "true"
   name: "WindowTransparent"
   children:
     - param: {name: "size"}
+    - param: {name: "topbar", default: "screenpart_CardsTopBar"}
     - include:
         file: "screenpart_CardsFade"
     - include:
-        file: "screenpart_CardsTopBar"
+        file: "$topbar"
         position: "$cards_margin,$cards_top"
         size: "$width-2*$cards_margin,$cards_topbar_height"
     - include:

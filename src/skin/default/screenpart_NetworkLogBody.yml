@@ -1,3 +1,4 @@
+# the log of a network service, a text as large as the body (NetworkInadynLog, NetworkVpnLog)
 - param: {name: "size"}
 - table:
     size: "$width,$height"

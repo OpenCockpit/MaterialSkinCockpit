@@ -1,7 +1,10 @@
 # the poster in its frame, at the end
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
     size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
     columns: ["*", 302]
     rows: [447]
     body:

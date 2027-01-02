@@ -1,19 +1,10 @@
-# The top line of a card screen: the title at the left, which takes what is left, and the clock at the right end.
+# The top line of a card screen that shows its title elsewhere (the channel list: in the line above the event): only the clock, where
+# screenpart_CardsTopBar has it.
 - param: {name: "size"}
 - hbox:
     size: "$size"
     body:
-      - widget:
-          backgroundColor: "md_surface"
-          font: "md_title_small_emphasized"
-          foregroundColor: "md_primary"
-          render: "Label"
-          source: "Title"
-          transparent: "1"
-          valign: "center"
-          width: "*"
-          zPosition: "1"
-      - space: 24
+      - space: "*"
       - widget:
           backgroundColor: "md_surface"
           font: "md_title_medium_emphasized"

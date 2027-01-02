@@ -3,4 +3,5 @@ screen:
   title: "Channel Selection"
   children:
     - include:
-        file: "screen_ChannelSelection"
+        file: "screenpart_ScreenFull"
+        content: "screenpart_ChannelSelectionBody"

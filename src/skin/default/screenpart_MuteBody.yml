@@ -17,7 +17,6 @@
                     widgetBorderWidth: "2"
                     zPosition: "-11"
                 - ePixmap:
-                    alphatest: "blend"
                     pixmap: "icons/mute.svg"
                     size: "50,50"
                     zPosition: "12"

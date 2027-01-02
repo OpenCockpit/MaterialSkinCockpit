@@ -1,7 +1,10 @@
 # the EPG of the services of a bouquet: the date, the now/next/more buttons, the list of the events (and over it the bouquets)
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
     size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
     columns: [120, 225, 90, 225, 90, 225, "*"]
     rows: [43, 89, "*"]
     body:
@@ -25,15 +28,13 @@
               valign: "center"
               children:
                 - widget:
-                    alphatest: "blend"
                     name: "now_button"
-                    pixmap: "border/epg_off.png"
+                    pixmap: "epg/button_off.png"
                     size: "100%,50"
                     zPosition: "2"
                 - widget:
-                    alphatest: "blend"
                     name: "now_button_sel"
-                    pixmap: "border/epg_now_on.png"
+                    pixmap: "epg/button_on.png"
                     size: "100%,50"
                     zPosition: "3"
                 - widget:
@@ -53,15 +54,13 @@
               valign: "center"
               children:
                 - widget:
-                    alphatest: "blend"
                     name: "next_button"
-                    pixmap: "border/epg_off.png"
+                    pixmap: "epg/button_off.png"
                     size: "100%,50"
                     zPosition: "2"
                 - widget:
-                    alphatest: "blend"
                     name: "next_button_sel"
-                    pixmap: "border/epg_next_on.png"
+                    pixmap: "epg/button_on.png"
                     size: "100%,50"
                     zPosition: "3"
                 - widget:
@@ -81,15 +80,13 @@
               valign: "center"
               children:
                 - widget:
-                    alphatest: "blend"
                     name: "more_button"
-                    pixmap: "border/epg_off.png"
+                    pixmap: "epg/button_off.png"
                     size: "100%,50"
                     zPosition: "2"
                 - widget:
-                    alphatest: "blend"
                     name: "more_button_sel"
-                    pixmap: "border/epg_next_on.png"
+                    pixmap: "epg/button_on.png"
                     size: "100%,50"
                     zPosition: "3"
                 - widget:

@@ -1,117 +1,128 @@
 # the keys of the help, their page indicator
 - param: {name: "size"}
-- include:
-    file: "screenpart_Pager"
-    connection: "list"
-    position: "0,$height-27"
-    size: "1200,25"
-- list:
-    backgroundColor: "$panel_color"
-    conditional: "indicatorU0"
-    itemCornerRadius: "$radius_item"
-    size: "1300,13*57"
-    source: "list"
-    transparent: "0"
-    fonts: ["md_headline_medium", "md_title_large"]
-    items:
-      # simple help without headings - data: 1 the help text
-      default:
-        height: 57
-        padding: "$list_indent,0"
-        columns: [1100]
-        body:
-          - row:
-              - cell:
-                  children:
-                    - text:
-                        position: "0,6"
-                        size: "100%,57"
-                        font: "md_title_large"
-                        halign: "left"
-                        valign: "top"
-                        value: 1
-      # simple help with headings - data of a heading: 1 the heading; of a help entry: 2 the help text
-      default+headings:
-        height: 57
-        padding: "$list_indent,0"
-        columns: [1100]
-        body:
-          - row:
-              # one of the two
-              - cell:
-                  children:
-                    - text:
-                        position: "0,6"
-                        size: "100%,57"
-                        font: "md_headline_medium"
-                        halign: "left"
-                        valign: "top"
-                        value: 1
-                    - text:
-                        position: "30,6"
-                        size: "1070,57"
-                        font: "md_title_large"
-                        halign: "left"
-                        valign: "top"
-                        value: 2
-      # extended help without headings - data: 1 the help text, 2 the extended help text
-      extended:
-        height: 86
-        padding: "$list_indent,0"
-        columns: [1100]
-        rows: [45, 40]
-        body:
-          - row:
-              - cell:
-                  children:
-                    - text:
-                        font: "md_headline_medium"
-                        halign: "left"
-                        valign: "top"
-                        value: 1
-          - row:
-              - cell:
-                  children:
-                    - text:
-                        font: "md_headline_medium"
-                        halign: "left"
-                        valign: "top"
-                        value: 2
-                        color: "md_on_surface_variant"
-      # extended help with headings - data of a heading: 1 the heading; of a help entry: 2 the help text, 3 the extended help text
-      extended+headings:
-        height: 86
-        padding: "$list_indent,0"
-        columns: [30, 1070]
-        rows: [45, 40]
-        body:
-          - row:
-              # the heading, in the middle of the two lines
-              - cell:
-                  children:
-                    - text:
-                        position: "0,14"
-                        size: "1100,48"
-                        font: "md_headline_medium"
-                        halign: "left"
-                        valign: "top"
-                        value: 1
-              # the help text
-              - cell:
-                  children:
-                    - text:
-                        font: "md_headline_medium"
-                        halign: "left"
-                        valign: "top"
-                        value: 2
-          - row:
-              - cell: {}
-              # the extended help text
-              - cell:
-                  children:
-                    - text:
-                        font: "md_headline_medium"
-                        halign: "left"
-                        valign: "top"
-                        value: 3
-                        color: "md_on_surface_variant"
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
+- table:
+    size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - include:
+                    file: "screenpart_Pager"
+                    connection: "list"
+                    position: "0,$cheight-27"
+                    size: "1200,25"
+                - list:
+                    backgroundColor: "$panel_color"
+                    conditional: "indicatorU0"
+                    itemCornerRadius: "$radius_item"
+                    size: "1300,13*57"
+                    source: "list"
+                    transparent: "0"
+                    fonts: ["md_headline_medium", "md_title_large"]
+                    items:
+                      # simple help without headings - data: 1 the help text
+                      default:
+                        height: 57
+                        padding: "$list_indent,0"
+                        columns: [1100]
+                        body:
+                          - row:
+                              - cell:
+                                  children:
+                                    - text:
+                                        position: "0,6"
+                                        size: "100%,57"
+                                        font: "md_title_large"
+                                        halign: "left"
+                                        valign: "top"
+                                        value: 1
+                      # simple help with headings - data of a heading: 1 the heading; of a help entry: 2 the help text
+                      default+headings:
+                        height: 57
+                        padding: "$list_indent,0"
+                        columns: [1100]
+                        body:
+                          - row:
+                              # one of the two
+                              - cell:
+                                  children:
+                                    - text:
+                                        position: "0,6"
+                                        size: "100%,57"
+                                        font: "md_headline_medium"
+                                        halign: "left"
+                                        valign: "top"
+                                        value: 1
+                                    - text:
+                                        position: "30,6"
+                                        size: "1070,57"
+                                        font: "md_title_large"
+                                        halign: "left"
+                                        valign: "top"
+                                        value: 2
+                      # extended help without headings - data: 1 the help text, 2 the extended help text
+                      extended:
+                        height: 86
+                        padding: "$list_indent,0"
+                        columns: [1100]
+                        rows: [45, 40]
+                        body:
+                          - row:
+                              - cell:
+                                  children:
+                                    - text:
+                                        font: "md_headline_medium"
+                                        halign: "left"
+                                        valign: "top"
+                                        value: 1
+                          - row:
+                              - cell:
+                                  children:
+                                    - text:
+                                        font: "md_headline_medium"
+                                        halign: "left"
+                                        valign: "top"
+                                        value: 2
+                                        color: "md_on_surface_variant"
+                      # extended help with headings - data of a heading: 1 the heading; of a help entry: 2 the help text, 3 the extended help text
+                      extended+headings:
+                        height: 86
+                        padding: "$list_indent,0"
+                        columns: [30, 1070]
+                        rows: [45, 40]
+                        body:
+                          - row:
+                              # the heading, in the middle of the two lines
+                              - cell:
+                                  children:
+                                    - text:
+                                        position: "0,14"
+                                        size: "1100,48"
+                                        font: "md_headline_medium"
+                                        halign: "left"
+                                        valign: "top"
+                                        value: 1
+                              # the help text
+                              - cell:
+                                  children:
+                                    - text:
+                                        font: "md_headline_medium"
+                                        halign: "left"
+                                        valign: "top"
+                                        value: 2
+                          - row:
+                              - cell: {}
+                              # the extended help text
+                              - cell:
+                                  children:
+                                    - text:
+                                        font: "md_headline_medium"
+                                        halign: "left"
+                                        valign: "top"
+                                        value: 3
+                                        color: "md_on_surface_variant"

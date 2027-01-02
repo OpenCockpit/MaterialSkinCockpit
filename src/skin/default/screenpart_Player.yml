@@ -1,12 +1,13 @@
 # the panel of the stock players (MoviePlayer, DVDPlayer): the common one of the players (Common screenpart_PlayerPanelBody),
-# with the parts of the stock players in it
+# with the parts of the stock players in it; icon_part: the state of the player and the speed
 screen:
   name: "Player"
   children:
     - param: {name: "size"}
+    - param: {name: "icon_part", default: "screenpart_MoviePlayerIcon"}
     - include:
         file: "screenpart_PlayerPanelBody"
-        icon_part: "screenpart_MoviePlayerIcon"
+        icon_part: "$icon_part"
         title_part: "screenpart_MoviePlayerTitle"
         times_part: "screenpart_MoviePlayerTimes"
         progress_part: "screenpart_MoviePlayerProgress"

@@ -113,7 +113,6 @@
           height: "3*80"
           children:
             - widget:
-                alphatest: "blend"
                 name: "timeline_now"
                 pixmap: "window/card-timeline-now.png"
                 scale: "1"
@@ -169,7 +168,6 @@
                 name: "lab1"
                 position: "0,center"
                 size: "100%,60"
-                transparent: "1"
                 valign: "center"
                 zPosition: "4"
             - widget:

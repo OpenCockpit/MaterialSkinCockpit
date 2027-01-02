@@ -68,9 +68,8 @@
                                           - cell:
                                               children:
                                                 - widget:
-                                                    alphatest: "blend"
                                                     name: "coverArt"
-                                                    pixmap: "no_coverArt.png"
+                                                    pixmap: "icons/no_coverArt.png"
                                                     transparent: "1"
                           - cell:
                               children:

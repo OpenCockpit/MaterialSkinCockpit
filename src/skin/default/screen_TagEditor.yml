@@ -2,4 +2,5 @@ screen:
   name: "TagEditor"
   children:
     - include:
-        file: "screen_MovieTagEditor"
+        file: "screenpart_ScreenLarge"
+        content: "screenpart_MovieTagEditorBody"

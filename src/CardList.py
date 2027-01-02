@@ -224,7 +224,7 @@ def showPager(screen, visible):
 
 def showScreenHeader(screen, visible):
     """The standard header of the windows (the addon ScreenHeader of the overlay of the skin: image, title and path) is for the column list; the cards have the
-    title of the top bar."""
+    title in the line above the event."""
     for key in list(screen):
         addon = screen[key]
         if type(addon).__name__ == "ScreenHeader":
@@ -679,12 +679,12 @@ def updatePath(screen):
 
 def showListTexts(screen, classic):
     """The texts of the selected service above the cards (source ServiceEvent) are shown with the cards only, the ones around the column list
-    (listPath, listChannel, listHelp, listDetails) with that list only. The same goes for its page indicator, and the colour keys of the key bar are shown with the
+    (listPath, listChannel, listHelp, listDetails) with that list only. The title of the screen is in the line above the event (pathline) with the cards,
+    in the header (ScreenHeader) with the column list. The same goes for its page indicator, and the colour keys of the key bar are shown with the
     column list only."""
     showTexts(screen, "ServiceEvent", not classic)
     for name in ("listPath", "listChannel", "listHelp", "listDetails"):
         showTexts(screen, name, classic)
-    showTexts(screen, "Title", False)  # the title of the screen is in the line above the event with the cards, in the header with the column list
     showTexts(screen, "pathline", not classic)
     showTexts(screen, "bouquets", not classic and getattr(screen, "bouquetsShown", False))
     showTexts(screen, "genres", not classic and getattr(screen, "genresShown", False))

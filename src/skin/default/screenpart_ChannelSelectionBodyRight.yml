@@ -1,8 +1,11 @@
 # the selected service of the channel selection: the event now on it - its time and the time remaining, its name, its progress, its description; under
 # a line (shown if there is an event) the events after it, as many as fit
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
-    width: "$width"
+    size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
     columns: ["*"]
     rows: [30, 14, 43, 13, 8, 13, 300, 20, 1, 19, "*"]
     body:

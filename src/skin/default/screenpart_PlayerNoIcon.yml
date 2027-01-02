@@ -1,0 +1,2 @@
+# the icon part of the panel of a player that does not show its state (screenpart_PlayerPanelBody, icon_part): nothing
+- param: {name: "size"}

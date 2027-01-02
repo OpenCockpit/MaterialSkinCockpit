@@ -13,7 +13,7 @@
                     left_part: "screenpart_M3UIPTVVoDMoviesBodyLeft"
                     right_part: "screenpart_M3UIPTVVoDMoviesBodyRight"
                     panel_bottom: "$panel_padding"
-                    left_width: "1320"
+                    left_width: "1314"
       - row:
           - cell: {}
       - row:

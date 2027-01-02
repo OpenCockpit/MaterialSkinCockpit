@@ -1,9 +1,19 @@
 # The settings of the adapter: as many rows as fit in the height of the part.
 - param: {name: "size"}
-- widget:
-    backgroundColor: "$panel_color"
-    size: "$width,$height//$list_item_height*$list_item_height"
-    font: "md_body_medium"
-    itemCornerRadius: "$radius_item"
-    itemHeight: "$list_item_height"
-    name: "config"
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
+- table:
+    size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "$panel_color"
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "config"

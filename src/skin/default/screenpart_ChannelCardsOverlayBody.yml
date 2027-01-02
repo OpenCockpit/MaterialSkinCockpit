@@ -30,12 +30,12 @@
           type: "ConditionalShowHide"
 # the header of the column list is the standard one of the windows (screenpart_WindowHeader of Common), where the large frame has it: the image, title and
 # path of the screen (the addon ScreenHeader) on their canvas and the clock (on the outer panel of the window, as in the frame), which CardList.py shows with that list only (the clock of the top bar of the
-# cards, screenpart_CardsTopBar, is hidden then; it is told by its width, CLASSIC_CLOCK_WIDTH)
+# cards, screenpart_CardsTopBarClock, is hidden then; it is told by its width, CLASSIC_CLOCK_WIDTH)
 - widget:
     backgroundColor: "md_surface_container_high"
     render: "FixedLabel"
     position: "$cards_list_x,$cards_header_y+1"
-    size: "$window_large_body_width-$cards_header_clock_width,$cards_header_height"
+    size: "$window_large_body_width-$cards_header_clock_width,$cards_header_height-1"
     source: "classicList"
     zPosition: "19"
     children:

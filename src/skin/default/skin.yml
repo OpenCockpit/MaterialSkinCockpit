@@ -62,8 +62,6 @@ skin:
     - include:
         file: "screen_CurrentRemoteTV"
     - include:
-        file: "screen_Devices"
-    - include:
         file: "screen_EPGImportConfig"
     - include:
         file: "screen_EventView"
@@ -141,8 +139,6 @@ skin:
         file: "screen_TextBox"
     - include:
         file: "screen_TextBoxPigLess"
-    - include:
-        file: "screen_TextBoxSplit"
     - include:
         file: "screen_TimerEditList"
     - include:
@@ -241,8 +237,6 @@ skin:
         file: "screen_SatNimSelection"
     - include:
         file: "screen_ServiceAppDetectPlayers"
-    - include:
-        file: "screen_StreamingClientsInfo"
     - include:
         file: "screen_TimerLog"
     - include:
@@ -382,8 +376,6 @@ skin:
     - include:
         file: "screen_ScanIP"
     - include:
-        file: "screen_Pic_Setup"
-    - include:
         file: "screen_PartnerboxEntryConfigScreen"
     - include:
         file: "screen_PartnerboxSetup"
@@ -436,16 +428,6 @@ skin:
     - include:
         file: "screen_MenuHorizontal_mainmenu"
     - include:
-        file: "screen_menu_mainmenu"
-    - include:
-        file: "screen_menu_setup"
-    - include:
-        file: "screen_menu_system"
-    - include:
-        file: "screen_menu_information"
-    - include:
-        file: "screen_menu_scan"
-    - include:
         file: "screen_MenuSort"
     - include:
         file: "screen_ScanStatus"
@@ -457,10 +439,6 @@ skin:
         file: "screen_SortbyChoiceBox"
     - include:
         file: "screen_MovieoffChoiceBox"
-    - include:
-        file: "screen_HotkeySetup"
-    - include:
-        file: "screen_HotkeySetupSelect"
     - include:
         file: "screen_NumberZapExt"
     - include:
@@ -503,8 +481,6 @@ skin:
         file: "screen_PositionerSetup"
     - include:
         file: "screen_SubtitleDisplay"
-    - include:
-        file: "screen_About"
     - include:
         file: "screen_MemoryInfo"
     - include:
@@ -639,8 +615,6 @@ skin:
         file: "screen_PlutoTV"
     - include:
         file: "screen_AboutOE"
-    - include:
-        file: "screen_SystemMemoryInfo"
     - include:
         file: "screen_SystemNetworkInfo"
     - include:

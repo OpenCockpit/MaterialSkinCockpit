@@ -24,7 +24,6 @@
                           - cell:
                               children:
                                 - ePixmap:
-                                    alphatest: "blend"
                                     pixmap: "buttons/vkey_text.png"
                                     zPosition: "-1"
                 - table:

@@ -1,10 +1,21 @@
 # the settings of the positioner
 - param: {name: "size"}
-- widget:
-    backgroundColor: "md_surface_overlay_soft"
-    font: "md_body_medium"
-    itemCornerRadius: "$radius_item"
-    itemHeight: "$list_item_height"
-    name: "list"
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
+- table:
     size: "$size"
-    transparent: "1"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "md_surface_overlay_soft"
+                    font: "md_body_medium"
+                    itemCornerRadius: "$radius_item"
+                    itemHeight: "$list_item_height"
+                    name: "list"
+                    size: "100%,100%"
+                    transparent: "1"

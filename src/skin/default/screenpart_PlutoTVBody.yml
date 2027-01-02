@@ -23,7 +23,6 @@
                           - cell:
                               children:
                                 - ePixmap:
-                                    alphatest: "blend"
                                     pixmap: "extensions/transblack.png"
                                     transparent: "1"
                                     zPosition: "1"

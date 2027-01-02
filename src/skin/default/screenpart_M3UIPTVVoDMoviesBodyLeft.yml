@@ -1,9 +1,12 @@
 # the movies, the overlay over them, the pager
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
     size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
     columns: ["*"]
-    rows: ["($height-25)//$list_item_height*$list_item_height", "*", 25]
+    rows: ["*", 25]
     body:
       - row:
           - cell:
@@ -13,6 +16,7 @@
                     font: "md_body_medium"
                     halign: "center"
                     name: "overlay"
+                    size: "100%,$cheight//$list_item_height*$list_item_height"
                     shadowColor: "md_shadow"
                     shadowOffset: "-1,-1"
                     valign: "center"
@@ -20,7 +24,7 @@
                 - list:
                     backgroundColor: "$panel_color"
                     itemCornerRadius: "$radius_item"
-                    size: "100%,100%"
+                    size: "100%,$cheight//$list_item_height*$list_item_height"
                     source: "list"
                     item:
                       height: "$list_item_height"
@@ -43,8 +47,6 @@
                                       halign: "left"
                                       valign: "center"
                                       value: 1
-      - row:
-          - cell: {}
       - row:
           - cell:
               children:

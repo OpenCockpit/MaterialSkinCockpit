@@ -1,8 +1,11 @@
 # the selected recording: picon and picture of the service, the service, the name, time/length/size, the description; under a line the
 # free disk space
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
     size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
     columns: ["*"]
     rows: [305, 40, 9, 43, 8, 40, 30, 280, 55, 2, 26, 38]
     body:
@@ -133,7 +136,6 @@
                               valign: "center"
                               children:
                                 - ePixmap:
-                                    alphatest: "blend"
                                     pixmap: "icons/hddfree.png"
                                     scale: "1"
                                     size: "100%,32"

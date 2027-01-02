@@ -1,7 +1,10 @@
 # the selected event of the EPG of a bouquet: picon, picture of the service, time, name, description
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
     size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
     columns: ["*"]
     rows: [252, 49, 61, 490]
     body:

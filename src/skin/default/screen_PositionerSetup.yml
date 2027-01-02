@@ -5,18 +5,5 @@ screen:
     - include:
         file: "screenpart_ScreenLarge"
         content: "screenpart_PositionerSetupBody"
-    # the status bar in the middle of the window
-    - table:
-        size: "$width,$height"
-        columns: [330]
-        rows: [37]
-        padding: "($window_large_width-330)/2,0,22,0"
-        body:
-          - row:
-              - cell:
-                  children:
-                    - widget:
-                        font: "md_body_large"
-                        foregroundColor: "md_primary"
-                        halign: "center"
-                        name: "status_bar"
+    - include:
+        file: "screenpart_PositionerSetupOverlayBody"

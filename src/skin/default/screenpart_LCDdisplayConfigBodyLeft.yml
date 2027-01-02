@@ -1,10 +1,12 @@
 # the settings of the display, their introduction, the pager
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
     size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom+24"
     columns: ["*"]
     rows: ["*", 40, 25]
-    padding: "0,0,0,24"
     body:
       - row:
           - cell:

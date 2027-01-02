@@ -1,8 +1,11 @@
 # the files and folders (as many rows as fit), their pager
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
-    columns: ["*"]
     size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
+    columns: ["*"]
     rows: ["*", 8, 25]
     body:
       - row:

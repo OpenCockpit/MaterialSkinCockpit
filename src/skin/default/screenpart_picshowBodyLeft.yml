@@ -1,8 +1,11 @@
 # the thumbnail of the selected picture (thn: the player decodes it to the size of the widget, keeping its aspect) and its information
 # under it (label: the size, the date, ...)
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
     size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
     columns: ["*"]
     # thumbnail (4:3), information
     rows: [420, "*"]

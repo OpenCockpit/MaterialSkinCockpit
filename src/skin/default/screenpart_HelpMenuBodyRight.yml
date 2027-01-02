@@ -1,40 +1,50 @@
 # the picture of the remote control, the long key texts under it
 - param: {name: "size"}
-# the long key texts under the remote control: the long press (and the long press with shift, over each other)
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
-    size: "$width,$height"
+    size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
     columns: ["*"]
-    rows: [34, 34]
-    padding: "0,0,650,0"
+    rows: ["*"]
     body:
       - row:
           - cell:
               children:
-                - widget:
-                    backgroundColor: "$panel_color"
-                    conditional: "long_key"
-                    font: "md_body_small"
-                    foregroundColor: "md_primary"
-                    halign: "center"
-                    name: "long_key"
-                - widget:
-                    backgroundColor: "$panel_color"
-                    conditional: "longshift_key1"
-                    font: "md_body_small"
-                    foregroundColor: "md_primary"
-                    halign: "center"
-                    name: "longshift_key0"
-      - row:
-          - cell:
-              children:
-                - widget:
-                    backgroundColor: "$panel_color"
-                    conditional: "longshift_key1"
-                    font: "md_body_small"
-                    foregroundColor: "md_primary"
-                    halign: "center"
-                    name: "longshift_key1"
-- include:
-    file: "screenpart_RcPanel"
-    position: "($width-154)//2,125"
-    size: "154,500"
+                # the long key texts under the remote control: the long press (and the long press with shift, over each other)
+                - table:
+                    columns: ["*"]
+                    rows: [34, 34]
+                    padding: "0,0,650,0"
+                    body:
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "$panel_color"
+                                    conditional: "long_key"
+                                    font: "md_body_small"
+                                    foregroundColor: "md_primary"
+                                    halign: "center"
+                                    name: "long_key"
+                                - widget:
+                                    backgroundColor: "$panel_color"
+                                    conditional: "longshift_key1"
+                                    font: "md_body_small"
+                                    foregroundColor: "md_primary"
+                                    halign: "center"
+                                    name: "longshift_key0"
+                      - row:
+                          - cell:
+                              children:
+                                - widget:
+                                    backgroundColor: "$panel_color"
+                                    conditional: "longshift_key1"
+                                    font: "md_body_small"
+                                    foregroundColor: "md_primary"
+                                    halign: "center"
+                                    name: "longshift_key1"
+                - include:
+                    file: "screenpart_RcPanel"
+                    position: "center,125"
+                    size: "154,500"

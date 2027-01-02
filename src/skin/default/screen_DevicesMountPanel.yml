@@ -5,17 +5,5 @@ screen:
     - include:
         file: "screenpart_ScreenMedium"
         content: "screenpart_DevicesMountPanelBody"
-    # the menu key
-    - table:
-        size: "$width,$height"
-        columns: [36]
-        rows: [26]
-        padding: "1045,0,792,0"
-        body:
-          - row:
-              - cell:
-                  children:
-                    - ePixmap:
-                        alphatest: "blend"
-                        pixmap: "buttons/key_menu.png"
-                        zPosition: "2"
+    - include:
+        file: "screenpart_DevicesMountPanelOverlayBody"

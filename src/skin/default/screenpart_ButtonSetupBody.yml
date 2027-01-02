@@ -1,4 +1,4 @@
-# the hotkeys: the list, the chosen ones under it, the pager, the description
+# the functions of the keys (ButtonSetup, ButtonSetupSelect): the list, the chosen ones under it, the pager, the description
 - param: {name: "size"}
 - table:
     size: "$width,$height"

@@ -48,7 +48,6 @@
                           - cell:
                               children:
                                 - ePixmap:
-                                    alphatest: "blend"
                                     pixmap: "buttons/key_menu.png"
                                     transparent: "1"
                                     zPosition: "10"

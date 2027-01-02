@@ -1,7 +1,10 @@
 # the timers, the pager under them
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
     size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
     columns: ["*"]
     rows: ["*"]
     body:
@@ -13,7 +16,7 @@
                     itemCornerRadius: "$radius_item"
                     name: "timerlist"
                     satPosLeft: "250"
-                    size: "$width,($height-25)/$list_item_height_double*$list_item_height_double"
+                    size: "100%,($cheight-25)//$list_item_height_double*$list_item_height_double"
                 - table:
                     columns: ["*"]
                     rows: ["*", 25]

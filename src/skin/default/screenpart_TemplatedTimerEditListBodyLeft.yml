@@ -1,7 +1,10 @@
 # the timers, the pager under them
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
     size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
     columns: ["*"]
     rows: ["*"]
     body:
@@ -29,7 +32,7 @@
                               - cell:
                                   children:
                                     - table:
-                                        columns: [$list_icon_small, 12, "$width*6//10-$list_indent-$list_icon_small-12", "*"]
+                                        columns: [$list_icon_small, 12, "($width-2*$window_padding_x)*6//10-$list_indent-$list_icon_small-12", "*"]
                                         rows: ["*"]
                                         body:
                                           - row:
@@ -123,7 +126,7 @@
                               - cell:
                                   children:
                                     - table:
-                                        columns: [$list_icon_small, 12, "$width*6//10-$list_indent-$list_icon_small-12-145", "*"]
+                                        columns: [$list_icon_small, 12, "($width-2*$window_padding_x)*6//10-$list_indent-$list_icon_small-12-145", "*"]
                                         rows: ["*"]
                                         body:
                                           - row:

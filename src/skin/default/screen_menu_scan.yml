@@ -1,5 +1,0 @@
-screen:
-  name: "menu_scan"
-  children:
-    - include:
-        file: "screenpart_Menu"

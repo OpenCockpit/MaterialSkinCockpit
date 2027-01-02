@@ -4,6 +4,6 @@
     file: "screenpart_SplitBody"
     left_part: "screenpart_SHOUTcastWidgetBodyLeft"
     right_part: "screenpart_SHOUTcastWidgetBodyRight"
-    left_width: "1070"
+    left_width: "1058"
     panel_top: "$window_full_padding_top"
     panel_bottom: "$window_full_padding_bottom"

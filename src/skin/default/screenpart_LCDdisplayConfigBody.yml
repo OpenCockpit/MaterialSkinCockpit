@@ -4,4 +4,4 @@
     file: "screenpart_SplitBody"
     left_part: "screenpart_LCDdisplayConfigBodyLeft"
     right_part: "screenpart_LCDdisplayConfigBodyRight"
-    left_width: "$width//2-16"
+    left_width: "$width//2-30"

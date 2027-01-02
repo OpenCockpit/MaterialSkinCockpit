@@ -3,4 +3,4 @@ screen:
   children:
     - include:
         file: "screenpart_ScreenMedium"
-        content: "screenpart_SatNimSelectionBody"
+        content: "screenpart_NimListBody"

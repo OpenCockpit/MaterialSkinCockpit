@@ -17,7 +17,6 @@
               valign: "center"
               children:
                 - widget:
-                    alphatest: "blend"
                     name: "point"
                     pixmap: "icons/dotfull.png"
                     size: "100%,25"
@@ -27,7 +26,6 @@
               valign: "center"
               children:
                 - widget:
-                    alphatest: "blend"
                     name: "play_icon"
                     pixmap: "buttons/key_play.png"
                     size: "100%,26"

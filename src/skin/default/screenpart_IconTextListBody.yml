@@ -1,4 +1,4 @@
-# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+# a list of rows of an icon and a text, as large as the body (AutoBouquetsMaker_Menu, CrossEPG_Menu)
 - param: {name: "size"}
 - widget:
     size: "$width,$height"

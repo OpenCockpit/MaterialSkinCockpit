@@ -6,4 +6,4 @@
     file: "screenpart_SplitBody"
     left_part: "screenpart_TemplatedTimerEditListBodyLeft"
     right_part: "screenpart_TimerEditListBodyRight"
-    left_width: "$width-566"
+    left_width: "$width-590"

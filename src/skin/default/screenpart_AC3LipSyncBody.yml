@@ -72,7 +72,6 @@
                                                               valign: "center"
                                                               children:
                                                                 - widget:
-                                                                    alphatest: "blend"
                                                                     name: "ChannelImg"
                                                                     pixmaps: "icons/menu_off.png,icons/menu_on.png"
                                                                     size: "52,32"
@@ -94,7 +93,6 @@
                                                               valign: "center"
                                                               children:
                                                                 - widget:
-                                                                    alphatest: "blend"
                                                                     name: "GlobalImg"
                                                                     pixmaps: "icons/menu_off.png,icons/menu_on.png"
                                                                     size: "52,32"
@@ -132,7 +130,6 @@
                                                                               valign: "center"
                                                                               children:
                                                                                 - ePixmap:
-                                                                                    alphatest: "blend"
                                                                                     pixmap: "buttons/key_red.png"
                                                                                     scale: "1"
                                                                                     size: "100%,16"
@@ -159,7 +156,6 @@
                                                                               valign: "center"
                                                                               children:
                                                                                 - ePixmap:
-                                                                                    alphatest: "blend"
                                                                                     pixmap: "buttons/key_green.png"
                                                                                     scale: "1"
                                                                                     size: "100%,16"
@@ -186,7 +182,6 @@
                                                                               valign: "center"
                                                                               children:
                                                                                 - ePixmap:
-                                                                                    alphatest: "blend"
                                                                                     pixmap: "buttons/key_blue.png"
                                                                                     scale: "1"
                                                                                     size: "100%,16"

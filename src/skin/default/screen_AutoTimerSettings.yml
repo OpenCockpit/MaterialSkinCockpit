@@ -3,8 +3,8 @@ screen:
   title: "AutoTimer Settings"
   children:
     - include:
-        file: "screen_AutoTimerEditor"
+        file: "screenpart_ScreenLarge"
+        content: "screenpart_AutoTimerEditorBody"
     - include:
-        file: "screenpart_AutoTimerSettingsBody"
-        position: "1824,596"
-        size: "80,0"
+        file: "screenpart_HelpWindow"
+        position: "0,500"

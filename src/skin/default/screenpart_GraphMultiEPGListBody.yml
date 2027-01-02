@@ -54,7 +54,6 @@
           - cell:
               children:
                 - widget:
-                    alphatest: "blend"
                     name: "timeline_now"
                     pixmap: "window/timeline-now.png"
                     scale: "1"

@@ -1,4 +1,0 @@
-- param: {name: "size"}
-- widget:
-    name: "nimlist"
-    size: "$width,570"

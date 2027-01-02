@@ -3,4 +3,4 @@ screen:
   children:
     - include:
         file: "screenpart_ScreenMedium"
-        content: "screenpart_CrossEPG_MenuBody"
+        content: "screenpart_IconTextListBody"

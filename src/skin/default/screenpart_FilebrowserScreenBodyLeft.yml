@@ -1,8 +1,11 @@
 # the left list of the files, its pager
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
-    columns: ["*"]
     size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
+    columns: ["*"]
     rows: ["*", 2, 25]
     body:
       - row:

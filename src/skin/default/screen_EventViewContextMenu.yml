@@ -3,4 +3,4 @@ screen:
   children:
     - include:
         file: "screenpart_ScreenSmall"
-        content: "screenpart_EventViewContextMenuBody"
+        content: "screenpart_MenuListBody"

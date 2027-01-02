@@ -72,7 +72,6 @@
                               valign: "center"
                               children:
                                 - widget:
-                                    alphatest: "blend"
                                     name: "statuspic"
                                     pixmaps: "icons/status_on.png,icons/status_off.png"
                                     size: "32,32"

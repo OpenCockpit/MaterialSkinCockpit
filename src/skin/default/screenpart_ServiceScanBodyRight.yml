@@ -1,17 +1,28 @@
 # the services found, their pager
 - param: {name: "size"}
-- widget:
-    backgroundColor: "$panel_color"
-    font: "md_body_medium"
-    itemHeight: "$list_item_height"
-    name: "servicelist"
-    scrollbarMode: "showNever"
-    selectionDisabled: "1"
-    size: "$width,16*$list_item_height"
-    textOffset: "$list_indent,0"
-    valign: "center"
-- include:
-    file: "screenpart_Pager"
-    position: "0,16*$list_item_height+15"
-    size: "$width,25"
-    connection: "servicelist"
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
+- table:
+    size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    backgroundColor: "$panel_color"
+                    font: "md_body_medium"
+                    itemHeight: "$list_item_height"
+                    name: "servicelist"
+                    scrollbarMode: "showNever"
+                    selectionDisabled: "1"
+                    size: "100%,16*$list_item_height"
+                    textOffset: "$list_indent,0"
+                    valign: "center"
+                - include:
+                    file: "screenpart_Pager"
+                    position: "0,16*$list_item_height+15"
+                    size: "100%,25"
+                    connection: "servicelist"

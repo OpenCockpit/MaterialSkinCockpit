@@ -22,7 +22,6 @@
               valign: "center"
               children:
                 - ePixmap:
-                    alphatest: "blend"
                     pixmap: "menu/audio_icon.svg"
                     size: "42,38"
                     zPosition: "-9"

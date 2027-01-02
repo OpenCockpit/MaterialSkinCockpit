@@ -1,4 +1,4 @@
-# laid out by a table: a row for each line of elements (and for the space between two lines), the elements in it at their place
+# the list "menu", rows of a text, as large as the body (BouquetSelector, EventViewContextMenu, SelectBouquet)
 - param: {name: "size"}
 - widget:
     size: "$width,$height"

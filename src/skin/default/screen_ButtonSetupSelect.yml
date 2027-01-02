@@ -3,4 +3,5 @@ screen:
   title: ""
   children:
     - include:
-        file: "screen_HotkeySetupSelect"
+        file: "screenpart_ScreenLarge"
+        content: "screenpart_ButtonSetupBody"

@@ -2,4 +2,5 @@ screen:
   name: "LogManagerFb"
   children:
     - include:
-        file: "screen_LogManagerViewLog"
+        file: "screenpart_ScreenLarge"
+        content: "screenpart_LogManagerViewLogBody"

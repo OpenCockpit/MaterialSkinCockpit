@@ -8,7 +8,6 @@
     widgetBorderWidth: "2"
     zPosition: "-11"
 - widget:
-    alphatest: "blend"
     name: "UnhandledKeyPixmap"
     pixmap: "icons/unhandled-key.svg"
     position: "20,20"

@@ -4,4 +4,4 @@
     file: "screenpart_SplitBody"
     left_part: "screenpart_FilebrowserScreenBodyLeft"
     right_part: "screenpart_FilebrowserScreenBodyRight"
-    left_width: "$width//2-18"
+    left_width: "$width//2-30"

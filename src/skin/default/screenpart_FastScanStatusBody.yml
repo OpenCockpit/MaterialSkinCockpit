@@ -16,7 +16,6 @@
               halign: "center"
               children:
                 - widget:
-                    alphatest: "blend"
                     name: "frontend"
                     pixmap: "icons/scan-s.png"
                     size: "96,96"

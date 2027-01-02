@@ -11,7 +11,6 @@
           - cell:
               children:
                 - ePixmap:
-                    alphatest: "blend"
                     pixmap: "icons/default.png"
                     size: "52,100%"
                     transparent: "1"
@@ -20,7 +19,6 @@
           - cell:
               children:
                 - ePixmap:
-                    alphatest: "blend"
                     pixmap: "icons/newtop.png"
                     size: "52,100%"
                     transparent: "1"
@@ -29,7 +27,6 @@
           - cell:
               children:
                 - ePixmap:
-                    alphatest: "blend"
                     pixmap: "icons/az.png"
                     size: "52,100%"
                     transparent: "1"
@@ -38,7 +35,6 @@
           - cell:
               children:
                 - ePixmap:
-                    alphatest: "blend"
                     pixmap: "icons/faz.png"
                     size: "52,100%"
                     transparent: "1"
@@ -47,7 +43,6 @@
           - cell:
               children:
                 - ePixmap:
-                    alphatest: "blend"
                     pixmap: "icons/shuffle.png"
                     size: "52,100%"
                     transparent: "1"
@@ -56,7 +51,6 @@
           - cell:
               children:
                 - ePixmap:
-                    alphatest: "blend"
                     pixmap: "icons/oldtop.png"
                     size: "52,100%"
                     transparent: "1"
@@ -65,7 +59,6 @@
           - cell:
               children:
                 - ePixmap:
-                    alphatest: "blend"
                     pixmap: "icons/za.png"
                     size: "52,100%"
                     transparent: "1"
@@ -74,7 +67,6 @@
           - cell:
               children:
                 - ePixmap:
-                    alphatest: "blend"
                     pixmap: "icons/fza.png"
                     size: "52,100%"
                     transparent: "1"

@@ -1,7 +1,10 @@
 # the selected event of the EPG search: the transponder and the orbital position of its service, its description
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
     size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
     columns: ["*"]
     rows: [35, 16, "*"]
     body:
@@ -10,7 +13,7 @@
           - cell:
               children:
                 - table:
-                    columns: [530, 150]
+                    columns: ["*", 150]
                     rows: ["*"]
                     body:
                       - row:

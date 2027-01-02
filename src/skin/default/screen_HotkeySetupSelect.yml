@@ -1,7 +1,0 @@
-screen:
-  name: "HotkeySetupSelect"
-  title: ""
-  children:
-    - include:
-        file: "screenpart_ScreenLarge"
-        content: "screenpart_HotkeySetupSelectBody"

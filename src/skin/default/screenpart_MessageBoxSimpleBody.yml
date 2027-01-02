@@ -33,27 +33,22 @@
           - cell:
               children:
                 - widget:
-                    alphatest: "blend"
                     conditional: "icon"
                     name: "icon"
                     pixmaps: "icons/input_question.png,icons/input_info.png,icons/input_warning.png,icons/input_error.png,icons/input_message.svg"
                 - widget:
-                    alphatest: "blend"
                     conditional: "ErrorPixmap"
                     name: "ErrorPixmap"
                     pixmap: "icons/input_error.png"
                 - widget:
-                    alphatest: "blend"
                     conditional: "QuestionPixmap"
                     name: "QuestionPixmap"
                     pixmap: "icons/input_question.png"
                 - widget:
-                    alphatest: "blend"
                     conditional: "InfoPixmap"
                     name: "InfoPixmap"
                     pixmap: "icons/input_info.png"
                 - widget:
-                    alphatest: "blend"
                     conditional: "WarningPixmap"
                     name: "WarningPixmap"
                     pixmap: "icons/input_warning.png"

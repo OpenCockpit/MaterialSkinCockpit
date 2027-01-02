@@ -4,4 +4,4 @@ screen:
   children:
     - include:
         file: "screenpart_ScreenSmall"
-        content: "screenpart_BouquetSelectorBody"
+        content: "screenpart_MenuListBody"

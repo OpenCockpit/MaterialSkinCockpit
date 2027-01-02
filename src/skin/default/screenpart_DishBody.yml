@@ -24,7 +24,6 @@
               halign: "center"
               children:
                 - widget:
-                    alphatest: "blend"
                     name: "Dishpixmap"
                     pixmap: "icons/dish.png"
                     scale: "1"

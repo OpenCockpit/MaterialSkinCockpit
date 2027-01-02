@@ -37,7 +37,6 @@
                                           - cell:
                                               children:
                                                 - widget:
-                                                    alphatest: "blend"
                                                     name: "statusicon"
                                                     pixmaps: "icons/pvr/play.svg,icons/pvr/pause.svg,icons/pvr/stop.svg,icons/pvr/ff.svg,icons/pvr/rew.svg,icons/pvr/slow.svg"
                                                     zPosition: "3"

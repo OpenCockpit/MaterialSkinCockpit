@@ -5,5 +5,7 @@ screen:
     - include:
         file: "screenpart_Player"
         position: "38,860"
+        # the DVDPlayer of enigma2 has no statusicon and no speed
+        icon_part: "screenpart_PlayerNoIcon"
     - include:
         file: "screenpart_DVDPlayerBody"

@@ -2,4 +2,5 @@ screen:
   name: "uShareSelection"
   children:
     - include:
-        file: "screen_BackupSelection"
+        file: "screenpart_ScreenLarge"
+        content: "screenpart_BackupSelectionBody"

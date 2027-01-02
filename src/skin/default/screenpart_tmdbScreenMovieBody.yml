@@ -4,4 +4,4 @@
     file: "screenpart_SplitBody"
     left_part: "screenpart_tmdbScreenMovieBodyLeft"
     right_part: "screenpart_tmdbBodyRight"
-    left_width: "$width-360"
+    left_width: "$width-384"

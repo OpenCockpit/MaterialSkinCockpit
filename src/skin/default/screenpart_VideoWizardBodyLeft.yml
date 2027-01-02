@@ -1,7 +1,10 @@
 # the step of the video wizard: its text; under it the picture of the port and beside it the choices with their page indicator; the language at the bottom
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
     size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
     columns: [150, 20, "*"]
     rows: [320, 12, "6*$list_item_height", 2, 25, "*", 50]
     body:
@@ -40,6 +43,7 @@
                     children:
                       - include:
                           file: "screenpart_RowText"
+                          size: "$width-2*$window_padding_x,$list_item_height"
                           row_text: "0"
       - row:
           - cell: {colspan: 3}

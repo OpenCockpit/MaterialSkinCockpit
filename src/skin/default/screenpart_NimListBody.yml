@@ -1,3 +1,4 @@
+# the choice of a tuner, a list (RotorNimSelection, SatNimSelection)
 - param: {name: "size"}
 - widget:
     name: "nimlist"

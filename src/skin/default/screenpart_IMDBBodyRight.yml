@@ -1,8 +1,11 @@
 # the title, the rating (stars, and the rating right of them), and the details, the menu, the extra information or the cast (the one that is
 # shown) with their pagers. What is shown instead of each other is each a table of its own over the same space.
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
     size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
     columns: ["*"]
     rows: ["*"]
     body:
@@ -31,7 +34,6 @@
                               valign: "center"
                               children:
                                 - widget:
-                                    alphatest: "blend"
                                     name: "starsbg"
                                     pixmap: "/usr/lib/enigma2/python/Plugins/Extensions/IMDb/starsbar_empty.png"
                                     size: "100%,31"

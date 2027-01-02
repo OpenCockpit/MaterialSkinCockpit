@@ -1,5 +1,5 @@
 # The selected entry of the main menu, large, with what is inside it, over the row of cards (screenpart_MainMenuCards): the cell of the cards
-# is left free at the bottom. The description is the one the applet fills for a sub menu (applet_screenpart_MainMenuCardsApplet).
+# is left free at the bottom. The description is the one the applet of the screen (screen_MenuHorizontal_mainmenu) fills for a sub menu.
 - param: {name: "size"}
 - vbox:
     size: "$size"

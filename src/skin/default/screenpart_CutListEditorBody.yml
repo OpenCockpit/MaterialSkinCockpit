@@ -110,5 +110,5 @@
                                     backgroundColor: "md_on_surface_variant"
                                     foregroundColor: "md_shadow"
                                     name: "Timeline"
-                                    pointer: "position_arrow.png:3,5"
+                                    pointer: "icons/position_arrow.png:3,5"
                                     size: "1712,30"

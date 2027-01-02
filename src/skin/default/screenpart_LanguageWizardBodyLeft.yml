@@ -1,7 +1,10 @@
 # the language wizard: the text and the list of the languages with its page indicator
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
     size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
     columns: ["*"]
     rows: [200, 12, "10*$list_item_height", 2, 25, "*"]
     body:

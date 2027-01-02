@@ -1,7 +1,10 @@
 # the stations (the header over them, the status text over their middle), the pager under them
 - param: {name: "size"}
+- param: {name: "panel_top"}
+- param: {name: "panel_bottom"}
 - table:
     size: "$size"
+    padding: "$window_padding_x,$window_padding_x,$panel_top,$panel_bottom"
     columns: ["*"]
     rows: [876, "*", 25]
     body:

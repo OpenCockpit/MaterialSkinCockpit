@@ -204,7 +204,6 @@
                                           - cell:
                                               children:
                                                 - widget:
-                                                    alphatest: "blend"
                                                     name: "statuspic"
                                                     pixmaps: "icons/status_on.png,icons/status_off.png"
                                                     transparent: "1"
